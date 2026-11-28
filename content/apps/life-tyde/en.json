@@ -1,6 +1,6 @@
 {
  "name": "Life Tyde",
- "subtitle": "Quiet chronicle of your years",
+ "subtitle": "Your story, year by year",
  "summary": "Pick out the big moments of your life, file them under hashtags, and keep them on one timeline.",
  "hero": {
   "hook": "Pick out the big moments of your life, file them under hashtags, and keep them on one timeline.",
@@ -84,7 +84,7 @@
   "kick": "Life Tyde Pro",
   "title": "More room for your life,\nand a book to keep it in",
   "items": [
-   "Chronicle book export as an A4 PDF",
+   "Chronicle book export as an A5 or A4 PDF",
    "Unlimited events and hashtags",
    "Up to 3 timelines",
    "Replay filtered by decade, tag, or highlight",
@@ -103,7 +103,7 @@
    "q": "Adding photos to an entry",
    "a": [
     "While editing an entry, tap the photo button on the bar above the keyboard, then choose from your photo library. Once an entry has photos, the + tile in the photo row below the note adds more. Each entry holds up to 30 photos, the same on free and Pro.",
-    "Tap a photo to see it large with the entry's date, title, and note, and swipe left or right for the others. Swipe down to close, and use the trash button to delete a photo. Photos are left out of CSV files, book PDFs, and timeline images."
+    "Tap a photo to see it large with the entry's date, title, and note, and swipe left or right for the others. Swipe down to close, and use the trash button to delete a photo. Photos are left out of CSV files and timeline images. On iPhone and iPad, with Include photos on in Make a book, the book PDF gets the first photo of each entry."
    ]
   },
   {
@@ -117,7 +117,7 @@
    "q": "What the free version includes",
    "a": [
     "You can keep up to 100 events, 1 timeline, and 10 tags for free. Reaching a limit never locks what you have already written, and you can still read and edit it.",
-    "With Pro, events and tags have no limit, and you can create up to 3 timelines. Search, photos, and The World Then work the same on free and Pro."
+    "With Pro, events and tags have no limit, and you can create up to 3 timelines. Search, photos, and The World Then work the same on free and Pro. On iPhone and iPad, the Make a book preview is also free for the first 6 pages."
    ]
   },
   {
@@ -125,6 +125,13 @@
    "a": [
     "Turn on The World Then in the More menu above the timeline, and each year that has your entries gets one faint line, marked World, above its first entry about something that happened in the world that year. It starts off, and The World Then under Display in Settings is where you pick the Topics you want.",
     "World lines are not saved as entries, and they stay out of search, the tag filter, landscape view, books and exports, and Replay. They appear only when there is a list for the app language, and entries you added from the Event market earlier stay as they are."
+   ]
+  },
+  {
+   "q": "The On this day widget",
+   "a": [
+    "On the Home Screen, the On this day widget comes in small, medium, and large. The large size shows one entry big with its note and lists up to 4 more below it. Tap an entry in the widget to open the app at that entry on the timeline, briefly highlighted.",
+    "On the Lock Screen, you can add a rectangular widget that shows the title with the year or how many years ago it was, or a one-line widget. Lock Screen widgets don't hide entry titles, so the titles show even while the device is locked."
    ]
   },
   {
@@ -138,6 +145,12 @@
    "q": "Restoring Pro",
    "a": [
     "After switching devices or reinstalling the app, open Settings, tap Upgrade to Pro, then tap Restore at the top right. On the same Apple Account you won't be charged again."
+   ]
+  },
+  {
+   "q": "Rating the app and reading the privacy policy",
+   "a": [
+    "In the About section of Settings on iPhone and iPad, Rate Life Tyde opens the App Store review page, and Share Life Tyde sends the App Store link to someone. The Privacy Policy link under the About section opens the privacy policy on this site."
    ]
   },
   {
@@ -155,9 +168,17 @@
    ]
   },
   {
+   "q": "Timeline images",
+   "a": [
+    "On iPhone and iPad, tap Export timeline image in Settings to turn your timeline into a single image saved to Photos. This image, and the image you share from the last card of Replay, carry a small Life Tyde label at the bottom."
+   ]
+  },
+  {
    "q": "Making a book",
    "a": [
-    "Open Make a book from the More menu above the timeline or from Settings, set the book title, the years, and the tags, check the A4 pages with Preview, then save or send the file with Export PDF. Make a book is part of Life Tyde Pro."
+    "Open Make a book from the More menu above the timeline or from Settings, and set the book title, the years, and the tags. The page size is A5 by default, and you can switch it to A4. When the book spans two or more decades, it gets a contents page and a title page for each decade. Whatever the number of decades, the top of each text page carries the book title and the chapter name, and a closing page at the end gives the book title, the period, and the date it was compiled.",
+    "With Include photos on, the first photo of each entry goes under that entry's note. Preview shows the first 6 pages for free, and saving or sending the whole book with Export PDF is part of Life Tyde Pro. AI forewords and essays are also part of Pro.",
+    "On the Mac, all of Make a book, Preview included, is part of Pro, and the book uses A4 pages without a contents page, decade title pages, or photos."
    ]
   },
   {
@@ -178,14 +199,14 @@
    "q": "Using it on a Mac",
    "a": [
     "The Mac version runs on macOS 14 or later. It is the same app as on iPhone and iPad, so on the same Apple Account you won't be charged again for Pro. Settings opens in its own window from Settings in the app menu, and you switch timelines from the timeline name at the top left of the window.",
-    "Press Command-Return to finish the entry you are editing and Esc to cancel. Control-Command-Up Arrow and Control-Command-Down Arrow move to the previous and next entry, and the Left and Right Arrow keys page through a photo opened large. Exporting a timeline image is only on iPhone and iPad.",
+    "Press Command-Return to finish the entry you are editing and Esc to cancel. Control-Command-Up Arrow and Control-Command-Down Arrow move to the previous and next entry, and the Left and Right Arrow keys page through a photo opened large. Export timeline image is in the File menu and saves the timeline as a PNG file.",
     "Life Map opens in its own window. The File menu has Import CSV and Export to CSV, and the View menu has Make Text Bigger and Make Text Smaller. An entry you were writing without a title comes back the next time the timeline opens, even after you close the window."
    ]
   }
  ],
  "privacy": {
   "title": "Life Tyde Privacy Policy",
-  "effectiveDate": "2026-11-12",
+  "effectiveDate": "2026-11-29",
   "intro": [
    "kvndh (\"the developer\") handles the personal information of people who use the Life Tyde app (\"the app\") in accordance with the Personal Information Protection Act of Korea. This policy explains how."
   ],
@@ -208,7 +229,7 @@
      "Settings such as your birthday or base year, display options, and app language: used for what appears on screen",
      "Book titles and drafts: used to pick up work on a book (PDF)",
      "Event titles, dates, tags and notes: used for the search indexes on the device while Spotlight search is on (search results show only titles and years)",
-     "On this day items: used to show the Home Screen widget"
+     "On this day items: used to show the Home Screen and Lock Screen widgets"
     ]
    },
    {
@@ -252,7 +273,7 @@
     "title": "Security measures",
     "paragraphs": [
      "iCloud sync uses the private database in your own iCloud account. Exchange nearby works only over an encrypted connection. The app asks only for permission to add timeline images to Photos and does not ask to read your photo library. Notification permission is requested only when you save an event with a reminder.",
-     "Photos come only from the system photo picker, and only the ones you choose. The app does not use photo library read permission or camera permission. Photos are resized before saving, and metadata from the original such as location and device information is not carried over. With Spotlight search on, a small preview of an event's first photo appears in device search results. Photos are not included in AI summaries and drafts, Exchange nearby, timeline images, books (PDF), or CSV files.",
+     "Photos come only from the system photo picker, and only the ones you choose. The app does not use photo library read permission or camera permission. Photos are resized before saving, and metadata from the original such as location and device information is not carried over. With Spotlight search on, a small preview of an event's first photo appears in device search results. Photos are not included in AI summaries and drafts, Exchange nearby, timeline images, or CSV files. With Include photos on in Make a book, the first photo of each entry is reduced further on the device and placed in the book (PDF).",
      "With Spotlight search on, the only text in device search results is event titles and years. With the same setting on, on iOS 18.4 and macOS 15.4 or later, titles, dates, tags and notes also go into an on-device semantic index that Siri uses to find your records. Its contents do not appear in search results. Events moved to the Trash are left out of both indexes, and turning off Spotlight search in Settings clears both. The app does not send these indexes anywhere, and the developer does not collect them. AI summaries and drafts are written by the Apple Intelligence model on your device."
     ],
     "bullets": []

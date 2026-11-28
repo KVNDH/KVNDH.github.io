@@ -84,7 +84,7 @@
   "kick": "Life Tyde Pro",
   "title": "Más sitio para tu vida\ny un libro donde guardarla",
   "items": [
-   "Libro de crónica en PDF tamaño A4",
+   "Libro de crónica en PDF tamaño A5 o A4",
    "Eventos y hashtags ilimitados",
    "Hasta 3 líneas de tiempo",
    "Repaso filtrado por década, etiqueta o destacado",
@@ -103,7 +103,7 @@
    "q": "Añadir fotos a una entrada",
    "a": [
     "Mientras editas una entrada, toca el botón de foto de la barra sobre el teclado y elige en tu fototeca. Si la entrada ya tiene fotos, la casilla + de la fila de fotos bajo la nota también añade más. Cada entrada admite hasta 30 fotos, igual en la versión gratuita que con Pro.",
-    "Toca una foto para verla en grande con la fecha, el título y la nota de la entrada, y desliza a izquierda o derecha para ver las demás. Desliza hacia abajo para cerrar, y usa el botón de papelera para eliminar una foto. Las fotos no se incluyen en archivos CSV, libros en PDF ni imágenes de la línea de tiempo."
+    "Toca una foto para verla en grande con la fecha, el título y la nota de la entrada, y desliza a izquierda o derecha para ver las demás. Desliza hacia abajo para cerrar, y usa el botón de papelera para eliminar una foto. Las fotos no se incluyen en archivos CSV ni imágenes de la línea de tiempo. En el iPhone y el iPad, si Incluir fotos está activado en Crear un libro, el libro en PDF lleva la primera foto de cada entrada."
    ]
   },
   {
@@ -117,7 +117,7 @@
    "q": "Qué incluye la versión gratuita",
    "a": [
     "Puedes tener hasta 100 eventos, 1 línea de tiempo y 10 etiquetas de forma gratuita. Llegar a un límite nunca bloquea lo que ya has escrito: sigues leyéndolo y editándolo.",
-    "Con Pro, los eventos y las etiquetas no tienen límite, y puedes crear hasta 3 líneas de tiempo. La búsqueda, las fotos y El mundo de entonces funcionan igual en la versión gratuita y con Pro."
+    "Con Pro, los eventos y las etiquetas no tienen límite, y puedes crear hasta 3 líneas de tiempo. La búsqueda, las fotos y El mundo de entonces funcionan igual en la versión gratuita y con Pro. En el iPhone y el iPad, la vista previa de Crear un libro también es gratis en sus primeras 6 páginas."
    ]
   },
   {
@@ -125,6 +125,13 @@
    "a": [
     "Activa El mundo de entonces en el menú Más, sobre la línea de tiempo, y cada año con entradas tendrá encima de su primera entrada una línea tenue, con la marca Mundo, sobre algo que pasó en el mundo ese año. Empieza desactivado, y en Ajustes, dentro de Visualización, El mundo de entonces te deja elegir los Temas que quieres ver.",
     "Las líneas del mundo no se guardan como entradas y no aparecen en la búsqueda, el filtro de etiquetas, la vista horizontal, los libros y exportaciones ni en Repasar. Solo aparecen si hay una lista para el idioma de la app, y las entradas que añadiste antes desde el Mercado de eventos se quedan como están."
+   ]
+  },
+  {
+   "q": "El widget En este día",
+   "a": [
+    "En la pantalla de inicio, el widget En este día está disponible en tamaño pequeño, mediano y grande. El tamaño grande destaca una entrada con su nota y, debajo, muestra hasta 4 más. Toca una entrada del widget para abrir la app en esa entrada de la línea de tiempo, que se resalta un momento.",
+    "En la pantalla de bloqueo puedes poner un widget rectangular que muestra el título con el año o cuántos años han pasado, o un widget de una línea. Los widgets de la pantalla de bloqueo no ocultan los títulos, así que se ven aunque el dispositivo esté bloqueado."
    ]
   },
   {
@@ -138,6 +145,12 @@
    "q": "Restaurar Pro",
    "a": [
     "Después de cambiar de dispositivo o reinstalar la app, abre Ajustes, toca Pasar a Pro y luego Restaurar arriba a la derecha. Con la misma cuenta de Apple no se cobra de nuevo."
+   ]
+  },
+  {
+   "q": "Valorar la app y la política de privacidad",
+   "a": [
+    "En la sección Información de Ajustes en iPhone y iPad, Valorar Life Tyde abre la página de reseñas del App Store y Compartir Life Tyde envía el enlace del App Store a otra persona. El enlace Política de privacidad, debajo de la sección Información, abre la política de privacidad de este sitio."
    ]
   },
   {
@@ -155,9 +168,17 @@
    ]
   },
   {
+   "q": "Imágenes de la línea de tiempo",
+   "a": [
+    "En el iPhone y el iPad, toca Exportar imagen de la línea de tiempo en Ajustes para convertir tu línea de tiempo en una imagen que se guarda en Fotos. Esta imagen, y la que compartes desde la última tarjeta de Repasar, llevan abajo un pequeño texto Life Tyde."
+   ]
+  },
+  {
    "q": "Crear un libro",
    "a": [
-    "Abre Crear un libro desde el menú Más sobre la línea de tiempo o desde Ajustes, elige el título, los años y las etiquetas, revisa las páginas A4 con Vista previa y guarda o envía el archivo con Exportar PDF. Crear un libro forma parte de Life Tyde Pro."
+    "Abre Crear un libro desde el menú Más sobre la línea de tiempo o desde Ajustes, y elige el título, los años y las etiquetas. El tamaño de página es A5 de forma predeterminada y puedes cambiarlo a A4. Si el libro abarca dos o más décadas, lleva un índice y una portadilla para cada década. En lo alto de cada página de texto aparecen siempre el título del libro y el nombre del capítulo, y una página final recoge el título, el periodo y la fecha en que se compiló.",
+    "Con Incluir fotos activado, la primera foto de cada entrada va debajo de su nota. Vista previa muestra gratis las primeras 6 páginas, y guardar o enviar el libro completo con Exportar PDF forma parte de Life Tyde Pro. Los prólogos y ensayos con IA también forman parte de Pro.",
+    "En el Mac, todo Crear un libro, incluida la vista previa, forma parte de Pro, y el libro usa páginas A4 sin índice, portadillas ni fotos."
    ]
   },
   {
@@ -178,14 +199,14 @@
    "q": "Usar Life Tyde en el Mac",
    "a": [
     "La versión para Mac funciona con macOS 14 o posterior. Es la misma app que en el iPhone y el iPad, así que con la misma cuenta de Apple no se cobra Pro de nuevo. Los ajustes se abren en una ventana aparte desde Ajustes en el menú de la app, y la línea de tiempo se cambia desde su nombre, arriba a la izquierda de la ventana.",
-    "Pulsa Comando-Retorno para terminar la entrada que estás editando y Esc para cancelar. Control-Comando-Flecha arriba y Control-Comando-Flecha abajo pasan a la entrada anterior y a la siguiente, y las flechas izquierda y derecha pasan las fotos abiertas en grande. Exportar una imagen de la línea de tiempo solo se puede en el iPhone y el iPad.",
+    "Pulsa Comando-Retorno para terminar la entrada que estás editando y Esc para cancelar. Control-Comando-Flecha arriba y Control-Comando-Flecha abajo pasan a la entrada anterior y a la siguiente, y las flechas izquierda y derecha pasan las fotos abiertas en grande. Exportar imagen de la línea de tiempo está en el menú Archivo y guarda la línea de tiempo como archivo PNG.",
     "El Mapa de vida se abre en su propia ventana. El menú Archivo tiene Importar CSV y Exportar a CSV, y el menú Visualización tiene Aumentar el texto y Reducir el texto. Una entrada que escribías sin título vuelve la próxima vez que se abre la línea de tiempo, aunque cierres la ventana."
    ]
   }
  ],
  "privacy": {
   "title": "Política de privacidad de Life Tyde",
-  "effectiveDate": "2026-11-12",
+  "effectiveDate": "2026-11-29",
   "intro": [
    "kvndh (en adelante, el desarrollador) trata la información personal de quienes usan la app Life Tyde (en adelante, la app) conforme a la Ley de Protección de Información Personal de Corea. Esta política explica cómo lo hace."
   ],
@@ -208,7 +229,7 @@
      "Ajustes como tu fecha de nacimiento o año base, opciones de visualización e idioma de la app: para lo que aparece en pantalla",
      "Títulos y borradores de libro: para retomar el trabajo en un libro (PDF)",
      "Títulos, fechas, etiquetas y notas de los eventos: para los índices de búsqueda del dispositivo mientras la Búsqueda de Spotlight está activada (los resultados solo muestran títulos y años)",
-     "Elementos de En este día: para mostrar el widget de la pantalla de inicio"
+     "Elementos de En este día: para mostrar los widgets de la pantalla de inicio y de la pantalla de bloqueo"
     ]
    },
    {
@@ -252,7 +273,7 @@
     "title": "Medidas de seguridad",
     "paragraphs": [
      "La sincronización con iCloud usa la base de datos privada de tu propia cuenta de iCloud. Intercambiar cerca funciona solo sobre una conexión cifrada. La app pide únicamente permiso para añadir imágenes de la línea de tiempo a Fotos y no pide permiso para leer tu fototeca. El permiso de notificaciones se pide solo cuando guardas un evento con recordatorio.",
-     "Las fotos llegan solo desde el selector de fotos del sistema, y solo las que eliges. La app no usa permiso de lectura de la fototeca ni permiso de cámara. Antes de guardarlas se reduce su tamaño, y los metadatos del original, como la ubicación y los datos del dispositivo, no se conservan. Con la Búsqueda de Spotlight activada, una pequeña vista previa de la primera foto aparece en los resultados de búsqueda del dispositivo. Las fotos no se incluyen en los resúmenes y borradores de IA, Intercambiar cerca, las imágenes de la línea de tiempo, los libros (PDF) ni los archivos CSV.",
+     "Las fotos llegan solo desde el selector de fotos del sistema, y solo las que eliges. La app no usa permiso de lectura de la fototeca ni permiso de cámara. Antes de guardarlas se reduce su tamaño, y los metadatos del original, como la ubicación y los datos del dispositivo, no se conservan. Con la Búsqueda de Spotlight activada, una pequeña vista previa de la primera foto aparece en los resultados de búsqueda del dispositivo. Las fotos no se incluyen en los resúmenes y borradores de IA, Intercambiar cerca, las imágenes de la línea de tiempo ni los archivos CSV. Con Incluir fotos activado en Crear un libro, la primera foto de cada entrada se reduce aún más en el dispositivo y se coloca en el libro (PDF).",
      "Con la Búsqueda de Spotlight activada, el único texto que aparece en los resultados de búsqueda del dispositivo son los títulos y años de los eventos. Con ese mismo ajuste activado, en iOS 18.4 y macOS 15.4 o posterior, los títulos, fechas, etiquetas y notas también entran en un índice semántico del dispositivo que Siri usa para encontrar tus registros. Su contenido no aparece en los resultados de búsqueda. Los eventos que mueves a la Papelera salen de ambos índices, y al desactivar la Búsqueda de Spotlight en Ajustes se borran los dos. La app no envía estos índices a ninguna parte y el desarrollador no los recopila. Los resúmenes y borradores de IA los escribe el modelo de Apple Intelligence de tu dispositivo."
     ],
     "bullets": []
