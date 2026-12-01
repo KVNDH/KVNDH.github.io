@@ -61,6 +61,46 @@
    ]
   },
   {
+   "layout": "feat",
+   "title": "Auf dem iPad sehen Sie die Restzeit groß",
+   "body": [
+    "Auf dem iPad stehen Restzeit, Tintenstand und die Rundenpunkte groß in der Mitte des Bildschirms, sodass Sie sie auch aus der Entfernung lesen. Hoch- und Querformat werden unterstützt, und Workout-Liste und Einstellungen öffnen sich als Karte in der Bildschirmmitte. Auf einem faltbaren iPhone funktioniert die App auf dem Außenbildschirm und aufgeklappt."
+   ],
+   "bullets": [
+    "iPad im Hoch- und Querformat",
+    "Faltbares iPhone, außen und aufgeklappt",
+    "iPhone-Ansicht im schmalen Fenster"
+   ],
+   "visual": {
+    "type": "crop",
+    "shot": 4,
+    "focus": "-230px",
+    "alt": "Ein Belastungsabschnitt auf dem iPad im Hochformat. Die Restzeit 00:11 steht als große Zahl, und ab der Mitte der Ziffern ist der Bildschirm nach unten schwarz mit Tinte gefüllt. Darunter stehen Runde 2 / 8 und die Rundenpunkte.",
+    "caption": "iPad-Ansicht, vergrößert",
+    "focusW": "620px"
+   }
+  },
+  {
+   "layout": "feat",
+   "title": "Trainieren Sie auch mit der Apple Watch",
+   "body": [
+    "In der Apple Watch-App wählen Sie ein gespeichertes Workout oder eine Kette und starten ohne iPhone. Starten Sie auf dem iPhone, läuft dasselbe Workout auf der Watch mit, und ob Sie auf dem einen oder anderen Gerät anhalten oder springen, beide bleiben gleich. Wechseln Belastung und Pause, meldet sich die Watch mit Vibration. Die auf der Watch trainierte Zeit wird zur gesamten Trainingszeit auf dem iPhone addiert, und wenn Sie den Health-Zugriff erlauben, werden beendete Workouts in Health gespeichert."
+   ],
+   "bullets": [
+    "Starten und steuern ohne iPhone",
+    "Läuft mit dem iPhone zusammen",
+    "Vibration und Speichern in Health"
+   ],
+   "visual": {
+    "type": "crop",
+    "shot": 5,
+    "focus": "12px",
+    "alt": "Der Workout-Bildschirm auf der Apple Watch. Oben stehen Belastung und Runde 1 / 8, in der Mitte groß die Restzeit 00:13 und unten die Tasten „Zurück“, „Anhalten“ und „Weiter“.",
+    "caption": "Apple Watch-Ansicht",
+    "focusW": "400px"
+   }
+  },
+  {
    "layout": "card",
    "title": "Phasen, die Sie von Weitem erkennen",
    "body": [
@@ -169,9 +209,26 @@
    ]
   },
   {
+   "q": "Mit der Apple Watch nutzen",
+   "a": [
+    "Ist Set & Burn auf Ihrer Apple Watch installiert, werden die auf dem iPhone erstellten Workouts und Ketten auf die Watch übertragen. Ist die Liste leer, öffnen Sie Set & Burn einmal auf dem iPhone. Wählen Sie auf der Watch ein Workout und tippen Sie auf „Start“, dann läuft es auch ohne iPhone. Während des Workouts tippen Sie direkt auf „Zurück“, „Anhalten“ oder „Weiter“, und im angehaltenen Zustand wählen Sie „Zurücksetzen“ oder „Beenden“. Workouts erstellen und bearbeiten Sie nur auf dem iPhone.",
+    "Starten Sie ein Workout auf dem iPhone, öffnet sich die Watch-App und läuft mit demselben Workout mit. Halten Sie auf einem Gerät an oder springen Sie mit „Zurück“ und „Weiter“, zieht das andere Gerät mit. Signaltöne und Sprachansagen kommen dann vom iPhone, die Watch meldet sich mit Vibration.",
+    "Die Watch vibriert, wenn Belastung und Pause wechseln und wenn das Workout endet. Sind „Signaltöne“ in den Einstellungen auf dem iPhone an, spielen auf der Watch gestartete Workouts die Signaltöne auch über den Lautsprecher der Watch. Die auf der Watch trainierte Zeit wird zur gesamten Trainingszeit addiert, sobald die Watch mit dem iPhone verbunden ist.",
+    "Wenn die Watch-App zum ersten Mal ein Workout ausführt, fragt sie nach dem Health-Zugriff. Erlauben Sie ihn, laufen Timer und Vibration auch mit gesenktem Handgelenk weiter, und beendete Workouts werden in Health gespeichert. Auch ohne Erlaubnis können Sie den Timer nutzen. Die App liest keine Health-Daten und zeigt weder Herzfrequenz noch Kalorien oder Aktivitätsringe."
+   ]
+  },
+  {
+   "q": "iPad und faltbares iPhone",
+   "a": [
+    "Auf dem iPad stehen Restzeit, Tintenstand und Rundenpunkte groß in der Bildschirmmitte, im Hoch- und Querformat. Workout-Liste und Einstellungen öffnen sich als Karte in der Bildschirmmitte. Wenn Sie das Fenster schmal machen, wechselt die App zur iPhone-Ansicht.",
+    "Auf einem faltbaren iPhone funktioniert die App auf dem Außenbildschirm und aufgeklappt. Aufgeklappt richten sich die großen Zahlen und die Rundenpunkte am Falz in der Mitte aus.",
+    "Workout-Liste und gesamte Trainingszeit werden auf jedem Gerät getrennt gespeichert und zwischen iPhone und iPad nicht abgeglichen."
+   ]
+  },
+  {
    "q": "Unterstützte Geräte und Sprachen",
    "a": [
-    "iPhone mit iOS 26 oder neuer. Die App gibt es in 46 Sprachen. Sie zeigt die erste Sprache in der Sprachliste Ihres Geräts, die die App unterstützt, oder Englisch, wenn keine davon vorkommt. Eine Sprachauswahl in der App gibt es nicht, sie folgt den Spracheinstellungen von iOS. Die Sprachansagen kommen in derselben Sprache wie der Bildschirm."
+    "iPhone mit iOS 26 oder neuer, iPad mit iPadOS 26 oder neuer und Apple Watch mit watchOS 26 oder neuer. Die App gibt es in 46 Sprachen. Sie zeigt die erste Sprache in der Sprachliste Ihres Geräts, die die App unterstützt, oder Englisch, wenn keine davon vorkommt. Eine Sprachauswahl in der App gibt es nicht, sie folgt den Spracheinstellungen von iOS. Die Sprachansagen kommen in derselben Sprache wie der Bildschirm."
    ]
   },
   {
@@ -183,8 +240,8 @@
  ],
  "privacy": {
   "title": "Datenschutzerklärung für Set & Burn",
-  "effectiveDate": "2026-11-26",
-  "summary": "Der Entwickler erfasst keine personenbezogenen Daten. Bannerwerbung kommt von Google AdMob, das dabei Geräteinformationen wie die Werbekennung verarbeitet. Bewegungswerte dienen dem Zählen der Sprünge, und der Entwickler erhält sie nicht. Die Zahlung für Pro wickelt Apple ab.",
+  "effectiveDate": "2026-12-02",
+  "summary": "Der Entwickler erfasst keine personenbezogenen Daten. Bannerwerbung kommt von Google AdMob, das dabei Geräteinformationen wie die Werbekennung verarbeitet. Bewegungswerte dienen dem Zählen der Sprünge, und der Entwickler erhält sie nicht. Die Zahlung für Pro wickelt Apple ab. Wenn Sie es erlauben, speichert die Apple Watch-App beendete Workouts in Health, und der Entwickler erhält diese Daten nicht.",
   "intro": [
    "kvndh (im Folgenden der Entwickler) behandelt die personenbezogenen Daten der Nutzerinnen und Nutzer der App Set & Burn (im Folgenden die App) nach dem Datenschutzgesetz der Republik Korea, wie im Folgenden dargelegt."
   ],
@@ -211,7 +268,8 @@
      "Einstellungen zu Ton, Sprachansagen, Vibration und Anzeige: für das Verhalten der App",
      "„Belastung gesamt“: eine einzige Summe der Sekunden in Trainingsphasen, Aufzeichnungen nach Datum gibt es nicht",
      "Ob der Einstiegshinweis schon gesehen wurde: damit er nur einmal erscheint",
-     "Eine Kopie einer Speicherdatei, die nicht gelesen werden konnte: dieselben Arten von Daten wie oben, aufbewahrt, wenn eine Speicherdatei beschädigt ist"
+     "Eine Kopie einer Speicherdatei, die nicht gelesen werden konnte: dieselben Arten von Daten wie oben, aufbewahrt, wenn eine Speicherdatei beschädigt ist",
+     "Apple Watch-App: eine Kopie der Workout-Liste und der Einstellungen vom iPhone, die auf der Watch trainierte Zeit und der Stand eines laufenden Workouts: zum Auswählen und Fortsetzen von Workouts auf der Watch und zum Addieren der Zeit zur gesamten Trainingszeit auf dem iPhone"
     ]
    },
    {
@@ -262,7 +320,7 @@
     "title": "Maßnahmen zur Sicherheit",
     "paragraphs": [
      "Was die App nutzt, liegt als Dateien im Speicher der App auf Ihrem Gerät. Der Entwickler betreibt keinen Server, und die App nutzt keine iCloud-Synchronisierung. Diese Dateien können in iCloud- oder Mac-Backups enthalten sein, die Sie eingeschaltet haben.",
-     "Bewegungswerte werden nur empfangen, während ein Workout mit eingeschaltetem „Sprünge zählen“ läuft, einschließlich Aufwärmen und Pause, und der Empfang stoppt, wenn es pausiert oder endet. Die Bewegung der AirPods wird nur empfangen, wenn Sie Bewegung & Fitness erlauben. Die Bewegung des iPhone ist ein Wert, für den iOS nicht um Erlaubnis fragt. Die App fragt nach zwei Berechtigungen: Bewegung & Fitness und Tracking (ATT). Nach Standort, Kamera, Mikrofon, Fotos, Kontakten, Mitteilungen oder Health fragt sie nicht.",
+     "Bewegungswerte werden nur empfangen, während ein Workout mit eingeschaltetem „Sprünge zählen“ läuft, einschließlich Aufwärmen und Pause, und der Empfang stoppt, wenn es pausiert oder endet. Die Bewegung der AirPods wird nur empfangen, wenn Sie Bewegung & Fitness erlauben. Die Bewegung des iPhone ist ein Wert, für den iOS nicht um Erlaubnis fragt. Die iPhone-App fragt nach zwei Berechtigungen: Bewegung & Fitness und Tracking (ATT). Die Apple Watch-App fragt nach einer Health-Berechtigung, um beendete Workouts in Health zu schreiben, und nicht nach dem Lesen von Health-Daten. Nach Standort, Kamera, Mikrofon, Fotos, Kontakten oder Mitteilungen fragt die App nicht.",
      "Während ein Workout mit „Sprünge zählen“ läuft oder pausiert ist, ist der Näherungssensor eingeschaltet, um Berührungen des Bildschirms in der Tasche zu verhindern, und seine Werte werden nicht gespeichert. Um den passenden Zählhinweis zu wählen, liest die App die Art der verwendeten Audioausgabe, und auch das wird nicht gespeichert."
     ],
     "bullets": []

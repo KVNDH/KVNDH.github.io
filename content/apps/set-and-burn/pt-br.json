@@ -61,6 +61,46 @@
    ]
   },
   {
+   "layout": "feat",
+   "title": "No iPad, o tempo restante aparece grande",
+   "body": [
+    "No iPad, o tempo restante, o nível de tinta e os pontos das rodadas ficam grandes no centro da tela, e dá para ler de longe. Funciona em retrato e paisagem, e a lista de treinos e os ajustes abrem como um cartão no centro da tela. Em um iPhone dobrável, o app funciona na tela externa e com o aparelho aberto."
+   ],
+   "bullets": [
+    "iPad em retrato e paisagem",
+    "iPhone dobrável, fechado e aberto",
+    "Layout de iPhone em janela estreita"
+   ],
+   "visual": {
+    "type": "crop",
+    "shot": 4,
+    "focus": "-230px",
+    "alt": "Um trecho de treino no iPad em retrato. O tempo restante, 00:11, aparece em número grande, e a tinta preta preenche a tela do meio dos dígitos para baixo. Abaixo estão Rodada 2 / 8 e a fileira de pontos das rodadas.",
+    "caption": "Tela do iPad, ampliada",
+    "focusW": "620px"
+   }
+  },
+  {
+   "layout": "feat",
+   "title": "Treine também com o Apple Watch",
+   "body": [
+    "No app do Apple Watch, escolha um treino ou uma sequência salvos e comece sem o iPhone. Se você começar no iPhone, o relógio acompanha o mesmo treino, e pausar ou pular em qualquer um dos dois mantém os dois iguais. O relógio vibra quando treino e descanso se alternam. O tempo de treino no relógio entra no tempo acumulado do iPhone e, se você permitir o acesso ao Saúde, os treinos terminados são salvos no app Saúde."
+   ],
+   "bullets": [
+    "Comece e controle sem iPhone",
+    "Funciona junto com o iPhone",
+    "Vibração e registro no Saúde"
+   ],
+   "visual": {
+    "type": "crop",
+    "shot": 5,
+    "focus": "12px",
+    "alt": "A tela de treino do Apple Watch. No alto estão Treino e Rodada 1 / 8, no centro o tempo restante, 00:13, em tamanho grande, e embaixo os botões “Anterior”, “Pausar” e “Próximo”.",
+    "caption": "Tela do Apple Watch",
+    "focusW": "400px"
+   }
+  },
+  {
    "layout": "card",
    "title": "Fases que dá para ler de longe",
    "body": [
@@ -169,9 +209,26 @@
    ]
   },
   {
+   "q": "Usar no Apple Watch",
+   "a": [
+    "Com o Set & Burn instalado no Apple Watch, os treinos e sequências que você criou no iPhone vão para o relógio. Se a lista estiver vazia, abra o Set & Burn uma vez no iPhone. Escolha um treino no relógio e toque em “Iniciar” para fazer sem o iPhone. Durante o treino, toque em “Anterior”, “Pausar” ou “Próximo” ali mesmo e, com o treino pausado, escolha “Redefinir” ou “Encerrar”. Os treinos só são criados e editados no iPhone.",
+    "Quando você começa um treino no iPhone, o app do relógio abre e acompanha o mesmo treino. Se você pausar ou avançar com “Anterior” e “Próximo” em um aparelho, o outro acompanha. Nesse caso, os sinais sonoros e a voz saem do iPhone, e o relógio avisa com vibração.",
+    "O relógio vibra quando treino e descanso se alternam e quando o treino termina. Se “Sinais sonoros” estiver ligado nos ajustes do iPhone, os treinos iniciados no relógio também tocam os sinais pelo alto-falante do relógio. O tempo de treino no relógio entra no tempo acumulado quando o relógio se conecta ao iPhone.",
+    "Na primeira vez que o app do relógio faz um treino, ele pede acesso ao Saúde. Se você permitir, o timer e a vibração continuam com o pulso abaixado, e os treinos terminados são salvos no app Saúde. Sem a permissão, o timer continua funcionando. O app não lê dados do Saúde nem mostra frequência cardíaca, calorias ou anéis de atividade."
+   ]
+  },
+  {
+   "q": "iPad e iPhone dobrável",
+   "a": [
+    "No iPad, o tempo restante, o nível de tinta e os pontos das rodadas ficam grandes no centro da tela, em retrato e paisagem. A lista de treinos e os ajustes abrem como um cartão no centro da tela. Se você deixar a janela estreita, o app passa para o layout de iPhone.",
+    "Em um iPhone dobrável, o app funciona na tela externa e com o aparelho aberto. Aberto, os números grandes e os pontos das rodadas se alinham com a dobra no meio.",
+    "A lista de treinos e o tempo acumulado ficam salvos separadamente em cada aparelho e não são sincronizados entre iPhone e iPad."
+   ]
+  },
+  {
    "q": "Aparelhos e idiomas compatíveis",
    "a": [
-    "iPhone com iOS 26 ou posterior. O app está em 46 idiomas. Ele usa o primeiro idioma da lista de idiomas do aparelho que o app aceita, ou inglês se nenhum estiver nela. Não há escolha de idioma dentro do app, que segue os ajustes de idioma do iOS. Os avisos de voz são lidos no mesmo idioma da tela."
+    "iPhone com iOS 26 ou posterior, iPad com iPadOS 26 ou posterior e Apple Watch com watchOS 26 ou posterior. O app está em 46 idiomas. Ele usa o primeiro idioma da lista de idiomas do aparelho que o app aceita, ou inglês se nenhum estiver nela. Não há escolha de idioma dentro do app, que segue os ajustes de idioma do iOS. Os avisos de voz são lidos no mesmo idioma da tela."
    ]
   },
   {
@@ -183,8 +240,8 @@
  ],
  "privacy": {
   "title": "Política de Privacidade do Set & Burn",
-  "effectiveDate": "2026-11-26",
-  "summary": "O desenvolvedor não coleta informações pessoais. Os anúncios em banner vêm do Google AdMob, que trata informações do aparelho como o identificador de publicidade. Os valores de movimento são usados para contar pulos, e o desenvolvedor não os recebe. O pagamento do Pro é processado pela Apple.",
+  "effectiveDate": "2026-12-02",
+  "summary": "O desenvolvedor não coleta informações pessoais. Os anúncios em banner vêm do Google AdMob, que trata informações do aparelho como o identificador de publicidade. Os valores de movimento são usados para contar pulos, e o desenvolvedor não os recebe. O pagamento do Pro é processado pela Apple. Se você permitir, o app do Apple Watch salva os treinos terminados no app Saúde, e o desenvolvedor não recebe esses dados.",
   "intro": [
    "kvndh (a seguir, o desenvolvedor) trata as informações pessoais de quem usa o app Set & Burn (a seguir, o app) conforme a Lei de Proteção de Informações Pessoais da Coreia, como exposto abaixo."
   ],
@@ -211,7 +268,8 @@
      "Ajustes de som, avisos de voz, vibração e tela: usados para o comportamento do app",
      "“Tempo acumulado”: uma única soma de segundos nas fases de exercício, sem registros por data",
      "Se o guia inicial já foi visto: usado para mostrá-lo só uma vez",
-     "Uma cópia de um arquivo salvo que não pôde ser lido: os mesmos tipos de dados acima, mantida quando um arquivo salvo está danificado"
+     "Uma cópia de um arquivo salvo que não pôde ser lido: os mesmos tipos de dados acima, mantida quando um arquivo salvo está danificado",
+     "App do Apple Watch: uma cópia da lista de treinos e dos ajustes enviada pelo iPhone, o tempo de treino no relógio e o estado de um treino em andamento: usados para escolher e continuar treinos no relógio e somar tempo ao tempo acumulado do iPhone"
     ]
    },
    {
@@ -262,7 +320,7 @@
     "title": "Medidas de segurança",
     "paragraphs": [
      "O que o app usa fica em arquivos no armazenamento do app no seu aparelho. O desenvolvedor não mantém nenhum servidor, e o app não usa a sincronização do iCloud. Esses arquivos podem entrar nos backups do iCloud ou do Mac que você ativar.",
-     "Os valores de movimento só são recebidos enquanto um treino com “Contagem de pulos” ligado está rodando, incluindo aquecimento e descanso, e o recebimento para quando ele é pausado ou termina. O movimento dos AirPods só é recebido se você permitir Movimento e Preparo Físico. O movimento do iPhone é um valor para o qual o iOS não pede permissão. O app pede duas permissões, Movimento e Preparo Físico e rastreamento (ATT). Ele não pede localização, câmera, microfone, fotos, contatos, notificações nem Saúde.",
+     "Os valores de movimento só são recebidos enquanto um treino com “Contagem de pulos” ligado está rodando, incluindo aquecimento e descanso, e o recebimento para quando ele é pausado ou termina. O movimento dos AirPods só é recebido se você permitir Movimento e Preparo Físico. O movimento do iPhone é um valor para o qual o iOS não pede permissão. O app do iPhone pede duas permissões, Movimento e Preparo Físico e rastreamento (ATT). O app do Apple Watch pede uma permissão do Saúde, para gravar os treinos terminados no app Saúde, e não pede para ler dados do Saúde. O app não pede localização, câmera, microfone, fotos, contatos nem notificações.",
      "Enquanto um treino com “Contagem de pulos” está rodando ou pausado, o sensor de proximidade fica ligado para evitar toques na tela dentro do bolso, e os valores dele não são armazenados. Para escolher a mensagem de contagem, o app lê o tipo de saída de áudio em uso, e isso também não é armazenado."
     ],
     "bullets": []

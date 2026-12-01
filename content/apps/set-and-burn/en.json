@@ -61,6 +61,46 @@
    ]
   },
   {
+   "layout": "feat",
+   "title": "On iPad, the time left fills the screen",
+   "body": [
+    "On iPad, the time left, the ink level and the round dots sit large in the middle of the screen, so you can read them from across the room. Portrait and landscape are both supported, and the workout list and settings open as a card in the middle of the screen. On a foldable iPhone, the app works on both the outer screen and the unfolded screen."
+   ],
+   "bullets": [
+    "iPad in portrait and landscape",
+    "Foldable iPhone, outer and unfolded",
+    "iPhone layout in a narrow window"
+   ],
+   "visual": {
+    "type": "crop",
+    "shot": 4,
+    "focus": "-230px",
+    "alt": "A work interval on iPad in portrait. The time left, 00:11, is a big number, and black ink fills the screen from the middle of the digits down. Below are Round 2 / 8 and the row of round dots.",
+    "caption": "iPad screen, zoomed in",
+    "focusW": "620px"
+   }
+  },
+  {
+   "layout": "feat",
+   "title": "Work out with Apple Watch too",
+   "body": [
+    "In the Apple Watch app, pick a saved workout or chain and start it without your iPhone. If you start on iPhone, the watch runs the same workout along with it, and pausing or skipping on either device keeps both in step. The watch taps your wrist when work and rest switch. Time worked out on the watch is added to the lifetime work time on your iPhone, and if you allow Health access, finished workouts are saved to the Health app."
+   ],
+   "bullets": [
+    "Start and control without iPhone",
+    "Runs together with iPhone",
+    "Haptic cues and saving to Health"
+   ],
+   "visual": {
+    "type": "crop",
+    "shot": 5,
+    "focus": "12px",
+    "alt": "The Apple Watch workout screen. At the top are Work and Round 1 / 8, the time left, 00:13, is large in the middle, and Back, Pause and Next buttons are at the bottom.",
+    "caption": "Apple Watch screen",
+    "focusW": "400px"
+   }
+  },
+  {
    "layout": "card",
    "title": "Segments you can read from afar",
    "body": [
@@ -169,9 +209,26 @@
    ]
   },
   {
+   "q": "Using Apple Watch",
+   "a": [
+    "When Set & Burn is installed on your Apple Watch, the workouts and chains you made on iPhone are copied to the watch. If the list is empty, open Set & Burn on your iPhone once. Pick a workout on the watch and tap Start to run it without your iPhone. During a workout, tap Back, Pause or Next right there, and when paused, choose Reset or End. Workouts can be made and edited only on iPhone.",
+    "When you start a workout on iPhone, the watch app opens and runs the same workout along with it. Pausing or moving with Back and Next on either device keeps the other in step. In that case the signal sounds and voice come from the iPhone, and the watch uses haptics.",
+    "The watch taps your wrist when work and rest switch and when the workout ends. If Signal sound is on in the iPhone settings, workouts started on the watch also play the signal sounds through the watch speaker. Time worked out on the watch is added to your lifetime work time once the watch connects to your iPhone.",
+    "The first time the watch app runs a workout, it asks for Health access. If you allow it, the timer and haptics keep going with your wrist down, and finished workouts are saved to the Health app. The timer still works if you don't allow it. The app does not read Health data and does not show heart rate, calories or Activity rings."
+   ]
+  },
+  {
+   "q": "iPad and foldable iPhone",
+   "a": [
+    "On iPad, the time left, the ink level and the round dots sit large in the middle of the screen, in portrait and landscape. The workout list and settings open as a card in the middle of the screen. If you make the window narrow, the app switches to the iPhone layout.",
+    "On a foldable iPhone, the app works on both the outer screen and the unfolded screen. Unfolded, the big numbers and the round dots line up with the fold in the middle.",
+    "The workout list and lifetime work time are stored separately on each device and are not synced between iPhone and iPad."
+   ]
+  },
+  {
    "q": "Supported devices and languages",
    "a": [
-    "iPhone with iOS 26 or later. The app's screens come in 46 languages. It uses the first language in your device's language list that the app supports, or English if none is there. There is no language setting in the app. It follows the language settings in iOS. Voice cues are read in the same language as the screen."
+    "iPhone with iOS 26 or later, iPad with iPadOS 26 or later, and Apple Watch with watchOS 26 or later. The app's screens come in 46 languages. It uses the first language in your device's language list that the app supports, or English if none is there. There is no language setting in the app. It follows the language settings in iOS. Voice cues are read in the same language as the screen."
    ]
   },
   {
@@ -183,8 +240,8 @@
  ],
  "privacy": {
   "title": "Set & Burn Privacy Policy",
-  "effectiveDate": "2026-11-26",
-  "summary": "The developer does not collect personal information. Banner ads come from Google AdMob, which processes device information such as the advertising identifier. Motion values are used to count jumps, and the developer does not receive them. Apple handles payment for Pro.",
+  "effectiveDate": "2026-12-02",
+  "summary": "The developer does not collect personal information. Banner ads come from Google AdMob, which processes device information such as the advertising identifier. Motion values are used to count jumps, and the developer does not receive them. Apple handles payment for Pro. If you allow it, the Apple Watch app saves finished workouts to the Health app, and the developer does not receive this data.",
   "intro": [
    "kvndh (\"the developer\") handles the personal information of people who use the Set & Burn app (\"the app\") under Korea's Personal Information Protection Act, as set out below."
   ],
@@ -211,7 +268,8 @@
      "Sound, voice cue, vibration and display settings: used for how the app behaves",
      "Lifetime work time: a single sum of seconds in work segments, with no records by date",
      "Whether the first-run guide has been seen: used to show it only once",
-     "A copy of a save file that could not be read: the same kinds of data as above, kept when a save file is damaged"
+     "A copy of a save file that could not be read: the same kinds of data as above, kept when a save file is damaged",
+     "Apple Watch app: a copy of the workout list and settings sent from iPhone, time worked out on the watch, and the state of a workout in progress: used to pick and continue workouts on the watch and add time to the lifetime work time on iPhone"
     ]
    },
    {
@@ -262,7 +320,7 @@
     "title": "Security measures",
     "paragraphs": [
      "What the app uses sits as files in the app's storage on your device. The developer runs no server, and the app does not use iCloud sync. These files can be included in iCloud or Mac backups you turn on.",
-     "Motion values are received only while a workout with Count jumps on is running, including warm-up and rest, and receiving stops when it is paused or ends. AirPods motion is received only if you allow Motion & Fitness. iPhone motion is a value iOS does not ask permission for. The app asks for two permissions, Motion & Fitness and tracking (ATT). It does not ask for location, camera, microphone, photos, contacts, notifications or Health.",
+     "Motion values are received only while a workout with Count jumps on is running, including warm-up and rest, and receiving stops when it is paused or ends. AirPods motion is received only if you allow Motion & Fitness. iPhone motion is a value iOS does not ask permission for. The iPhone app asks for two permissions, Motion & Fitness and tracking (ATT). The Apple Watch app asks for one Health permission, to write finished workouts to the Health app, and does not ask to read Health data. The app does not ask for location, camera, microphone, photos, contacts or notifications.",
      "While a Count jumps workout is running or paused, the proximity sensor is on to prevent screen touches in a pocket, and its values are not stored. To choose the counting message, the app reads the kind of audio output in use, and this is not stored either."
     ],
     "bullets": []

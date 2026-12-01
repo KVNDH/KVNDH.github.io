@@ -180,6 +180,7 @@
    "q": "Recording text messages with a Shortcuts automation (South Korea)",
    "a": [
     "This works only if your iPhone's region was South Korea when you first set up the app. Elsewhere, use Add by Hand. If payment notices reach you by text message, you can set up a Shortcuts automation. Automation Setup, opened from Shortcuts Automation in Settings, has Get Shortcut, which gets you a shortcut with the single app action Record Payment Message through a link. You add the shortcut in the Shortcuts app and turn on the automation yourself. The steps for your iOS version are listed in order on the same screen. If the link doesn't open, follow the steps under Build It Yourself, which starts collapsed. Once the automation has run, the Shortcuts Automation row in Settings shows Working. When the automation records a payment, a silent one-line notification arrives instead of a result window. Messages from other cards and messages that aren't payments don't send one. If you haven't allowed notifications yet, tap Allow Notifications in Automation Setup; if they're turned off, turn them on with Open Settings.",
+    "If you use one card and haven't entered its last 4 digits, Automation Setup starts by asking for them. Enter the 4 digits and tap Next to save them to Settings; the steps that follow then use those digits as the automation's condition. That way only that card's messages are recorded and cancellation messages are caught too.",
     "The app can't read your Messages directly. It reads only text passed by the automation or text you paste. The automation's Contains field decides which messages are passed. With only 승인 (approved) there, cancellation messages may not be recorded. To catch those too, put your card's last 4 digits in that field."
    ]
   },
@@ -219,7 +220,7 @@
   {
    "q": "Widgets",
    "a": [
-    "Home Screen widgets come in small and medium sizes. They show the money left and what you can spend today, and the medium size also lists your 3 latest transactions.",
+    "Home Screen widgets come in small and medium sizes. They show the money left and what you can spend today, and the medium size also lists your 3 latest transactions with their date, weekday and time.",
     "There are three Lock Screen widgets. The rectangular one shows the money left and what you can spend today, the circular one shows the share left, and the inline one shows the money left. Until you enter a budget in the app, they show Not set up or a question mark.",
     "With DailyLeft Pro and two or more budgets, the Budgets widget shows what's left in each budget at a glance. It comes in small, medium and large on the Home Screen and in the three Lock Screen shapes, and you choose Budgets to Show when you edit the widget. In the medium and large sizes, tapping a budget opens the app on that budget. The original widget always shows the first budget.",
     "The iPad Home Screen also has large and extra large sizes. In the extra large size, this period's dates run in one row and what you spent each day shows as a bar. On iPad, the Budgets widget also comes in extra large and shows budgets two at a time in two rows."

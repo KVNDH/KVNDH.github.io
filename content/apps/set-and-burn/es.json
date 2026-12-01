@@ -61,6 +61,46 @@
    ]
   },
   {
+   "layout": "feat",
+   "title": "En el iPad, el tiempo restante se ve en grande",
+   "body": [
+    "En el iPad, el tiempo restante, el nivel de tinta y los puntos de las rondas ocupan el centro de la pantalla en grande, así que se leen desde lejos. Funciona en vertical y en horizontal, y la lista de entrenamientos y los ajustes se abren como una tarjeta en el centro de la pantalla. En un iPhone plegable, la app funciona en la pantalla exterior y desplegada."
+   ],
+   "bullets": [
+    "iPad en vertical y horizontal",
+    "iPhone plegable, exterior y desplegado",
+    "Diseño de iPhone en ventanas estrechas"
+   ],
+   "visual": {
+    "type": "crop",
+    "shot": 4,
+    "focus": "-230px",
+    "alt": "Un tramo de trabajo en el iPad en vertical. El tiempo restante, 00:11, aparece en grande y la tinta negra llena la pantalla desde la mitad de los dígitos hacia abajo. Debajo están Ronda 2 / 8 y la fila de puntos de las rondas.",
+    "caption": "Pantalla del iPad, ampliada",
+    "focusW": "620px"
+   }
+  },
+  {
+   "layout": "feat",
+   "title": "Entrena también con el Apple Watch",
+   "body": [
+    "En la app del Apple Watch, elige un entrenamiento o una cadena guardados y empieza sin el iPhone. Si empiezas en el iPhone, el reloj sigue el mismo entrenamiento, y al pausar o saltar en cualquiera de los dos, ambos quedan sincronizados. El reloj vibra cuando cambian el trabajo y el descanso. El tiempo entrenado en el reloj se suma al trabajo acumulado del iPhone y, si permites el acceso a Salud, los entrenamientos terminados se guardan en la app Salud."
+   ],
+   "bullets": [
+    "Empieza y controla sin iPhone",
+    "Funciona junto con el iPhone",
+    "Vibración y guardado en Salud"
+   ],
+   "visual": {
+    "type": "crop",
+    "shot": 5,
+    "focus": "12px",
+    "alt": "La pantalla de entrenamiento del Apple Watch. Arriba están Trabajo y Ronda 1 / 8, en el centro el tiempo restante, 00:13, en grande, y abajo los botones «Anterior», «Pausar» y «Siguiente».",
+    "caption": "Pantalla del Apple Watch",
+    "focusW": "400px"
+   }
+  },
+  {
    "layout": "card",
    "title": "Fases que se leen de lejos",
    "body": [
@@ -169,9 +209,26 @@
    ]
   },
   {
+   "q": "Usar el Apple Watch",
+   "a": [
+    "Si Set & Burn está instalada en el Apple Watch, los entrenamientos y cadenas que creaste en el iPhone pasan al reloj. Si la lista está vacía, abre Set & Burn una vez en el iPhone. Elige un entrenamiento en el reloj y toca «Iniciar» para hacerlo sin el iPhone. Durante el entrenamiento, toca «Anterior», «Pausar» o «Siguiente» ahí mismo, y en pausa elige «Restablecer» o «Terminar». Los entrenamientos solo se crean y editan en el iPhone.",
+    "Si empiezas un entrenamiento en el iPhone, la app del reloj se abre y sigue el mismo entrenamiento. Si pausas o te mueves con «Anterior» y «Siguiente» en un dispositivo, el otro se ajusta. En ese caso, las señales sonoras y la voz salen del iPhone y el reloj avisa con vibración.",
+    "El reloj vibra cuando cambian el trabajo y el descanso y cuando termina el entrenamiento. Si «Señales sonoras» está activado en los ajustes del iPhone, los entrenamientos iniciados en el reloj también suenan por el altavoz del reloj. El tiempo entrenado en el reloj se suma al trabajo acumulado cuando el reloj se conecta con el iPhone.",
+    "La primera vez que la app del reloj hace un entrenamiento, pide acceso a Salud. Si lo permites, el temporizador y la vibración siguen con la muñeca bajada, y los entrenamientos terminados se guardan en la app Salud. Si no lo permites, puedes usar el temporizador igualmente. La app no lee datos de Salud ni muestra frecuencia cardiaca, calorías ni anillos de actividad."
+   ]
+  },
+  {
+   "q": "iPad y iPhone plegable",
+   "a": [
+    "En el iPad, el tiempo restante, el nivel de tinta y los puntos de las rondas ocupan el centro de la pantalla en grande, en vertical y en horizontal. La lista de entrenamientos y los ajustes se abren como una tarjeta en el centro. Si estrechas la ventana, la app pasa al diseño de iPhone.",
+    "En un iPhone plegable, la app funciona en la pantalla exterior y desplegada. Desplegado, los números grandes y los puntos de las rondas se alinean con el pliegue central.",
+    "La lista de entrenamientos y el trabajo acumulado se guardan por separado en cada dispositivo y no se sincronizan entre el iPhone y el iPad."
+   ]
+  },
+  {
    "q": "Dispositivos e idiomas compatibles",
    "a": [
-    "iPhone con iOS 26 o posterior. La app está en 46 idiomas. Usa el primer idioma de la lista de idiomas del dispositivo que la app admite, o inglés si no hay ninguno. La app no tiene un selector de idioma propio y sigue los ajustes de idioma de iOS. Los avisos de voz se leen en el mismo idioma que la pantalla."
+    "iPhone con iOS 26 o posterior, iPad con iPadOS 26 o posterior y Apple Watch con watchOS 26 o posterior. La app está en 46 idiomas. Usa el primer idioma de la lista de idiomas del dispositivo que la app admite, o inglés si no hay ninguno. La app no tiene un selector de idioma propio y sigue los ajustes de idioma de iOS. Los avisos de voz se leen en el mismo idioma que la pantalla."
    ]
   },
   {
@@ -183,8 +240,8 @@
  ],
  "privacy": {
   "title": "Política de privacidad de Set & Burn",
-  "effectiveDate": "2026-11-26",
-  "summary": "El desarrollador no recoge información personal. Los anuncios de banner vienen de Google AdMob, que trata información del dispositivo como el identificador de publicidad. Los valores de movimiento se usan para contar saltos, y el desarrollador no los recibe. Del pago de Pro se encarga Apple.",
+  "effectiveDate": "2026-12-02",
+  "summary": "El desarrollador no recoge información personal. Los anuncios de banner vienen de Google AdMob, que trata información del dispositivo como el identificador de publicidad. Los valores de movimiento se usan para contar saltos, y el desarrollador no los recibe. Del pago de Pro se encarga Apple. Si lo permites, la app del Apple Watch guarda los entrenamientos terminados en la app Salud, y el desarrollador no recibe estos datos.",
   "intro": [
    "kvndh (en adelante, el desarrollador) trata la información personal de quienes usan la app Set & Burn (en adelante, la app) conforme a la Ley de Protección de Información Personal de Corea, según se expone a continuación."
   ],
@@ -211,7 +268,8 @@
      "Ajustes de sonido, avisos de voz, vibración y pantalla: para el comportamiento de la app",
      "«Trabajo acumulado»: una única suma de segundos en fases de trabajo, sin registros por fecha",
      "Si ya se vio la guía inicial: para mostrarla solo una vez",
-     "Una copia de un archivo guardado que no se pudo leer: los mismos tipos de datos de arriba, conservada cuando un archivo guardado está dañado"
+     "Una copia de un archivo guardado que no se pudo leer: los mismos tipos de datos de arriba, conservada cuando un archivo guardado está dañado",
+     "App del Apple Watch: una copia de la lista de entrenamientos y los ajustes enviada desde el iPhone, el tiempo entrenado en el reloj y el estado de un entrenamiento en curso: se usan para elegir y continuar entrenamientos en el reloj y sumar tiempo al trabajo acumulado del iPhone"
     ]
    },
    {
@@ -262,7 +320,7 @@
     "title": "Medidas de seguridad",
     "paragraphs": [
      "Lo que usa la app está en forma de archivos en el almacenamiento de la app en tu dispositivo. El desarrollador no tiene ningún servidor, y la app no usa la sincronización de iCloud. Estos archivos pueden incluirse en las copias de seguridad de iCloud o del Mac que tengas activadas.",
-     "Los valores de movimiento solo se reciben mientras se ejecuta un entrenamiento con «Contar saltos» activado, incluidos el calentamiento y el descanso, y la recepción se detiene cuando se pausa o termina. El movimiento de los AirPods solo se recibe si permites Movimiento y forma física. El movimiento del iPhone es un valor para el que iOS no pide permiso. La app pide dos permisos, Movimiento y forma física y rastreo (ATT). No pide ubicación, cámara, micrófono, fotos, contactos, notificaciones ni Salud.",
+     "Los valores de movimiento solo se reciben mientras se ejecuta un entrenamiento con «Contar saltos» activado, incluidos el calentamiento y el descanso, y la recepción se detiene cuando se pausa o termina. El movimiento de los AirPods solo se recibe si permites Movimiento y forma física. El movimiento del iPhone es un valor para el que iOS no pide permiso. La app del iPhone pide dos permisos, Movimiento y forma física y rastreo (ATT). La app del Apple Watch pide un permiso de Salud, para escribir los entrenamientos terminados en la app Salud, y no pide leer datos de Salud. La app no pide ubicación, cámara, micrófono, fotos, contactos ni notificaciones.",
      "Mientras un entrenamiento con «Contar saltos» está en marcha o en pausa, el sensor de proximidad se mantiene activado para evitar toques en la pantalla dentro del bolsillo, y sus valores no se guardan. Para elegir el mensaje de conteo, la app lee el tipo de salida de audio en uso, y esto tampoco se guarda."
     ],
     "bullets": []

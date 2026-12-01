@@ -133,7 +133,7 @@
    "q": "Primeros pasos",
    "a": [
     "Elige un presupuesto mensual o diario, introduce un importe y toca «Empezar». No hay cuenta ni inicio de sesión.",
-    "Si empiezas un presupuesto mensual a mitad de un periodo, introduce el saldo real en el campo «Dinero restante este mes» (o «Dinero restante este periodo» si el periodo no empieza el día 1). Si lo dejas vacío, se usa el presupuesto completo. Si la región de tu iPhone es Corea del Sur, introduce los últimos 4 dígitos de la tarjeta en «Avisos de pago». El día de inicio del periodo, «Contar solo días laborables» y «Qué hacer con lo que sobra» están en «Más opciones», y puedes cambiarlos después en Ajustes."
+    "Si empiezas un presupuesto mensual a mitad de un periodo, introduce el saldo real en el campo «Dinero restante este mes» (o «Dinero restante este periodo» si el periodo no empieza el día 1). Si lo dejas vacío, se usa el presupuesto completo. Si la región de tu iPhone es Corea del Sur, introduce los últimos 4 dígitos de la tarjeta en «Avisos de pago». El día de inicio del periodo, «Contar solo días entre semana» y «Dinero sobrante» están en «Más opciones», y puedes cambiarlos después en Ajustes."
    ]
   },
   {
@@ -180,6 +180,7 @@
    "q": "Registrar mensajes de texto con una automatización de Atajos (Corea del Sur)",
    "a": [
     "Esto solo funciona si la región de tu iPhone era Corea del Sur al configurar la app por primera vez. En otros lugares, usa «Añadir a mano». Si los avisos de pago te llegan por mensaje de texto, puedes crear una automatización de Atajos. «Configuración de la automatización», que se abre desde «Automatización de Atajos» en Ajustes, tiene «Obtener atajo», que te da por enlace un atajo con una sola acción de la app, «Registrar SMS de pago». Tú añades el atajo en la app Atajos y activas la automatización. Los pasos para tu versión de iOS aparecen en orden en esa misma pantalla. Si el enlace no se abre, sigue los pasos de «Crearlo a mano», que aparece contraído. Cuando la automatización se ha ejecutado una vez, la fila «Automatización de Atajos» de Ajustes muestra «Funciona». Cuando la automatización registra un pago, llega una notificación silenciosa de una línea en lugar de una ventana de resultado. Los mensajes de otras tarjetas y los que no son pagos no envían ninguna. Si aún no has permitido las notificaciones, toca «Permitir notificaciones» en «Configuración de la automatización»; si están desactivadas, actívalas con «Abrir Ajustes».",
+    "Si usas una sola tarjeta y aún no has introducido sus últimos 4 dígitos, «Configuración de la automatización» empieza pidiéndolos. Introduce los 4 dígitos y toca «Siguiente»: se guardan en Ajustes y los pasos siguientes usan esos dígitos como condición de la automatización. Así solo se registran los mensajes de esa tarjeta y también se reconocen los mensajes de cancelación.",
     "La app no puede leer directamente tu app Mensajes. Solo lee el texto que le pasa la automatización o el texto que pegas. El campo «El mensaje contiene» de la automatización decide qué mensajes se pasan. Si solo pones 승인 (aprobado), puede que los mensajes de cancelación no se registren. Para recibirlos también, pon en ese campo los últimos 4 dígitos de tu tarjeta."
    ]
   },
@@ -219,7 +220,7 @@
   {
    "q": "Widgets",
    "a": [
-    "Los widgets de la pantalla de inicio tienen tamaño pequeño y mediano. Muestran el dinero que queda y lo que puedes gastar hoy, y el tamaño mediano también incluye tus 3 últimas transacciones.",
+    "Los widgets de la pantalla de inicio tienen tamaño pequeño y mediano. Muestran el dinero que queda y lo que puedes gastar hoy, y el tamaño mediano también incluye tus 3 últimas transacciones con su fecha, día de la semana y hora.",
     "Hay tres widgets para la pantalla de bloqueo. El rectangular muestra el dinero que queda y lo que puedes gastar hoy, el circular muestra la proporción que queda, y el de una línea muestra el dinero que queda. Hasta que introduzcas un presupuesto en la app, muestran «Sin configurar» o un signo de interrogación.",
     "Con DailyLeft Pro y dos o más presupuestos, el widget «Presupuestos» muestra de un vistazo lo que queda en cada presupuesto. Tiene tamaño pequeño, mediano y grande en la pantalla de inicio y las tres formas de la pantalla de bloqueo, y eliges «Presupuestos que mostrar» al editar el widget. En los tamaños mediano y grande, al tocar un presupuesto la app se abre en ese presupuesto. El widget original siempre muestra el primer presupuesto.",
     "La pantalla de inicio del iPad también tiene tamaño grande y extragrande. En el tamaño extragrande, los días de este periodo aparecen en una sola fila y lo que gastaste cada día se muestra con una barra. En el iPad, el widget «Presupuestos» también se puede elegir en tamaño extragrande, y muestra los presupuestos en dos filas de dos."
