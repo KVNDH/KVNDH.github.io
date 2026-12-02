@@ -30,8 +30,18 @@ class CopyRulesTest(unittest.TestCase):
             self.assertTrue(check.check_copy(site_with("en", "summary", text)), text)
 
     def test_banned_characters(self):
-        for text in ["위치·크기", "붓 — 나이프", "【안내】", "좋습니다!"]:
+        for text in ["붓 — 나이프", "【안내】", "좋습니다!"]:
             self.assertTrue(check.check_copy(site_with("ko", "summary", text)), text)
+        self.assertTrue(check.check_copy(site_with("en", "summary", "size·position")))
+
+    def test_ko_middle_dot_only_warns(self):
+        for text in ["위치·크기", "위치・크기"]:
+            site = site_with("ko", "summary", text)
+            self.assertEqual(check.check_copy(site), [], text)
+            warnings = check.copy_warnings(site)
+            self.assertEqual(len(warnings), 1, text)
+            self.assertIn("가운뎃점", warnings[0])
+            self.assertIn("고유 명칭", warnings[0])
 
     def test_ko_haeyo(self):
         self.assertTrue(check.check_copy(site_with("ko", "summary", "사진을 골라요.")))

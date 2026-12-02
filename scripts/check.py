@@ -22,6 +22,9 @@ from sitelib import PRIVACY_SECTION_COUNT, ROOT, Site  # noqa: E402
 
 BANNED_CHARS = {"·": "가운뎃점", "—": "전각대시", "【": "전각 괄호", "】": "전각 괄호",
                 "!": "느낌표", "！": "느낌표"}
+# ko 의 가운뎃점은 막지 않고 경고만 낸다(2026-12-02 사용자). 다른 언어는 BANNED_CHARS 그대로 실패.
+KO_WARN_CHARS = {"·": "가운뎃점", "・": "가운뎃점"}
+KO_WARN_HINT = "습관처럼 넣은 곳인지 보고, 짝말, 관례 표기, 고유 명칭이면 남김"
 
 # 스펙 3절, 3-1절. 대소문자 무시, 부분 문자열.
 BANNED_WORDS = {
@@ -90,7 +93,8 @@ def is_haeyo(text: str) -> bool:
 
 
 def rule_problems(lang: str, text: str, marketing: bool) -> list[str]:
-    found = [f"{label} '{ch}'" for ch, label in BANNED_CHARS.items() if ch in text]
+    found = [f"{label} '{ch}'" for ch, label in BANNED_CHARS.items()
+             if ch in text and not (lang == "ko" and ch in KO_WARN_CHARS)]
     low = text.lower()
     found += [f"금지 표현 '{w}'" for w in BANNED_WORDS.get(lang, []) if w.lower() in low]
     if marketing:
@@ -98,6 +102,12 @@ def rule_problems(lang: str, text: str, marketing: bool) -> list[str]:
     if lang == "ko" and is_haeyo(text):
         found.append("해요체")
     return found
+
+
+def warn_problems(lang: str, text: str) -> list[str]:
+    if lang != "ko":
+        return []
+    return [f"{label} '{ch}' ({KO_WARN_HINT})" for ch, label in KO_WARN_CHARS.items() if ch in text]
 
 
 def bullet_items(copy: dict):
@@ -132,6 +142,18 @@ def check_copy(site: Site) -> list[str]:
         for path, text in strings(ui):
             problems += [f"i18n/{lang} {path}: {p}" for p in rule_problems(lang, text, False)]
     return problems
+
+
+def copy_warnings(site: Site) -> list[str]:
+    """실패로 치지 않고 위치만 알리는 항목."""
+    warnings = []
+    for (slug, lang), copy in sorted(site.copy.items()):
+        for path, text in strings(copy):
+            warnings += [f"{slug}/{lang} {path}: {w}" for w in warn_problems(lang, text)]
+    for lang, ui in sorted(site.ui.items()):
+        for path, text in strings(ui):
+            warnings += [f"i18n/{lang} {path}: {w}" for w in warn_problems(lang, text)]
+    return warnings
 
 
 def visual_shape(visual: dict | None):
@@ -358,6 +380,8 @@ def main(argv: list[str] | None = None) -> int:
         problems += check_output(site, out) + check_fresh(site, out)
     else:
         problems.append("docs/ 없음. 먼저 python3 scripts/build.py")
+    for warning in copy_warnings(site):
+        print("! 경고", warning)
     for problem in problems:
         print("✗", problem)
     print("통과" if not problems else f"문제 {len(problems)}건")
