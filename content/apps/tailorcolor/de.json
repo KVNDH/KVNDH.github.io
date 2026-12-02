@@ -11,39 +11,39 @@
    "layout": "feat",
    "title": "Kleidung wählen und der Figur anziehen",
    "body": [
-    "Unter „Meine Figur“ legen Sie Statur, Hautton und Frisur fest und ziehen dann Oberteil, Unterteil, Jacke, Schuhe und Accessoires an. Jedes Teil bekommt eine Art, eine Farbe und ein Muster, und zuletzt getragene Teile stehen in der ersten Reihe. Es gibt 13 Muster, von Karo und Punkten bis Leopard."
+    "Unter „Meine Figur“ legen Sie Statur, Hautton und Frisur fest und ziehen dann Oberteil, Unterteil, Jacke, Schuhe und Accessoires an. Jedes Teil bekommt eine Art, eine Farbe und ein Muster, und bei Ober- und Unterteilen wählen Sie unter „Details“ zum Beispiel Ärmel und Passform. Mäntel haben „Verschluss“ und „Bindegürtel“, Caps wie die Basecap eine „Richtung“. Zuletzt getragene Teile stehen in der ersten Reihe, und es gibt 13 Muster, von Karo und Punkten bis Leopard."
    ],
    "bullets": [
     "3 Staturen, 6 Hauttöne, 20 Frisuren",
     "16 Oberteile, 15 Unterteile, 21 Jacken und Mäntel, 22 Schuhe",
-    "Hüte, Taschen, Schals, Krawatten und mehr"
+    "Details für Ober- und Unterteile, Verschluss und Bindegürtel für Mäntel, Richtung für Caps"
    ],
    "visual": {
     "type": "crop",
     "shot": 4,
-    "alt": "Ausschnitt aus dem Oberteil-Tab. Als Farbe ist Sky Blue gewählt. Darunter stehen die Reihe Recently worn und ein Raster aus Oberteilarten wie T-shirt, Shirt, Polo, Knit, Sweatshirt und Hoodie.",
+    "alt": "Ausschnitt aus dem Oberteil-Tab. Als Farbe ist Sky Blue gewählt. Darunter stehen die Reihe Recently worn, ein Raster aus Oberteilarten wie T-shirt, Shirt, Knit, Sweatshirt, Blouse und Dress sowie die Zeilen Length und Details.",
     "caption": "App-Ansicht, vergrößert",
-    "focus": "-400px",
+    "focus": "-370px",
     "focusW": "400px"
    }
   },
   {
    "layout": "feat",
-   "title": "Ein Tipp auf ein Teil, und passende Farben legen sich darum",
+   "title": "Ein Tipp auf ein Teil, und Sie wählen die Farbe mit Blick auf die Figur",
    "body": [
-    "Tippen Sie auf ein Teil der Figur, erscheinen passende Farben als Ring darum, und die gewählte Farbe sitzt sofort. „Farben vorschlagen“ berücksichtigt Hautton und Farbtyp und nennt zu jedem Vorschlag in einer Zeile den Grund. Ausgeschlossene Farben bleiben draußen, und ein fixiertes Teil bleibt, während sich der Rest ändert."
+    "Tippen Sie auf ein Teil der Figur, fahren seine Farben von unten in einem halbhohen Blatt herein. Sie wählen mit Raster, Spektrum oder Reglern, während die Figur im Blick bleibt, und die Farbe sitzt sofort. „Farben vorschlagen“ berücksichtigt Hautton und Farbtyp und nennt zu jedem Vorschlag in einer Zeile den Grund. Ausgeschlossene Farben bleiben draußen, ein fixiertes Teil bleibt, während sich der Rest ändert, und „Zufallsoutfit“ zieht nur Outfits nach den Farbregeln an."
    ],
    "bullets": [
-    "Ein Farbring um das angetippte Teil",
+    "Raster, Spektrum und Regler für die Farbwahl",
     "Farbvorschläge mit Grund",
-    "Ausgeschlossene Farben, Fixieren und Zufallsoutfit"
+    "Ausgeschlossene Farben, Fixieren und Zufallsoutfit nach Farbregeln"
    ],
    "visual": {
     "type": "crop",
     "shot": 2,
-    "alt": "Der Farbring am Hemd. Um die Figur liegen mehrere Farbkreise und eine Farbrad-Taste, darunter eine Zeile mit dem Grund für die Farben.",
+    "alt": "Das Farbblatt, geöffnet vom Hemd. Oben bleibt die Figur zu sehen, im Blatt Top colors darunter stehen Piece color und Pattern color, Recent colors, die Wahl zwischen Grid, Spectrum und Sliders und ein Farbraster.",
     "caption": "App-Ansicht, vergrößert",
-    "focus": "-60px",
+    "focus": "-220px",
     "focusW": "400px"
    }
   },
@@ -61,7 +61,7 @@
    "visual": {
     "type": "crop",
     "shot": 3,
-    "alt": "Die Verlaufskarte für den 22. November. Neben der Figur im Kamelmantel stehen die Termine des Tages sowie Oberteil, Unterteil, Jacke, Schuhe und Tasche. Darunter folgen ähnliche Outfits und Passendes zum Outfit.",
+    "alt": "Die Verlaufskarte für Montag, den 30. November. Neben der Figur in gestreiftem Hemd und Jeans stehen die Termine des Tages sowie Oberteil, Unterteil, Schuhe und Tasche. Darunter folgen ähnliche Outfits und Passendes zum Outfit.",
     "caption": "App-Ansicht, vergrößert",
     "focus": "-110px",
     "focusW": "400px"
@@ -148,21 +148,22 @@
    "q": "Kleidung und Accessoires",
    "a": [
     "Sie wählen sie in den Tabs Oberteil, Unterteil, Jacke, Schuhe und Accessoires unten in Heute. Es gibt 16 Oberteile, 15 Unterteile, 21 Jacken und Mäntel und 22 Schuhe, und zu den Accessoires gehören Hüte, Taschen, Schals und Krawatten.",
-    "In jedem Tab wählen Sie Farbe und Art, dazu eines von 13 Mustern wie Karo, Punkte oder Leopard. In der Reihe „Zuletzt getragen“ holen Sie früher angezogene Teile zurück."
+    "In jedem Tab wählen Sie Farbe und Art, dazu eines von 13 Mustern wie Karo, Punkte oder Leopard. In der Reihe „Zuletzt getragen“ holen Sie früher angezogene Teile zurück.",
+    "Bei Ober- und Unterteilen öffnen Sie nach der Art die „Details“ und wählen zum Beispiel Ärmel und Passform. Mäntel haben fünf Verschlüsse und einen Bindegürtel, und Caps wie die Basecap drehen Sie unter „Richtung“ nach vorn, hinten, links oder rechts."
    ]
   },
   {
-   "q": "Der Farbring und die Farbwahl",
+   "q": "Die Farbwahl",
    "a": [
-    "Tippen Sie einmal auf ein Teil der Figur, erscheinen passende Farben als Ring darum. Ein Tipp auf eine Farbe im Ring ändert sie sofort, ein Tipp außerhalb schließt den Ring.",
-    "Am Anfang der Farbliste jedes Tabs stehen „Farbe frei wählen“ und „Aus Foto wählen“. Mit „Farbe frei wählen“ legen Sie einen genauen Ton fest, mit „Aus Foto wählen“ übernehmen Sie eine Farbe aus einem Foto."
+    "Tippen Sie auf ein Teil der Figur, fahren seine Farben von unten in einem halbhohen Blatt herein. Ein Tipp auf die Farbzeile eines Tabs öffnet dasselbe Blatt. Wählen Sie mit Raster, Spektrum oder Reglern, trägt die Figur die Farbe sofort, und „Fertig“ schließt das Blatt.",
+    "Solange das Blatt offen ist, wechselt ein Tipp auf ein anderes Teil zu dessen Farben. Bei einem Teil mit Muster wählen Sie „Farbe des Teils“ und „Musterfarbe“ getrennt. „Zuletzt gewählte Farben“ holt frühere Farben zurück, und „Aus Foto wählen“ am Anfang dieser Reihe übernimmt eine Farbe aus einem Foto."
    ]
   },
   {
    "q": "„Farben vorschlagen“ und der Grund",
    "a": [
     "Tippen Sie auf „Farben vorschlagen“, trägt die Figur Farben, die Hautton und Farbtyp berücksichtigen, und unter ihr steht in einer Zeile der Grund für die Wahl.",
-    "Farben unter „Ausgeschlossene Farben“ werden nicht vorgeschlagen. Ein Teil, das Sie mit „Fixieren“ neben „Art“ festhalten, bleibt, während sich der Rest ändert. „Zufallsoutfit“ zieht der Figur zufällige Kleidung und Farben an."
+    "Farben unter „Ausgeschlossene Farben“ werden nicht vorgeschlagen. Ein Teil, das Sie mit „Fixieren“ neben „Mein Kleiderschrank“ im Tab festhalten, bleibt, während sich der Rest ändert. „Zufallsoutfit“ wählt Kleidung und Farben zufällig, zieht aber nur Outfits nach den Farbregeln an und nimmt keine ausgeschlossenen Farben."
    ]
   },
   {
@@ -175,7 +176,7 @@
   {
    "q": "„Mein Kleiderschrank“ und ähnliche Outfits",
    "a": [
-    "„Mein Kleiderschrank“ sammelt getragene Teile und ganze Outfits, und eine Auswahl zieht sie der Figur wieder an. Sie öffnen ihn mit der Taste „Mein Kleiderschrank“ in Heute oder der Bügeltaste oben in Verlauf.",
+    "„Mein Kleiderschrank“ sammelt getragene Teile und ganze Outfits, und eine Auswahl zieht sie der Figur wieder an. Aus einem Tab von Heute geöffnet, zeigt er nur die Teile dieses Tabs. Ganze Outfits öffnen Sie mit der Bügeltaste oben in Verlauf.",
     "Unter jeder Datumskarte in Verlauf stehen „Ähnliche Outfits“ in gleichen Arten und nahen Farben sowie „Passt zu diesem Outfit“. Ein Tipp darauf probiert es an der Figur an."
    ]
   },

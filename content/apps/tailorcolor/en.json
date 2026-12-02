@@ -11,39 +11,39 @@
    "layout": "feat",
    "title": "Pick the clothes and dress your character",
    "body": [
-    "In My character, set the body, skin tone and hairstyle, then put on a top, bottoms, outerwear, shoes and extras. Each piece takes a kind, a color and a pattern, and the pieces you wore lately sit in the first row. There are 13 patterns, from checks and polka dots to leopard."
+    "In My character, set the body, skin tone and hairstyle, then put on a top, bottoms, outerwear, shoes and extras. Each piece takes a kind, a color and a pattern, and tops and bottoms open Details for sleeves, fit and more. Coats take a Closure and a Waist tie, and caps such as the Ball cap take a Direction. The pieces you wore lately sit in the first row, and there are 13 patterns, from checks and polka dots to leopard."
    ],
    "bullets": [
     "3 body types, 6 skin tones, 20 hairstyles",
     "16 tops, 15 bottoms, 21 outerwear pieces, 22 shoe styles",
-    "Hats, bags, scarves, neckties and more extras"
+    "Details for tops and bottoms, Closure and Waist tie for coats, Direction for caps"
    ],
    "visual": {
     "type": "crop",
     "shot": 4,
-    "alt": "Close-up of the Top tab. Sky Blue is the chosen color. Below are the Recently worn row and a grid of top kinds such as T-shirt, Shirt, Polo, Knit, Sweatshirt and Hoodie.",
+    "alt": "Close-up of the Top tab. Sky Blue is the chosen color. Below are the Recently worn row, a grid of top kinds such as T-shirt, Shirt, Knit, Sweatshirt, Blouse and Dress, then Length and Details.",
     "caption": "App screen, close-up",
-    "focus": "-400px",
+    "focus": "-370px",
     "focusW": "400px"
    }
   },
   {
    "layout": "feat",
-   "title": "Tap a piece and matching colors gather around it",
+   "title": "Tap a piece and pick its color with your character in view",
    "body": [
-    "Tap a piece on the character and colors that suit it appear in a ring around it. The one you tap goes on right there. Suggest colors reads your skin tone and personal color, and puts a one-line reason under every suggestion. Colors in Skipped colors stay out, and a piece you Keep stays put while the rest changes."
+    "Tap a piece on the character and its colors come up from below in a half-height sheet. Pick with Grid, Spectrum or Sliders while the character stays in view, and the color goes on right away. Suggest colors reads your skin tone and personal color, and puts a one-line reason under every suggestion. Colors in Skipped colors stay out, a piece you Keep stays put while the rest changes, and Dress me randomly only puts on outfits that follow the color rules."
    ],
    "bullets": [
-    "A color ring around the piece you tap",
+    "Grid, Spectrum and Sliders for picking colors",
     "Suggest colors, with a reason for each pick",
-    "Skipped colors, Keep and Dress me randomly"
+    "Skipped colors, Keep and Dress me randomly with color rules"
    ],
    "visual": {
     "type": "crop",
     "shot": 2,
-    "alt": "The color ring opened on the shirt. Several color circles and a color wheel button surround the character, with a one-line reason for the colors below.",
+    "alt": "The color sheet opened from the shirt. The character stays in view above, and the Top colors sheet below holds Piece color and Pattern color, Recent colors, the Grid, Spectrum and Sliders choice, and a grid of colors.",
     "caption": "App screen, close-up",
-    "focus": "-60px",
+    "focus": "-220px",
     "focusW": "400px"
    }
   },
@@ -61,7 +61,7 @@
    "visual": {
     "type": "crop",
     "shot": 3,
-    "alt": "The Record card for Sunday, November 22. Beside the character in a camel coat are that day's events and the top, bottom, outer, shoes and bag. Similar fits and Goes well with this fit are below.",
+    "alt": "The Record card for Monday, November 30. Beside the character in a striped shirt and jeans are that day's events and the top, bottom, shoes and bag. Similar fits and Goes well with this fit are below.",
     "caption": "App screen, close-up",
     "focus": "-110px",
     "focusW": "400px"
@@ -148,21 +148,22 @@
    "q": "Clothes and extras",
    "a": [
     "Pick them from the Top, Bottom, Outer, Shoes and Extras tabs at the bottom of Today. There are 16 tops, 15 bottoms, 21 outerwear pieces and 22 shoe styles, and the extras include hats, bags, scarves and neckties.",
-    "Each tab has a color and a kind to choose, and 13 patterns such as checks, polka dots and leopard. The Recently worn row brings back pieces you put on before."
+    "Each tab has a color and a kind to choose, and 13 patterns such as checks, polka dots and leopard. The Recently worn row brings back pieces you put on before.",
+    "Tops and bottoms open Details after you pick a kind, for sleeves, fit and more. Coats take one of five closures and a Waist tie, and caps such as the Ball cap can face front, back, left or right under Direction."
    ]
   },
   {
-   "q": "The color ring and picking a color",
+   "q": "Picking a color",
    "a": [
-    "Tap a piece on the character once and colors that suit it appear in a ring around it. Tap a color in the ring to change it right there, and tap outside the ring to close it.",
-    "At the start of each tab's color list are Pick any color and Pick from photo. Use Pick any color for an exact shade, or Pick from photo to take a color from a photo."
+    "Tap a piece on the character and that piece's colors come up from the bottom of the screen in a half-height sheet. Tapping the Color row in a tab opens the same sheet. Pick a color with Grid, Spectrum or Sliders and it goes on the character right away. Tap Done to close the sheet.",
+    "While the sheet is open, tap another piece to switch to its colors. A piece with a pattern has Piece color and Pattern color to pick separately. Recent colors brings back colors you picked before, and Pick from photo at the start of that row takes a color from a photo."
    ]
   },
   {
    "q": "Suggest colors and its reasons",
    "a": [
     "Tap Suggest colors and the character is dressed in colors that reflect your skin tone and personal color, with a one-line reason under the character.",
-    "Colors you put in Skipped colors are left out. A piece you Keep, with the button beside Kind, stays as it is while the rest changes. Dress me randomly puts on clothes and colors at random."
+    "Colors you put in Skipped colors are left out. A piece you Keep, with the button beside My closet in each tab, stays as it is while the rest changes. Dress me randomly picks clothes and colors at random, but only puts on outfits that follow the color rules, and never uses your Skipped colors."
    ]
   },
   {
@@ -175,7 +176,7 @@
   {
    "q": "My closet and Similar fits",
    "a": [
-    "My closet gathers the pieces and whole fits you have worn, and choosing one puts it back on your character. Open it with the My closet button on Today or the hanger button at the top of Record.",
+    "My closet gathers the pieces and whole fits you have worn, and choosing one puts it back on your character. Opened from a tab on Today, it shows only that tab's pieces. For whole fits, open it with the hanger button at the top of Record.",
     "Under each date card on Record are Similar fits, in the same kinds and close colors, and Goes well with this fit. Tap one of those to try it on."
    ]
   },

@@ -11,39 +11,39 @@
    "layout": "feat",
    "title": "Escolha as roupas e vista seu personagem",
    "body": [
-    "Em Meu personagem, você define corpo, tom de pele e cabelo, e depois veste parte de cima, parte de baixo, casaco, calçados e acessórios. Cada peça tem tipo, cor e estampa, e o que você usou recentemente fica na primeira fileira. São 13 estampas, de xadrez e poá a oncinha."
+    "Em Meu personagem, você define corpo, tom de pele e cabelo, e depois veste parte de cima, parte de baixo, casaco, calçados e acessórios. Cada peça tem tipo, cor e estampa, e nas partes de cima e de baixo você escolhe em Detalhes as mangas, o caimento e mais. Sobretudos têm Fechamento e Faixa de amarrar, e bonés têm Direção. O que você usou recentemente fica na primeira fileira, e são 13 estampas, de xadrez e poá a oncinha."
    ],
    "bullets": [
     "3 tipos de corpo, 6 tons de pele, 20 cabelos",
     "16 partes de cima, 15 de baixo, 21 casacos, 22 calçados",
-    "Chapéus, bolsas, cachecóis, gravatas e mais acessórios"
+    "Detalhes de cima e de baixo, Fechamento e Faixa de amarrar nos sobretudos, Direção nos bonés"
    ],
    "visual": {
     "type": "crop",
     "shot": 4,
-    "alt": "Detalhe da aba Parte de cima. A cor escolhida é Sky Blue. Abaixo ficam a fileira Recently worn e uma grade de tipos como T-shirt, Shirt, Polo, Knit, Sweatshirt e Hoodie.",
+    "alt": "Detalhe da aba Parte de cima. A cor escolhida é Sky Blue. Abaixo ficam a fileira Recently worn, uma grade de tipos como T-shirt, Shirt, Knit, Sweatshirt, Blouse e Dress, e as linhas Length e Details.",
     "caption": "Tela do app, ampliada",
-    "focus": "-400px",
+    "focus": "-370px",
     "focusW": "400px"
    }
   },
   {
    "layout": "feat",
-   "title": "Toque em uma peça e as cores que combinam aparecem em volta",
+   "title": "Toque em uma peça e escolha a cor sem perder o personagem de vista",
    "body": [
-    "Toque em uma peça do personagem e as cores que combinam aparecem em um anel ao redor dela; a que você tocar já entra na hora. Sugerir cores leva em conta seu tom de pele e sua coloração pessoal e mostra em uma linha o motivo de cada sugestão. As cores evitadas ficam de fora, e uma peça fixada continua no lugar enquanto o resto muda."
+    "Toque em uma peça do personagem e as cores dela sobem da parte de baixo da tela em uma folha de meia altura. Você escolhe com Grade, Espectro ou Controles sem perder o personagem de vista, e a cor já entra na hora. Sugerir cores leva em conta seu tom de pele e sua coloração pessoal e mostra em uma linha o motivo de cada sugestão. As cores evitadas ficam de fora, uma peça fixada continua no lugar enquanto o resto muda, e Sortear look só veste looks que seguem as regras de cor."
    ],
    "bullets": [
-    "Um anel de cores em volta da peça tocada",
+    "Grade, Espectro e Controles para escolher cores",
     "Sugerir cores, com o motivo de cada escolha",
-    "Cores evitadas, Fixar e Sortear look"
+    "Cores evitadas, Fixar e Sortear look com regras de cor"
    ],
    "visual": {
     "type": "crop",
     "shot": 2,
-    "alt": "O anel de cores aberto na camisa. Vários círculos de cor e um botão de roda de cores cercam o personagem, e abaixo há uma linha com o motivo das cores.",
+    "alt": "A folha de cores aberta a partir da camisa. Em cima o personagem continua à vista, e na folha Top colors abaixo ficam Piece color e Pattern color, Recent colors, a escolha entre Grid, Spectrum e Sliders e uma grade de cores.",
     "caption": "Tela do app, ampliada",
-    "focus": "-60px",
+    "focus": "-220px",
     "focusW": "400px"
    }
   },
@@ -61,7 +61,7 @@
    "visual": {
     "type": "crop",
     "shot": 3,
-    "alt": "O cartão do Registro de 22 de novembro. Ao lado do personagem de casaco caramelo aparecem os eventos do dia e a parte de cima, a de baixo, o casaco, os calçados e a bolsa. Abaixo estão os looks parecidos e o que combina com este look.",
+    "alt": "O cartão do Registro de segunda-feira, 30 de novembro. Ao lado do personagem de camisa listrada e jeans aparecem os eventos do dia e a parte de cima, a de baixo, os calçados e a bolsa. Abaixo estão os looks parecidos e o que combina com este look.",
     "caption": "Tela do app, ampliada",
     "focus": "-110px",
     "focusW": "400px"
@@ -148,21 +148,22 @@
    "q": "Roupas e acessórios",
    "a": [
     "Escolha nas abas Parte de cima, Parte de baixo, Casaco, Calçados e Acessórios, na parte de baixo de Hoje. São 16 partes de cima, 15 de baixo, 21 casacos e 22 calçados, e entre os acessórios há chapéus, bolsas, cachecóis e gravatas.",
-    "Em cada aba você escolhe cor e tipo, e uma de 13 estampas como xadrez, poá ou oncinha. A fileira Usado recentemente traz de volta peças que você já vestiu."
+    "Em cada aba você escolhe cor e tipo, e uma de 13 estampas como xadrez, poá ou oncinha. A fileira Usado recentemente traz de volta peças que você já vestiu.",
+    "Nas partes de cima e de baixo, depois de escolher o tipo, abra Detalhes para escolher as mangas, o caimento e mais. Sobretudos têm cinco fechamentos e uma Faixa de amarrar, e bonés apontam para frente, para trás, para a esquerda ou para a direita em Direção."
    ]
   },
   {
-   "q": "O anel de cores e como escolher uma cor",
+   "q": "Como escolher uma cor",
    "a": [
-    "Toque uma vez em uma peça do personagem e as cores que combinam aparecem em um anel ao redor dela. Toque em uma cor do anel para mudar na hora, e toque fora do anel para fechá-lo.",
-    "No começo da lista de cores de cada aba estão Escolher qualquer cor e Escolher da foto. Use Escolher qualquer cor para um tom exato, ou Escolher da foto para pegar uma cor de uma foto."
+    "Toque em uma peça do personagem e as cores dela sobem da parte de baixo da tela em uma folha de meia altura. Tocar na linha de cor de uma aba abre a mesma folha. Escolha uma cor em Grade, Espectro ou Controles e o personagem já a veste. Toque em OK para fechar a folha.",
+    "Com a folha aberta, toque em outra peça para passar às cores dela. Em uma peça com estampa, você escolhe Cor da peça e Cor da estampa separadamente. Cores recentes traz de volta cores que você já escolheu, e Escolher da foto, no começo dessa linha, pega uma cor de uma foto."
    ]
   },
   {
    "q": "Sugerir cores e seus motivos",
    "a": [
     "Toque em Sugerir cores e o personagem veste cores que levam em conta seu tom de pele e sua coloração pessoal, com uma linha abaixo explicando o motivo.",
-    "As cores que você colocar em Cores evitadas ficam de fora. Uma peça presa com Fixar, ao lado de Tipo, continua como está enquanto o resto muda. Sortear look veste roupas e cores ao acaso."
+    "As cores que você colocar em Cores evitadas ficam de fora. Uma peça presa com Fixar, ao lado de Meu guarda-roupa em cada aba, continua como está enquanto o resto muda. Sortear look escolhe roupas e cores ao acaso, mas só veste looks que seguem as regras de cor e nunca usa as cores evitadas."
    ]
   },
   {
@@ -175,7 +176,7 @@
   {
    "q": "Meu guarda-roupa e Looks parecidos",
    "a": [
-    "Meu guarda-roupa reúne as peças e os looks inteiros que você já usou, e ao escolher um ele volta para o personagem. Abra com o botão Meu guarda-roupa em Hoje ou com o botão de cabide no alto do Registro.",
+    "Meu guarda-roupa reúne as peças e os looks inteiros que você já usou, e ao escolher um ele volta para o personagem. Aberto a partir de uma aba de Hoje, mostra só as peças daquela aba. Para looks inteiros, abra pelo botão de cabide no alto do Registro.",
     "Abaixo de cada cartão de data do Registro aparecem Looks parecidos, nos mesmos tipos e em cores próximas, e Combina com este look. Toque em um para experimentar no personagem."
    ]
   },

@@ -1,9 +1,9 @@
 {
- "describesVersion": "1.0.1",
+ "describesVersion": "1.0.2",
  "purchase": "one-time",
  "ads": true,
  "account": false,
- "versionNote": "1.0.1 (빌드 9, 앱 저장소 main 46935c8) 기준이다. 2026-11-25 22:01 ASC READY_FOR_SALE(Commander 확인), App Store 앱 ID 6814066446. 1.0.0 (빌드 8, 태그 v1.0.0 = 695015b) 에서 바뀐 것은 iPad 지원과 펼친 iPhone Duo 넓은 화면뿐이고 나머지 기능 근거는 1.0.0 그대로다. 처리방침은 1.0.0 판(시행일 2026-11-24)을 그대로 둔다.",
+ "versionNote": "1.0.2 (빌드 11, 앱 저장소 103ff1e 코드, 제출 기록 7da73c6) 기준이다. 2026-12-02 ASC iOS 1.0.2 READY_FOR_SALE(Commander 확인), App Store 앱 ID 6814066446. 1.0.1 에서 바뀐 것: 색 고리 대신 반 높이 색 시트(격자, 스펙트럼, 슬라이더, 64b29a9), 상의와 하의 세부와 종류 정리, 코트 여밈과 허리끈, 볼캡과 모자 방향(36dc448, 34f207c), 아무거나 입히기가 배색 규칙을 지키는 차림만(d5e9906), 고정 단추가 각 탭 내 옷장 옆으로, 오늘 탭 내 옷장은 그 탭 옷만(1d60e9c), 전용 확인 카드(dc4fe22). 처리방침은 1.0.0 판(시행일 2026-11-24) 그대로다(PrivacyInfo, 권한, Ads 코드 diff 0, Info.plist 와 project.yml 은 버전 숫자만). 1.0.3(ColorFit 3970c52)은 출시 전이라 쓰지 않는다.",
  "privacy": [
   "2026-11-24: 처리방침을 1.0.0 (빌드 8, 앱 저장소 커밋 8b2ca83)에 맞췄다(사이트 d91a3190). 2026-11-25 소개와 지원 페이지도 출시된 1.0.0 (695015b)에 맞췄다.",
   "계정, 서버: 회원가입, 로그인, 자체 서버 없음. 앱 코드에 URLSession, CloudKit 0건. 외부 패키지는 Google Mobile Ads 13.10.0, UMP 3.1.0 둘(project.yml:16-21).",
@@ -28,19 +28,19 @@
   "순서: 첫 실행 화면이 끝난 뒤 UMP, ATT(아직 정하지 않았을 때), SDK 시작. Pro 구매자는 SDK, 동의 창, 추적 허용 창 없음(AdsModel.swift:45-51). EEA 등에서만 정보 화면에 '개인정보 선택'(AboutView.swift:56-57)."
  ],
  "features": [
-  "스토어 설명 1.0.0(ColorFit docs/store/metadata.json ko, en-US description)과 같은 기능만 쓴다.",
+  "스토어 설명 1.0.2(ColorFit 7da73c6 docs/store/metadata.json ko, en-US description, ASC 에 올라간 문안)와 같은 기능만 쓴다. 1.0.2 에서 설명이 바뀐 곳은 둘: 옷을 누르면 아래에서 색이 올라온다, 아무거나 입히기가 배색 규칙에 맞는 무작위 코디. 종류 수(상의 16 등)는 스토어 문안 그대로 둔다(1.0.2 는 고르는 칸을 줄이고 일부를 세부로 옮겼다).",
   "내 캐릭터(오늘 탭 위 사람 단추, TodayView.swift:253, CharacterSheet 675): 체형 3, 피부색 6(Avatar.swift:75 skins), 머리 모양 20(Avatar.swift:3-6), 머리 색 7(Avatar.swift:76), 안경, 수염, 머리 소품, 볼터치, 퍼스널 컬러(EditorPanels.swift:177-180).",
-  "옷: 상의 16(Pieces.swift:29-31 TopKind), 하의 15(59-61 BottomKind), 아우터 21(76-78 OuterKind 에서 none 뺌), 신발 22(112-117 ShoeKind), 무늬 13(Pieces.swift:6-8 Pattern 에서 none 뺌). 소품은 모자, 가방, 머플러, 넥타이 등.",
-  "색 고리: 옷을 한 번 누르면 그 옷의 색 고리, 옷이 아닌 곳(얼굴, 배경)을 누르면 크게 보기, 고리 밖을 누르면 고리만 닫힘(TodayView.swift:322-333). 색 목록 맨 앞에 '직접 고르기', '사진에서 고르기'(EditorPanels.swift:1097-1131).",
-  "배색 추천: 피부톤과 퍼스널 컬러 반영, 추천마다 이유 한 줄, '안 입는 색' 제외, '고정' 유지, '아무거나 입히기'(TodayView.swift:435-468, 스토어 설명).",
-  "기록: '오늘 핏 저장', 날짜마다 한 벌, 이미 저장한 날은 바꿀지 묻는다(TodayView.swift:531 'Replace the fit saved for ...?'). 제목 아래 날짜를 누르면 '날짜 고르기'(TodayView.swift:220, DayViews.swift:60). 날짜 카드의 '오늘로 가져오기', '지우기', 기록 탭 위 '저장한 핏 훑어보기'와 '내 옷장'(RecordView.swift:118-137), '크게 보기'(RecordView.swift:199). '비슷한 착장'(같은 종류, 비슷한 색), '이 핏에 어울리는 것'(누르면 입혀 봅니다), '캘린더 일정 보기'(RecordView.swift:395, 일정 제목 두 개까지).",
+  "옷: 상의 16(Pieces.swift:29-31 TopKind), 하의 15(59-61 BottomKind), 아우터 21(76-78 OuterKind 에서 none 뺌), 신발 22(112-117 ShoeKind), 무늬 13(Pieces.swift:6-8 Pattern 에서 none 뺌). 소품은 모자, 가방, 머플러, 넥타이 등. 1.0.2: 상의와 하의는 종류를 고른 뒤 세부(소매, 핏 등)에서 더 고른다(헨리넥, 카라티 등은 티셔츠 세부, 후드티는 맨투맨 세부, 34f207c). 코트 여밈 다섯(싱글, 더블, 트렌치, 더플, 발마칸)과 허리끈, 모자 볼캡과 방향(앞, 뒤, 왼쪽, 오른쪽, 스냅백과 볼캡만, Pieces.swift:221, 232, 684, EditorPanels.swift:477-487, 629).",
+  "색 시트(1.0.2): 옷 누르기, 탭의 색 줄이 반 높이 색 시트를 연다(ColorRingView.swift:89, 108, 123 usesSheet). 시트는 제목(그 옷 색)과 완료, 무늬가 있으면 옷 색과 무늬 색 칩, 최근 고른 색 한 줄(맨 앞 사진에서 고르기), 격자와 스펙트럼, 슬라이더(ColorSheet.swift:1-12). 시트가 떠 있는 동안 다른 옷을 누르면 대상만 바뀐다. 추천 색을 앞세우지 않으므로 '어울리는 색이 나타난다'고 쓰지 않는다. 옷이 아닌 곳을 누르면 크게 보기(TodayView.swift:370).",
+  "배색 추천: 피부톤과 퍼스널 컬러 반영, 추천마다 이유 한 줄, '안 입는 색' 제외, '고정' 유지, '아무거나 입히기'(TodayView.swift:435-468, 스토어 설명). 1.0.2: 아무거나 입히기는 배색 규칙을 어기지 않는 차림만 입히고 안 입는 색은 뽑지 않는다(d5e9906). 고정 단추는 각 탭 내 옷장 옆(1d60e9c).",
+  "기록: '오늘 핏 저장', 날짜마다 한 벌, 이미 저장한 날은 바꿀지 묻는다(TodayView.swift:531 'Replace the fit saved for ...?'). 제목 아래 날짜를 누르면 '날짜 고르기'(TodayView.swift:220, DayViews.swift:60). 날짜 카드의 '오늘로 가져오기', '지우기', 기록 탭 위 '저장한 핏 훑어보기'와 '내 옷장'(RecordView.swift:118-137), '크게 보기'(RecordView.swift:199). '비슷한 착장'(같은 종류, 비슷한 색), '이 핏에 어울리는 것'(누르면 입혀 봅니다), '캘린더 일정 보기'(RecordView.swift:395, 일정 제목 두 개까지). 1.0.2: 오늘 탭의 내 옷장은 그 탭의 옷만, 착장 통째로는 기록 탭 옷장(1d60e9c).",
   "정보 화면: 화면 모드(시스템, 라이트, 다크), 언어(시스템과 46개 언어), TailorColor Pro, 구매 복원, 지원, 개인정보 처리방침(AboutView.swift:42-60, 151-173).",
   "넓은 화면(1.0.1): 창 폭 700pt 이상이고 두 기둥이 들어가며 큰 글자(접근성 크기)가 아닐 때(WideLayout.swift:22, :28). 오늘 탭은 무대와 옷 고르기를 나란히(TodayView.swift:663-675), 넉넉하면(창 1100pt 이상, iPad 가로) 맨 왼쪽에 입은 옷 목록 칸이 더 생긴다(WideLayout.swift:210-211). 기록 탭은 달력과 고른 날 카드를 나란히, 날짜를 누르면 오른쪽만 바뀐다(RecordView.swift:142-151). 펼친 Duo 는 옆 안전 영역 80pt 이상이면 그 자리에 단추 띠(오늘, 기록 아래에 오늘 탭은 핏 저장, 사진으로 입히기, 내 캐릭터, 정보, 기록 탭은 이전 달, 다음 달, 저장한 핏 훑어보기, 내 옷장, WideLayout.swift:24, :33-34, TodayView.swift:654-664, RecordView.swift:129-141). 접은 Duo, Split View 좁은 창, 큰 글자는 iPhone 판. 기기 사이 동기화 없음(CloudKit, iCloud 0건)."
  ],
  "notOffered": [
   "빌드 1(2026-09-20) 문구에서 걷어 낸 것: '광고 없음', '인앱 구매 없음'(1.0.0 은 광고와 Pro 가 있다), '코디 공유'(ShareLink, UIActivityViewController 0건), '저장함'과 배색/옷장 두 칸(지금 이름은 '기록' 탭과 '내 옷장'), 마네킹, 여섯 자리, 24색 고정 팔레트, 11가지 규칙과 최대 12벌, 1080 x 1350 그림. 사이트에 다시 쓰지 않는다.",
   "사이트 문구는 다른 앱 페이지와 같이 'iPhone Duo' 대신 '접는 iPhone을 펼친 넓은 화면'으로 쓴다(스토어 문안은 iPhone Duo). 화면 폭 수치(700pt, 80pt)는 쓰지 않는다.",
-  "다음 판 작업(앱 저장소 main 의 커밋 안 된 전용 확인창 ConfirmCard 등)은 출시 전이라 쓰지 않는다."
+  "1.0.3 (ColorFit 3970c52, 화면 문구 다듬기)은 출시 전이라 쓰지 않는다. 전용 확인 카드(ConfirmCard)는 1.0.2 에 들어갔지만 사이트 문장에 따로 적지 않았다."
  ],
  "platform": [
   "iPhone 과 iPad(1.0.1 부터 project.yml:174 TARGETED_DEVICE_FAMILY \"1,2\", 1.0.0 은 \"1\"), iOS 와 iPadOS 17.0 이상(project.yml:5-6). iPhone 은 세로 고정(project.yml:71), iPad 는 네 방향(project.yml:72-76). 다크 모드 지원(정보 화면 화면 모드).",
@@ -50,12 +50,13 @@
   "사이트 여덟 언어는 그 언어 앱 화면 글자(v1.0.0 Localizable.xcstrings)를 쓴다. 앱이 ja, zh-Hans, zh-Hant, de, es, pt-BR 를 지원하므로 영어 인용을 두지 않는다.",
   "ko: 오늘 핏 저장, 기록, 오늘, 배색 추천, 안 입는 색, 고정, 아무거나 입히기, 사진에서 고르기, 직접 고르기, 저장한 핏 훑어보기, 크게 보기, 날짜 고르기, 내 옷장, 비슷한 착장, 이 핏에 어울리는 것, 캘린더 일정 보기, 내 캐릭터, 사진으로 입히기, 광고 제거, 구매 복원, 개인정보 선택, 정보, 오늘로 가져오기, 지우기, 배경, 집, 카페, 한강 다리 밑, 아치, 화면 모드, 언어.",
   "en: Save today's fit, Record, Today, Suggest colors, Skipped colors, Keep, Dress me randomly, Pick from photo, Pick any color, Browse saved fits, Look closer, Pick a day, My closet, Similar fits, Goes well with this fit, Show calendar events, My character, Dress from a photo, Remove ads, Restore Purchases, Privacy choices, About, Bring to today, Delete, Background, Home, Cafe, Han River, Arch, Appearance, Language.",
+  "1.0.2 화면 글자 ko/ja/zh-Hans/zh-Hant/de/es/pt-BR: 격자 グリッド 网格 網格 Raster Cuadrícula Grade, 스펙트럼 スペクトル 光谱 光譜 Spektrum Espectro, 슬라이더 スライダー 滑块 滑桿 Regler Controles, 세부 詳細 细节 細節 Details Detalles Detalhes, 여밈 前合わせ 门襟 門襟 Verschluss Cierre Fechamento, 허리끈 ウエストベルト 腰带 腰帶 Bindegürtel Cinturón de tela Faixa de amarrar, 볼캡 キャップ 棒球帽 Basecap Gorra Boné, 방향 向き 方向 Richtung Dirección Direção, 최근 고른 색, 옷 색, 무늬 색, 완료(7da73c6 Localizable.xcstrings). en: Grid, Spectrum, Sliders, Details, Closure, Waist tie, Ball cap, Direction, Recent colors, Piece color, Pattern color, Done.",
   "그림 설명(alt)의 화면 글자: ko 페이지는 ko 그림, 나머지 일곱 언어는 en 그림이라 첫 절 그림 설명은 en 화면 글자(Sky Blue, Recently worn, T-shirt 등)를 그대로 인용했다."
  ],
  "shots": [
-  "출처: ColorFit docs/store/screenshots/{ko,en}/1-today, 2-ring, 3-record, 4-scene, 5-zoom.png (1320x2868, v1.0.0 과 같은 파일). import_assets.py 가 -strip 해 660px webp 로(RIFF 청크 VP8 하나, EXIF, XMP, ICC 없음 확인). 그 언어 그림이 없는 여섯 언어는 shot_path 가 en 을 쓴다.",
-  "첫 화면 원화 셋 = 01~03. 절 그림: 1절 04(상의 종류 격자, focus -560px), 2절 02(색 고리), 3절 03(기록 카드), 4절 05(카페 배경 크게 보기).",
-  "06 = 1.0.1 iPad 스토어 그림 1-today(ColorFit docs/store/screenshots/ipad/{en,ko}/1-today.png, 2752x2064 가로, 13인치). import_assets.py 가 가로 그림은 1320px 폭 webp 로. iPad 절(5절) 그림이고 focusW 620px 로 무대와 옷 고르기 쪽을 보인다."
+  "출처: ColorFit 7da73c6(1.0.2 제출 시점) 의 docs/store/screenshots/{ko,en}/1-today, 2-colors, 3-record, 4-scene, 5-zoom.png 와 ipad/{ko,en}/1-today.png 를 git show 로 꺼내 import_assets.py 와 같은 magick 설정(-strip, 660px 또는 가로 1320px, quality 80)으로 webp 로. ASC 1.0.2 스크린샷과 같은 파일이다. 저장소 main 의 ko 그림은 1.0.3(3970c52)에서 다시 찍어 다르므로 import_assets.py 를 다시 돌리면 1.0.3 그림이 들어온다. 그 언어 그림이 없는 여섯 언어는 shot_path 가 en 을 쓴다.",
+  "첫 화면 원화 셋 = 01~03. 절 그림: 1절 04(카페 배경 오늘 탭의 상의 탭, focus -370px), 2절 02(반 높이 색 시트, focus -220px), 3절 03(11월 30일 기록 카드), 4절 05(카페 배경 크게 보기), 5절 06(iPad 가로 오늘 탭, focusW 620px).",
+  "아이콘은 ColorFit icon-1024.png 에서 다시 구워 저장소 것과 바이트까지 같음을 확인(2026-12-02, 깃과 단추 아이콘 4565833 이후 그대로)."
  ],
  "numbers": [
   "1",
@@ -72,10 +73,12 @@
   "21",
   "22",
   "24",
+  "30",
   "46"
  ],
- "numbersNote": "소개 문구의 숫자: 체형 3, 피부색 6, 머리 모양 20, 머리 색 7, 상의 16, 하의 15, 아우터 21, 신발 22, 무늬 13, 언어 46, 하루 1. 24 와 3 은 광고 간격(24시간, 3일), 17 은 iOS 17. 11 과 22 는 기록 카드 그림 설명의 날짜(11월 22일).",
+ "numbersNote": "소개 문구의 숫자: 체형 3, 피부색 6, 머리 모양 20, 머리 색 7, 상의 16, 하의 15, 아우터 21, 신발 22, 무늬 13, 언어 46, 하루 1. 24 와 3 은 광고 간격(24시간, 3일), 17 은 iOS 17. 11 과 30 은 기록 카드 그림 설명의 날짜(11월 30일, 1.0.2 그림). 22 는 신발 수.",
  "sources": [
+  "1.0.2: ColorFit 7da73c6 의 docs/NEXT.md 첫 줄, docs/store/before-submit.md 2절, docs/store/metadata.json(설명 두 곳과 새 소식 다섯 줄), 코드 근거는 같은 커밋에서 git show 로 확인(2026-12-02, 사이트 워커).",
   "1.0.1 사실 초안 tmp/tailorcolor-101-site-2026-11-25/FACTS.md(TailorColor 세션), 근거 줄은 ColorFit main 46935c8 에서 git show 로 다시 확인(2026-11-25). 스토어 1.0.1 설명과 새 소식은 ColorFit docs/store/metadata.json.",
   "TailorColor 세션 사실 초안 tmp/tailorcolor-100-site-2026-11-25/facts.md, 근거 줄은 ColorFit 태그 v1.0.0 (695015b)에서 git show 로 다시 열어 확인(2026-11-25).",
   "처리방침 근거: tmp/tailorcolor-100-privacy-2026-11-24/facts.md, 앱 커밋 8b2ca83(사이트 d91a3190).",

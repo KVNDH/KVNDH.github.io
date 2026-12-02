@@ -11,39 +11,39 @@
    "layout": "feat",
    "title": "Elige la ropa y viste a tu personaje",
    "body": [
-    "En Mi personaje defines la complexión, el tono de piel y el peinado, y luego le pones parte de arriba, parte de abajo, prenda exterior, calzado y complementos. Cada prenda tiene tipo, color y estampado, y lo que llevaste hace poco aparece en la primera fila. Hay 13 estampados, de cuadros y lunares a leopardo."
+    "En Mi personaje defines la complexión, el tono de piel y el peinado, y luego le pones parte de arriba, parte de abajo, prenda exterior, calzado y complementos. Cada prenda tiene tipo, color y estampado, y en las partes de arriba y de abajo eliges en Detalles las mangas, el corte y más. Los abrigos tienen Cierre y Cinturón de tela, y las gorras, Dirección. Lo que llevaste hace poco aparece en la primera fila, y hay 13 estampados, de cuadros y lunares a leopardo."
    ],
    "bullets": [
     "3 complexiones, 6 tonos de piel, 20 peinados",
     "16 partes de arriba, 15 de abajo, 21 prendas exteriores, 22 tipos de calzado",
-    "Gorros, bolsos, bufandas, corbatas y más complementos"
+    "Detalles de arriba y abajo, Cierre y Cinturón de tela en abrigos, Dirección en gorras"
    ],
    "visual": {
     "type": "crop",
     "shot": 4,
-    "alt": "Detalle de la pestaña de la parte de arriba. El color elegido es Sky Blue. Debajo están la fila Recently worn y una cuadrícula de tipos como T-shirt, Shirt, Polo, Knit, Sweatshirt y Hoodie.",
+    "alt": "Detalle de la pestaña de la parte de arriba. El color elegido es Sky Blue. Debajo están la fila Recently worn, una cuadrícula de tipos como T-shirt, Shirt, Knit, Sweatshirt, Blouse y Dress, y las filas Length y Details.",
     "caption": "Pantalla de la app, ampliada",
-    "focus": "-400px",
+    "focus": "-370px",
     "focusW": "400px"
    }
   },
   {
    "layout": "feat",
-   "title": "Toca una prenda y los colores que combinan la rodean",
+   "title": "Toca una prenda y elige su color sin perder de vista al personaje",
    "body": [
-    "Toca una prenda del personaje y los colores que le van aparecen en un anillo a su alrededor; el que tocas se aplica en el momento. Sugerir colores tiene en cuenta tu tono de piel y tu colorimetría, y añade una línea con el motivo de cada sugerencia. Los colores descartados quedan fuera, y una prenda fijada se queda como está mientras cambia el resto."
+    "Toca una prenda del personaje y sus colores suben desde abajo en una hoja a media altura. Eliges con Cuadrícula, Espectro o Controles sin perder de vista al personaje, y el color se aplica en el momento. Sugerir colores tiene en cuenta tu tono de piel y tu colorimetría, y añade una línea con el motivo de cada sugerencia. Los colores descartados quedan fuera, una prenda fijada se queda como está mientras cambia el resto, y Vestir al azar solo pone looks que respetan las reglas de color."
    ],
    "bullets": [
-    "Un anillo de colores alrededor de la prenda",
+    "Cuadrícula, Espectro y Controles para elegir colores",
     "Sugerir colores, con el motivo de cada elección",
-    "Colores descartados, Fijar y Vestir al azar"
+    "Colores descartados, Fijar y Vestir al azar con reglas de color"
    ],
    "visual": {
     "type": "crop",
     "shot": 2,
-    "alt": "El anillo de colores abierto sobre la camisa. Varios círculos de color y un botón de rueda de color rodean al personaje, y debajo hay una línea con el motivo de los colores.",
+    "alt": "La hoja de colores abierta desde la camisa. Arriba se sigue viendo al personaje, y en la hoja Top colors de abajo están Piece color y Pattern color, Recent colors, la elección entre Grid, Spectrum y Sliders, y una cuadrícula de colores.",
     "caption": "Pantalla de la app, ampliada",
-    "focus": "-60px",
+    "focus": "-220px",
     "focusW": "400px"
    }
   },
@@ -61,7 +61,7 @@
    "visual": {
     "type": "crop",
     "shot": 3,
-    "alt": "La tarjeta de Registro del 22 de noviembre. Junto al personaje con abrigo camel aparecen los eventos del día y la parte de arriba, la de abajo, la prenda exterior, el calzado y el bolso. Debajo están los looks parecidos y lo que combina con este look.",
+    "alt": "La tarjeta de Registro del lunes 30 de noviembre. Junto al personaje con camisa de rayas y vaqueros aparecen los eventos del día y la parte de arriba, la de abajo, el calzado y el bolso. Debajo están los looks parecidos y lo que combina con este look.",
     "caption": "Pantalla de la app, ampliada",
     "focus": "-110px",
     "focusW": "400px"
@@ -148,21 +148,22 @@
    "q": "Ropa y complementos",
    "a": [
     "Se eligen en las pestañas Arriba, Abajo, Exterior, Calzado y Complementos de la parte inferior de Hoy. Hay 16 partes de arriba, 15 de abajo, 21 prendas exteriores y 22 tipos de calzado, y entre los complementos hay gorros, bolsos, bufandas y corbatas.",
-    "En cada pestaña eliges color y tipo, y uno de 13 estampados como cuadros, lunares o leopardo. La fila Llevado hace poco recupera prendas que ya pusiste."
+    "En cada pestaña eliges color y tipo, y uno de 13 estampados como cuadros, lunares o leopardo. La fila Llevado hace poco recupera prendas que ya pusiste.",
+    "En las partes de arriba y de abajo, después de elegir el tipo, abre Detalles para elegir las mangas, el corte y más. Los abrigos tienen cinco cierres y un Cinturón de tela, y las gorras miran al frente, atrás, a la izquierda o a la derecha con Dirección."
    ]
   },
   {
-   "q": "El anillo de colores y cómo elegir color",
+   "q": "Cómo elegir color",
    "a": [
-    "Toca una vez una prenda del personaje y los colores que le van aparecen en un anillo a su alrededor. Toca un color del anillo para cambiarlo en el momento, y toca fuera del anillo para cerrarlo.",
-    "Al principio de la lista de colores de cada pestaña están Elegir cualquier color y Elegir de una foto. Usa Elegir cualquier color para un tono exacto, o Elegir de una foto para tomar un color de una foto."
+    "Toca una prenda del personaje y sus colores suben desde la parte inferior de la pantalla en una hoja a media altura. Tocar la fila de color de una pestaña abre la misma hoja. Elige un color con Cuadrícula, Espectro o Controles y el personaje lo lleva al momento. Toca OK para cerrar la hoja.",
+    "Con la hoja abierta, toca otra prenda para pasar a sus colores. En una prenda con estampado eliges por separado Color de la prenda y Color del estampado. Colores recientes recupera colores que ya elegiste, y Elegir de una foto, al principio de esa fila, toma un color de una foto."
    ]
   },
   {
    "q": "Sugerir colores y sus motivos",
    "a": [
     "Toca Sugerir colores y el personaje se viste con colores que tienen en cuenta tu tono de piel y tu colorimetría, con una línea debajo que explica el motivo.",
-    "Los colores que pongas en Colores descartados quedan fuera. Una prenda que fijes con Fijar, junto a Tipo, se queda como está mientras cambia el resto. Vestir al azar pone ropa y colores al azar."
+    "Los colores que pongas en Colores descartados quedan fuera. Una prenda que fijes con Fijar, junto a Mi armario en cada pestaña, se queda como está mientras cambia el resto. Vestir al azar elige ropa y colores al azar, pero solo pone looks que respetan las reglas de color y nunca usa los colores descartados."
    ]
   },
   {
@@ -175,7 +176,7 @@
   {
    "q": "Mi armario y Looks parecidos",
    "a": [
-    "Mi armario reúne las prendas y los looks completos que llevaste, y al elegir uno se lo vuelve a poner al personaje. Ábrelo con el botón Mi armario de Hoy o con el botón de percha de la parte superior de Registro.",
+    "Mi armario reúne las prendas y los looks completos que llevaste, y al elegir uno se lo vuelve a poner al personaje. Abierto desde una pestaña de Hoy, muestra solo las prendas de esa pestaña. Para looks completos, ábrelo con el botón de percha de la parte superior de Registro.",
     "Bajo cada tarjeta de fecha de Registro aparecen Looks parecidos, en los mismos tipos y colores cercanos, y Combina con este look. Toca uno para probárselo al personaje."
    ]
   },
