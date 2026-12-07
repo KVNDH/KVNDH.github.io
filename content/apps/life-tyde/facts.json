@@ -1,5 +1,5 @@
 {
- "describesVersion": "1.5.0",
+ "describesVersion": "1.5.1",
  "platform": "iOS 17 이상, iPhone과 iPad (TARGETED_DEVICE_FAMILY 1,2). 1.4.0 부터 macOS 14 이상 Mac 판(같은 앱 대상, SUPPORTED_PLATFORMS iphoneos iphonesimulator macosx, MACOSX_DEPLOYMENT_TARGET 14.0, SUPPORTS_MACCATALYST NO 의 SwiftUI Mac 앱, Designed for iPad 아님). 2026-10-30 ASC GET: macOS 1.4.0(빌드 40, minOsVersion 14.0) READY_FOR_SALE, iOS 1.4.0 READY_FOR_SALE. 같은 앱 기록 6773198369, 같은 번들 ID com.kimdh.Life-Tyde, 비소모성 상품도 하나(com.kimdh.Life_Tyde_Pro, APPROVED)라 Universal Purchase. 스토어 링크는 iOS 와 같은 apps.apple.com/app/id6773198369 하나(공개 페이지에 'Requires macOS 14.0 or later'), 사이트 단추와 render.py 는 그대로. Mac 스크린샷 APP_DESKTOP 로케일마다 6장(ko, en-US, ja, de-DE 읽음), 사이트 그림은 바꾸지 않음. 위젯 확장 포함. 저장소의 LifeTyde-Android 는 이 사이트에서 다루지 않음",
  "purchase": "one-time",
  "ads": false,
