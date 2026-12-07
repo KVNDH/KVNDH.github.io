@@ -1,5 +1,5 @@
 {
- "describesVersion": "1.0.5",
+ "describesVersion": "1.0.6",
  "purchase": "one-time",
  "ads": false,
  "account": false,
@@ -75,11 +75,11 @@
   "Document Map": "문서 지도",
   "AI features": "AI 기능",
   "Reading Language": "읽는 언어",
-  "Read from Page Images": "쪽 그림에서 읽기",
-  "Skip sections you turn off": "꺼 둔 절 넘어가기",
+  "Read from Page Images": "페이지 그림에서 읽기",
+  "Skip sections you turn off": "꺼 둔 섹션 넘어가기",
   "Sync with iCloud": "iCloud 동기화",
-  "Merge with This Account": "이 계정과 합치기",
-  "Upload Again": "다시 올리기"
+  "Merge with This Account": "이 계정과 통합",
+  "Upload Again": "다시 업로드"
  },
  "numbers": [
   "3",
@@ -91,6 +91,7 @@
  ],
  "numbersNote": "소개 문구의 숫자: 무료 문서 3개, 쉼 5단계(ja, zh 는 숫자로 씀), 읽는 언어 44개, 분당 100~1,000단어(ko 와 알파벳 언어, 1.0.2), ko 묶기 예 '120억 원'. 1.0.1 부터 앱 화면이 46개 언어라 다른 언어 페이지의 UI 이름은 Localizable.xcstrings 의 그 언어 이름을 쓴다. 기능 절 캡처는 영어판이라 캡처 대체 문구(shotAlt, 기능 절 alt)만 영어 UI 이름으로 둔다",
  "sources": [
+  "Readride 1.0.6 기준(2026-12-07 사이트 갱신, Commander 가 2026-12-07 15:02 ASC iOS 1.0.6 READY_FOR_SALE 확인). 앱 소스 15e5ada(1.0.6 (1) 준비), 그 뒤 커밋은 docs 뿐. 1.0.5 뒤 앱에 들어간 것은 화면 문구(slopcut)뿐: 59afce8(docs/slopcut-apply-2026-12-03.md 1~42, 44~55)과 15e5ada 5곳. 처리방침의 저장 항목, 권한, 네트워크, 결제는 그대로. 사이트 ko 의 화면 이름을 Localizable.xcstrings ko 값에 맞춤: 'Read from Page Images' 페이지 그림에서 읽기(:158071), 'Skip sections you turn off' 꺼 둔 섹션 넘어가기(:114188), 'Merge with This Account' 이 계정과 통합(:76502), 'Upload Again' 다시 업로드(:145724), 'You can also drag a file here.' 여기로 파일을 드래그해도 됩니다.(:162969), 'Page number' 페이지 번호, 'Read Without Adding' 책장에 추가하지 않고 읽기. 다른 언어 화면 이름은 바뀌지 않아(40, 41번 구분자뿐) 그대로",
   "Readride 1.0.5 기준(2026-11-27 사이트 갱신, Commander 가 2026-11-27 07:14 ASC READY_FOR_SALE 확인). 앱 코드 main 057e350(제출 빌드 8c0aafc 와 앱 소스 같음, 뒤는 시험 대상 IPHONEOS_DEPLOYMENT_TARGET 18.4 뿐). ba067e5..057e350 의 Readride/ 변경: WideLayout.swift(새), RSVPSpreadView.swift(새), LibraryHero.swift(새), PreparePreviewPane.swift(새), LibraryView, RSVPView, SettingsView, PrepareView, DocumentMapView, Localizable.xcstrings, SC/TC 글꼴. project.yml 은 버전과 시험 대상만. PrivacyInfo, 엔타이틀먼트, Info.plist, 공유 확장, WebImport, ProRules, StoreKit diff 0 이라 처리방침과 무료/Pro 경계 그대로. 끌어 놓은 파일 사본은 준비가 끝나면 지움(LibraryView.swift:429-433, 462-468). whatsNew ko '• iPad와 펼친 iPhone Duo의 넓은 화면 지원 • 넓은 화면에서 책처럼 두 쪽 보기 • iPad에서 파일 끌어 놓기와 키보드 단축키 지원 • 세부 다듬기와 안정성 개선'(docs/store/draft-1.0.5-ko.md). Readride 세션 사실 정리 docs/SITE_DRAFT.md '1.0.5 에서 바꿀 것'(9d7cc1a). 끌어 놓기 문구는 앱 'You can also drag a file here.'(Localizable.xcstrings, ko '여기에 파일을 끌어 놓아도 됩니다.')",
   "Readride 1.0.4 기준(2026-11-11 사이트 갱신). 커밋 범위 2f43919(1.0.3 빌드 4)..ba067e5(1.0.4 (1) 아카이브, ASC 빌드 fbe2d98c, 2026-11-10 제출), 마지막 앱 코드 커밋 5725797. project.yml CFBundleShortVersionString 1.0.4, CFBundleVersion 1. 앱에 실린 것은 아이콘 흰 바탕(e7a6447, AppIcon.png 밝은 바탕 #FFFFFF, 다크와 틴트 #000000)과 impeccable polish(ea8c74c): 멈춘 화면 앞뒤 본문의 빈 줄 접기(RSVPContextView.swift collapseBlankLines), 다크 준비 화면 순흑(CanvasRows), 꺼진 기호 단추 흐림(dimmedWhenDisabled), 밀어 지우기 빨강, 문서 지도 닫기 아이콘 단추, 섹션 사이 32pt, ko 확인창 '이 문서를 삭제할까요?'. 엔타이틀먼트, PrivacyInfo, Info.plist, ProRules, StoreKit, 네트워크 코드 diff 0 이라 무료/Pro 경계와 처리방침은 그대로. whatsNew ko '읽기를 멈춘 화면의 문단 간격 개선, 다크 모드의 준비 화면 개선, 세부 다듬기와 안정성 개선'(docs/store/metadata.json, c335635). 그림: 아이콘 AppIcon.png(blob 823fc74)로 icon-180, icon-360, icon-640, og 를 import_assets.py readride 로 다시 뽑음, 사이트 캡처(바이트 같음)와 스토어 합성본은 그대로",
   "1.0.3 앱 코드: Readride 2f43919(1.0.3 빌드 4, project.yml CFBundleShortVersionString 1.0.3, CFBundleVersion 4, 2026-10-15 출시 HQ 확인). 1.0.2 의 마지막 앱 코드 95e4f2c 와 비교하면 Readride/ 에서 바뀐 것은 RSVPView, RSVPContextView, Components, StepControl 뿐(Duo 띠와 앞뒤 본문 윗줄 맞춤 27d13e0, 3f0b887). ProRules, StoreKit, 권한, 엔타이틀먼트, PrivacyInfo, 네트워크 코드는 그대로라 무료/Pro 경계와 처리방침은 바꾸지 않음. 단추 이름은 Readride/Resources/Localizable.xcstrings(2f43919). whatsNew ko 'iPhone Duo 지원'(d281a97)",
@@ -100,5 +101,5 @@
   "Readride cb56df5 (1.0.2 (1) a699b1d, iPad 95e4f2c, iCloud 59a8fda 98294ee, 스키마 5a85f07, Pro 목록 68ea110, 속도 c2b44c6), Readride/docs/store/metadata.json 1.0.2"
  ],
  "icloudDeletePathNote": "iCloud 사본 지우는 경로의 마지막 칸 이름: ko '저장 공간'은 사용자 iPhone 확인(10-03). en Storage, de Speicher, es Almacenamiento, pt-br Armazenamento, zh-hans 储存空间, zh-hant 儲存空間 은 iOS 27.0 시뮬레이터 런타임 iCloudSettings.framework 문자열에서 읽음(2026-10-08, Readride 세션). ja 는 미확정(容量 과 ストレージ 가 갈림)이라 'ストレージを管理' 그대로 둠.",
- "versionNote": "Readride 1.0.5(빌드 1) 출시 반영(2026-11-27 Commander ASC 확인). 바뀐 것: iPad 와 펼친 접는 iPhone 의 넓은 배치(책장 목록 | 멈춘 자리, 준비와 설정 미리보기 | 설정, 멈춘 화면 두 쪽, 두 쪽일 때 지도는 왼쪽 쪽 차례), iPad 끌어 놓기, 키보드 단축키. 사이트 반영(8개 언어): 마지막 카드 앞에 그림 있는 iPad feat 절(DailyLeft b79c63cc 틀, 코디네이터 승인 2026-11-27, 불릿 셋, ja 는 숫자 대신 見開き), FAQ '넣을 수 있는 글'에 iPad 끌어 놓기 한 문장, FAQ 'iPad와 접는 iPhone에서 쓰기'를 세 문단(넓은 배치, 좁은 창과 끌어 놓기와 키보드, 접는 iPhone 띠)으로. 그림: iPhone 그림 01~03 은 1.0.5 에서 화면이 바뀌지 않아 그대로. 새 shots/{ko,en}/04 = Readride docs/store/shots-raw/ipad/{ko,en-US}/02-paused.png(1.0.5 스토어 원본, iPad 13형 세로 2064x2752, 2026-11-25 22:35 촬영, 추적 안 하는 로컬 파일, 상태 막대에 11월 25일)를 import_assets.py 로 1320px 폭 -strip. 절 그림은 focus -22px, focusW 620px 로 무대와 두 쪽 위쪽이 보임. 다른 언어는 en 그림. 처리방침 그대로(시행일 2026-10-06). 1.0.4: 흰 바탕 아이콘(e7a6447)과 화면 다듬기(ea8c74c), 사이트는 아이콘만 다시 뽑음"
+ "versionNote": "Readride 1.0.6(빌드 1) 출시 반영(2026-12-07 Commander ASC 확인). 화면 문구 다듬기(slopcut)만 바뀐 버전. 사이트 반영은 ko 만: 쪽 번호→페이지 번호, 넣기→추가, 끌어 놓기→드래그, 꺼 둔 절→꺼 둔 섹션, 지금 절→지금 섹션, '쪽 그림에서 읽기'→'페이지 그림에서 읽기', 처리방침의 '이 계정과 합치기'→'이 계정과 통합'(내용 변화 없어 시행일 그대로). 그림, 다른 일곱 언어 그대로. 이전: Readride 1.0.5(빌드 1) 출시 반영(2026-11-27 Commander ASC 확인). 바뀐 것: iPad 와 펼친 접는 iPhone 의 넓은 배치(책장 목록 | 멈춘 자리, 준비와 설정 미리보기 | 설정, 멈춘 화면 두 쪽, 두 쪽일 때 지도는 왼쪽 쪽 차례), iPad 끌어 놓기, 키보드 단축키. 사이트 반영(8개 언어): 마지막 카드 앞에 그림 있는 iPad feat 절(DailyLeft b79c63cc 틀, 코디네이터 승인 2026-11-27, 불릿 셋, ja 는 숫자 대신 見開き), FAQ '넣을 수 있는 글'에 iPad 끌어 놓기 한 문장, FAQ 'iPad와 접는 iPhone에서 쓰기'를 세 문단(넓은 배치, 좁은 창과 끌어 놓기와 키보드, 접는 iPhone 띠)으로. 그림: iPhone 그림 01~03 은 1.0.5 에서 화면이 바뀌지 않아 그대로. 새 shots/{ko,en}/04 = Readride docs/store/shots-raw/ipad/{ko,en-US}/02-paused.png(1.0.5 스토어 원본, iPad 13형 세로 2064x2752, 2026-11-25 22:35 촬영, 추적 안 하는 로컬 파일, 상태 막대에 11월 25일)를 import_assets.py 로 1320px 폭 -strip. 절 그림은 focus -22px, focusW 620px 로 무대와 두 쪽 위쪽이 보임. 다른 언어는 en 그림. 처리방침 그대로(시행일 2026-10-06). 1.0.4: 흰 바탕 아이콘(e7a6447)과 화면 다듬기(ea8c74c), 사이트는 아이콘만 다시 뽑음"
 }
