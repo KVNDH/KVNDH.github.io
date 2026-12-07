@@ -75,7 +75,7 @@
     "type": "crop",
     "shot": 4,
     "focus": "-230px",
-    "alt": "A work interval on iPad in portrait. The time left, 00:11, is a big number, and black ink fills the screen from the middle of the digits down. Below are Round 2 / 8 and the row of round dots.",
+    "alt": "A work interval on iPad in portrait. The time left, 00:08, is a big number with the next interval below it. The lower part of the screen is black ink, with Round 2 / 8 and the row of round dots in it.",
     "caption": "iPad screen, zoomed in",
     "focusW": "620px"
    }
@@ -95,7 +95,7 @@
     "type": "crop",
     "shot": 5,
     "focus": "12px",
-    "alt": "The Apple Watch workout screen. At the top are Work and Round 1 / 8, the time left, 00:13, is large in the middle, and Back, Pause and Next buttons are at the bottom.",
+    "alt": "The Apple Watch workout screen. At the top are Work and Round 1 / 8, and the time left, 00:13, is large in the middle. Below it are a bar for the current interval, the next interval, Rest 00:10, and Back, Pause and Next buttons.",
     "caption": "Apple Watch screen",
     "focusW": "400px"
    }
@@ -211,10 +211,11 @@
   {
    "q": "Using Apple Watch",
    "a": [
-    "When Set & Burn is installed on your Apple Watch, the workouts and chains you made on iPhone are copied to the watch. If the list is empty, open Set & Burn on your iPhone once. Pick a workout on the watch and tap Start to run it without your iPhone. During a workout, tap Back, Pause or Next right there, and when paused, choose Reset or End. Workouts can be made and edited only on iPhone.",
+    "When Set & Burn is installed on your Apple Watch, the workouts and chains you made on iPhone are copied to the watch. If the list is empty, open Set & Burn on your iPhone once. The watch list and the screen before you start show each workout's total time and how its intervals are laid out. Pick a workout on the watch and tap Start to run it without your iPhone. During a workout, tap Back, Pause or Next right there, and when paused, choose Reset or End. Workouts can be made and edited only on iPhone.",
     "When you start a workout on iPhone, the watch app opens and runs the same workout along with it. Pausing or moving with Back and Next on either device keeps the other in step. In that case the signal sounds and voice come from the iPhone, and the watch uses haptics.",
-    "The watch taps your wrist when work and rest switch and when the workout ends. If Signal sound is on in the iPhone settings, workouts started on the watch also play the signal sounds through the watch speaker. Time worked out on the watch is added to your lifetime work time once the watch connects to your iPhone.",
-    "The first time the watch app runs a workout, it asks for Health access. If you allow it, the timer and haptics keep going with your wrist down, and finished workouts are saved to the Health app. The timer still works if you don't allow it. The app does not read Health data and does not show heart rate, calories or Activity rings."
+    "The watch taps your wrist when work and rest switch, in the last 3 seconds, and when the workout ends. If Signal sound is on in the iPhone settings, workouts started on the watch also play the signal sounds through the watch speaker. Time worked out on the watch is added to your lifetime work time once the watch connects to your iPhone.",
+    "The first time the watch app runs a workout, it asks for Health access. If you allow it, the timer and haptics keep going with your wrist down, and finished workouts are saved to the Health app. The timer still works if you don't allow it. The app does not read Health data and does not show heart rate, calories or Activity rings.",
+    "Add the Set & Burn shortcut to a watch face or the Smart Stack to open the app with one tap."
    ]
   },
   {

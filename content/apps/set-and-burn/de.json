@@ -75,7 +75,7 @@
     "type": "crop",
     "shot": 4,
     "focus": "-230px",
-    "alt": "Ein Belastungsabschnitt auf dem iPad im Hochformat. Die Restzeit 00:11 steht als große Zahl, und ab der Mitte der Ziffern ist der Bildschirm nach unten schwarz mit Tinte gefüllt. Darunter stehen Runde 2 / 8 und die Rundenpunkte.",
+    "alt": "Ein Belastungsabschnitt auf dem iPad im Hochformat. Die Restzeit 00:08 steht als große Zahl, darunter der nächste Abschnitt. Der untere Teil des Bildschirms ist schwarz mit Tinte gefüllt, darin stehen Runde 2 / 8 und die Rundenpunkte.",
     "caption": "iPad-Ansicht, vergrößert",
     "focusW": "620px"
    }
@@ -95,7 +95,7 @@
     "type": "crop",
     "shot": 5,
     "focus": "12px",
-    "alt": "Der Workout-Bildschirm auf der Apple Watch. Oben stehen Belastung und Runde 1 / 8, in der Mitte groß die Restzeit 00:13 und unten die Tasten „Zurück“, „Anhalten“ und „Weiter“.",
+    "alt": "Der Workout-Bildschirm auf der Apple Watch. Oben stehen Belastung und Runde 1 / 8, in der Mitte groß die Restzeit 00:13. Darunter folgen ein Balken für den aktuellen Abschnitt, der nächste Abschnitt Erholung 00:10 und die Tasten „Zurück“, „Anhalten“ und „Weiter“.",
     "caption": "Apple Watch-Ansicht",
     "focusW": "400px"
    }
@@ -211,10 +211,11 @@
   {
    "q": "Mit der Apple Watch nutzen",
    "a": [
-    "Ist Set & Burn auf Ihrer Apple Watch installiert, werden die auf dem iPhone erstellten Workouts und Ketten auf die Watch übertragen. Ist die Liste leer, öffnen Sie Set & Burn einmal auf dem iPhone. Wählen Sie auf der Watch ein Workout und tippen Sie auf „Start“, dann läuft es auch ohne iPhone. Während des Workouts tippen Sie direkt auf „Zurück“, „Anhalten“ oder „Weiter“, und im angehaltenen Zustand wählen Sie „Zurücksetzen“ oder „Beenden“. Workouts erstellen und bearbeiten Sie nur auf dem iPhone.",
+    "Ist Set & Burn auf Ihrer Apple Watch installiert, werden die auf dem iPhone erstellten Workouts und Ketten auf die Watch übertragen. Ist die Liste leer, öffnen Sie Set & Burn einmal auf dem iPhone. Die Liste auf der Watch und der Bildschirm vor dem Start zeigen für jedes Workout die Gesamtdauer und die Abfolge der Abschnitte. Wählen Sie auf der Watch ein Workout und tippen Sie auf „Start“, dann läuft es auch ohne iPhone. Während des Workouts tippen Sie direkt auf „Zurück“, „Anhalten“ oder „Weiter“, und im angehaltenen Zustand wählen Sie „Zurücksetzen“ oder „Beenden“. Workouts erstellen und bearbeiten Sie nur auf dem iPhone.",
     "Starten Sie ein Workout auf dem iPhone, öffnet sich die Watch-App und läuft mit demselben Workout mit. Halten Sie auf einem Gerät an oder springen Sie mit „Zurück“ und „Weiter“, zieht das andere Gerät mit. Signaltöne und Sprachansagen kommen dann vom iPhone, die Watch meldet sich mit Vibration.",
-    "Die Watch vibriert, wenn Belastung und Pause wechseln und wenn das Workout endet. Sind „Signaltöne“ in den Einstellungen auf dem iPhone an, spielen auf der Watch gestartete Workouts die Signaltöne auch über den Lautsprecher der Watch. Die auf der Watch trainierte Zeit wird zur gesamten Trainingszeit addiert, sobald die Watch mit dem iPhone verbunden ist.",
-    "Wenn die Watch-App zum ersten Mal ein Workout ausführt, fragt sie nach dem Health-Zugriff. Erlauben Sie ihn, laufen Timer und Vibration auch mit gesenktem Handgelenk weiter, und beendete Workouts werden in Health gespeichert. Auch ohne Erlaubnis können Sie den Timer nutzen. Die App liest keine Health-Daten und zeigt weder Herzfrequenz noch Kalorien oder Aktivitätsringe."
+    "Die Watch vibriert, wenn Belastung und Pause wechseln, in den letzten 3 Sekunden und wenn das Workout endet. Sind „Signaltöne“ in den Einstellungen auf dem iPhone an, spielen auf der Watch gestartete Workouts die Signaltöne auch über den Lautsprecher der Watch. Die auf der Watch trainierte Zeit wird zur gesamten Trainingszeit addiert, sobald die Watch mit dem iPhone verbunden ist.",
+    "Wenn die Watch-App zum ersten Mal ein Workout ausführt, fragt sie nach dem Health-Zugriff. Erlauben Sie ihn, laufen Timer und Vibration auch mit gesenktem Handgelenk weiter, und beendete Workouts werden in Health gespeichert. Auch ohne Erlaubnis können Sie den Timer nutzen. Die App liest keine Health-Daten und zeigt weder Herzfrequenz noch Kalorien oder Aktivitätsringe.",
+    "Fügen Sie die Verknüpfung „Set & Burn“ zu einem Zifferblatt oder zum Smart Stack hinzu, dann öffnen Sie die App mit einem Tippen."
    ]
   },
   {

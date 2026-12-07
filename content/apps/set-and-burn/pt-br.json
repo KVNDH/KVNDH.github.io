@@ -75,7 +75,7 @@
     "type": "crop",
     "shot": 4,
     "focus": "-230px",
-    "alt": "Um trecho de treino no iPad em retrato. O tempo restante, 00:11, aparece em número grande, e a tinta preta preenche a tela do meio dos dígitos para baixo. Abaixo estão Rodada 2 / 8 e a fileira de pontos das rodadas.",
+    "alt": "Um trecho de treino no iPad em retrato. O tempo restante, 00:08, aparece em número grande, com o próximo intervalo logo abaixo. A parte de baixo da tela é tinta preta, e nela estão Rodada 2 / 8 e a fileira de pontos das rodadas.",
     "caption": "Tela do iPad, ampliada",
     "focusW": "620px"
    }
@@ -95,7 +95,7 @@
     "type": "crop",
     "shot": 5,
     "focus": "12px",
-    "alt": "A tela de treino do Apple Watch. No alto estão Treino e Rodada 1 / 8, no centro o tempo restante, 00:13, em tamanho grande, e embaixo os botões “Anterior”, “Pausar” e “Próximo”.",
+    "alt": "A tela de treino do Apple Watch. No alto estão Treino e Rodada 1 / 8, e no centro o tempo restante, 00:13, em tamanho grande. Abaixo ficam uma barra do intervalo atual, o próximo intervalo, Descanso 00:10, e os botões “Anterior”, “Pausar” e “Próximo”.",
     "caption": "Tela do Apple Watch",
     "focusW": "400px"
    }
@@ -211,10 +211,11 @@
   {
    "q": "Usar no Apple Watch",
    "a": [
-    "Com o Set & Burn instalado no Apple Watch, os treinos e sequências que você criou no iPhone vão para o relógio. Se a lista estiver vazia, abra o Set & Burn uma vez no iPhone. Escolha um treino no relógio e toque em “Iniciar” para fazer sem o iPhone. Durante o treino, toque em “Anterior”, “Pausar” ou “Próximo” ali mesmo e, com o treino pausado, escolha “Redefinir” ou “Encerrar”. Os treinos só são criados e editados no iPhone.",
+    "Com o Set & Burn instalado no Apple Watch, os treinos e sequências que você criou no iPhone vão para o relógio. Se a lista estiver vazia, abra o Set & Burn uma vez no iPhone. A lista do relógio e a tela antes de começar mostram o tempo total de cada treino e a ordem dos intervalos. Escolha um treino no relógio e toque em “Iniciar” para fazer sem o iPhone. Durante o treino, toque em “Anterior”, “Pausar” ou “Próximo” ali mesmo e, com o treino pausado, escolha “Redefinir” ou “Encerrar”. Os treinos só são criados e editados no iPhone.",
     "Quando você começa um treino no iPhone, o app do relógio abre e acompanha o mesmo treino. Se você pausar ou avançar com “Anterior” e “Próximo” em um aparelho, o outro acompanha. Nesse caso, os sinais sonoros e a voz saem do iPhone, e o relógio avisa com vibração.",
-    "O relógio vibra quando treino e descanso se alternam e quando o treino termina. Se “Sinais sonoros” estiver ligado nos ajustes do iPhone, os treinos iniciados no relógio também tocam os sinais pelo alto-falante do relógio. O tempo de treino no relógio entra no tempo acumulado quando o relógio se conecta ao iPhone.",
-    "Na primeira vez que o app do relógio faz um treino, ele pede acesso ao Saúde. Se você permitir, o timer e a vibração continuam com o pulso abaixado, e os treinos terminados são salvos no app Saúde. Sem a permissão, o timer continua funcionando. O app não lê dados do Saúde nem mostra frequência cardíaca, calorias ou anéis de atividade."
+    "O relógio vibra quando treino e descanso se alternam, nos últimos 3 segundos e quando o treino termina. Se “Sinais sonoros” estiver ligado nos ajustes do iPhone, os treinos iniciados no relógio também tocam os sinais pelo alto-falante do relógio. O tempo de treino no relógio entra no tempo acumulado quando o relógio se conecta ao iPhone.",
+    "Na primeira vez que o app do relógio faz um treino, ele pede acesso ao Saúde. Se você permitir, o timer e a vibração continuam com o pulso abaixado, e os treinos terminados são salvos no app Saúde. Sem a permissão, o timer continua funcionando. O app não lê dados do Saúde nem mostra frequência cardíaca, calorias ou anéis de atividade.",
+    "Adicione o atalho “Set & Burn” a um mostrador ou à Pilha Inteligente para abrir o app com um toque."
    ]
   },
   {

@@ -75,7 +75,7 @@
     "type": "crop",
     "shot": 4,
     "focus": "-230px",
-    "alt": "Un tramo de trabajo en el iPad en vertical. El tiempo restante, 00:11, aparece en grande y la tinta negra llena la pantalla desde la mitad de los dígitos hacia abajo. Debajo están Ronda 2 / 8 y la fila de puntos de las rondas.",
+    "alt": "Un tramo de trabajo en el iPad en vertical. El tiempo restante, 00:08, aparece en grande y debajo está el siguiente intervalo. La parte inferior de la pantalla es tinta negra, y en ella están Ronda 2 / 8 y la fila de puntos de las rondas.",
     "caption": "Pantalla del iPad, ampliada",
     "focusW": "620px"
    }
@@ -95,7 +95,7 @@
     "type": "crop",
     "shot": 5,
     "focus": "12px",
-    "alt": "La pantalla de entrenamiento del Apple Watch. Arriba están Trabajo y Ronda 1 / 8, en el centro el tiempo restante, 00:13, en grande, y abajo los botones «Anterior», «Pausar» y «Siguiente».",
+    "alt": "La pantalla de entrenamiento del Apple Watch. Arriba están Trabajo y Ronda 1 / 8, y en el centro el tiempo restante, 00:13, en grande. Debajo hay una barra del intervalo actual, el siguiente intervalo, Descanso 00:10, y los botones «Anterior», «Pausar» y «Siguiente».",
     "caption": "Pantalla del Apple Watch",
     "focusW": "400px"
    }
@@ -211,10 +211,11 @@
   {
    "q": "Usar el Apple Watch",
    "a": [
-    "Si Set & Burn está instalada en el Apple Watch, los entrenamientos y cadenas que creaste en el iPhone pasan al reloj. Si la lista está vacía, abre Set & Burn una vez en el iPhone. Elige un entrenamiento en el reloj y toca «Iniciar» para hacerlo sin el iPhone. Durante el entrenamiento, toca «Anterior», «Pausar» o «Siguiente» ahí mismo, y en pausa elige «Restablecer» o «Terminar». Los entrenamientos solo se crean y editan en el iPhone.",
+    "Si Set & Burn está instalada en el Apple Watch, los entrenamientos y cadenas que creaste en el iPhone pasan al reloj. Si la lista está vacía, abre Set & Burn una vez en el iPhone. La lista del reloj y la pantalla antes de empezar muestran el tiempo total de cada entrenamiento y el orden de sus intervalos. Elige un entrenamiento en el reloj y toca «Iniciar» para hacerlo sin el iPhone. Durante el entrenamiento, toca «Anterior», «Pausar» o «Siguiente» ahí mismo, y en pausa elige «Restablecer» o «Terminar». Los entrenamientos solo se crean y editan en el iPhone.",
     "Si empiezas un entrenamiento en el iPhone, la app del reloj se abre y sigue el mismo entrenamiento. Si pausas o te mueves con «Anterior» y «Siguiente» en un dispositivo, el otro se ajusta. En ese caso, las señales sonoras y la voz salen del iPhone y el reloj avisa con vibración.",
-    "El reloj vibra cuando cambian el trabajo y el descanso y cuando termina el entrenamiento. Si «Señales sonoras» está activado en los ajustes del iPhone, los entrenamientos iniciados en el reloj también suenan por el altavoz del reloj. El tiempo entrenado en el reloj se suma al trabajo acumulado cuando el reloj se conecta con el iPhone.",
-    "La primera vez que la app del reloj hace un entrenamiento, pide acceso a Salud. Si lo permites, el temporizador y la vibración siguen con la muñeca bajada, y los entrenamientos terminados se guardan en la app Salud. Si no lo permites, puedes usar el temporizador igualmente. La app no lee datos de Salud ni muestra frecuencia cardiaca, calorías ni anillos de actividad."
+    "El reloj vibra cuando cambian el trabajo y el descanso, en los últimos 3 segundos y cuando termina el entrenamiento. Si «Señales sonoras» está activado en los ajustes del iPhone, los entrenamientos iniciados en el reloj también suenan por el altavoz del reloj. El tiempo entrenado en el reloj se suma al trabajo acumulado cuando el reloj se conecta con el iPhone.",
+    "La primera vez que la app del reloj hace un entrenamiento, pide acceso a Salud. Si lo permites, el temporizador y la vibración siguen con la muñeca bajada, y los entrenamientos terminados se guardan en la app Salud. Si no lo permites, puedes usar el temporizador igualmente. La app no lee datos de Salud ni muestra frecuencia cardiaca, calorías ni anillos de actividad.",
+    "Añade el acceso directo «Set & Burn» a una esfera o a la pila inteligente para abrir la app con un toque."
    ]
   },
   {
