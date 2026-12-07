@@ -4,7 +4,7 @@
  "summary": "Anote, pessoa por pessoa, o dinheiro e os presentes que você dá e recebe em casamentos, velórios e outras ocasiões, com lembretes de eventos e aniversários próximos",
  "hero": {
   "hook": "Anote, pessoa por pessoa, o dinheiro e os presentes que você dá e recebe em casamentos, velórios e outras ocasiões, com lembretes de eventos e aniversários próximos",
-  "shotAlt": "Ícone do Life Tally"
+  "shotAlt": "Tela do Life Tally para anotar um envelope. No alto ficam Given e Received, no centro o envelope mostra o valor e o nome, e embaixo há botões de valor e um teclado numérico."
  },
  "sections": [
   {

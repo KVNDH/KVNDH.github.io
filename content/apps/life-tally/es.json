@@ -4,7 +4,7 @@
  "summary": "Apunta, persona por persona, el dinero y los regalos que das y recibes en bodas, funerales y otras celebraciones, y te recuerda los próximos eventos y cumpleaños",
  "hero": {
   "hook": "Apunta, persona por persona, el dinero y los regalos que das y recibes en bodas, funerales y otras celebraciones, y te recuerda los próximos eventos y cumpleaños",
-  "shotAlt": "Icono de Life Tally"
+  "shotAlt": "Pantalla de Life Tally para anotar un sobre. Arriba están Given y Received, en el centro el sobre muestra el importe y el nombre, y debajo hay botones de importe y un teclado numérico."
  },
  "sections": [
   {

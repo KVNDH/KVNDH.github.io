@@ -157,6 +157,53 @@
    ]
   }
  },
+ "life-tally": {
+  "mode": "line",
+  "ink": "dark",
+  "color": "#FFFFFF",
+  "alts": {
+   "ko": [
+    "봉투에 적듯 이름과 금액만",
+    "갚을 차례와 다가오는 일",
+    "사람마다 주고받은 흐름"
+   ],
+   "en": [
+    "Name and amount, like an envelope",
+    "Your turn and Upcoming",
+    "Every gift, person by person"
+   ],
+   "ja": [
+    "のし袋に書くように 名前と金額だけ",
+    "お返しの番と これからの予定",
+    "人ごとの やり取り"
+   ],
+   "zh-hans": [
+    "像写信封一样 只填姓名和金额",
+    "该回礼了 与即将到来",
+    "每个人的 人情往来"
+   ],
+   "zh-hant": [
+    "像寫信封一樣 只填姓名和金額",
+    "該回禮了 與即將到來",
+    "每個人的 禮金往來"
+   ],
+   "de": [
+    "Name und Betrag, wie auf dem Umschlag",
+    "Du bist dran und Demnächst",
+    "Jedes Geschenk, Person für Person"
+   ],
+   "es": [
+    "Nombre e importe, como en el sobre",
+    "Te toca y Próximos",
+    "Cada regalo, persona a persona"
+   ],
+   "pt-br": [
+    "Nome e valor, como no envelope",
+    "Sua vez e Próximos",
+    "Cada presente, pessoa por pessoa"
+   ]
+  }
+ },
  "life-tyde": {
   "mode": "line",
   "ink": "dark",
@@ -467,11 +514,5 @@
     "Escolha uma fita e cole na foto"
    ]
   }
- },
- "life-tally": {
-  "mode": "line",
-  "ink": "dark",
-  "color": "#FFFFFF",
-  "alts": {}
  }
 }
