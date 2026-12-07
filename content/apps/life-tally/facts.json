@@ -39,13 +39,13 @@
   "14"
  ],
  "numbersNote": "소개 문구의 숫자: 자동 사본 최근 14개, ja '1日1回'와 'のし袋1件'의 1",
- "versionNote": "1.0.0 출시(2026-12-07 ASC iOS 1.0.0 READY_FOR_SALE, 빌드 3, 앱 ID 6838116486, Commander 확인). 174개 나라, 중국 본토는 빠짐이라 사이트에 '전 세계'라고 쓰지 않음. 출시 빌드는 LifeTally 꼬리표 v1.0.0-build3(25cfa4a). site.json 에 appStoreId, firstRelease 를 넣고 unreleased 를 걷음. 그림: shots 01~05 는 docs/store/shots-raw/iphone/{ko,en-US,ja,zh-Hans,zh-Hant}(2026-11-24 촬영), store 는 docs/store/screenshots/iphone 의 2026-11-24 합성본. 공개 App Store(kr, us, jp, de) 1.0.0 스크린샷과 같은 그림임을 대조함. 같은 저장소의 LifeTally-ipad-duo 작업 폴더 그림(2026-11-25)은 1.1.0 용이라 쓰지 않음",
+ "versionNote": "1.0.0 출시(2026-12-07 ASC iOS 1.0.0 READY_FOR_SALE, 빌드 3, 앱 ID 6838116486, Commander 확인). 175개 나라, 중국 본토 포함(2026-12-08 Life Tally 세션이 ASC territoryAvailabilities 를 읽어 확인, CHN AVAILABLE, LifeTally c512b88). 처음 적은 '174개, 중국 본토 빠짐'은 틀린 전달이었음. 출시 빌드는 LifeTally 꼬리표 v1.0.0-build3(25cfa4a). site.json 에 appStoreId, firstRelease 를 넣고 unreleased 를 걷음. 그림: shots 01~05 는 docs/store/shots-raw/iphone/{ko,en-US,ja,zh-Hans,zh-Hant}(2026-11-24 촬영), store 는 docs/store/screenshots/iphone 의 2026-11-24 합성본. 공개 App Store(kr, us, jp, de) 1.0.0 스크린샷과 같은 그림임을 대조함. 같은 저장소의 LifeTally-ipad-duo 작업 폴더 그림(2026-11-25)은 1.1.0 용이라 쓰지 않음",
  "sources": [
   "LifeTally docs/PRIVACY_FACTS_for_HQ.md (main df657c0, 2026-11-23, 보탬 2f6cb60: 내 경조사 칸, UserDefaults 키, Pro 면 SDK 시작 안 함)",
   "LifeTally df657c0 코드에서 확인: Reminders.swift:5(전날과 당일), AppLock.swift:49-59, SettingsView.swift:112-162, ProSheet.swift:51, Pro.swift:5-29",
   "LifeTally docs/store/metadata.json(4b055c5 다음 판): 로케일별 이름, 부제, 목록 이름",
   "LifeTally docs/PRIVACY_FACTS_for_HQ.md 50a0f30(화면 다섯 언어, 링크 언어, 장부 통화), b33fc98(Release 광고 켬)",
-  "LifeTally docs/store/site-1.0.0-facts.md(LifeTally-ipad-duo 작업 폴더, 25cfa4a 기준, 2026-12-07 Life Tally 세션): Pro 다섯, 알림 전날과 당일 오전 9시, 화면 다섯 언어, 통화 다섯, 중국 본토 제외",
+  "LifeTally docs/store/site-1.0.0-facts.md(main c512b88, 2026-12-08 Life Tally 세션 정정): Pro 다섯, 알림 전날과 당일 오전 9시, 화면 다섯 언어, 통화 다섯, 175개 나라(중국 본토 포함)",
   "LifeTally v1.0.0-build3 에서 다시 확인: Pro.swift:8-30(연도별 통계), Reminders.swift:5-40, Agenda.swift:3-39(생일도 알림), Localizable.xcstrings(en, ja, zh 이름), docs/store/metadata.json(로케일별 이름과 부제)"
  ]
 }
