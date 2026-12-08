@@ -83,14 +83,14 @@
    "layout": "card",
    "title": "Values and sources",
    "body": [
-    "Over 3,000 products in 16 kinds, including phones, watches, laptops, earbuds and monitors. Each product shows its sources, and anything unconfirmed stays marked as no info. An independent app, not affiliated with any manufacturer. Data comes from each manufacturer's official pages."
+    "Over 4,000 products in 18 kinds, including phones, watches, laptops, earbuds and monitors. Each product shows its sources, and anything unconfirmed stays marked as no info. An independent app, not affiliated with any manufacturer. Data comes from each manufacturer's official pages."
    ],
    "bullets": [],
    "visual": {
     "type": "chips",
     "items": [
      "No account",
-     "16 kinds",
+     "18 kinds",
      "A source for each product"
     ]
    }
@@ -100,7 +100,7 @@
   {
    "q": "Which products are included",
    "a": [
-    "Over 3,000 products in 16 kinds: phones, watches, tablets, laptops, earbuds, power banks, chargers, cables, keyboards and mice, monitors, speakers, action cameras, e-readers, game consoles, location tags and smart rings. Products of different kinds can share a table."
+    "Over 4,000 products in 18 kinds: phones, watches, tablets, laptops, earbuds, power banks, chargers, cables, keyboards and mice, monitors, speakers, cameras, action cameras, drones, e-readers, game consoles, location tags and smart rings. Products of different kinds can share a table."
    ]
   },
   {

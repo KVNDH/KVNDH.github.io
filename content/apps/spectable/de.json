@@ -83,14 +83,14 @@
    "layout": "card",
    "title": "Werte und Quellen",
    "body": [
-    "Über 3.000 Produkte in 16 Kategorien, darunter Smartphones, Smartwatches, Laptops, Ohrhörer und Monitore. Zu jedem Produkt stehen die Quellen dabei, und was nicht bestätigt ist, bleibt als fehlende Angabe markiert. Eine unabhängige App ohne Verbindung zu Herstellern. Die Daten stammen von den offiziellen Herstellerseiten."
+    "Über 4.000 Produkte in 18 Kategorien, darunter Smartphones, Smartwatches, Laptops, Ohrhörer und Monitore. Zu jedem Produkt stehen die Quellen dabei, und was nicht bestätigt ist, bleibt als fehlende Angabe markiert. Eine unabhängige App ohne Verbindung zu Herstellern. Die Daten stammen von den offiziellen Herstellerseiten."
    ],
    "bullets": [],
    "visual": {
     "type": "chips",
     "items": [
      "Kein Konto",
-     "16 Kategorien",
+     "18 Kategorien",
      "Eine Quelle je Produkt"
     ]
    }
@@ -100,7 +100,7 @@
   {
    "q": "Welche Produkte enthalten sind",
    "a": [
-    "Über 3.000 Produkte in 16 Kategorien: Smartphones, Smartwatches, Tablets, Laptops, Ohrhörer, Powerbanks, Ladegeräte, Kabel, Tastaturen und Mäuse, Monitore, Lautsprecher, Action-Cams, E-Reader, Spielkonsolen, Tracker und Smart Rings. Produkte verschiedener Kategorien können in einer Tabelle stehen."
+    "Über 4.000 Produkte in 18 Kategorien: Smartphones, Smartwatches, Tablets, Laptops, Ohrhörer, Powerbanks, Ladegeräte, Kabel, Tastaturen und Mäuse, Monitore, Lautsprecher, Kameras, Action-Cams, Drohnen, E-Reader, Spielkonsolen, Tracker und Smart Rings. Produkte verschiedener Kategorien können in einer Tabelle stehen."
    ]
   },
   {

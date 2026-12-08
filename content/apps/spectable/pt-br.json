@@ -83,14 +83,14 @@
    "layout": "card",
    "title": "Valores e fontes",
    "body": [
-    "Mais de 3.000 produtos em 16 categorias, entre eles celulares, relógios, notebooks, fones de ouvido e monitores. Cada produto mostra suas fontes, e o que não foi confirmado fica marcado como sem informação. Um app independente, sem vínculo com nenhum fabricante. Os dados vêm das páginas oficiais de cada fabricante."
+    "Mais de 4.000 produtos em 18 categorias, entre eles celulares, relógios, notebooks, fones de ouvido e monitores. Cada produto mostra suas fontes, e o que não foi confirmado fica marcado como sem informação. Um app independente, sem vínculo com nenhum fabricante. Os dados vêm das páginas oficiais de cada fabricante."
    ],
    "bullets": [],
    "visual": {
     "type": "chips",
     "items": [
      "Sem conta",
-     "16 categorias",
+     "18 categorias",
      "Uma fonte por produto"
     ]
    }
@@ -100,7 +100,7 @@
   {
    "q": "Quais produtos estão incluídos",
    "a": [
-    "Mais de 3.000 produtos em 16 categorias: celulares, relógios, tablets, notebooks, fones de ouvido, carregadores portáteis, carregadores, cabos, teclados e mouses, monitores, caixas de som, câmeras de ação, leitores de e-book, consoles, etiquetas de localização e anéis inteligentes. Produtos de categorias diferentes podem ficar na mesma tabela."
+    "Mais de 4.000 produtos em 18 categorias: celulares, relógios, tablets, notebooks, fones de ouvido, carregadores portáteis, carregadores, cabos, teclados e mouses, monitores, caixas de som, câmeras, câmeras de ação, drones, leitores de e-book, consoles, etiquetas de localização e anéis inteligentes. Produtos de categorias diferentes podem ficar na mesma tabela."
    ]
   },
   {

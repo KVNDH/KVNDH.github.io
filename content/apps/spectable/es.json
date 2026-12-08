@@ -83,14 +83,14 @@
    "layout": "card",
    "title": "Valores y fuentes",
    "body": [
-    "Más de 3.000 productos en 16 categorías, entre ellas teléfonos, relojes, portátiles, auriculares y monitores. Cada producto muestra sus fuentes, y lo que no se ha confirmado queda marcado como sin información. Una app independiente, sin vínculo con ningún fabricante. Los datos vienen de las páginas oficiales de cada fabricante."
+    "Más de 4.000 productos en 18 categorías, entre ellas teléfonos, relojes, portátiles, auriculares y monitores. Cada producto muestra sus fuentes, y lo que no se ha confirmado queda marcado como sin información. Una app independiente, sin vínculo con ningún fabricante. Los datos vienen de las páginas oficiales de cada fabricante."
    ],
    "bullets": [],
    "visual": {
     "type": "chips",
     "items": [
      "Sin cuenta",
-     "16 categorías",
+     "18 categorías",
      "Una fuente por producto"
     ]
    }
@@ -100,7 +100,7 @@
   {
    "q": "Qué productos incluye",
    "a": [
-    "Más de 3.000 productos en 16 categorías: teléfonos, relojes, tabletas, portátiles, auriculares, baterías externas, cargadores, cables, teclados y ratones, monitores, altavoces, cámaras de acción, lectores de libros electrónicos, consolas, etiquetas de localización y anillos inteligentes. Productos de categorías distintas pueden compartir tabla."
+    "Más de 4.000 productos en 18 categorías: teléfonos, relojes, tabletas, portátiles, auriculares, baterías externas, cargadores, cables, teclados y ratones, monitores, altavoces, cámaras, cámaras de acción, drones, lectores de libros electrónicos, consolas, etiquetas de localización y anillos inteligentes. Productos de categorías distintas pueden compartir tabla."
    ]
   },
   {
