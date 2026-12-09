@@ -1,14 +1,19 @@
 {
- "describesVersion": "1.0.0",
+ "describesVersion": "1.1.0",
  "purchase": "one-time",
  "ads": true,
  "account": false,
  "platform": [
-  "iPhone. 홈 화면 이름 ko '경조 노트', 그 밖의 언어 'Life Tally' (project.yml CFBundleDisplayName, LifeTally/Resources/ko.lproj/InfoPlist.strings:2). 번들 com.kimdh.Life-Tally",
-  "금액은 장부 통화 하나로 적음(원, 엔, 위안, 대만 달러, 달러, 처음 켤 때 기기 지역으로 정하고 설정에서 바꿈, LifeTally/Model/Money.swift)"
+  "iPhone 과 iPad(1.1.0 부터, project.yml TARGETED_DEVICE_FAMILY \"1,2\"). iPhone 세로만, iPad 네 방향(Info.plist UISupportedInterfaceOrientations~ipad). 넓은 화면(iPad, 펼친 접는 iPhone, 사이트 표기이며 기기 상표명 안 씀)은 넓은 배치(LifeTally/Design/WideLayout.swift), 사람 탭은 목록과 고른 사람 기록을 나란히(1.1.0 iPad 스토어 컷 03). 홈 화면 이름 ko '경조 노트', 그 밖의 언어 'Life Tally'. 번들 com.kimdh.Life-Tally",
+  "화면 언어 8개(1.1.0): ko, en, ja, zh-Hans, zh-Hant 에 vi, th, id 추가(Info.plist CFBundleLocalizations, CFBundleDevelopmentRegion en 이라 그 밖의 언어는 영어). 사이트 언어 가운데 앱이 새로 지원하게 된 것은 없음(vi, th, id 는 사이트 언어 아님). de, es, pt-br 은 여전히 영어 화면. 앱 설정 링크는 ko, ja, zh-hant, zh-hans 외에는 /en/ 으로 감(SettingsView.swift AppLinks.siteLang)",
+  "나라 14개(한국, 일본, 중국, 대만, 미국, 홍콩, 마카오, 싱가포르, 말레이시아, 베트남, 태국, 인도네시아, 인도, 필리핀)와 통화 14개(KRW, JPY, CNY, TWD, USD, HKD, MOP, SGD, MYR, VND, THB, IDR, INR, PHP). 처음엔 기기 지역으로 정하고(열넷 밖이면 언어, 그다음 미국) 설정 '나라, 통화, 언어'에서 나라와 통화를 따로 바꿈. 바꿔도 적은 숫자는 그대로, 나라와 통화는 기기마다 따로(LifeTally/Model/Region.swift, Money.swift, SettingsView 문구). 나라가 봉투 모양, 기본 구분, 관습 안내를 가짐. 관습 안내는 보낼 금액에만 한 줄, 막지 않음(Region.hint: 일본 결혼 홀수와 4, 9, 중화권 4, 대만 축하 짝수와 조의 홀수, 홍콩 마카오 조의 1 더함, 인도 축하 1 더함)"
  ],
  "products": [
-  "Life Tally Pro: 비소모성 1회 구매 com.kimdh.lifetally.pro (LifeTally/Model/Pro.swift:56). 열리는 것: 광고 없음, 내 경조사 방명록, 엑셀로 내보내기(CSV), 연도별 통계(1.0.0 빌드 3 의 화면 글자, ae95634), 청첩장과 부고로 채우기 (Pro.swift:15-29). 광고 없음은 그 빌드에 광고가 켜져 있을 때만 Pro 혜택으로 보임 (Pro.swift:7, 34). 기록, 다가오는 일, 알림, 백업과 iCloud, 잠금은 Pro 없이 모두 씀 (Pro.swift:5). 구매 복원은 설정 Pro 줄로 여는 Pro 쪽지 아래 (LifeTally/Views/ProSheet.swift:51, Pro.swift:174). 가격은 쓰지 않음"
+  "Life Tally Pro: 비소모성 1회 구매 com.kimdh.lifetally.pro. 1.1.0 에서 여덟(LifeTally/Model/Pro.swift ProFeature, d6c0766): 광고 없음, 내 경조사 방명록, 엑셀로 내보내기, 월별, 연도별 통계, 청첩장, 부고로 채우기, 캘린더로 보내기, 얼마 낼지 참고, 위젯. 광고 없음은 광고가 켜진 빌드에서만 혜택으로 보임. 기록, 다가오는 일, 알림, 백업과 iCloud, 잠금은 Pro 없이 씀. 구매 복원은 설정 Pro 줄로 여는 쪽지 아래. 가격은 쓰지 않음",
+  "캘린더로 보내기: EKEventEditViewController(iOS 17 부터 다른 프로세스), 캘린더 권한 묻지 않음, 사용자가 [추가]를 눌러야 들어가고 앱은 고치거나 지우지 않음(LifeTally/Views/CalendarEventSheet.swift)",
+  "얼마 낼지 참고: 그 사람과의 맨 최근 한 건, 없으면 같은 관계, 같은 구분으로 보낸 기록이 4건 이상일 때 최빈값. 현금과 계좌만, 사용자 기록만으로(LifeTally/Model/AmountRef.swift)",
+  "위젯: 다가오는 일(홈 작은, 중간, 잠금 화면 세 꼴), 갚을 차례(홈 중간)(LifeTallyWidget/UpcomingWidget.swift:12, RepayWidget.swift:12). Pro 아니면 'Pro에서 쓸 수 있습니다' 만. 잠금이 켜져 있으면 이름 대신 '경조사 1건', '이름 가림', 장소, 시각, 음력 뺌(Shared/WidgetSnapshot.swift masking)",
+  "첫 실행 안내 카드 세 장(LifeTally/Views/Onboarding.swift, 7acd33c). 사이트 본문엔 쓰지 않음(새 소식 몫)"
  ],
  "ads_detail": [
   "Google Mobile Ads 13.10.0, UMP 3.1.0 (project.yml). 배너 하나, 홈, 사람, 설정 세 탭 아래. 입력 화면, 시트, 잠금 화면, 내 경조사 방명록에는 없음 (LifeTally CLAUDE.md, 사용자 2026-11-22)",
@@ -17,35 +22,36 @@
   "Release(스토어 판)도 AdMob 실제 앱 ID 와 배너 단위로 광고를 켬, 1.0.0 부터 (LifeTally/Ads/AdUnit.swift:19, project.yml Release GAD_APP_ID, 사실 초안 b33fc98)"
  ],
  "storage": [
-  "SwiftData 기기 저장. 사람(이름, 구분 표시, 관계, 메모, 생일 월, 일, 음력, 윤달, 연, Models.swift:27-40), 봉투(보냄/받음, 날짜, 구분, 누구의 일, 금액, 방법, 물품, 참석, 식사, 태그, 메모, 감사 표시, Models.swift:68-91), 다가오는 일(제목, 구분, 날짜, 장소, 메모, Models.swift:115-127), 내 경조사(Pro 방명록, 제목, 구분, 누구의 일, 날짜, 메모, 그 행사에서 받은 봉투가 이어짐, Models.swift:141-150)",
-  "iCloud 로그인 때 CloudKit private 로 동기화 (LifeTally/App/LifeTallyApp.swift:34-41, 컨테이너 iCloud.com.kimdh.Life-Tally, Cloud.swift:6). 설정 문구: 기록(사람, 주고받은 것, 다가오는 일)은 iCloud 로 같은 Apple 계정 기기끼리 맞춤 (SettingsView.swift:112). 개발자 서버 없음",
-  "자동 사본: 하루 한 번 Application Support/Snapshots 에 JSON, 최근 14개 (LifeTally/Model/Backup.swift:159-176). 날짜를 누르면 그날 기록 가운데 없는 것만 더함 (SettingsView.swift:149)",
-  "백업 파일 보내기, 엑셀로 내보내기는 누를 때 공유 시트로 (SettingsView.swift:119, 125). 백업 파일에서 합치기는 지금 기록을 덮어쓰지 않고 없는 기록만 더함 (SettingsView.swift:131)",
-  "UserDefaults(CA92.1, PrivacyInfo.xcprivacy) 키 전부: lock.on(AppLock.swift:8), reminders.enabled(Reminders.swift:7), envelope.hanja(QuickEntry.swift:105), ledger.currency 장부 통화(LifeTally/Model/Money.swift, 50a0f30), people.sort(PeopleSort.swift:7), pro.owned Pro 확인 값 사본(Pro.swift:57), list.relations, list.kinds 사용자가 고친 관계와 구분 목록(ListStore.swift:4-5), precision.v1, seeded.v1 한 번만 하는 정리 표시(Backup.swift:136, 147). 개인 기록은 두지 않음(관계, 구분 목록의 낱말만)"
+  "SwiftData 기기 저장. 사람, 봉투, 다가오는 일, 내 경조사(Pro 방명록) 칸은 1.0.0 과 같음(Models.swift)",
+  "iCloud 로그인 때 CloudKit private 로 동기화(컨테이너 iCloud.com.kimdh.Life-Tally). 개발자 서버 없음",
+  "자동 사본: 1.1.0 에서 뺌(LifeTally c85bae3, docs/PRIVACY_FACTS_for_HQ.md). 옛 판이 Application Support/Snapshots 에 남긴 JSON 은 앱이 만들지도 읽지도 지우지도 않음(앱 삭제 때 함께 지워짐)",
+  "백업: 설정 '백업 파일 만들기', '백업 파일 공유', '백업 파일에서 가져오기'(1.1.0 앱 글자, 옛 '백업 파일 보내기', '백업 파일에서 합치기'). 가져오기는 없는 것만 더함(Backup.swift merge, '가져오기는 기존 기록을 덮어쓰지 않습니다.'). 엑셀로 내보내기는 임시 파일을 공유 창으로(Exporter.swift)",
+  "위젯 스냅숏: 앱 그룹 group.com.kimdh.Life-Tally UserDefaults 'widget.snapshot'(Shared/WidgetSnapshot.swift). 다가오는 일 최대 10건(제목, 날짜, 시각, 장소, 음력 날), 갚을 차례 최대 3명(이름, 금액, 받은 달, 구분)과 인원수. Pro 아니면 빈 값, 잠금이면 가린 값만 씀(WidgetFeed.swift)",
+  "UserDefaults 키 전부(1.1.0): lock.on, reminders.enabled, envelope.hanja, ledger.currency, ledger.currency.auto, ledger.region, ledger.region.auto, ledger.guessed, device.firstLaunch, device.imported, notice.followed, notice.otherDevice.done, notice.redecided, people.sort, pro.owned, list.relations, list.kinds, precision.v1, seeded.v1, backup.lastFileDate, onboarding.seen, statsScope, thanksIncludeName. 개인 기록은 두지 않음"
  ],
  "permissions": [
-  "알림: 설정에서 켤 때만 묻고 처음엔 꺼짐. 다가오는 일과 생일 전날, 당일 로컬 알림. 독려 알림, 배지 없음 (LifeTally/Model/Reminders.swift:5-40)",
-  "Face ID 잠금: LAContext deviceOwnerAuthentication(Face ID 또는 기기 암호). 얼굴 정보는 앱에 오지 않음. 기기 암호를 끄면 잠금을 끄고 엶 (LifeTally/App/AppLock.swift:49-59)",
-  "사진에서 읽기(Pro): PhotosPicker 한 장, 기기 안 Vision, 보내지도 저장하지도 않음, 사진 권한 묻지 않음 (LifeTally/Model/TextReader.swift:6-13, LifeTally/Views/EntryEditor.swift:274)",
-  "링크로 채우기(Pro): 붙여넣은 청첩장, 부고 링크나 글을 비지속 저장소의 보이지 않는 웹 보기로 읽음, 그 페이지 서버는 일반 방문처럼 요청을 받음, 읽은 글은 보내지 않음 (LifeTally/Model/PageReader.swift:63-64). 채우는 칸: 이름, 날짜, 장소, 계좌 (Pro.swift:29)",
-  "추적 허용(ATT). 카메라, 위치, 연락처 없음(사실 초안 기준)"
+  "알림: 설정에서 켤 때만 묻고 처음엔 꺼짐. 다가오는 일과 생일 전날, 당일 오전 9시 로컬 알림(Reminders.swift)",
+  "Face ID 잠금: LAContext. 얼굴 정보는 앱에 오지 않음. 기기 암호를 끄면 잠금을 끄고 엶(AppLock.swift)",
+  "사진에서 읽기, 링크로 채우기(Pro): 1.0.0 과 같음(TextReader.swift, PageReader.swift diff 없음)",
+  "캘린더: 권한 키 없음(Info.plist 에 NSCalendars 없음), 시스템 일정 추가 화면만",
+  "감사 인사 문구(내 경조사): 복사, 문자 보내기(MFMessageCompose), 공유(ShareLink)는 사용자가 누를 때만(MyEventViews.swift ThanksMessageSheet)",
+  "추적 허용(ATT). 광고 배너 자리 1.0.0 과 같음(홈, 사람, 설정 탭). 카메라, 위치, 연락처 없음"
  ],
  "names": {
   "ko": "스토어 이름 'Life Tally 경조 노트', 부제 '축의금과 부의금 장부' (LifeTally docs/store/metadata.json)",
-  "other": "스토어 이름과 부제, 목록 이름(Your turn/Upcoming, お返しの番/これからの予定, 该回礼了/即将到来, 該回禮了/即將到來, Du bist dran/Demnächst, Te toca/Próximos, Sua vez/Próximos)은 metadata.json 의 그 로케일 문안에서 가져옴. 앱 화면은 2026-11-24 부터 영어(기본), 한국어, 일본어, 중국어 간체, 번체(사실 초안 50a0f30). 앱 설정의 처리방침과 지원 링크는 화면 언어를 따라 /{ko,en,ja,zh-hans,zh-hant}/life-tally/ 로 감(SettingsView.swift AppLinks.siteLang). de, es, pt-br 화면은 영어. 사이트 단추 이름은 따옴표 없이 풀어 쓴 그대로이며 앱 카탈로그와 맞추는 일은 남음. 베트남어는 사용자 확인 중이라 넣지 않음"
+  "other": "스토어 이름과 부제, 목록 이름(Your turn/Upcoming, お返しの番/これからの予定, 该回礼了/即将到来, 該回禮了/即將到來, Du bist dran/Demnächst, Te toca/Próximos, Sua vez/Próximos)은 metadata.json 의 그 로케일 문안에서 가져옴. 앱 화면은 1.1.0 부터 여덟 언어(위 platform). 1.0.0 은 다섯(사실 초안 50a0f30). 앱 설정의 처리방침과 지원 링크는 화면 언어를 따라 /{ko,en,ja,zh-hans,zh-hant}/life-tally/ 로 감(SettingsView.swift AppLinks.siteLang). de, es, pt-br 화면은 영어. 사이트 단추 이름은 따옴표 없이 풀어 쓴 그대로이며 앱 카탈로그와 맞추는 일은 남음.",
+  "uiNames": "1.1.0 화면 글자(Localizable.xcstrings v1.1.0): 백업 파일 만들기/Make backup file/バックアップを作成/制作备份文件/製作備份檔案, 백업 파일 공유/Send backup file/バックアップを送る/发送备份文件/傳送備份檔案, 백업 파일에서 가져오기/Merge from backup file/バックアップから統合/从备份文件合并/從備份檔案合併, 나라, 통화, 언어/Country, Currency, Language/国、通貨、言語/国家、货币、语言/國家、貨幣、語言, 위젯 가림 '경조사 1건'/'1 event'/'予定 1件'/'1 件红白事'/'1 件婚喪喜慶', '이름 가림'/'Name hidden'/'名前を非表示'/'姓名已隐藏'/'姓名已隱藏'. de, es, pt-br 화면은 영어라 사이트는 풀어 씀"
  },
  "numbers": [
   "1",
   "14"
  ],
- "numbersNote": "소개 문구의 숫자: 자동 사본 최근 14개, ja '1日1回'와 'のし袋1件'의 1",
- "versionNote": "1.0.0 출시(2026-12-07 ASC iOS 1.0.0 READY_FOR_SALE, 빌드 3, 앱 ID 6838116486, Commander 확인). 175개 나라, 중국 본토 포함(2026-12-08 Life Tally 세션이 ASC territoryAvailabilities 를 읽어 확인, CHN AVAILABLE, LifeTally c512b88). 처음 적은 '174개, 중국 본토 빠짐'은 틀린 전달이었음. 출시 빌드는 LifeTally 꼬리표 v1.0.0-build3(25cfa4a). site.json 에 appStoreId, firstRelease 를 넣고 unreleased 를 걷음. 그림: shots 01~05 는 docs/store/shots-raw/iphone/{ko,en-US,ja,zh-Hans,zh-Hant}(2026-11-24 촬영), store 는 docs/store/screenshots/iphone 의 2026-11-24 합성본. 공개 App Store(kr, us, jp, de) 1.0.0 스크린샷과 같은 그림임을 대조함. 같은 저장소의 LifeTally-ipad-duo 작업 폴더 그림(2026-11-25)은 1.1.0 용이라 쓰지 않음",
+ "numbersNote": "소개 문구의 숫자: 나라 14개와 통화 14개, ja '1行'과 'のし袋1件'의 1",
+ "versionNote": "1.1.0 출시(2026-12-09 10:10 Commander 가 ASC iOS 1.1.0 READY_FOR_SALE 확인, 같은 날 사이트 반영). 출시 빌드 꼬리표 v1.1.0 = 65df320(빌드 9). 바뀐 것: iPad 와 접는 iPhone 넓은 화면, 화면 언어 8개(vi, th, id 추가), 나라 14개와 통화 14개(봉투, 기본 구분, 관습 안내), Pro 다섯에서 여덟(위젯, 캘린더로 보내기, 얼마 낼지 참고, d6c0766), 통계 월별 추가, 첫 실행 안내 카드(7acd33c), 자동 사본 기능 뺌(c85bae3), 백업 단추 이름 바뀜. 판매 175개 나라(중국 본토 포함) 그대로. 사이트 반영(8개 언어): 카드 절 둘(나라에 맞춘 통화와 봉투, iPad와 접는 iPhone), iCloud 카드에서 자동 사본 문장과 불릿을 빼고 백업 이름을 새 앱 글자로, Pro 제목과 여덟 항목, FAQ 자동 사본 뺌, FAQ 기기 바꿀 때의 단추 이름, FAQ 더함(iPad와 접는 iPhone, 나라와 통화, 위젯, 캘린더로 보내기, 얼마 낼지 참고, 앱 화면 언어). 처리방침(8개 언어, 시행일 2026-11-23 에서 2026-12-09): 처리 항목의 자동 사본 줄을 위젯용 요약으로, 설정 값 목록에 새 키, 보유와 파기에 위젯 요약과 옛 판 자동 사본, 안전성 조치에 캘린더로 보내기(권한 없음), 위젯 가림, 감사 인사 문구 전달. 첫 실행 안내 카드는 새 소식 몫이라 본문에 쓰지 않음. 감사 인사 문구 기능은 처리방침에만. 그림: shots 01~05(ko, en, ja, zh-hans, zh-hant)와 store 01~03(8개 언어)을 1.1.0 컷으로. 원본은 LifeTally-ipad-duo 작업 폴더(main)의 docs/store/shots-raw/iphone 과 docs/store/screenshots/iphone(2026-12-08 촬영, 커밋 안 됨). LifeTally 본 폴더는 next-regions 가지라 같은 경로에 옛 11-24 그림이 있어 asset-sources.json 을 LifeTally-ipad-duo 로 바꿈. 스토어 캡션 01~03 은 그대로라 looks.json 그대로. iPad 그림(shots-raw/ipad, screenshots/ipad)은 이 페이지에 iPad 그림 자리가 없어 넣지 않음. 이전 기록: 1.0.0 출시(2026-12-07, 빌드 3, 앱 ID 6838116486, 꼬리표 v1.0.0-build3 25cfa4a). 175개 나라, 중국 본토 포함(c512b88).",
  "sources": [
-  "LifeTally docs/PRIVACY_FACTS_for_HQ.md (main df657c0, 2026-11-23, 보탬 2f6cb60: 내 경조사 칸, UserDefaults 키, Pro 면 SDK 시작 안 함)",
-  "LifeTally df657c0 코드에서 확인: Reminders.swift:5(전날과 당일), AppLock.swift:49-59, SettingsView.swift:112-162, ProSheet.swift:51, Pro.swift:5-29",
-  "LifeTally docs/store/metadata.json(4b055c5 다음 판): 로케일별 이름, 부제, 목록 이름",
-  "LifeTally docs/PRIVACY_FACTS_for_HQ.md 50a0f30(화면 다섯 언어, 링크 언어, 장부 통화), b33fc98(Release 광고 켬)",
-  "LifeTally docs/store/site-1.0.0-facts.md(main c512b88, 2026-12-08 Life Tally 세션 정정): Pro 다섯, 알림 전날과 당일 오전 9시, 화면 다섯 언어, 통화 다섯, 175개 나라(중국 본토 포함)",
-  "LifeTally v1.0.0-build3 에서 다시 확인: Pro.swift:8-30(연도별 통계), Reminders.swift:5-40, Agenda.swift:3-39(생일도 알림), Localizable.xcstrings(en, ja, zh 이름), docs/store/metadata.json(로케일별 이름과 부제)"
+  "LifeTally v1.1.0(65df320) 코드: Pro.swift, Region.swift, Money.swift, AmountRef.swift, CalendarEventSheet.swift, WidgetFeed.swift, Shared/WidgetSnapshot.swift, LifeTallyWidget/*, Onboarding.swift, SettingsView.swift, Backup.swift, Info.plist, project.yml, LifeTally.entitlements, Localizable.xcstrings",
+  "LifeTally docs/PRIVACY_FACTS_for_HQ.md(v1.1.0, 자동 사본 뺌 c85bae3), docs/store/site-1.0.0-facts.md, docs/store/metadata.json(1.1.0 설명과 새 소식)",
+  "Commander 전달(2026-12-09): 1.1.0 사실 목록과 그림 경로",
+  "이전: LifeTally v1.0.0-build3 와 PRIVACY_FACTS df657c0, 50a0f30, b33fc98, site-1.0.0-facts.md c512b88"
  ]
 }

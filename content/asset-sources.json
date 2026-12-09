@@ -336,41 +336,41 @@
   "icon": "LifeTally/LifeTally/Resources/Assets.xcassets/AppIcon.appiconset/icon.png",
   "shots": {
    "ko": [
-    "LifeTally/docs/store/shots-raw/iphone/ko/01.png",
-    "LifeTally/docs/store/shots-raw/iphone/ko/02.png",
-    "LifeTally/docs/store/shots-raw/iphone/ko/03.png",
-    "LifeTally/docs/store/shots-raw/iphone/ko/04.png",
-    "LifeTally/docs/store/shots-raw/iphone/ko/05.png"
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/ko/01.png",
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/ko/02.png",
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/ko/03.png",
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/ko/04.png",
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/ko/05.png"
    ],
    "en": [
-    "LifeTally/docs/store/shots-raw/iphone/en-US/01.png",
-    "LifeTally/docs/store/shots-raw/iphone/en-US/02.png",
-    "LifeTally/docs/store/shots-raw/iphone/en-US/03.png",
-    "LifeTally/docs/store/shots-raw/iphone/en-US/04.png",
-    "LifeTally/docs/store/shots-raw/iphone/en-US/05.png"
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/en-US/01.png",
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/en-US/02.png",
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/en-US/03.png",
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/en-US/04.png",
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/en-US/05.png"
    ],
    "ja": [
-    "LifeTally/docs/store/shots-raw/iphone/ja/01.png",
-    "LifeTally/docs/store/shots-raw/iphone/ja/02.png",
-    "LifeTally/docs/store/shots-raw/iphone/ja/03.png",
-    "LifeTally/docs/store/shots-raw/iphone/ja/04.png",
-    "LifeTally/docs/store/shots-raw/iphone/ja/05.png"
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/ja/01.png",
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/ja/02.png",
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/ja/03.png",
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/ja/04.png",
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/ja/05.png"
    ],
    "zh-hans": [
-    "LifeTally/docs/store/shots-raw/iphone/zh-Hans/01.png",
-    "LifeTally/docs/store/shots-raw/iphone/zh-Hans/02.png",
-    "LifeTally/docs/store/shots-raw/iphone/zh-Hans/03.png",
-    "LifeTally/docs/store/shots-raw/iphone/zh-Hans/04.png",
-    "LifeTally/docs/store/shots-raw/iphone/zh-Hans/05.png"
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/zh-Hans/01.png",
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/zh-Hans/02.png",
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/zh-Hans/03.png",
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/zh-Hans/04.png",
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/zh-Hans/05.png"
    ],
    "zh-hant": [
-    "LifeTally/docs/store/shots-raw/iphone/zh-Hant/01.png",
-    "LifeTally/docs/store/shots-raw/iphone/zh-Hant/02.png",
-    "LifeTally/docs/store/shots-raw/iphone/zh-Hant/03.png",
-    "LifeTally/docs/store/shots-raw/iphone/zh-Hant/04.png",
-    "LifeTally/docs/store/shots-raw/iphone/zh-Hant/05.png"
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/zh-Hant/01.png",
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/zh-Hant/02.png",
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/zh-Hant/03.png",
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/zh-Hant/04.png",
+    "LifeTally-ipad-duo/docs/store/shots-raw/iphone/zh-Hant/05.png"
    ]
   },
-  "store": "LifeTally/docs/store"
+  "store": "LifeTally-ipad-duo/docs/store"
  }
 }

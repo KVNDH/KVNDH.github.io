@@ -68,15 +68,43 @@
   },
   {
    "layout": "card",
+   "title": "Währung und Umschläge für Ihr Land",
+   "body": [
+    "Wählen Sie für die Einträge eines von 14 Ländern, darunter Südkorea, Japan, China, Taiwan und die USA. Dann gelten die Währung, die Betragstasten, die Umschlaggestaltung und die Standardarten dieses Landes. Das Land richtet sich zuerst nach der Region des Geräts und lässt sich in den Einstellungen unter Land, Währung und Sprache ändern. Gibt es in einem Land einen verbreiteten Brauch zu Beträgen, etwa ungerade Summen bei Hochzeitsgeschenken in Japan, erscheint beim Eingeben eines Betrags, den Sie geben, ein einzeiliger Hinweis."
+   ],
+   "bullets": [
+    "14 Länder und 14 Währungen",
+    "Umschläge und Arten je Land",
+    "Hinweise zu Bräuchen bei Beträgen"
+   ]
+  },
+  {
+   "layout": "card",
    "title": "Gesichert mit iCloud und Sicherungsdateien",
    "body": [
-    "Sind Sie bei iCloud angemeldet, bleiben die Einträge auf Geräten mit demselben Apple-Account gleich. In den Einstellungen können Sie eine Sicherungsdatei erstellen und senden. Beim Zusammenführen aus einer Sicherungsdatei kommen nur fehlende Einträge hinzu, vorhandene werden nicht überschrieben. Einmal am Tag legt die App außerdem eine automatische Kopie auf diesem iPhone an und behält die letzten 14."
+    "Sind Sie bei iCloud angemeldet, bleiben die Einträge auf Geräten mit demselben Apple-Account gleich. In den Einstellungen können Sie eine Sicherungsdatei erstellen und senden. Beim Zusammenführen aus einer Sicherungsdatei kommen nur fehlende Einträge hinzu, vorhandene werden nicht überschrieben."
    ],
    "bullets": [
     "iCloud-Synchronisierung",
-    "Sicherungsdateien senden und zusammenführen",
-    "Tägliche automatische Kopie"
+    "Sicherungsdateien erstellen und senden",
+    "Aus einer Sicherungsdatei zusammenführen"
    ]
+  },
+  {
+   "layout": "card",
+   "title": "Auch auf dem iPad und dem faltbaren iPhone",
+   "body": [
+    "Auf großen Bildschirmen wie dem iPad oder einem aufgeklappten faltbaren iPhone stehen die Personenliste und die Einträge der gewählten Person nebeneinander. Sind Sie mit demselben Apple-Account bei iCloud angemeldet, sehen Sie die auf dem iPhone erfassten Einträge auch auf dem iPad."
+   ],
+   "bullets": [],
+   "visual": {
+    "type": "chips",
+    "items": [
+     "iPhone",
+     "iPad",
+     "Faltbares iPhone"
+    ]
+   }
   },
   {
    "layout": "card",
@@ -96,13 +124,16 @@
  ],
  "pro": {
   "kick": "Life Tally Pro",
-  "title": "Ohne Werbung,\ndazu Gästebuch, Export, Statistik und Ausfüllen",
+  "title": "Ohne Werbung,\ndazu Gästebuch, Statistik, Widgets und mehr",
   "items": [
    "Keine Werbung",
    "Gästebuch für eigene Feiern",
    "Export als Excel-Datei (CSV)",
-   "Jahresstatistik",
-   "Ausfüllen aus Einladungs- und Traueranzeigen-Links oder Fotos"
+   "Monats- und Jahresstatistik",
+   "Ausfüllen aus Einladungs- und Traueranzeigen-Links oder Fotos",
+   "An den Kalender senden",
+   "Betragshilfe",
+   "Widgets für Home-Bildschirm und Sperrbildschirm"
   ]
  },
  "faq": [
@@ -114,9 +145,17 @@
    ]
   },
   {
-   "q": "Einträge aus einer automatischen Kopie zurückholen",
+   "q": "iPad und faltbares iPhone",
    "a": [
-    "Einmal am Tag legt die App eine Kopie Ihrer Einträge auf diesem iPhone an und behält die letzten 14. Tippen Sie in den Einstellungen bei den automatischen Kopien auf ein Datum, kommen die Einträge dieses Tages hinzu, die jetzt fehlen."
+    "Die App läuft auch auf dem iPad. Auf großen Bildschirmen wie dem iPad oder einem aufgeklappten faltbaren iPhone stehen die Personenliste und die Einträge der gewählten Person nebeneinander.",
+    "Geräte, die mit demselben Apple-Account bei iCloud angemeldet sind, halten die Einträge gleich. Das iPad lässt sich hoch und quer nutzen, das iPhone im Hochformat."
+   ]
+  },
+  {
+   "q": "Land und Währung",
+   "a": [
+    "Als Land wählen Sie Südkorea, Japan, China, Taiwan, Hongkong, Macau, Singapur, Malaysia, Vietnam, Thailand, Indonesien, Indien, die Philippinen oder die USA. Das Land richtet sich zuerst nach der Region des Geräts. In den Einstellungen unter Land, Währung und Sprache können Sie Land und Währung getrennt ändern.",
+    "Wenn Sie Land oder Währung ändern, bleiben die Zahlen bereits erfasster Beträge gleich. Land und Währung gelten je Gerät, prüfen Sie sie auf einem neuen Gerät also in den Einstellungen."
    ]
   },
   {
@@ -138,6 +177,25 @@
    "a": [
     "Mit Life Tally Pro fügen Sie den Link oder Text einer digitalen Hochzeitseinladung oder Traueranzeige ein oder wählen ein Foto, und Name, Datum, Ort und Bankkonto werden ausgefüllt.",
     "Ein Link wird in einer unsichtbaren Webansicht in der App geöffnet und gelesen, ein Foto wird auf dem iPhone gelesen. Den gelesenen Text und das Foto sendet die App nirgendwohin weiter."
+   ]
+  },
+  {
+   "q": "Widgets",
+   "a": [
+    "Mit Life Tally Pro können Sie das Widget „Demnächst“ auf den Home-Bildschirm und den Sperrbildschirm legen und das Widget „Du bist dran“ auf den Home-Bildschirm. Ohne Pro zeigt das Widget nur den Hinweis, dass es mit Pro verfügbar ist.",
+    "Ist in den Einstellungen die Sperre an, zeigen die Widgets statt Namen einen Platzhalter und lassen Orte und Uhrzeiten weg."
+   ]
+  },
+  {
+   "q": "An den Kalender senden",
+   "a": [
+    "Mit Life Tally Pro können Sie einen anstehenden Anlass an den Kalender senden. Das iOS-Fenster für neue Termine öffnet sich mit Name, Uhrzeit und Ort, und der Termin kommt erst in den Kalender, wenn Sie auf Hinzufügen tippen. Die App fragt nicht nach Kalenderzugriff und ändert oder löscht hinzugefügte Termine nicht."
+   ]
+  },
+  {
+   "q": "Betragshilfe",
+   "a": [
+    "Mit Life Tally Pro zeigt die App beim Eingeben eines Betrags den letzten Betrag, den Sie mit dieser Person ausgetauscht haben. Gibt es mit der Person noch keinen Eintrag, aber vier oder mehr Geschenke an Personen mit derselben Beziehung für dieselbe Art, zeigt sie den Betrag, den Sie am häufigsten gegeben haben. Gezählt werden nur die Einträge in der App."
    ]
   },
   {
@@ -168,6 +226,12 @@
    ]
   },
   {
+   "q": "Sprachen der App",
+   "a": [
+    "Die App erscheint auf Koreanisch, Englisch, Japanisch, vereinfachtem Chinesisch, traditionellem Chinesisch, Vietnamesisch, Thailändisch und Indonesisch. Sie folgt der Gerätesprache und zeigt bei allen anderen Sprachen, auch bei Deutsch, Englisch."
+   ]
+  },
+  {
    "q": "Internetverbindung",
    "a": [
     "Einträge schreiben und ansehen geht offline. iCloud-Synchronisierung, Werbung, Kauf und Wiederherstellen von Life Tally Pro sowie das Ausfüllen aus einem Link brauchen eine Verbindung."
@@ -182,7 +246,7 @@
  ],
  "privacy": {
   "title": "Datenschutzerklärung für Life Tally",
-  "effectiveDate": "2026-11-23",
+  "effectiveDate": "2026-12-09",
   "summary": "Der Entwickler erfasst keine personenbezogenen Daten. Die Einträge liegen auf Ihrem Gerät und werden, wenn Sie bei iCloud angemeldet sind, über Ihr eigenes iCloud synchronisiert. Das Werbebanner kommt von Google AdMob, das dabei Geräteinformationen wie die Werbekennung verarbeitet. Die Zahlung für Life Tally Pro wickelt Apple ab.",
   "intro": [
    "kvndh (im Folgenden der Entwickler) behandelt die personenbezogenen Daten der Nutzerinnen und Nutzer der App Life Tally (im Folgenden die App) nach dem Datenschutzgesetz der Republik Korea, wie im Folgenden dargelegt."
@@ -207,14 +271,14 @@
      "Umschläge (gegeben oder erhalten, Datum, Anlass, wessen Feier, Betrag, Art, Sachgeschenk, Teilnahme, Essen, Tags, Notiz, Dankeszeichen): für Einträge und Summen",
      "Demnächst (Titel, Art, Datum, Ort, Notiz): für die Liste Demnächst und Erinnerungen",
      "Eigene Feiern (Titel, Art, wessen Feier, Datum, Notiz) und die dort erhaltenen Umschläge: für das Gästebuch in Life Tally Pro",
-     "Automatische Kopien (eine Kopie der Einträge einmal am Tag, die letzten 14): um frühere Einträge zurückzuholen",
-     "App-Einstellungen (ob Sperre und Erinnerungen an sind, Hanja-Beschriftung der Umschläge, Währung der Einträge, Reihenfolge der Personenliste, eine Kopie der Kaufprüfung für Life Tally Pro, die von Ihnen bearbeiteten Listen für Beziehungen und Arten, Markierungen für einmalige Datenbereinigungen): für den Betrieb der App. Einträge wie Personen und Umschläge liegen nicht hier"
+     "Widget-Zusammenfassung (bis zu 10 anstehende Anlässe mit Titel, Datum, Uhrzeit und Ort sowie bis zu 3 Personen, bei denen Sie dran sind, mit Name, erhaltenem Betrag, Monat und Art, dazu deren Anzahl): für die Widgets von Life Tally Pro. Liegt in einem Speicher auf dem Gerät, den App und Widgets gemeinsam nutzen; ist die Sperre an, ohne Namen, Orte und Uhrzeiten",
+     "App-Einstellungen (ob Sperre und Erinnerungen an sind, Hanja-Beschriftung der Umschläge, Land und Währung der Einträge und ob sie der Geräteregion folgen, Reihenfolge der Personenliste, ob die Statistik nach Monat oder Jahr zeigt, ob Dankestexte den Namen enthalten, eine Kopie der Kaufprüfung für Life Tally Pro, die von Ihnen bearbeiteten Listen für Beziehungen und Arten, das Datum der letzten Sicherungsdatei, wann die App auf diesem Gerät zuerst geöffnet wurde, ob die Einführung und die Hinweise auf dem Startbildschirm gesehen wurden, Markierungen für einmalige Datenbereinigungen): für den Betrieb der App. Einträge wie Personen und Umschläge liegen nicht hier"
     ]
    },
    {
     "title": "Verarbeitung und Aufbewahrungsdauer",
     "paragraphs": [
-     "Der Entwickler bewahrt keine personenbezogenen Daten auf. Daten im Speicher der App und die automatischen Kopien werden mit der App gelöscht. Von den automatischen Kopien bleiben nur die letzten 14, ältere werden gelöscht. In iCloud synchronisierte Einträge bleiben in Ihrem eigenen iCloud-Konto. Sicherungsdateien und CSV-Dateien, die Sie über das Teilen-Menü senden, bleiben dort, wo Sie sie ablegen, und lassen sich dort löschen.",
+     "Der Entwickler bewahrt keine personenbezogenen Daten auf. Daten im Speicher der App und die Widget-Zusammenfassung werden mit der App gelöscht. Automatische Kopien, die frühere Versionen einmal am Tag anlegten, liegen ebenfalls im Speicher der App und werden mit ihr gelöscht. In iCloud synchronisierte Einträge bleiben in Ihrem eigenen iCloud-Konto. Sicherungsdateien und CSV-Dateien, die Sie über das Teilen-Menü senden, bleiben dort, wo Sie sie ablegen, und lassen sich dort löschen.",
      "Die von AdMob erfassten Informationen werden gemäß der Datenschutzerklärung von Google aufbewahrt (policies.google.com/privacy)."
     ],
     "bullets": []
@@ -242,7 +306,7 @@
    {
     "title": "Löschung der Daten",
     "paragraphs": [
-     "Der Entwickler bewahrt keine personenbezogenen Daten auf, es gibt also nichts zu löschen. Daten im Speicher der App und die automatischen Kopien werden mit der App gelöscht. In iCloud synchronisierte Einträge werden in Ihrem eigenen Apple-Account verwaltet."
+     "Der Entwickler bewahrt keine personenbezogenen Daten auf, es gibt also nichts zu löschen. Daten im Speicher der App, die Widget-Zusammenfassung und automatische Kopien früherer Versionen werden mit der App gelöscht. In iCloud synchronisierte Einträge werden in Ihrem eigenen Apple-Account verwaltet."
     ],
     "bullets": []
    },
@@ -257,7 +321,7 @@
    {
     "title": "Maßnahmen zur Sicherheit",
     "paragraphs": [
-     "Die Einträge liegen im Speicher der App auf dem Gerät, und die iCloud-Synchronisierung nutzt die private Datenbank (CloudKit) in Ihrem eigenen iCloud-Konto. Der Entwickler hat keinen Server. Ist die Sperre in den Einstellungen an, verlangt die App beim Öffnen die Geräteauthentifizierung von iOS (Face ID oder Gerätecode), und Gesichtsdaten gehen nicht an die App. Die Erlaubnis für Mitteilungen erfragt die App nur, wenn Sie Erinnerungen in den Einstellungen einschalten, und Erinnerungen an Anlässe und Geburtstage sind lokale Mitteilungen, die auf dem Gerät geplant werden. Ausfüllen aus einem Foto in Life Tally Pro erhält nur das eine Foto, das Sie in der Fotoauswahl von iOS wählen, und liest den Text auf dem Gerät. Das Foto sendet die App nicht weiter und speichert es nicht. Die App fragt nicht nach Zugriff auf Ihre Fotomediathek. Ausfüllen aus einem Link öffnet die eingefügte Einladungs- oder Traueranzeigenseite in einer unsichtbaren Webansicht, die keine Cookies und keinen Verlauf behält, und liest ihren Text. Der Server dieser Seite erhält die Anfrage wie bei jedem Webseitenbesuch, und den gelesenen Text sendet die App nirgendwohin weiter. Sicherungsdateien und CSV-Dateien entstehen nur, wenn Sie tippen, und gehen an das iOS-Teilen-Menü."
+     "Die Einträge liegen im Speicher der App auf dem Gerät, und die iCloud-Synchronisierung nutzt die private Datenbank (CloudKit) in Ihrem eigenen iCloud-Konto. Der Entwickler hat keinen Server. Ist die Sperre in den Einstellungen an, verlangt die App beim Öffnen die Geräteauthentifizierung von iOS (Face ID oder Gerätecode), und Gesichtsdaten gehen nicht an die App. Die Erlaubnis für Mitteilungen erfragt die App nur, wenn Sie Erinnerungen in den Einstellungen einschalten, und Erinnerungen an Anlässe und Geburtstage sind lokale Mitteilungen, die auf dem Gerät geplant werden. Ausfüllen aus einem Foto in Life Tally Pro erhält nur das eine Foto, das Sie in der Fotoauswahl von iOS wählen, und liest den Text auf dem Gerät. Das Foto sendet die App nicht weiter und speichert es nicht. Die App fragt nicht nach Zugriff auf Ihre Fotomediathek. Ausfüllen aus einem Link öffnet die eingefügte Einladungs- oder Traueranzeigenseite in einer unsichtbaren Webansicht, die keine Cookies und keinen Verlauf behält, und liest ihren Text. Der Server dieser Seite erhält die Anfrage wie bei jedem Webseitenbesuch, und den gelesenen Text sendet die App nirgendwohin weiter. Sicherungsdateien und CSV-Dateien entstehen nur, wenn Sie tippen, und gehen an das iOS-Teilen-Menü. An den Kalender senden öffnet das iOS-Fenster für neue Termine; ein Termin kommt nur in den Kalender, wenn Sie auf Hinzufügen tippen. Die App fragt nicht nach Kalenderzugriff und liest Ihren Kalender nicht. Die Widgets lesen nur die Widget-Zusammenfassung, die die App auf dem Gerät ablegt; ist die Sperre an, fehlen darin Namen, Orte und Uhrzeiten. Dankestexte werden nur weitergegeben, wenn Sie sie kopieren, per Nachricht senden oder teilen, und den Empfänger wählen Sie selbst."
     ],
     "bullets": []
    },

@@ -68,15 +68,43 @@
   },
   {
    "layout": "card",
+   "title": "Moneda y sobres de tu país",
+   "body": [
+    "Elige el país del registro entre 14, como Corea del Sur, Japón, China, Taiwán y Estados Unidos, y se usan la moneda, los botones de importe, el estilo de sobre y los tipos predeterminados de ese país. Al principio el país sigue la región del dispositivo, y puedes cambiarlo en Ajustes, en país, moneda e idioma. Si en un país hay una costumbre extendida sobre los importes, como dar cantidades impares en las bodas en Japón, aparece una nota de una línea al escribir el importe que vas a dar."
+   ],
+   "bullets": [
+    "14 países y 14 monedas",
+    "Sobres y tipos de cada país",
+    "Notas sobre costumbres de importes"
+   ]
+  },
+  {
+   "layout": "card",
    "title": "Guardado con iCloud y archivos de copia",
    "body": [
-    "Si tienes la sesión iniciada en iCloud, los registros se mantienen iguales en los dispositivos con la misma cuenta de Apple. En Ajustes puedes crear y enviar un archivo de copia, y al combinar desde un archivo de copia solo se añaden los registros que faltan, sin sobrescribir los que ya tienes. Una vez al día la app también guarda una copia automática en este iPhone y conserva las últimas 14."
+    "Si tienes la sesión iniciada en iCloud, los registros se mantienen iguales en los dispositivos con la misma cuenta de Apple. En Ajustes puedes crear un archivo de copia y enviarlo, y al combinar desde un archivo de copia solo se añaden los registros que faltan, sin sobrescribir los que ya tienes."
    ],
    "bullets": [
     "Sincronización con iCloud",
-    "Enviar y combinar archivos de copia",
-    "Copia automática diaria"
+    "Crear y enviar archivos de copia",
+    "Combinar desde un archivo de copia"
    ]
+  },
+  {
+   "layout": "card",
+   "title": "También en iPad y iPhone plegable",
+   "body": [
+    "En pantallas anchas como la del iPad o un iPhone plegable abierto, la lista de personas y los registros de la persona elegida aparecen uno al lado del otro. Si inicias sesión en iCloud con la misma cuenta de Apple, lo que anotas en el iPhone también se ve en el iPad."
+   ],
+   "bullets": [],
+   "visual": {
+    "type": "chips",
+    "items": [
+     "iPhone",
+     "iPad",
+     "iPhone plegable"
+    ]
+   }
   },
   {
    "layout": "card",
@@ -96,13 +124,16 @@
  ],
  "pro": {
   "kick": "Life Tally Pro",
-  "title": "Sin anuncios,\ny con libro de firmas, exportación, estadísticas y relleno",
+  "title": "Sin anuncios,\ny con libro de firmas, estadísticas, widgets y más",
   "items": [
    "Sin anuncios",
    "Libro de firmas para tus propios eventos",
    "Exportación a Excel (archivo CSV)",
-   "Estadísticas anuales",
-   "Relleno desde enlaces o fotos de invitaciones y esquelas"
+   "Estadísticas mensuales y anuales",
+   "Relleno desde enlaces o fotos de invitaciones y esquelas",
+   "Enviar al calendario",
+   "Guía de importes",
+   "Widgets para la pantalla de inicio y la pantalla bloqueada"
   ]
  },
  "faq": [
@@ -114,9 +145,17 @@
    ]
   },
   {
-   "q": "Recuperar registros de una copia automática",
+   "q": "iPad y iPhone plegable",
    "a": [
-    "Una vez al día la app guarda una copia de tus registros en este iPhone y conserva las últimas 14. Toca una fecha en las copias automáticas de Ajustes para añadir los registros de ese día que ya no tienes."
+    "La app también funciona en iPad. En pantallas anchas como la del iPad o un iPhone plegable abierto, la lista de personas y los registros de la persona elegida aparecen uno al lado del otro.",
+    "Los dispositivos con la sesión iniciada en iCloud con la misma cuenta de Apple mantienen los registros iguales. El iPad se puede usar en vertical y en horizontal, y el iPhone en vertical."
+   ]
+  },
+  {
+   "q": "País y moneda",
+   "a": [
+    "El país del registro se elige entre Corea del Sur, Japón, China, Taiwán, Hong Kong, Macao, Singapur, Malasia, Vietnam, Tailandia, Indonesia, India, Filipinas y Estados Unidos. Al principio sigue la región del dispositivo, y en Ajustes, en país, moneda e idioma, puedes cambiar el país y la moneda por separado.",
+    "Si cambias el país o la moneda, los números de los importes ya anotados no cambian. Cada dispositivo guarda su propio país y su propia moneda, así que revísalos en Ajustes en un dispositivo nuevo."
    ]
   },
   {
@@ -138,6 +177,25 @@
    "a": [
     "Con Life Tally Pro, pega el enlace o el texto de una invitación de boda digital o de una esquela, o elige una foto, y se rellenan el nombre, la fecha, el lugar y la cuenta bancaria.",
     "El enlace se abre en una vista web oculta dentro de la app para leer el texto, y la foto se lee en el iPhone. La app no envía a ningún otro sitio el texto ni la foto que lee."
+   ]
+  },
+  {
+   "q": "Widgets",
+   "a": [
+    "Con Life Tally Pro puedes poner un widget de Próximos en la pantalla de inicio y en la pantalla bloqueada, y un widget de Te toca en la pantalla de inicio. Sin Pro, el widget solo indica que está disponible con Pro.",
+    "Si el bloqueo está activado en Ajustes, los widgets muestran un texto genérico en lugar de los nombres y no muestran lugares ni horas."
+   ]
+  },
+  {
+   "q": "Enviar al calendario",
+   "a": [
+    "Con Life Tally Pro puedes enviar un evento próximo al calendario. Se abre la pantalla de iOS para añadir eventos con el nombre, la hora y el lugar ya puestos, y el evento entra en el calendario solo cuando tocas Añadir. La app no pide acceso al calendario y no cambia ni borra los eventos añadidos."
+   ]
+  },
+  {
+   "q": "Guía de importes",
+   "a": [
+    "Con Life Tally Pro, al escribir un importe la app muestra el último importe intercambiado con esa persona. Si no hay registros con ella, pero has dado cuatro veces o más a personas con la misma relación para el mismo tipo, muestra el importe que has dado con más frecuencia. Solo cuenta los registros de la app."
    ]
   },
   {
@@ -168,6 +226,12 @@
    ]
   },
   {
+   "q": "Idiomas de la app",
+   "a": [
+    "La app aparece en coreano, inglés, japonés, chino simplificado, chino tradicional, vietnamita, tailandés e indonesio. Sigue el idioma del dispositivo y con cualquier otro idioma, incluido el español, aparece en inglés."
+   ]
+  },
+  {
    "q": "Conexión a internet",
    "a": [
     "Escribir y ver registros funciona sin conexión. La sincronización con iCloud, los anuncios, la compra y la restauración de Life Tally Pro y el relleno desde un enlace necesitan conexión."
@@ -182,7 +246,7 @@
  ],
  "privacy": {
   "title": "Política de privacidad de Life Tally",
-  "effectiveDate": "2026-11-23",
+  "effectiveDate": "2026-12-09",
   "summary": "El desarrollador no recoge información personal. Los registros se guardan en tu dispositivo y, si tienes la sesión iniciada en iCloud, se sincronizan a través de tu propio iCloud. El anuncio de banner viene de Google AdMob, que trata información del dispositivo como el identificador de publicidad. Del pago de Life Tally Pro se encarga Apple.",
   "intro": [
    "kvndh (en adelante, el desarrollador) trata la información personal de quienes usan la app Life Tally (en adelante, la app) conforme a la Ley de Protección de Información Personal de Corea, según se expone a continuación."
@@ -207,14 +271,14 @@
      "Sobres (dado o recibido, fecha, ocasión, de quién es el evento, importe, forma, regalo, asistencia, comida, etiquetas, nota, marca de agradecimiento): para los registros y los totales",
      "Próximos (título, tipo, fecha, lugar, nota): para la lista Próximos y los recordatorios",
      "Tus propios eventos (título, tipo, de quién es el evento, fecha, nota) y los sobres recibidos en ellos: para el libro de firmas de Life Tally Pro",
-     "Copias automáticas (una copia de los registros una vez al día, las últimas 14): para recuperar registros anteriores",
-     "Ajustes de la app (si el bloqueo y los recordatorios están activados, la rotulación en hanja de los sobres, la moneda del registro, el orden de la lista de personas, una copia de la comprobación de compra de Life Tally Pro, las listas de relaciones y tipos que has editado, marcas de ordenaciones de datos que se hacen una sola vez): para el funcionamiento de la app. Los registros como personas y sobres no se guardan aquí"
+     "Resumen para widgets (hasta 10 eventos próximos con título, fecha, hora y lugar, y hasta 3 personas de Te toca con nombre, importe recibido, mes y tipo, además de cuántas son): para los widgets de Life Tally Pro. Se guarda en un almacenamiento del dispositivo que comparten la app y sus widgets; con el bloqueo activado, sin nombres, lugares ni horas",
+     "Ajustes de la app (si el bloqueo y los recordatorios están activados, la rotulación en hanja de los sobres, el país y la moneda del registro y si siguen la región del dispositivo, el orden de la lista de personas, si las estadísticas se ven por mes o por año, si los mensajes de agradecimiento incluyen el nombre, una copia de la comprobación de compra de Life Tally Pro, las listas de relaciones y tipos que has editado, la fecha del último archivo de copia, cuándo se abrió la app por primera vez en este dispositivo, si se vieron la guía inicial y los avisos de inicio, marcas de ordenaciones de datos que se hacen una sola vez): para el funcionamiento de la app. Los registros como personas y sobres no se guardan aquí"
     ]
    },
    {
     "title": "Tratamiento y plazo de conservación",
     "paragraphs": [
-     "El desarrollador no conserva información personal. Los datos del almacenamiento de la app y las copias automáticas se borran al eliminar la app, y de las copias automáticas solo quedan las últimas 14, las anteriores se borran. Los registros sincronizados con iCloud permanecen en tu propia cuenta de iCloud. Los archivos de copia y los archivos CSV que envías con la hoja para compartir quedan donde los pongas y puedes borrarlos allí.",
+     "El desarrollador no conserva información personal. Los datos del almacenamiento de la app y el resumen para widgets se borran al eliminar la app. Las copias automáticas que las versiones anteriores hacían una vez al día también están en el almacenamiento de la app y se borran con ella. Los registros sincronizados con iCloud permanecen en tu propia cuenta de iCloud. Los archivos de copia y los archivos CSV que envías con la hoja para compartir quedan donde los pongas y puedes borrarlos allí.",
      "La información recogida por AdMob se conserva conforme a la Política de Privacidad de Google (policies.google.com/privacy)."
     ],
     "bullets": []
@@ -242,7 +306,7 @@
    {
     "title": "Destrucción de la información",
     "paragraphs": [
-     "El desarrollador no conserva información personal, así que no hay nada que destruir. Los datos del almacenamiento de la app y las copias automáticas se borran al eliminar la app. Los registros sincronizados con iCloud se gestionan en tu propia cuenta de Apple."
+     "El desarrollador no conserva información personal, así que no hay nada que destruir. Los datos del almacenamiento de la app, el resumen para widgets y las copias automáticas de versiones anteriores se borran al eliminar la app. Los registros sincronizados con iCloud se gestionan en tu propia cuenta de Apple."
     ],
     "bullets": []
    },
@@ -257,7 +321,7 @@
    {
     "title": "Medidas de seguridad",
     "paragraphs": [
-     "Los registros se guardan en el almacenamiento de la app en el dispositivo, y la sincronización con iCloud usa la base de datos privada (CloudKit) de tu propia cuenta de iCloud. El desarrollador no tiene servidor. Con el bloqueo activado en Ajustes, la app pide la autenticación del dispositivo de iOS (Face ID o el código del dispositivo) al abrirse, y los datos faciales no pasan a la app. La app pide permiso de notificaciones solo cuando activas los recordatorios en Ajustes, y los recordatorios de ocasiones y cumpleaños son notificaciones locales programadas en el dispositivo. El relleno desde una foto de Life Tally Pro recibe solo la foto que eliges en el selector de fotos de iOS y lee su texto en el dispositivo. La app no envía la foto a ningún sitio ni la guarda. La app no pide acceso a tu fototeca. El relleno desde un enlace abre la página de invitación o esquela que pegas en una vista web oculta que no guarda cookies ni historial, y lee su texto. El servidor de esa página recibe la solicitud como en cualquier visita web, y la app no envía a ningún otro sitio el texto que lee. Los archivos de copia y CSV solo se crean cuando tocas y se pasan a la hoja para compartir de iOS."
+     "Los registros se guardan en el almacenamiento de la app en el dispositivo, y la sincronización con iCloud usa la base de datos privada (CloudKit) de tu propia cuenta de iCloud. El desarrollador no tiene servidor. Con el bloqueo activado en Ajustes, la app pide la autenticación del dispositivo de iOS (Face ID o el código del dispositivo) al abrirse, y los datos faciales no pasan a la app. La app pide permiso de notificaciones solo cuando activas los recordatorios en Ajustes, y los recordatorios de ocasiones y cumpleaños son notificaciones locales programadas en el dispositivo. El relleno desde una foto de Life Tally Pro recibe solo la foto que eliges en el selector de fotos de iOS y lee su texto en el dispositivo. La app no envía la foto a ningún sitio ni la guarda. La app no pide acceso a tu fototeca. El relleno desde un enlace abre la página de invitación o esquela que pegas en una vista web oculta que no guarda cookies ni historial, y lee su texto. El servidor de esa página recibe la solicitud como en cualquier visita web, y la app no envía a ningún otro sitio el texto que lee. Los archivos de copia y CSV solo se crean cuando tocas y se pasan a la hoja para compartir de iOS. Enviar al calendario abre la pantalla de iOS para añadir eventos, y un evento entra en el calendario solo cuando tocas Añadir. La app no pide acceso al calendario ni lee tu calendario. Los widgets solo leen el resumen para widgets que la app guarda en el dispositivo, y con el bloqueo activado ese resumen no incluye nombres, lugares ni horas. Los mensajes de agradecimiento solo se entregan cuando los copias, los envías por mensaje o los compartes, y tú eliges a quién."
     ],
     "bullets": []
    },
