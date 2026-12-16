@@ -199,6 +199,19 @@
    ]
   },
   {
+   "q": "Statistics",
+   "a": [
+    "With Life Tally Pro, the Stats button at the top right of Home shows what you gave and received by month or by year. When you view a whole year, a line compares the amounts with last year; for the current year it compares with last year up to the same date.",
+    "The By occasion list can be regrouped by Type, Relation or Amount. Top exchanges can show Total or Difference, and Difference shows how much more you gave to or received from each person."
+   ]
+  },
+  {
+   "q": "Marking thanks",
+   "a": [
+    "Open a person from the People tab to see what you exchanged. Swipe a received gift all the way to the right and let go to mark it Thanked, and a heart appears to its right. Swipe it again the same way to undo."
+   ]
+  },
+  {
    "q": "Ads",
    "a": [
     "One Google AdMob banner ad appears at the bottom of the Home, People and Settings tabs. There are no ads on the screens and sheets where you write a record, on the lock screen, or in the guestbook for your own events.",
@@ -246,7 +259,7 @@
  ],
  "privacy": {
   "title": "Life Tally Privacy Policy",
-  "effectiveDate": "2026-12-09",
+  "effectiveDate": "2026-12-17",
   "summary": "The developer does not collect personal information. Records are stored on your device and, when you are signed in to iCloud, synced through your own iCloud. The banner ad comes from Google AdMob, which processes device information such as the advertising identifier. Apple handles payment for Life Tally Pro.",
   "intro": [
    "kvndh (\"the developer\") handles the personal information of people who use the Life Tally app (\"the app\") under Korea's Personal Information Protection Act, as set out below."
@@ -272,7 +285,7 @@
      "Upcoming (title, type, date, place, memo): used for the Upcoming list and reminders",
      "Your own events (title, type, whose event, date, memo) and the envelopes received at them: used for the guestbook in Life Tally Pro",
      "Widget summary (up to 10 upcoming events with title, date, time and place, and up to 3 people in Your turn with name, amount received, month received and occasion type, plus how many there are): used for the Life Tally Pro widgets. Kept in on-device storage shared by the app and its widgets; with the lock on, names, places and times are left out",
-     "App settings (whether the lock and reminders are on, Hanja lettering on envelopes, the ledger's country and currency and whether they follow the device region, the order of the people list, whether statistics show by month or by year, whether thank-you notes include the name, a copy of the Life Tally Pro purchase check, the relationship and type lists you edited, the date of the last backup file, when the app was first opened on this device, whether the first-run guide and home notices were seen, markers for one-time data tidy-ups): used to run the app. Records such as people and envelopes are not kept here"
+     "App settings (whether the lock and reminders are on, Hanja lettering on envelopes, the ledger's country and currency and whether they follow the device region, the order of the people list, whether statistics show by month or by year, whether thank-you notes include the name, a copy of the Life Tally Pro purchase check, the relationship and type lists you edited, the date of the last backup file, when the app was first opened on this device, whether the first-run guide, home notices and the swipe-to-thank hint were seen, markers for one-time data tidy-ups): used to run the app. Records such as people and envelopes are not kept here"
     ]
    },
    {

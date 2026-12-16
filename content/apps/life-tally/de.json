@@ -199,6 +199,19 @@
    ]
   },
   {
+   "q": "Statistik",
+   "a": [
+    "Mit Life Tally Pro zeigt die Statistik oben rechts im Tab Start, was Sie gegeben und erhalten haben, nach Monat oder nach Jahr. Bei einem ganzen Jahr vergleicht eine Zeile die Beträge mit dem Vorjahr; das laufende Jahr wird mit dem Vorjahr bis zum selben Tag verglichen.",
+    "Die Liste nach Anlass lässt sich nach Art, Beziehung oder Betrag gruppieren. Bei den Personen mit dem meisten Austausch wählen Sie zwischen Summe und Differenz; die Differenz zeigt, wie viel Sie einer Person mehr gegeben oder von ihr mehr erhalten haben."
+   ]
+  },
+  {
+   "q": "Dank als erledigt markieren",
+   "a": [
+    "Öffnen Sie im Tab Personen eine Person, um zu sehen, was Sie ausgetauscht haben. Wischen Sie einen erhaltenen Eintrag ganz nach rechts und lassen Sie los, dann gilt der Dank als erledigt und rechts daneben erscheint ein Herz. Mit derselben Geste machen Sie das rückgängig."
+   ]
+  },
+  {
    "q": "Werbung",
    "a": [
     "Unten in den Tabs Start, Personen und Einstellungen erscheint ein Werbebanner von Google AdMob. In den Ansichten und Blättern, in denen Sie einen Eintrag schreiben, auf dem Sperrbildschirm und im Gästebuch für eigene Feiern gibt es keine Werbung.",
@@ -246,7 +259,7 @@
  ],
  "privacy": {
   "title": "Datenschutzerklärung für Life Tally",
-  "effectiveDate": "2026-12-09",
+  "effectiveDate": "2026-12-17",
   "summary": "Der Entwickler erfasst keine personenbezogenen Daten. Die Einträge liegen auf Ihrem Gerät und werden, wenn Sie bei iCloud angemeldet sind, über Ihr eigenes iCloud synchronisiert. Das Werbebanner kommt von Google AdMob, das dabei Geräteinformationen wie die Werbekennung verarbeitet. Die Zahlung für Life Tally Pro wickelt Apple ab.",
   "intro": [
    "kvndh (im Folgenden der Entwickler) behandelt die personenbezogenen Daten der Nutzerinnen und Nutzer der App Life Tally (im Folgenden die App) nach dem Datenschutzgesetz der Republik Korea, wie im Folgenden dargelegt."
@@ -272,7 +285,7 @@
      "Demnächst (Titel, Art, Datum, Ort, Notiz): für die Liste Demnächst und Erinnerungen",
      "Eigene Feiern (Titel, Art, wessen Feier, Datum, Notiz) und die dort erhaltenen Umschläge: für das Gästebuch in Life Tally Pro",
      "Widget-Zusammenfassung (bis zu 10 anstehende Anlässe mit Titel, Datum, Uhrzeit und Ort sowie bis zu 3 Personen, bei denen Sie dran sind, mit Name, erhaltenem Betrag, Monat und Art, dazu deren Anzahl): für die Widgets von Life Tally Pro. Liegt in einem Speicher auf dem Gerät, den App und Widgets gemeinsam nutzen; ist die Sperre an, ohne Namen, Orte und Uhrzeiten",
-     "App-Einstellungen (ob Sperre und Erinnerungen an sind, Hanja-Beschriftung der Umschläge, Land und Währung der Einträge und ob sie der Geräteregion folgen, Reihenfolge der Personenliste, ob die Statistik nach Monat oder Jahr zeigt, ob Dankestexte den Namen enthalten, eine Kopie der Kaufprüfung für Life Tally Pro, die von Ihnen bearbeiteten Listen für Beziehungen und Arten, das Datum der letzten Sicherungsdatei, wann die App auf diesem Gerät zuerst geöffnet wurde, ob die Einführung und die Hinweise auf dem Startbildschirm gesehen wurden, Markierungen für einmalige Datenbereinigungen): für den Betrieb der App. Einträge wie Personen und Umschläge liegen nicht hier"
+     "App-Einstellungen (ob Sperre und Erinnerungen an sind, Hanja-Beschriftung der Umschläge, Land und Währung der Einträge und ob sie der Geräteregion folgen, Reihenfolge der Personenliste, ob die Statistik nach Monat oder Jahr zeigt, ob Dankestexte den Namen enthalten, eine Kopie der Kaufprüfung für Life Tally Pro, die von Ihnen bearbeiteten Listen für Beziehungen und Arten, das Datum der letzten Sicherungsdatei, wann die App auf diesem Gerät zuerst geöffnet wurde, ob die Einführung, die Hinweise auf dem Startbildschirm und der Hinweis zum Wischen für den Dank gesehen wurden, Markierungen für einmalige Datenbereinigungen): für den Betrieb der App. Einträge wie Personen und Umschläge liegen nicht hier"
     ]
    },
    {
