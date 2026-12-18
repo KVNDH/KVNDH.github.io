@@ -36,7 +36,7 @@
    "bullets": [
     "Tag-Filter und Ansicht nur mit Highlights",
     "Vorschläge aus den Tags, die Sie schon nutzen",
-    "Chronik-Zusammenfassung mit Apple Intelligence"
+    "Spotlight-Suche"
    ],
    "visual": {
     "type": "crop",
@@ -51,7 +51,7 @@
    "layout": "card",
    "title": "Zurück durch die Jahre",
    "body": [
-    "Die Rückschau blättert Ihre Einträge einzeln durch, die ältesten zuerst. Die Lebenskarte breitet jeden Eintrag über ein Raster aus Jahren und Monaten aus, und Nebeneinander stellt zwei Timelines nach Alter oder nach Jahr gegenüber. Bei 2 oder mehr Timelines wechseln Sie mit einem Tipp auf den Titel oben auf dem Bildschirm zwischen ihnen."
+    "Die Rückschau blättert Ihre Einträge einzeln durch, die ältesten zuerst. Die Lebenskarte breitet jeden Eintrag über ein Raster aus Jahren und Monaten aus, und Nebeneinander stellt zwei Timelines nach Alter oder nach Jahr gegenüber. Auf iPhone und iPad filtert Nebeneinander beide Timelines auch nach demselben Tag und exportiert sie als PDF. Bei 2 oder mehr Timelines wechseln Sie mit einem Tipp auf den Titel oben auf dem Bildschirm zwischen ihnen."
    ],
    "bullets": [
     "Automatisch zum nächsten Eintrag",
@@ -88,7 +88,7 @@
    "Unbegrenzte Ereignisse und Hashtags",
    "Bis zu 3 Timelines",
    "Rückschau gefiltert nach Jahrzehnt, Hashtag oder Highlight",
-   "Essay-Entwürfe und Vorworte mit Apple Intelligence"
+   "PDF-Export aus Nebeneinander"
   ]
  },
  "faq": [
@@ -142,6 +142,20 @@
    ]
   },
   {
+   "q": "Tags und PDF in Nebeneinander",
+   "a": [
+    "Tippen Sie auf iPhone und iPad in Nebeneinander oben rechts auf die Tag-Taste. Dann öffnet sich die Leiste des Tag-Filters, und an jedem Eintrag erscheinen seine Tags. Wählen Sie in der Leiste ein Tag, bleiben in beiden Timelines nur die Einträge mit einem Tag dieses Namens. Zu Beginn gelten die Tags, die auf dem Timeline-Bildschirm gewählt sind.",
+    "Über die Export-Taste oben rechts wählen Sie Vorschau oder PDF exportieren. Das PDF ist A4 im Hochformat, und Tags kommen nur hinein, solange die Tag-Taste eingeschaltet ist. Die Vorschau zeigt die ersten 6 Seiten kostenlos, PDF exportieren gehört zu Life Tyde Pro. Wenn Sie eine über In der Nähe austauschen empfangene Chronik ansehen, gibt es keine Export-Taste."
+   ]
+  },
+  {
+   "q": "Eine empfangene Chronik behalten",
+   "a": [
+    "Eine über In der Nähe austauschen empfangene Chronik lässt sich nur ansehen. Tippen Sie auf iPhone und iPad auf Als Timeline behalten und wählen Sie, ob sie mit einer Ihrer Timelines zusammengeführt oder als neue Timeline gesichert wird.",
+    "Zusammenführen geht auch kostenlos. Sie wählen, ob ein Tag mit dem Namen der sendenden Person hinzukommt, und Einträge mit demselben Jahr und Titel wie ein vorhandener Eintrag werden übersprungen. In der kostenlosen Version erscheint der Kaufbildschirm, wenn das Zusammenführen mehr als 100 Ereignisse oder 10 Tags ergäbe. Als neue Timeline sichern gehört zu Life Tyde Pro."
+   ]
+  },
+  {
    "q": "Pro wiederherstellen",
    "a": [
     "Nach einem Gerätewechsel oder einer Neuinstallation öffnen Sie die Einstellungen, tippen auf Auf Pro upgraden und dann oben rechts auf Wiederherstellen. Mit demselben Apple-Account wird nichts erneut abgebucht."
@@ -191,7 +205,7 @@
   {
    "q": "Geräte für die KI-Funktionen",
    "a": [
-    "Diese Chronik zusammenfassen, KI-Vorwort hinzufügen und Essay-Entwürfe erscheinen auf Geräten, die Apple Intelligence unterstützen, ab iOS 26 oder macOS 26 und mit eingeschaltetem Apple Intelligence. Unterstützt das Modell auf dem Gerät die App-Sprache nicht, bleiben sie verborgen.",
+    "Diese Chronik zusammenfassen, KI-Vorwort hinzufügen und Essay-Entwürfe erscheinen auf Geräten, die Apple Intelligence unterstützen, ab iOS 26 oder macOS 26 und mit eingeschaltetem Apple Intelligence. Unterstützt das Modell auf dem Gerät die App-Sprache nicht, bleiben sie verborgen. Auf iPhone und iPad erscheinen sie nicht, wenn das Land oder die Region im App Store Festlandchina ist.",
     "Für einen KI-Text braucht es mindestens 5 Einträge als Grundlage. Alles, was dabei entsteht, können Sie vor dem Export bearbeiten."
    ]
   },

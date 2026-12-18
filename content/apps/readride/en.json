@@ -152,7 +152,7 @@
   {
    "q": "Devices that can use Find More with AI",
    "a": [
-    "An iPhone or iPad that supports Apple Intelligence, running iOS 26 or iPadOS 26 or later, with Apple Intelligence turned on in Settings > Apple Intelligence & Siri. It isn't available while the on-device model is still downloading, or when the model doesn't support the language of the text. It works on Get Ready for PDFs and text files (not md). It runs on this device and can be wrong, so its suggestions start turned off, and only the ones you turn on are taken out. The AI features row in Readride's Settings shows whether this device can use it."
+    "An iPhone or iPad that supports Apple Intelligence, running iOS 26 or iPadOS 26 or later, with Apple Intelligence turned on in Settings > Apple Intelligence & Siri. It isn't available while the on-device model is still downloading, or when the model doesn't support the language of the text. It works on Get Ready for PDFs and text files (not md). It runs on this device and can be wrong, so its suggestions start turned off, and only the ones you turn on are taken out. The AI features row in Readride's Settings shows whether this device can use it. If your App Store country or region is mainland China, the feature and the AI features row in Settings don't appear."
    ]
   },
   {

@@ -36,7 +36,7 @@
    "bullets": [
     "Filtro de tags e visão só dos destaques",
     "Sugestões a partir das tags que você já usa",
-    "Resumo da crônica com Apple Intelligence"
+    "Busca do Spotlight"
    ],
    "visual": {
     "type": "crop",
@@ -51,7 +51,7 @@
    "layout": "card",
    "title": "Voltar pelos anos",
    "body": [
-    "O Rever passa seus registros um a um, começando pelos mais antigos. O Mapa da vida espalha cada registro numa grade de anos e meses, e o Lado a lado alinha duas linhas do tempo por idade ou por ano. Com 2 ou mais linhas do tempo, toque no título no alto da tela para trocar de uma para outra."
+    "O Rever passa seus registros um a um, começando pelos mais antigos. O Mapa da vida espalha cada registro numa grade de anos e meses, e o Lado a lado alinha duas linhas do tempo por idade ou por ano. No iPhone e no iPad, o Lado a lado também filtra as duas linhas do tempo pela mesma tag e exporta tudo em PDF. Com 2 ou mais linhas do tempo, toque no título no alto da tela para trocar de uma para outra."
    ],
    "bullets": [
     "Avanço automático para o registro seguinte",
@@ -88,7 +88,7 @@
    "Eventos e hashtags ilimitados",
    "Até 3 linhas do tempo",
    "Retrospectiva filtrada por década, tag ou destaque",
-   "Rascunhos de ensaio e prefácios com Apple Intelligence"
+   "Exportação em PDF do Lado a lado"
   ]
  },
  "faq": [
@@ -142,6 +142,20 @@
    ]
   },
   {
+   "q": "Tags e PDF no Lado a lado",
+   "a": [
+    "No iPhone e no iPad, toque no botão de tags no canto superior direito do Lado a lado para abrir a barra do filtro de tags e ver as tags de cada registro. Ao escolher uma tag na barra, as duas linhas do tempo mostram só os registros com uma tag desse nome. No começo valem as tags escolhidas na tela da linha do tempo.",
+    "No botão de exportar, no canto superior direito, escolha Pré-visualização ou Exportar PDF. O PDF é A4 na vertical, e as tags só entram enquanto o botão de tags está ligado. A Pré-visualização mostra as primeiras 6 páginas de graça, e Exportar PDF faz parte do Life Tyde Pro. Ao ver uma crônica recebida por Trocar por perto, não há botão de exportar."
+   ]
+  },
+  {
+   "q": "Guardar uma crônica recebida",
+   "a": [
+    "Uma crônica recebida por Trocar por perto é só para visualização. No iPhone e no iPad, toque em Manter como linha do tempo para escolher entre juntá-la a uma das suas linhas do tempo ou salvá-la como nova linha do tempo.",
+    "Juntar funciona também na versão grátis. Você escolhe se adiciona uma tag com o nome de quem enviou, e os registros com o mesmo ano e título de um registro que já existe são pulados. Na versão grátis, a tela de compra aparece se a junção passar de 100 eventos ou 10 tags. Salvar como nova linha do tempo faz parte do Life Tyde Pro."
+   ]
+  },
+  {
    "q": "Restaurar o Pro",
    "a": [
     "Depois de trocar de aparelho ou reinstalar o app, abra os Ajustes, toque em Obter o Pro e depois em Restaurar, no canto superior direito. Com a mesma Conta Apple não há nova cobrança."
@@ -191,7 +205,7 @@
   {
    "q": "Aparelhos compatíveis com os recursos de IA",
    "a": [
-    "Resumir esta crônica, Adicionar prefácio por IA e os rascunhos de ensaio aparecem em aparelhos compatíveis com a Apple Intelligence, com iOS 26 ou posterior, ou macOS 26 ou posterior, e Apple Intelligence ativada. Se o modelo do aparelho não der conta do idioma do app, eles ficam ocultos.",
+    "Resumir esta crônica, Adicionar prefácio por IA e os rascunhos de ensaio aparecem em aparelhos compatíveis com a Apple Intelligence, com iOS 26 ou posterior, ou macOS 26 ou posterior, e Apple Intelligence ativada. Se o modelo do aparelho não der conta do idioma do app, eles ficam ocultos. No iPhone e no iPad, eles não aparecem quando o país ou região da App Store é a China continental.",
     "Um texto de IA precisa de pelo menos 5 registros como base. Tudo o que ele escrever pode ser editado antes de exportar."
    ]
   },

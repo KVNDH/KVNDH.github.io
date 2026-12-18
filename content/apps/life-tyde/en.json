@@ -36,7 +36,7 @@
    "bullets": [
     "Tag filter with a highlights-only view",
     "Suggestions from the tags you already use",
-    "Chronicle summaries with Apple Intelligence"
+    "Spotlight search"
    ],
    "visual": {
     "type": "crop",
@@ -51,7 +51,7 @@
    "layout": "card",
    "title": "Go back over the years",
    "body": [
-    "Replay turns through your entries one at a time, oldest first. Life Map spreads every entry across a grid of years and months, and Side by Side lines up two timelines by age or by year. With 2 or more timelines, tap the title at the top of the screen to switch between them."
+    "Replay turns through your entries one at a time, oldest first. Life Map spreads every entry across a grid of years and months, and Side by Side lines up two timelines by age or by year. On iPhone and iPad, Side by Side can also filter both timelines by the same tag and export them as a PDF. With 2 or more timelines, tap the title at the top of the screen to switch between them."
    ],
    "bullets": [
     "Automatic advance to the next entry",
@@ -88,7 +88,7 @@
    "Unlimited events and hashtags",
    "Up to 3 timelines",
    "Replay filtered by decade, tag, or highlight",
-   "Essay drafts and forewords with Apple Intelligence"
+   "PDF export from Side by Side"
   ]
  },
  "faq": [
@@ -142,6 +142,20 @@
    ]
   },
   {
+   "q": "Tags and PDF in Side by Side",
+   "a": [
+    "On iPhone and iPad, tap the tag button at the top right of Side by Side to open the tag filter bar and show the tags on each entry. When you pick a tag in the bar, both timelines keep only the entries with a tag of that name. It starts with the tags picked on the timeline screen.",
+    "Choose Preview or Export PDF from the export button at the top right. The PDF is A4 portrait, and tags are included only while the tag button is on. Preview shows the first 6 pages for free, and Export PDF is part of Life Tyde Pro. There is no export button while you view a chronicle received through Exchange nearby."
+   ]
+  },
+  {
+   "q": "Keeping a received chronicle",
+   "a": [
+    "A chronicle received through Exchange nearby is view-only. On iPhone and iPad, tap Keep as timeline to choose between merging it into one of your timelines and saving it as a new timeline.",
+    "Merging works on the free version too. You choose whether to add a tag with the sender's name, and entries with the same year and title as an existing entry are skipped. On the free version, the paywall appears if merging would take you past 100 events or 10 tags. Saving as a new timeline is part of Life Tyde Pro."
+   ]
+  },
+  {
    "q": "Restoring Pro",
    "a": [
     "After switching devices or reinstalling the app, open Settings, tap Upgrade to Pro, then tap Restore at the top right. On the same Apple Account you won't be charged again."
@@ -191,7 +205,7 @@
   {
    "q": "Devices that support the AI features",
    "a": [
-    "Summarize this chronicle, Add AI foreword, and essay drafts appear on devices that support Apple Intelligence, running iOS 26 or later or macOS 26 or later with Apple Intelligence turned on. They stay hidden if the on-device model does not support the app language.",
+    "Summarize this chronicle, Add AI foreword, and essay drafts appear on devices that support Apple Intelligence, running iOS 26 or later or macOS 26 or later with Apple Intelligence turned on. They stay hidden if the on-device model does not support the app language. On iPhone and iPad, they don't appear when the App Store country or region is mainland China.",
     "AI text needs at least 5 entries to work from. You can edit anything it writes before exporting."
    ]
   },

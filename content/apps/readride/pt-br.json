@@ -152,7 +152,7 @@
   {
    "q": "Aparelhos que podem usar Encontrar mais com IA",
    "a": [
-    "Um iPhone ou iPad compatível com Apple Intelligence, com iOS 26 ou iPadOS 26 ou posterior e Apple Intelligence ativada em Ajustes > Apple Intelligence e Siri. O recurso não fica disponível enquanto o modelo do aparelho ainda está sendo baixado, nem quando o modelo não aceita o idioma do texto. Ele funciona na Preparação com PDFs e arquivos de texto (exceto md). Roda neste aparelho e pode errar, então as sugestões começam desativadas e só as que você ativa são tiradas. A linha Recursos de IA nos ajustes do Readride mostra se este aparelho pode usá-lo."
+    "Um iPhone ou iPad compatível com Apple Intelligence, com iOS 26 ou iPadOS 26 ou posterior e Apple Intelligence ativada em Ajustes > Apple Intelligence e Siri. O recurso não fica disponível enquanto o modelo do aparelho ainda está sendo baixado, nem quando o modelo não aceita o idioma do texto. Ele funciona na Preparação com PDFs e arquivos de texto (exceto md). Roda neste aparelho e pode errar, então as sugestões começam desativadas e só as que você ativa são tiradas. A linha Recursos de IA nos ajustes do Readride mostra se este aparelho pode usá-lo. Se o país ou região da sua App Store for a China continental, o recurso e a linha Recursos de IA nos ajustes não aparecem."
    ]
   },
   {

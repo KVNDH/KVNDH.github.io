@@ -152,7 +152,7 @@
   {
    "q": "可以使用「用 AI 找更多」的裝置",
    "a": [
-    "需要支援 Apple Intelligence 的 iPhone 或 iPad，執行 iOS 26 或 iPadOS 26 或以上版本，並在「設定」>「Apple Intelligence 與 Siri」中開啟 Apple Intelligence。裝置上的模型還在下載時，或模型不支援文字所用的語言時，無法使用。它在 PDF 和文字檔（md 除外）的「準備」畫面中使用，在這台裝置上執行，可能出錯，所以建議一開始都是關閉的，只有你開啟的才會被去掉。這台裝置能否使用，可以在 Readride 設定的「AI 功能」一列查看。"
+    "需要支援 Apple Intelligence 的 iPhone 或 iPad，執行 iOS 26 或 iPadOS 26 或以上版本，並在「設定」>「Apple Intelligence 與 Siri」中開啟 Apple Intelligence。裝置上的模型還在下載時，或模型不支援文字所用的語言時，無法使用。它在 PDF 和文字檔（md 除外）的「準備」畫面中使用，在這台裝置上執行，可能出錯，所以建議一開始都是關閉的，只有你開啟的才會被去掉。這台裝置能否使用，可以在 Readride 設定的「AI 功能」一列查看。App Store 地區為中國大陸時，Readride 不提供這項功能，設定中也沒有「AI 功能」一列。"
    ]
   },
   {

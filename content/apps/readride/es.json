@@ -152,7 +152,7 @@
   {
    "q": "Dispositivos que pueden usar Buscar más con IA",
    "a": [
-    "Un iPhone o iPad compatible con Apple Intelligence, con iOS 26 o iPadOS 26 o posterior y Apple Intelligence activado en Ajustes > Apple Intelligence y Siri. No está disponible mientras se descarga el modelo del dispositivo ni cuando el modelo no admite el idioma del texto. Funciona en Preparación con PDF y archivos de texto (no md). Se ejecuta en este dispositivo y puede equivocarse, así que sus sugerencias empiezan desactivadas y solo se quitan las que activas. La fila Funciones de IA de los ajustes de Readride indica si este dispositivo puede usarlo."
+    "Un iPhone o iPad compatible con Apple Intelligence, con iOS 26 o iPadOS 26 o posterior y Apple Intelligence activado en Ajustes > Apple Intelligence y Siri. No está disponible mientras se descarga el modelo del dispositivo ni cuando el modelo no admite el idioma del texto. Funciona en Preparación con PDF y archivos de texto (no md). Se ejecuta en este dispositivo y puede equivocarse, así que sus sugerencias empiezan desactivadas y solo se quitan las que activas. La fila Funciones de IA de los ajustes de Readride indica si este dispositivo puede usarlo. Si el país o la región de tu App Store es China continental, no aparecen la función ni la fila Funciones de IA de los ajustes."
    ]
   },
   {
