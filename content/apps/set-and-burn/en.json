@@ -241,7 +241,7 @@
  ],
  "privacy": {
   "title": "Set & Burn Privacy Policy",
-  "effectiveDate": "2026-12-02",
+  "effectiveDate": "2026-12-18",
   "summary": "The developer does not collect personal information. Banner ads come from Google AdMob, which processes device information such as the advertising identifier. Motion values are used to count jumps, and the developer does not receive them. Apple handles payment for Pro. If you allow it, the Apple Watch app saves finished workouts to the Health app, and the developer does not receive this data.",
   "intro": [
    "kvndh (\"the developer\") handles the personal information of people who use the Set & Burn app (\"the app\") under Korea's Personal Information Protection Act, as set out below."
@@ -269,6 +269,7 @@
      "Sound, voice cue, vibration and display settings: used for how the app behaves",
      "Lifetime work time: a single sum of seconds in work segments, with no records by date",
      "Whether the first-run guide has been seen: used to show it only once",
+     "Rating request timing (first open date, number of workouts finished, date and app version of the last request): used to decide when to show the App Store rating prompt",
      "A copy of a save file that could not be read: the same kinds of data as above, kept when a save file is damaged",
      "Apple Watch app: a copy of the workout list and settings sent from iPhone, time worked out on the watch, and the state of a workout in progress: used to pick and continue workouts on the watch and add time to the lifetime work time on iPhone"
     ]

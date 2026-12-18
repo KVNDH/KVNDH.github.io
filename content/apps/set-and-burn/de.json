@@ -241,7 +241,7 @@
  ],
  "privacy": {
   "title": "Datenschutzerklärung für Set & Burn",
-  "effectiveDate": "2026-12-02",
+  "effectiveDate": "2026-12-18",
   "summary": "Der Entwickler erfasst keine personenbezogenen Daten. Bannerwerbung kommt von Google AdMob, das dabei Geräteinformationen wie die Werbekennung verarbeitet. Bewegungswerte dienen dem Zählen der Sprünge, und der Entwickler erhält sie nicht. Die Zahlung für Pro wickelt Apple ab. Wenn Sie es erlauben, speichert die Apple Watch-App beendete Workouts in Health, und der Entwickler erhält diese Daten nicht.",
   "intro": [
    "kvndh (im Folgenden der Entwickler) behandelt die personenbezogenen Daten der Nutzerinnen und Nutzer der App Set & Burn (im Folgenden die App) nach dem Datenschutzgesetz der Republik Korea, wie im Folgenden dargelegt."
@@ -269,6 +269,7 @@
      "Einstellungen zu Ton, Sprachansagen, Vibration und Anzeige: für das Verhalten der App",
      "„Belastung gesamt“: eine einzige Summe der Sekunden in Trainingsphasen, Aufzeichnungen nach Datum gibt es nicht",
      "Ob der Einstiegshinweis schon gesehen wurde: damit er nur einmal erscheint",
+     "Zeitpunkt der Bewertungsanfrage (erster Start, Zahl der zu Ende geführten Workouts, Datum und App-Version der letzten Anfrage): damit die App-Store-Bewertungsanfrage zur passenden Zeit erscheint",
      "Eine Kopie einer Speicherdatei, die nicht gelesen werden konnte: dieselben Arten von Daten wie oben, aufbewahrt, wenn eine Speicherdatei beschädigt ist",
      "Apple Watch-App: eine Kopie der Workout-Liste und der Einstellungen vom iPhone, die auf der Watch trainierte Zeit und der Stand eines laufenden Workouts: zum Auswählen und Fortsetzen von Workouts auf der Watch und zum Addieren der Zeit zur gesamten Trainingszeit auf dem iPhone"
     ]

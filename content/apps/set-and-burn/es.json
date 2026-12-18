@@ -241,7 +241,7 @@
  ],
  "privacy": {
   "title": "Política de privacidad de Set & Burn",
-  "effectiveDate": "2026-12-02",
+  "effectiveDate": "2026-12-18",
   "summary": "El desarrollador no recoge información personal. Los anuncios de banner vienen de Google AdMob, que trata información del dispositivo como el identificador de publicidad. Los valores de movimiento se usan para contar saltos, y el desarrollador no los recibe. Del pago de Pro se encarga Apple. Si lo permites, la app del Apple Watch guarda los entrenamientos terminados en la app Salud, y el desarrollador no recibe estos datos.",
   "intro": [
    "kvndh (en adelante, el desarrollador) trata la información personal de quienes usan la app Set & Burn (en adelante, la app) conforme a la Ley de Protección de Información Personal de Corea, según se expone a continuación."
@@ -269,6 +269,7 @@
      "Ajustes de sonido, avisos de voz, vibración y pantalla: para el comportamiento de la app",
      "«Trabajo acumulado»: una única suma de segundos en fases de trabajo, sin registros por fecha",
      "Si ya se vio la guía inicial: para mostrarla solo una vez",
+     "Momento de la solicitud de valoración (fecha de la primera apertura, número de entrenamientos terminados, fecha y versión de la app de la última solicitud): para decidir cuándo mostrar la solicitud de valoración de App Store",
      "Una copia de un archivo guardado que no se pudo leer: los mismos tipos de datos de arriba, conservada cuando un archivo guardado está dañado",
      "App del Apple Watch: una copia de la lista de entrenamientos y los ajustes enviada desde el iPhone, el tiempo entrenado en el reloj y el estado de un entrenamiento en curso: se usan para elegir y continuar entrenamientos en el reloj y sumar tiempo al trabajo acumulado del iPhone"
     ]
