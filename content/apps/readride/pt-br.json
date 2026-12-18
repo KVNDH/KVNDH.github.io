@@ -178,7 +178,7 @@
  ],
  "privacy": {
   "title": "Política de Privacidade do Readride",
-  "effectiveDate": "2026-10-06",
+  "effectiveDate": "2026-12-19",
   "summary": "O Readride não coleta dados pessoais. Não há conta nem login. O que você adiciona e seus ajustes ficam guardados no seu aparelho e, com a sincronização com o iCloud ativada, sua estante também fica na sua própria conta do iCloud. A compra do Pro fica a cargo da Apple.",
   "intro": [
    "kvndh (o desenvolvedor) trata os dados pessoais de quem usa o app Readride (o app) conforme descrito a seguir."
@@ -201,6 +201,7 @@
      "O HTML original dos artigos da web adicionados: guardado ao lado do texto organizado",
      "Páginas recebidas pela extensão de compartilhamento (endereço, título, o HTML na tela e quando chegou): para a Preparação extrair o texto do artigo. Apagadas quando você adiciona ou cancela, e depois de uma hora se não foram recebidas por completo",
      "Ajustes de leitura (velocidade de cada idioma, pausas, tamanho da letra) e se o Pro foi comprado: para montar a tela de leitura e decidir quais recursos ficam abertos",
+     "Registro de pedidos de avaliação (quando a versão 1.0.8 ou posterior foi aberta pela primeira vez neste aparelho, quantas vezes você terminou de ler um texto, e quando e em qual versão do app uma avaliação foi pedida pela última vez): para decidir quando pedir uma avaliação. Não entra na sincronização com o iCloud",
      "Sincronização com o iCloud (uma cópia na sua própria conta do iCloud enquanto estiver ativada): o texto organizado, a estrutura do documento (títulos e seções), os dados do documento (título, endereço do artigo da web, nomes de arquivo dentro de um ZIP, quando foi adicionado, idioma de leitura e afins), onde você parou, se você terminou, quando abriu pela última vez, o que leu e pulou, e as seções que você desativou. Para manter sua estante igual nos aparelhos com a mesma conta do iCloud. Não são enviados os arquivos originais, o HTML original dos artigos da web, os ajustes de leitura nem se o Pro foi comprado"
     ]
    },
@@ -290,6 +291,7 @@
     "title": "Mudanças nesta política",
     "paragraphs": [
      "Se esta política mudar, esta página trará o novo texto e a nova data de vigência.",
+     "2026-12-19: Em “Informações tratadas”, incluímos o registro de pedidos de avaliação. A data de vigência anterior era 2026-10-06.",
      "2026-10-06: Em “Finalidade do tratamento”, “Informações tratadas”, “Período de retenção”, “Tratamento por prestadores de serviço”, “Exclusão das informações” e “Medidas de segurança”, incluímos a sincronização da estante com o iCloud e como apagar a cópia no iCloud. A data de vigência anterior era 2026-10-03.",
      "2026-10-03: Em “Informações tratadas”, incluímos o idioma de leitura de cada documento e a velocidade de cada idioma, e em “Medidas de segurança”, a nova leitura de páginas danificadas de um PDF com o reconhecimento de texto deste iPhone. A data de vigência anterior era 2026-09-30.",
      "2026-09-30: Em “Tratamento por prestadores de serviço”, incluímos o caso em que uma página compartilhada pelo Safari é grande demais e só chega o endereço. A data de vigência anterior era 2026-09-26."

@@ -1,6 +1,6 @@
 {
  "name": "Life Tally",
- "subtitle": "Wedding and funeral envelopes",
+ "subtitle": "Wedding & Funeral Cash Tracker",
  "summary": "Record the money and gifts you give and receive at family occasions, person by person, with reminders for upcoming events and birthdays",
  "hero": {
   "hook": "Record the money and gifts you give and receive at family occasions, person by person, with reminders for upcoming events and birthdays",
@@ -259,7 +259,7 @@
  ],
  "privacy": {
   "title": "Life Tally Privacy Policy",
-  "effectiveDate": "2026-12-17",
+  "effectiveDate": "2026-12-19",
   "summary": "The developer does not collect personal information. Records are stored on your device and, when you are signed in to iCloud, synced through your own iCloud. The banner ad comes from Google AdMob, which processes device information such as the advertising identifier. Apple handles payment for Life Tally Pro.",
   "intro": [
    "kvndh (\"the developer\") handles the personal information of people who use the Life Tally app (\"the app\") under Korea's Personal Information Protection Act, as set out below."
@@ -285,7 +285,7 @@
      "Upcoming (title, type, date, place, memo): used for the Upcoming list and reminders",
      "Your own events (title, type, whose event, date, memo) and the envelopes received at them: used for the guestbook in Life Tally Pro",
      "Widget summary (up to 10 upcoming events with title, date, time and place, and up to 3 people in Your turn with name, amount received, month received and occasion type, plus how many there are): used for the Life Tally Pro widgets. Kept in on-device storage shared by the app and its widgets; with the lock on, names, places and times are left out",
-     "App settings (whether the lock and reminders are on, Hanja lettering on envelopes, the ledger's country and currency and whether they follow the device region, the order of the people list, whether statistics show by month or by year, whether thank-you notes include the name, a copy of the Life Tally Pro purchase check, the relationship and type lists you edited, the date of the last backup file, when the app was first opened on this device, whether the first-run guide, home notices and the swipe-to-thank hint were seen, markers for one-time data tidy-ups): used to run the app. Records such as people and envelopes are not kept here"
+     "App settings (whether the lock and reminders are on, Hanja lettering on envelopes, the ledger's country and currency and whether they follow the device region, the order of the people list, whether statistics show by month or by year, whether thank-you notes include the name, a copy of the Life Tally Pro purchase check, the relationship and type lists you edited, the date of the last backup file, when the app was first opened on this device, how many times you finished your thanks, when and on which app version a rating was last requested, whether the first-run guide, home notices and the swipe-to-thank hint were seen, markers for one-time data tidy-ups): used to run the app. Records such as people and envelopes are not kept here"
     ]
    },
    {
@@ -389,7 +389,8 @@
    {
     "title": "Changes to this policy",
     "paragraphs": [
-     "If this policy changes, this page will show what changed and the new effective date."
+     "If this policy changes, this page will show what changed and the new effective date.",
+     "2026-12-19: Added to the information processed the values used to decide when to ask for a rating (how many times you finished your thanks, and when and on which app version a rating was last requested). The previous effective date was 2026-12-17."
     ],
     "bullets": []
    }

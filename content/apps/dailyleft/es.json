@@ -124,6 +124,7 @@
    "Periodos semanales, cada 2 semanas, el último día o con fechas elegidas",
    "Un resumen de cada periodo pasado",
    "Alertas al pasar el importe diario o bajar del 10 %",
+   "Un recordatorio diario del importe de hoy o del saldo",
    "Banner de anuncios desactivado en la pantalla principal",
    "Quien compró «Quitar anuncios» antes ya tiene DailyLeft Pro"
   ]
@@ -235,9 +236,9 @@
   {
    "q": "DailyLeft Pro y restaurar la compra",
    "a": [
-    "Toca DailyLeft Pro arriba del todo en Ajustes para ver lo que incluye Pro y su precio, y compra con «Comprar Pro». La misma pantalla se abre al tocar un punto de Pro, como «Añadir presupuesto», una opción de Pro en «Periodo de cálculo», «Resumen del periodo» en un periodo pasado o un interruptor de «Avisos de saldo». Al comprar, desaparece el banner de la pantalla principal y dejan de aparecer el formulario de consentimiento de anuncios y el aviso de rastreo.",
+    "Toca DailyLeft Pro arriba del todo en Ajustes para ver lo que incluye Pro y su precio, y compra con «Comprar Pro». La misma pantalla se abre al tocar un punto de Pro, como «Añadir presupuesto», una opción de Pro en «Periodo de cálculo», «Resumen del periodo» en un periodo pasado o un interruptor de «Avisos de saldo» o de «Recordatorio diario». Al comprar, desaparece el banner de la pantalla principal y dejan de aparecer el formulario de consentimiento de anuncios y el aviso de rastreo.",
     "Si compraste «Quitar anuncios» antes, DailyLeft Pro ya está activado tras la actualización. Si cambias de dispositivo o reinstalas la app, toca «Restaurar compras» en «Información», dentro de Ajustes. Con la misma cuenta de Apple no vuelves a pagar.",
-    "Si Pro se desactiva por un reembolso o al terminar En familia, los presupuestos que creaste, el periodo de cálculo que elegiste y tus registros se conservan y siguen contando. Solo dejan de funcionar añadir presupuestos, elegir otro tipo de periodo de Pro, el resumen del periodo y las alertas de saldo."
+    "Si Pro se desactiva por un reembolso o al terminar En familia, los presupuestos que creaste, el periodo de cálculo que elegiste y tus registros se conservan y siguen contando. Solo dejan de funcionar añadir presupuestos, elegir otro tipo de periodo de Pro, el resumen del periodo, las alertas de saldo y el recordatorio diario."
    ]
   },
   {
@@ -249,10 +250,12 @@
    ]
   },
   {
-   "q": "Resúmenes del periodo y alertas de saldo (Pro)",
+   "q": "Resúmenes del periodo, alertas de saldo y recordatorio diario (Pro)",
    "a": [
     "Con DailyLeft Pro, un periodo pasado muestra un «Resumen del periodo» bajo el número grande: lo que gastaste y el número de pagos, la media diaria, el día de más gasto, el lugar de más gasto, el dinero traspasado, sobrante o el exceso sobre el presupuesto, y la diferencia con el periodo anterior. No aparece en un periodo sin pagos.",
-    "Activa «Saldo por debajo del 10 %» y «Importe de hoy superado» en «Avisos de saldo», dentro de Ajustes. La primera vez, iOS pregunta si permites las notificaciones. Recibes una alerta cuando un pago registrado cruza el límite, y un presupuesto diario solo recibe «Importe de hoy superado». Si no permitiste las notificaciones, actívalas para DailyLeft en la app Ajustes de iOS."
+    "Activa «Saldo por debajo del 10 %» y «Importe de hoy superado» en «Avisos de saldo», dentro de Ajustes. La primera vez, iOS pregunta si permites las notificaciones. Recibes una alerta cuando un pago registrado cruza el límite, y un presupuesto diario solo recibe «Importe de hoy superado». Si no permitiste las notificaciones, actívalas para DailyLeft en la app Ajustes de iOS.",
+    "Activa «Recordatorio diario» en Ajustes para recibir una vez al día, a la hora que fijes, el importe de hoy o el saldo. La hora se fija en «Hora del recordatorio» y el importe se elige en «Importe a mostrar». Un presupuesto diario muestra el importe de hoy aunque elijas «Saldo». Si tienes varios presupuestos, recibes un recordatorio por cada uno.",
+    "Cada vez que abres la app o registras un pago, se vuelven a programar en tu dispositivo los recordatorios de los 14 días siguientes. Si pasas más de 14 días sin abrir la app y tampoco se registra ningún pago con Atajos, después ya no llegan recordatorios."
    ]
   },
   {
@@ -271,7 +274,7 @@
   {
    "q": "Conexión a internet",
    "a": [
-    "Los cálculos del presupuesto, el registro, los widgets y las alertas de saldo funcionan sin conexión. Los anuncios, la compra de DailyLeft Pro, restaurar compras, la copia de seguridad en iCloud, el envío de un correo de reporte y abrir la política de privacidad necesitan conexión."
+    "Los cálculos del presupuesto, el registro, los widgets, las alertas de saldo y el recordatorio diario funcionan sin conexión. Los anuncios, la compra de DailyLeft Pro, restaurar compras, la copia de seguridad en iCloud, el envío de un correo de reporte, abrir la política de privacidad y valorar la app necesitan conexión."
    ]
   },
   {
@@ -303,8 +306,8 @@
  ],
  "privacy": {
   "title": "Política de privacidad de DailyLeft",
-  "effectiveDate": "2026-11-19",
-  "summary": "Los registros de la app se guardan en un archivo en tu dispositivo, y el desarrollador no recibe ese archivo. Si tienes la sesión iniciada en iCloud y tienes activado «Copia en iCloud» en los Ajustes, también se guarda una copia de seguridad de esos registros en tu propio iCloud para recuperarlos si vuelves a instalar la app, y el desarrollador tampoco recibe esa copia. Si decides enviar un correo de reporte de mensaje, el desarrollador lo recibe. Solo se usa para enseñar a la app ese formato de mensaje y para responderte. Se elimina sin demora después de que el desarrollador decida si añade ese formato a la app, y como máximo 1 año después de recibirlo. Los anuncios de banner vienen de Google AdMob, que trata información del dispositivo como el identificador de publicidad. Apple procesa el pago y la restauración de DailyLeft Pro. Las alertas de saldo y las notificaciones de registro de una automatización de Atajos son notificaciones que crea y muestra este iPhone, y el desarrollador no recibe su contenido.",
+  "effectiveDate": "2026-12-19",
+  "summary": "Los registros de la app se guardan en un archivo en tu dispositivo, y el desarrollador no recibe ese archivo. Si tienes la sesión iniciada en iCloud y tienes activado «Copia en iCloud» en los Ajustes, también se guarda una copia de seguridad de esos registros en tu propio iCloud para recuperarlos si vuelves a instalar la app, y el desarrollador tampoco recibe esa copia. Si decides enviar un correo de reporte de mensaje, el desarrollador lo recibe. Solo se usa para enseñar a la app ese formato de mensaje y para responderte. Se elimina sin demora después de que el desarrollador decida si añade ese formato a la app, y como máximo 1 año después de recibirlo. Los anuncios de banner vienen de Google AdMob, que trata información del dispositivo como el identificador de publicidad. Apple procesa el pago y la restauración de DailyLeft Pro. Las alertas de saldo, los recordatorios diarios y las notificaciones de registro de una automatización de Atajos son notificaciones que crea y muestra tu dispositivo, y el desarrollador no recibe su contenido.",
   "intro": [
    "kvndh (en adelante, el desarrollador) trata la información personal de quienes usan la app DailyLeft (en adelante, la app) conforme a la Ley de Protección de Información Personal de Corea, según se expone a continuación."
   ],
@@ -336,7 +339,9 @@
      "Cuándo se ejecutó por última vez la automatización de Atajos y si el texto del mensaje que pasó estaba vacío: para mostrar en Ajustes, en «Automatización de Atajos», si la automatización funciona",
      "Si tienes DailyLeft Pro (incluida una compra anterior de «Quitar anuncios») y si se debe mostrar una vez el aviso de que una compra anterior ahora cuenta como Pro: para activar las funciones de Pro, ocultar el banner y saltar la comprobación del consentimiento de anuncios, el aviso de rastreo y el inicio del SDK de anuncios",
      "Si las alertas de saldo están activadas («Saldo por debajo del 10 %», «Importe de hoy superado»): para decidir si se envía una alerta después de registrar un pago",
-     "Estado de la copia de seguridad de iCloud (un valor aleatorio que crea la app para distinguir esta instalación, si está vinculada a la copia, cuándo se restauró por última vez desde la copia): para no sobrescribir ni eliminar una copia que subió otro dispositivo"
+     "Ajustes del recordatorio diario (si está activado, la hora y si muestra «Importe de hoy» o «Saldo»): para programar los recordatorios diarios",
+     "Estado de la copia de seguridad de iCloud (un valor aleatorio que crea la app para distinguir esta instalación, si está vinculada a la copia, cuándo se restauró por última vez desde la copia): para no sobrescribir ni eliminar una copia que subió otro dispositivo",
+     "Registro de solicitudes de reseña (cuándo se abrió la app por primera vez, cuántos pagos se registraron dentro del presupuesto, y cuándo y en qué versión de la app se pidió una reseña por última vez): para decidir cuándo pedir una reseña"
     ]
    },
    {
@@ -393,9 +398,9 @@
    {
     "title": "Medidas de seguridad",
     "paragraphs": [
-     "Los registros y ajustes del primer presupuesto están en un archivo (ledger.json) en el almacenamiento que la app y sus widgets comparten en tu dispositivo (un App Group). Si añades presupuestos con DailyLeft Pro, en el mismo lugar aparecen una lista de presupuestos (cards.json) y un archivo por presupuesto. Los widgets solo leen estos archivos y no usan el SDK de anuncios. Los valores que se usan para dibujar la pantalla están en UserDefaults de la app, y si tienes DailyLeft Pro y si las alertas de saldo están activadas están en los ajustes del mismo App Group (el estado de la compra también tiene una copia en UserDefaults de la app). El desarrollador no tiene ningún servidor. Si tienes la sesión iniciada en iCloud y tienes activado «Copia en iCloud» en los Ajustes, la app comprime todos estos registros y los guarda como copia de seguridad en el almacenamiento clave-valor de tu propio iCloud. Con dos o más presupuestos, los registros a partir del segundo presupuesto y la lista de presupuestos van en una entrada de copia aparte, y si las dos entradas juntas superan el límite de iCloud, esa entrada no se sube y los Ajustes lo indican. No es una sincronización entre dispositivos, y la app solo recupera los datos de la copia cuando la configuración no está terminada en el dispositivo y no hay transacciones. Estos archivos también pueden incluirse en las copias de seguridad del dispositivo en iCloud o del Mac que tengas activadas.",
+     "Los registros y ajustes del primer presupuesto están en un archivo (ledger.json) en el almacenamiento que la app y sus widgets comparten en tu dispositivo (un App Group). Si añades presupuestos con DailyLeft Pro, en el mismo lugar aparecen una lista de presupuestos (cards.json) y un archivo por presupuesto. Los widgets solo leen estos archivos y no usan el SDK de anuncios. Los valores que se usan para dibujar la pantalla y el registro de solicitudes de reseña están en UserDefaults de la app, y si tienes DailyLeft Pro, si las alertas de saldo están activadas y los ajustes del recordatorio diario están en los ajustes del mismo App Group (el estado de la compra también tiene una copia en UserDefaults de la app). El desarrollador no tiene ningún servidor. Si tienes la sesión iniciada en iCloud y tienes activado «Copia en iCloud» en los Ajustes, la app comprime todos estos registros y los guarda como copia de seguridad en el almacenamiento clave-valor de tu propio iCloud. Con dos o más presupuestos, los registros a partir del segundo presupuesto y la lista de presupuestos van en una entrada de copia aparte, y si las dos entradas juntas superan el límite de iCloud, esa entrada no se sube y los Ajustes lo indican. No es una sincronización entre dispositivos, y la app solo recupera los datos de la copia cuando la configuración no está terminada en el dispositivo y no hay transacciones. Estos archivos también pueden incluirse en las copias de seguridad del dispositivo en iCloud o del Mac que tengas activadas.",
      "La app no envía correos por sí misma. Al tocar «Informar de SMS» solo se rellenan el destinatario, el asunto y el cuerpo de un borrador de correo, y eres tú quien toca enviar o cancelar. Si no hay ninguna cuenta de correo configurada, se abre una app de correo que elijas con el mismo contenido.",
-     "La app pide dos permisos: el de rastreo (ATT) y el de notificaciones. Pide el de notificaciones cuando activas «Avisos de saldo» en DailyLeft Pro o tocas «Permitir notificaciones» en «Configuración de la automatización», y una vez al abrir la app si usabas una automatización de Atajos hasta la versión 1.1.0. No pide fotos, ubicación, cámara ni contactos. Las alertas de saldo y las notificaciones de registro de una automatización de Atajos se crean en este iPhone justo después de registrar un pago y no usan un servidor del desarrollador ni un servicio push. Una alerta incluye importes y el saldo, y también el nombre del presupuesto si usas varios, y que se vea en la pantalla de bloqueo depende de tus ajustes de notificaciones de iOS. La app solo toma texto del portapapeles cuando lo pegas. Aparte de los anuncios, las únicas direcciones externas que abre la app son el correo de reporte de mensaje, esta página de política de privacidad y el enlace de iCloud al atajo de «Obtener atajo», y solo cuando las tocas.",
+     "La app pide dos permisos: el de rastreo (ATT) y el de notificaciones. Pide el de notificaciones cuando activas «Avisos de saldo» o «Recordatorio diario» en DailyLeft Pro o tocas «Permitir notificaciones» en «Configuración de la automatización», y una vez al abrir la app si usabas una automatización de Atajos hasta la versión 1.1.0. No pide fotos, ubicación, cámara ni contactos. Las alertas de saldo y las notificaciones de registro de una automatización de Atajos se crean en tu dispositivo justo después de registrar un pago, y los recordatorios diarios se programan en tu dispositivo con hasta 14 días de antelación. Ninguno usa un servidor del desarrollador ni un servicio push. Una notificación incluye importes, el saldo y los días que quedan, y también el nombre del presupuesto si usas varios, y que se vea en la pantalla de bloqueo depende de tus ajustes de notificaciones de iOS. La app solo toma texto del portapapeles cuando lo pegas. Aparte de los anuncios, las únicas direcciones externas que abre la app son el correo de reporte de mensaje, esta página de política de privacidad, el enlace de iCloud al atajo de «Obtener atajo» y la página de reseñas del App Store de «Valorar la app», y solo cuando las tocas. Apple gestiona las valoraciones y reseñas que dejas en el App Store.",
      "Lo que la app pasa al SDK de anuncios es la solicitud del anuncio y el tamaño del banner. No pasa presupuestos, transacciones, mensajes ni números de tarjeta."
     ],
     "bullets": []
@@ -452,6 +457,7 @@
     "title": "Cambios en esta política",
     "paragraphs": [
      "Si esta política cambia, en esta página aparecerá qué ha cambiado y la nueva fecha de entrada en vigor.",
+     "2026-12-19: Por «Recordatorio diario» y «Valorar la app» en la versión 1.2.0, se añadieron a la información tratada los ajustes del recordatorio diario y el registro de solicitudes de reseña, y al resumen y a las medidas de seguridad los tipos de notificaciones, cuándo se pide el permiso de notificaciones y la página del App Store que abre la app. La fecha de entrada en vigor anterior era el 2026-11-19.",
      "2026-11-19: Desde la versión 1.1.1, los pagos que registra una automatización de Atajos llegan como una notificación de una línea, así que se añadieron al resumen y a las medidas de seguridad cuándo se piden las notificaciones y cómo se tratan estas notificaciones. La fecha de entrada en vigor anterior era 2026-11-18.",
      "2026-11-18: Para DailyLeft Pro en la versión 1.1.0, se añadieron la lista de presupuestos y los archivos de registros de cada presupuesto, la regla del periodo de cálculo, los ajustes de las alertas de saldo y el permiso de notificaciones, y valores de estado de la copia de seguridad de iCloud a los apartados sobre la información tratada, el plazo de conservación, la eliminación y las medidas de seguridad, y el producto Remove Ads pasó a llamarse DailyLeft Pro. La fecha de entrada en vigor anterior era el 2026-11-12."
     ],

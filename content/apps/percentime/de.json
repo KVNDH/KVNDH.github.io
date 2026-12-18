@@ -1,6 +1,6 @@
 {
  "name": "Percentime",
- "subtitle": "Zeiträume, die sich füllen",
+ "subtitle": "Countdown für Tag, Jahr & Ziel",
  "summary": "Von heute bis in die 2020er, eine Skala, die sich füllt, so weit die Zeit gekommen ist",
  "hero": {
   "hook": "Von heute bis in die 2020er, eine Skala, die sich füllt, so weit die Zeit gekommen ist",
@@ -264,7 +264,7 @@
    "q": "Formate nach Land und Region",
    "a": [
     "Datum, Uhrzeit und Prozent folgen der Sprache und Region des Geräts, auf Deutsch etwa „53,3 %“. Diese Woche beginnt mit dem ersten Wochentag, der auf dem Gerät eingestellt ist, und die Liste der Wochentage bei Stunden je Wochentag beginnt dort ebenfalls. Ist auf dem Gerät der buddhistische, japanische oder Minguo-Kalender eingestellt, stehen auch die Jahre auf dem Bildschirm in diesem Kalender, nur das Jahrzehnt bleibt gregorianisch.",
-    "Auf Geräten mit der Region Japan kommt der Kalenderzeitraum Dieses Geschäftsjahr dazu, der am 1. April beginnt. Er ist ab dem ersten Start da, und auf Geräten, die die App schon hatten, fügen Sie ihn über Plus und Kalenderzeitraum hinzufügen hinzu. In Thailand steht Songkran bei den Einheiten des Lebens an der Stelle der Frühlinge, und in Regionen der Südhalbkugel wie Brasilien und Australien zählt der Frühling ab der Tagundnachtgleiche im September. In Indonesien, Malaysia und Singapur stehen Frühlinge nicht zur Wahl, schon gewählte Frühlinge zählen weiter.",
+    "Auf Geräten mit der Region Japan kommt der Kalenderzeitraum Dieses Geschäftsjahr dazu, der am 1. April beginnt. Er ist ab dem ersten Start da, und auf Geräten, die die App schon hatten, fügen Sie ihn über Plus und Kalenderzeitraum hinzufügen hinzu. Auf Geräten mit der Region Korea können Sie im selben Menü Dieses Schuljahr hinzufügen, das am 1. März beginnt. In Thailand steht Songkran bei den Einheiten des Lebens an der Stelle der Frühlinge, und in Regionen der Südhalbkugel wie Brasilien und Australien zählt der Frühling ab der Tagundnachtgleiche im September. In Indonesien, Malaysia und Singapur stehen Frühlinge nicht zur Wahl, schon gewählte Frühlinge zählen weiter.",
     "Ist die App auf Chinesisch, Koreanisch oder Vietnamesisch eingestellt, gibt es bei den Chips im Feld Ziel das Mondneujahr, das das Ziel auf 0 Uhr am Beginn des nächsten setzt. Ein neuer Zeitraum mit Stunden je Wochentag öffnet in den USA, Kanada, Australien und Großbritannien mit 9 bis 17 Uhr, sonst mit 9 bis 18 Uhr."
    ]
   },
@@ -285,7 +285,7 @@
  ],
  "privacy": {
   "title": "Percentime Datenschutzerklärung",
-  "effectiveDate": "2026-10-13",
+  "effectiveDate": "2026-12-19",
   "summary": "Percentime erhebt keine personenbezogenen Daten. Es gibt kein Konto und keine Anmeldung, und den Pro-Kauf wickelt Apple ab.",
   "intro": [
    "kvndh (der Entwickler) verarbeitet personenbezogene Daten der Nutzerinnen und Nutzer der App Percentime (die App) wie folgt."
@@ -309,7 +309,8 @@
      "Monat und Tag Ihres Geburtstags: nur um kommende Geburtstage zu zählen, wenn Sie diese Lebenseinheit wählen",
      "Ob Pro gekauft wurde: um zu bestimmen, welche Funktionen in App und Widgets offen sind",
      "Was Sie beim Stellen eines Timers per Sprache sagen: auf dem Gerät erkannt und nur genutzt, um Beginn, Ziel und Name eines neuen Timers zu füllen. Weder die Aufnahme noch der ganze erkannte Text wird aufbewahrt; tippen Sie auf Sichern, kommen nur die Werte aus Beginn, Ziel und Name zu Ihren oben genannten Zeiträumen (der Zugriff auf Mikrofon und Spracherkennung ist freiwillig und wird einmal erfragt, bei der ersten Nutzung; lehnen Sie ab, funktionieren das Feld zum Schreiben und alle anderen Funktionen weiter, und in der App „Einstellungen“ lässt sich der Zugriff ausschalten)",
-     "Die Namen Ihrer Timer: werden Siri und Kurzbefehlen auf dem Gerät mitgeteilt, damit Siri Sätze wie „Prüfe Arbeitszeit in Percentime“ versteht. Was Sie zu Siri sagen, verarbeitet Siri von Apple; die App erhält nur den gewählten Zeitraum oder Timer und gibt Name, Fortschritt und verbleibende Zeit als Antwort zurück. Der Entwickler erhält weder die Liste der Timernamen noch das, was Sie zu Siri sagen"
+     "Die Namen Ihrer Timer: werden Siri und Kurzbefehlen auf dem Gerät mitgeteilt, damit Siri Sätze wie „Prüfe Arbeitszeit in Percentime“ versteht. Was Sie zu Siri sagen, verarbeitet Siri von Apple; die App erhält nur den gewählten Zeitraum oder Timer und gibt Name, Fortschritt und verbleibende Zeit als Antwort zurück. Der Entwickler erhält weder die Liste der Timernamen noch das, was Sie zu Siri sagen",
+     "Vermerk zu Bewertungsanfragen (wann die App installiert wurde, wie oft Sie einen eigenen Timer sein Ziel haben erreichen sehen sowie wann und in welcher App-Version zuletzt um eine Bewertung gebeten wurde): um zu entscheiden, wann um eine Bewertung gebeten wird. Nicht Teil der iCloud-Synchronisierung"
     ]
    },
    {
@@ -398,6 +399,7 @@
     "title": "Änderungen dieser Erklärung",
     "paragraphs": [
      "Ändert sich diese Erklärung, stehen der neue Text und das neue Datum des Inkrafttretens auf dieser Seite.",
+     "2026-12-19: Der Vermerk zu Bewertungsanfragen wurde unter „Verarbeitete Daten“ ergänzt. Das vorherige Datum des Inkrafttretens war der 2026-10-13.",
      "2026-10-13: Die Liste der Timernamen, die Siri und Kurzbefehlen auf dem Gerät mitgeteilt wird, damit Siri sie versteht, wurde unter „Verarbeitete Daten“ ergänzt. Das vorherige Datum des Inkrafttretens war der 2026-09-28.",
      "2026-09-28: Mikrofon und Spracherkennung für das Stellen eines Timers per Sprache wurden unter „Verarbeitete Daten“ und „Maßnahmen zur Sicherheit“ ergänzt. Das vorherige Datum des Inkrafttretens war der 2026-09-20."
     ],

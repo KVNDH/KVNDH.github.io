@@ -259,7 +259,7 @@
  ],
  "privacy": {
   "title": "Política de privacidad de Life Tally",
-  "effectiveDate": "2026-12-17",
+  "effectiveDate": "2026-12-19",
   "summary": "El desarrollador no recoge información personal. Los registros se guardan en tu dispositivo y, si tienes la sesión iniciada en iCloud, se sincronizan a través de tu propio iCloud. El anuncio de banner viene de Google AdMob, que trata información del dispositivo como el identificador de publicidad. Del pago de Life Tally Pro se encarga Apple.",
   "intro": [
    "kvndh (en adelante, el desarrollador) trata la información personal de quienes usan la app Life Tally (en adelante, la app) conforme a la Ley de Protección de Información Personal de Corea, según se expone a continuación."
@@ -285,7 +285,7 @@
      "Próximos (título, tipo, fecha, lugar, nota): para la lista Próximos y los recordatorios",
      "Tus propios eventos (título, tipo, de quién es el evento, fecha, nota) y los sobres recibidos en ellos: para el libro de firmas de Life Tally Pro",
      "Resumen para widgets (hasta 10 eventos próximos con título, fecha, hora y lugar, y hasta 3 personas de Te toca con nombre, importe recibido, mes y tipo, además de cuántas son): para los widgets de Life Tally Pro. Se guarda en un almacenamiento del dispositivo que comparten la app y sus widgets; con el bloqueo activado, sin nombres, lugares ni horas",
-     "Ajustes de la app (si el bloqueo y los recordatorios están activados, la rotulación en hanja de los sobres, el país y la moneda del registro y si siguen la región del dispositivo, el orden de la lista de personas, si las estadísticas se ven por mes o por año, si los mensajes de agradecimiento incluyen el nombre, una copia de la comprobación de compra de Life Tally Pro, las listas de relaciones y tipos que has editado, la fecha del último archivo de copia, cuándo se abrió la app por primera vez en este dispositivo, si se vieron la guía inicial, los avisos de inicio y la pista de deslizar para agradecer, marcas de ordenaciones de datos que se hacen una sola vez): para el funcionamiento de la app. Los registros como personas y sobres no se guardan aquí"
+     "Ajustes de la app (si el bloqueo y los recordatorios están activados, la rotulación en hanja de los sobres, el país y la moneda del registro y si siguen la región del dispositivo, el orden de la lista de personas, si las estadísticas se ven por mes o por año, si los mensajes de agradecimiento incluyen el nombre, una copia de la comprobación de compra de Life Tally Pro, las listas de relaciones y tipos que has editado, la fecha del último archivo de copia, cuándo se abrió la app por primera vez en este dispositivo, cuántas veces completaste un agradecimiento, cuándo y en qué versión de la app se pidió una valoración por última vez, si se vieron la guía inicial, los avisos de inicio y la pista de deslizar para agradecer, marcas de ordenaciones de datos que se hacen una sola vez): para el funcionamiento de la app. Los registros como personas y sobres no se guardan aquí"
     ]
    },
    {
@@ -389,7 +389,8 @@
    {
     "title": "Cambios en esta política",
     "paragraphs": [
-     "Si esta política cambia, en esta página aparecerá qué ha cambiado y la nueva fecha de entrada en vigor."
+     "Si esta política cambia, en esta página aparecerá qué ha cambiado y la nueva fecha de entrada en vigor.",
+     "2026-12-19: Se añadieron a la información tratada los valores que sirven para decidir cuándo pedir una valoración (cuántas veces completaste un agradecimiento, y cuándo y en qué versión de la app se pidió por última vez). La fecha de entrada en vigor anterior era el 2026-12-17."
     ],
     "bullets": []
    }

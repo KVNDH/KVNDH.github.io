@@ -178,7 +178,7 @@
  ],
  "privacy": {
   "title": "Política de privacidad de Readride",
-  "effectiveDate": "2026-10-06",
+  "effectiveDate": "2026-12-19",
   "summary": "Readride no recoge datos personales. No hay cuenta ni inicio de sesión. Lo que añades y tus ajustes se guardan en tu dispositivo y, con la sincronización con iCloud activada, tu estantería también se guarda en tu propia cuenta de iCloud. La compra de Pro la gestiona Apple.",
   "intro": [
    "kvndh (el desarrollador) trata los datos personales de quienes usan la app Readride (la app) del modo que se indica a continuación."
@@ -201,6 +201,7 @@
      "El HTML original de los artículos web añadidos: se guarda junto al texto ordenado",
      "Páginas recibidas por la extensión para compartir (dirección, título, el HTML en pantalla y cuándo llegó): para que Preparación extraiga el texto del artículo. Se borran al añadir o cancelar, y al cabo de una hora si no se recibieron completas",
      "Ajustes de lectura (velocidad de cada idioma, pausas, tamaño de letra) y si se compró Pro: para preparar la pantalla de lectura y decidir qué funciones se abren",
+     "Registro de solicitudes de reseña (cuándo se abrió por primera vez en este dispositivo la versión 1.0.8 o posterior, cuántas veces terminaste de leer un texto, y cuándo y en qué versión de la app se pidió una reseña por última vez): para decidir cuándo pedir una reseña. No se incluye en la sincronización con iCloud",
      "Sincronización con iCloud (una copia en tu propia cuenta de iCloud mientras está activada): el texto ordenado, la estructura del documento (títulos y secciones), los datos del documento (título, dirección del artículo web, nombres de archivo dentro de un ZIP, cuándo se añadió, idioma de lectura y similares), dónde ibas, si lo terminaste, cuándo lo abriste por última vez, lo que leíste y saltaste, y las secciones que desactivaste. Para mantener igual tu estantería en los dispositivos con la misma cuenta de iCloud. No se suben los archivos originales, el HTML original de los artículos web, los ajustes de lectura ni si se compró Pro"
     ]
    },
@@ -290,6 +291,7 @@
     "title": "Cambios en esta política",
     "paragraphs": [
      "Si esta política cambia, en esta página aparecerá el texto nuevo y su nueva fecha de entrada en vigor.",
+     "2026-12-19: Se añadió en «Información que se trata» el registro de solicitudes de reseña. La fecha de entrada en vigor anterior era el 2026-10-06.",
      "2026-10-06: Se añadió la sincronización de la estantería con iCloud en «Finalidad del tratamiento», «Información que se trata», «Plazo de conservación», «Encargo del tratamiento», «Destrucción de la información» y «Medidas de seguridad», con la forma de borrar la copia de iCloud. La fecha de entrada en vigor anterior era el 2026-10-03.",
      "2026-10-03: Se añadieron en «Información que se trata» el idioma de lectura de cada documento y la velocidad de cada idioma, y en «Medidas de seguridad» la nueva lectura de páginas dañadas de un PDF con el reconocimiento de texto de este iPhone. La fecha de entrada en vigor anterior era el 2026-09-30.",
      "2026-09-30: Se añadió en «Encargo del tratamiento» el caso en que una página compartida desde Safari es demasiado grande y solo llega su dirección. La fecha de entrada en vigor anterior era el 2026-09-26."

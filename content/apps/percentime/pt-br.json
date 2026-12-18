@@ -264,7 +264,7 @@
    "q": "Formatos por país e região",
    "a": [
     "Datas, horários e porcentagens seguem o idioma e a região do aparelho. Em alemão, por exemplo, uma porcentagem aparece como “53,3 %”. Esta semana começa no primeiro dia da semana definido no aparelho, e a lista de dias de Horas por dia da semana começa ali também. Se o calendário do aparelho for budista, japonês ou da República da China, os anos na tela usam esse calendário, e só a década continua no gregoriano.",
-    "Num aparelho com a região no Japão entra o intervalo do calendário Este ano fiscal, que começa em 1º de abril. Ele já aparece na primeira abertura, e num aparelho que já tinha o app você o adiciona pelo botão de mais em Adicionar um intervalo do calendário. Na Tailândia, Songkran ocupa o lugar de Primaveras nas unidades da vida, e nas regiões do hemisfério sul, como o Brasil e a Austrália, a primavera é contada a partir do equinócio de setembro. Na Indonésia, na Malásia e em Singapura, Primaveras não aparece entre as unidades da vida, e se você já a escolheu, ela continua contando.",
+    "Num aparelho com a região no Japão entra o intervalo do calendário Este ano fiscal, que começa em 1º de abril. Ele já aparece na primeira abertura, e num aparelho que já tinha o app você o adiciona pelo botão de mais em Adicionar um intervalo do calendário. Num aparelho com a região na Coreia, você pode adicionar pelo mesmo menu Este ano letivo, que começa em 1º de março. Na Tailândia, Songkran ocupa o lugar de Primaveras nas unidades da vida, e nas regiões do hemisfério sul, como o Brasil e a Austrália, a primavera é contada a partir do equinócio de setembro. Na Indonésia, na Malásia e em Singapura, Primaveras não aparece entre as unidades da vida, e se você já a escolheu, ela continua contando.",
     "Com o app em chinês, coreano ou vietnamita, os chips do campo da meta incluem o Ano-Novo Lunar, que põe a meta à 0h do próximo. Um período novo com Horas por dia da semana abre das 9 às 17 nos Estados Unidos, no Canadá, na Austrália e no Reino Unido, e das 9 às 18 nas outras regiões."
    ]
   },
@@ -285,7 +285,7 @@
  ],
  "privacy": {
   "title": "Política de Privacidade do Percentime",
-  "effectiveDate": "2026-10-13",
+  "effectiveDate": "2026-12-19",
   "summary": "O Percentime não coleta dados pessoais. Não há conta nem login, e a compra do Pro é feita pela Apple.",
   "intro": [
    "kvndh (o desenvolvedor) trata os dados pessoais de quem usa o app Percentime (o app) conforme descrito a seguir."
@@ -309,7 +309,8 @@
      "O mês e o dia do seu aniversário: só para contar os aniversários que faltam quando você escolhe essa unidade de vida",
      "Se o Pro foi comprado: para definir quais recursos ficam abertos no app e nos widgets",
      "O que você fala ao criar um timer pela voz: reconhecido no aparelho e usado só para preencher o início, a meta e o nome de um timer novo. Nem o áudio nem a transcrição completa são guardados; ao tocar em Salvar, só os valores do início, da meta e do nome entram nos seus períodos listados acima (o acesso ao microfone e ao reconhecimento de fala é opcional e é pedido uma única vez, no primeiro uso; se você recusar, o campo para digitar e todas as outras funções continuam funcionando, e dá para desativá-lo no app Ajustes)",
-     "Os nomes dos seus timers: informados à Siri e aos Atalhos no aparelho para que a Siri entenda frases como “Verifique Horário de trabalho no Percentime”. O que você fala à Siri é processado pela Siri da Apple; o app recebe só o período ou o timer escolhido e devolve como resposta o nome, o progresso e o tempo que falta. O desenvolvedor não recebe nem a lista de nomes nem o que você fala à Siri"
+     "Os nomes dos seus timers: informados à Siri e aos Atalhos no aparelho para que a Siri entenda frases como “Verifique Horário de trabalho no Percentime”. O que você fala à Siri é processado pela Siri da Apple; o app recebe só o período ou o timer escolhido e devolve como resposta o nome, o progresso e o tempo que falta. O desenvolvedor não recebe nem a lista de nomes nem o que você fala à Siri",
+     "Registro de pedidos de avaliação (quando o app foi instalado, quantas vezes você viu um timer seu chegar à meta, e quando e em qual versão do app uma avaliação foi pedida pela última vez): para decidir quando pedir uma avaliação. Não entra na sincronização com o iCloud"
     ]
    },
    {
@@ -398,6 +399,7 @@
     "title": "Mudanças nesta política",
     "paragraphs": [
      "Se esta política mudar, esta página trará o novo texto e a nova data de vigência.",
+     "2026-12-19: o registro de pedidos de avaliação foi incluído em “Informações tratadas”. A data de vigência anterior era 2026-10-13.",
      "2026-10-13: a lista de nomes de timer informada à Siri e aos Atalhos no aparelho, para que a Siri os entenda, foi incluída em “Informações tratadas”. A data de vigência anterior era 2026-09-28.",
      "2026-09-28: o microfone e o reconhecimento de fala usados para criar um timer pela voz foram incluídos em “Informações tratadas” e em “Medidas de segurança”. A data de vigência anterior era 2026-09-20."
     ],

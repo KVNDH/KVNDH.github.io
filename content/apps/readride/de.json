@@ -178,7 +178,7 @@
  ],
  "privacy": {
   "title": "Readride Datenschutzerklärung",
-  "effectiveDate": "2026-10-06",
+  "effectiveDate": "2026-12-19",
   "summary": "Readride erhebt keine personenbezogenen Daten. Es gibt kein Konto und keine Anmeldung. Was Sie hinzufügen, und Ihre Einstellungen liegen auf Ihrem Gerät, und bei eingeschalteter iCloud-Synchronisierung liegt Ihr Regal zusätzlich in Ihrem eigenen iCloud-Account. Den Kauf von Pro übernimmt Apple.",
   "intro": [
    "kvndh (der Entwickler) verarbeitet personenbezogene Daten der Nutzerinnen und Nutzer der App Readride (die App) wie folgt."
@@ -201,6 +201,7 @@
      "Das Original-HTML hinzugefügter Webartikel: wird neben dem aufgeräumten Text aufbewahrt",
      "Seiten, die die Freigabeerweiterung empfangen hat (Adresse, Titel, das HTML auf dem Bildschirm, Zeitpunkt des Empfangs): damit die Vorbereitung den Artikeltext herausziehen kann. Gelöscht, sobald Sie hinzufügen oder abbrechen, und nach einer Stunde, wenn der Empfang nicht vollständig war",
      "Leseeinstellungen (Tempo je Sprache, Pausen, Schriftgröße) und ob Pro gekauft wurde: um den Lesebildschirm einzurichten und festzulegen, welche Funktionen offen sind",
+     "Vermerk zu Bewertungsanfragen (wann Version 1.0.8 oder neuer auf diesem Gerät zuerst geöffnet wurde, wie oft Sie einen Text zu Ende gelesen haben sowie wann und in welcher App-Version zuletzt um eine Bewertung gebeten wurde): um zu entscheiden, wann um eine Bewertung gebeten wird. Nicht Teil der iCloud-Synchronisierung",
      "iCloud-Synchronisierung (eine Kopie in Ihrem eigenen iCloud-Account, solange sie eingeschaltet ist): der aufgeräumte Text, der Aufbau des Dokuments (Überschriften und Abschnitte), Angaben zum Dokument (Titel, Adresse des Webartikels, Dateinamen in einem ZIP, Zeitpunkt des Hinzufügens, Lesesprache und Ähnliches), Ihre Stelle, ob Sie es ausgelesen haben, wann Sie es zuletzt geöffnet haben, das Gelesene und Übersprungene und die ausgeschalteten Abschnitte. Um Ihr Regal auf Geräten mit demselben iCloud-Account gleich zu halten. Originaldateien, das Original-HTML von Webartikeln, Leseeinstellungen und ob Pro gekauft wurde, werden nicht hochgeladen"
     ]
    },
@@ -290,6 +291,7 @@
     "title": "Änderungen dieser Erklärung",
     "paragraphs": [
      "Ändert sich diese Erklärung, stehen der neue Text und das neue Datum des Inkrafttretens auf dieser Seite.",
+     "2026-12-19: Unter „Verarbeitete Daten“ den Vermerk zu Bewertungsanfragen ergänzt. Vorheriges Datum des Inkrafttretens: 2026-10-06.",
      "2026-10-06: Die iCloud-Synchronisierung des Regals unter „Zweck der Verarbeitung“, „Verarbeitete Daten“, „Aufbewahrungsdauer“, „Auftragsverarbeitung“, „Löschung der Daten“ und „Maßnahmen zur Sicherheit“ ergänzt, mit dem Weg, die Kopie in iCloud zu löschen. Vorheriges Datum des Inkrafttretens: 2026-10-03.",
      "2026-10-03: Unter „Verarbeitete Daten“ die Lesesprache jedes Dokuments und das Tempo je Sprache ergänzt, unter „Maßnahmen zur Sicherheit“ das Neulesen beschädigter PDF-Seiten mit der Texterkennung auf diesem iPhone. Vorheriges Datum des Inkrafttretens: 2026-09-30.",
      "2026-09-30: Unter „Auftragsverarbeitung“ den Fall ergänzt, dass eine aus Safari geteilte Seite zu groß ist und nur ihre Adresse ankommt. Vorheriges Datum des Inkrafttretens: 2026-09-26."

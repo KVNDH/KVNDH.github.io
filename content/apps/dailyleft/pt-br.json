@@ -124,6 +124,7 @@
    "Períodos semanais, a cada 2 semanas, no último dia ou por datas escolhidas",
    "Um resumo de cada período passado",
    "Alertas ao passar do valor diário ou ficar abaixo de 10%",
+   "Um lembrete diário do valor de hoje ou do saldo",
    "Banner de anúncios desligado na tela principal",
    "Quem comprou “Remover Anúncios” antes já tem o DailyLeft Pro"
   ]
@@ -235,9 +236,9 @@
   {
    "q": "DailyLeft Pro e restaurar a compra",
    "a": [
-    "Toque em DailyLeft Pro no topo dos Ajustes para ver o que o Pro inclui e o preço, e compre com “Comprar Pro”. A mesma tela abre quando você toca em um ponto do Pro, como “Novo Orçamento”, uma opção do Pro em “Período de Cálculo”, “Resumo do Período” em um período passado ou um botão de “Alertas de Saldo”. Depois da compra, o banner da tela principal some, e o formulário de consentimento de anúncios e o pedido de rastreamento deixam de aparecer.",
+    "Toque em DailyLeft Pro no topo dos Ajustes para ver o que o Pro inclui e o preço, e compre com “Comprar Pro”. A mesma tela abre quando você toca em um ponto do Pro, como “Novo Orçamento”, uma opção do Pro em “Período de Cálculo”, “Resumo do Período” em um período passado ou um botão de “Alertas de Saldo” ou de “Lembrete Diário”. Depois da compra, o banner da tela principal some, e o formulário de consentimento de anúncios e o pedido de rastreamento deixam de aparecer.",
     "Se você comprou “Remover Anúncios” antes, o DailyLeft Pro já está ativado depois da atualização. Se trocar de aparelho ou reinstalar o app, toque em “Restaurar Compras” em “Informações”, nos Ajustes. Com a mesma Conta Apple, você não paga de novo.",
-    "Se o Pro for desativado por um reembolso ou pelo fim do Compartilhamento Familiar, os orçamentos que você criou, o período de cálculo escolhido e os seus registros continuam e seguem contando. Só deixam de funcionar adicionar orçamentos, escolher outro tipo de período do Pro, o resumo do período e os alertas de saldo."
+    "Se o Pro for desativado por um reembolso ou pelo fim do Compartilhamento Familiar, os orçamentos que você criou, o período de cálculo escolhido e os seus registros continuam e seguem contando. Só deixam de funcionar adicionar orçamentos, escolher outro tipo de período do Pro, o resumo do período, os alertas de saldo e o lembrete diário."
    ]
   },
   {
@@ -249,10 +250,12 @@
    ]
   },
   {
-   "q": "Resumos do período e alertas de saldo (Pro)",
+   "q": "Resumos do período, alertas de saldo e lembrete diário (Pro)",
    "a": [
     "Com o DailyLeft Pro, um período passado mostra um “Resumo do Período” abaixo do número grande: o que você gastou e o número de pagamentos, a média diária, o dia de maior gasto, o lugar de maior gasto, o dinheiro transferido, que sobrou ou que passou do orçamento, e a diferença em relação ao período anterior. Ele não aparece em um período sem pagamentos.",
-    "Ative “Saldo abaixo de 10%” e “Acima do valor de hoje” em “Alertas de Saldo”, nos Ajustes. Na primeira vez, o iOS pergunta se você permite notificações. Você recebe um alerta quando um pagamento registrado cruza o limite, e um orçamento diário só recebe “Acima do valor de hoje”. Se você não permitiu notificações, ative as notificações do DailyLeft no app Ajustes do iOS."
+    "Ative “Saldo abaixo de 10%” e “Acima do valor de hoje” em “Alertas de Saldo”, nos Ajustes. Na primeira vez, o iOS pergunta se você permite notificações. Você recebe um alerta quando um pagamento registrado cruza o limite, e um orçamento diário só recebe “Acima do valor de hoje”. Se você não permitiu notificações, ative as notificações do DailyLeft no app Ajustes do iOS.",
+    "Ative “Lembrete Diário” nos Ajustes para receber uma vez por dia, no horário que você definir, o valor de hoje ou o saldo. O horário fica em “Horário do Lembrete”, e o valor é escolhido em “Valor a Mostrar”. Um orçamento diário mostra o valor de hoje mesmo que você escolha “Saldo”. Com vários orçamentos, chega um lembrete para cada um.",
+    "Sempre que você abre o app ou registra um pagamento, os lembretes dos próximos 14 dias são programados de novo no seu aparelho. Se você passar mais de 14 dias sem abrir o app e nenhum pagamento for registrado pelos Atalhos, os lembretes param de chegar depois disso."
    ]
   },
   {
@@ -271,7 +274,7 @@
   {
    "q": "Conexão com a internet",
    "a": [
-    "Os cálculos de orçamento, os registros, os widgets e os alertas de saldo funcionam sem conexão. Os anúncios, a compra do DailyLeft Pro, a restauração de compras, o backup no iCloud, o envio de um e-mail de reporte e a abertura da política de privacidade precisam de conexão."
+    "Os cálculos de orçamento, os registros, os widgets, os alertas de saldo e o lembrete diário funcionam sem conexão. Os anúncios, a compra do DailyLeft Pro, a restauração de compras, o backup no iCloud, o envio de um e-mail de reporte, a abertura da política de privacidade e a avaliação do app precisam de conexão."
    ]
   },
   {
@@ -303,8 +306,8 @@
  ],
  "privacy": {
   "title": "Política de Privacidade do DailyLeft",
-  "effectiveDate": "2026-11-19",
-  "summary": "Os registros do app ficam salvos em um arquivo no seu aparelho, e o desenvolvedor não recebe esse arquivo. Se você estiver conectado ao iCloud e o “Backup do iCloud” estiver ativado nos Ajustes, um backup desses registros também fica no seu próprio iCloud para que eles voltem se você reinstalar o app, e o desenvolvedor também não recebe esse backup. Se você decidir enviar um e-mail de reporte de mensagem, o desenvolvedor o recebe. Ele é usado só para ensinar esse formato de mensagem ao app e para responder. Ele é excluído sem demora depois que o desenvolvedor decide se acrescenta ou não esse formato ao app, e no máximo 1 ano depois de recebido. Os anúncios em banner vêm do Google AdMob, que trata informações do aparelho como o identificador de publicidade. A Apple processa o pagamento e a restauração do DailyLeft Pro. Os alertas de saldo e as notificações de registro de uma automação de Atalhos são notificações que este iPhone cria e mostra, e o desenvolvedor não recebe o conteúdo deles.",
+  "effectiveDate": "2026-12-19",
+  "summary": "Os registros do app ficam salvos em um arquivo no seu aparelho, e o desenvolvedor não recebe esse arquivo. Se você estiver conectado ao iCloud e o “Backup do iCloud” estiver ativado nos Ajustes, um backup desses registros também fica no seu próprio iCloud para que eles voltem se você reinstalar o app, e o desenvolvedor também não recebe esse backup. Se você decidir enviar um e-mail de reporte de mensagem, o desenvolvedor o recebe. Ele é usado só para ensinar esse formato de mensagem ao app e para responder. Ele é excluído sem demora depois que o desenvolvedor decide se acrescenta ou não esse formato ao app, e no máximo 1 ano depois de recebido. Os anúncios em banner vêm do Google AdMob, que trata informações do aparelho como o identificador de publicidade. A Apple processa o pagamento e a restauração do DailyLeft Pro. Os alertas de saldo, os lembretes diários e as notificações de registro de uma automação de Atalhos são notificações que o seu aparelho cria e mostra, e o desenvolvedor não recebe o conteúdo delas.",
   "intro": [
    "kvndh (a seguir, o desenvolvedor) trata as informações pessoais de quem usa o app DailyLeft (a seguir, o app) conforme a Lei de Proteção de Informações Pessoais da Coreia, como exposto abaixo."
   ],
@@ -336,7 +339,9 @@
      "Quando a automação de Atalhos rodou pela última vez e se o texto da mensagem que ela passou estava vazio: usados para mostrar nos Ajustes, em “Automação de Atalhos”, se a automação está funcionando",
      "Se você tem o DailyLeft Pro (incluindo uma compra anterior de “Remover Anúncios”) e se deve aparecer uma vez o aviso de que uma compra anterior agora conta como Pro: usado para liberar os recursos do Pro, esconder o banner e pular a verificação do consentimento de anúncios, o pedido de rastreamento e o início do SDK de anúncios",
      "Se os alertas de saldo estão ativados (“Saldo abaixo de 10%”, “Acima do valor de hoje”): usado para decidir se um alerta é enviado depois que um pagamento é registrado",
-     "Estado do backup no iCloud (um valor aleatório que o app cria para distinguir esta instalação, se ela está ligada ao backup, quando restaurou do backup pela última vez): usado para não sobrescrever nem apagar um backup que outro aparelho enviou"
+     "Ajustes do lembrete diário (se está ativado, o horário e se mostra “Valor de Hoje” ou “Saldo”): usados para programar os lembretes diários",
+     "Estado do backup no iCloud (um valor aleatório que o app cria para distinguir esta instalação, se ela está ligada ao backup, quando restaurou do backup pela última vez): usado para não sobrescrever nem apagar um backup que outro aparelho enviou",
+     "Registro de pedidos de avaliação (quando o app foi aberto pela primeira vez, quantos pagamentos foram registrados dentro do orçamento, e quando e em qual versão do app uma avaliação foi pedida pela última vez): usado para decidir quando pedir uma avaliação"
     ]
    },
    {
@@ -393,9 +398,9 @@
    {
     "title": "Medidas de segurança",
     "paragraphs": [
-     "Os registros e os ajustes do primeiro orçamento ficam em um arquivo (ledger.json) no armazenamento que o app e os widgets dele compartilham no seu aparelho (um App Group). Se você adicionar orçamentos com o DailyLeft Pro, aparecem no mesmo lugar uma lista de orçamentos (cards.json) e um arquivo por orçamento. Os widgets só leem esses arquivos e não usam o SDK de anúncios. Os valores usados para desenhar a tela ficam no UserDefaults do app, e se você tem o DailyLeft Pro e se os alertas de saldo estão ativados ficam nos ajustes do mesmo App Group (o estado da compra também tem uma cópia no UserDefaults do app). O desenvolvedor não mantém nenhum servidor. Se você estiver conectado ao iCloud e o “Backup do iCloud” estiver ativado nos Ajustes, o app compacta todos esses registros e faz backup deles no armazenamento de chave-valor do seu próprio iCloud. Com dois ou mais orçamentos, os registros a partir do segundo orçamento e a lista de orçamentos vão para uma entrada de backup separada, e se as duas entradas juntas passarem do limite do iCloud, essa entrada não é enviada e os Ajustes avisam. Não é uma sincronização entre aparelhos, e o app só restaura do backup quando a configuração não foi concluída no aparelho e não há transações. Esses arquivos também podem entrar nos backups do aparelho no iCloud ou do Mac que você ativar.",
+     "Os registros e os ajustes do primeiro orçamento ficam em um arquivo (ledger.json) no armazenamento que o app e os widgets dele compartilham no seu aparelho (um App Group). Se você adicionar orçamentos com o DailyLeft Pro, aparecem no mesmo lugar uma lista de orçamentos (cards.json) e um arquivo por orçamento. Os widgets só leem esses arquivos e não usam o SDK de anúncios. Os valores usados para desenhar a tela e o registro de pedidos de avaliação ficam no UserDefaults do app, e se você tem o DailyLeft Pro, se os alertas de saldo estão ativados e os ajustes do lembrete diário ficam nos ajustes do mesmo App Group (o estado da compra também tem uma cópia no UserDefaults do app). O desenvolvedor não mantém nenhum servidor. Se você estiver conectado ao iCloud e o “Backup do iCloud” estiver ativado nos Ajustes, o app compacta todos esses registros e faz backup deles no armazenamento de chave-valor do seu próprio iCloud. Com dois ou mais orçamentos, os registros a partir do segundo orçamento e a lista de orçamentos vão para uma entrada de backup separada, e se as duas entradas juntas passarem do limite do iCloud, essa entrada não é enviada e os Ajustes avisam. Não é uma sincronização entre aparelhos, e o app só restaura do backup quando a configuração não foi concluída no aparelho e não há transações. Esses arquivos também podem entrar nos backups do aparelho no iCloud ou do Mac que você ativar.",
      "O app não envia e-mail por conta própria. Tocar em “Relatar Mensagem” só preenche o destinatário, o assunto e o corpo de um rascunho de e-mail, e quem toca em enviar ou cancelar é você. Se não houver conta de e-mail configurada, ele abre um app de e-mail que você escolher com o mesmo conteúdo.",
-     "O app pede duas permissões: a de rastreamento (ATT) e a de notificações. Ele pede a de notificações quando você ativa “Alertas de Saldo” no DailyLeft Pro ou toca em “Permitir Notificações” em “Configurar Automação”, e uma vez ao abrir o app se você usava uma automação de Atalhos até a versão 1.1.0. Ele não pede fotos, localização, câmera nem contatos. Os alertas de saldo e as notificações de registro de uma automação de Atalhos são criados neste iPhone logo depois que um pagamento é registrado e não usam um servidor do desenvolvedor nem um serviço de push. Um alerta inclui valores e o saldo, e também o nome do orçamento se você usar vários, e aparecer ou não na Tela Bloqueada depende dos seus ajustes de notificações do iOS. O app só recebe o texto da área de transferência quando você cola. Além dos anúncios, os únicos endereços externos que o app abre são o e-mail de reporte de mensagem, esta página da política de privacidade e o link do iCloud para o atalho de “Obter Atalho”, e só quando você toca neles.",
+     "O app pede duas permissões: a de rastreamento (ATT) e a de notificações. Ele pede a de notificações quando você ativa “Alertas de Saldo” ou “Lembrete Diário” no DailyLeft Pro ou toca em “Permitir Notificações” em “Configurar Automação”, e uma vez ao abrir o app se você usava uma automação de Atalhos até a versão 1.1.0. Ele não pede fotos, localização, câmera nem contatos. Os alertas de saldo e as notificações de registro de uma automação de Atalhos são criados no seu aparelho logo depois que um pagamento é registrado, e os lembretes diários são programados no seu aparelho com até 14 dias de antecedência. Nenhum deles usa um servidor do desenvolvedor nem um serviço de push. Uma notificação inclui valores, o saldo e os dias restantes, e também o nome do orçamento se você usar vários, e aparecer ou não na Tela Bloqueada depende dos seus ajustes de notificações do iOS. O app só recebe o texto da área de transferência quando você cola. Além dos anúncios, os únicos endereços externos que o app abre são o e-mail de reporte de mensagem, esta página da política de privacidade, o link do iCloud para o atalho de “Obter Atalho” e a página de avaliações da App Store de “Avaliar o App”, e só quando você toca neles. A Apple processa as notas e avaliações que você deixa na App Store.",
      "O que o app passa ao SDK de anúncios é a solicitação de anúncio e o tamanho do banner. Ele não passa orçamentos, transações, mensagens nem números de cartão."
     ],
     "bullets": []
@@ -452,6 +457,7 @@
     "title": "Mudanças nesta política",
     "paragraphs": [
      "Se esta política mudar, esta página mostrará o que mudou e a nova data de vigência.",
+     "2026-12-19: Para o “Lembrete Diário” e o “Avaliar o App” na versão 1.2.0, os ajustes do lembrete diário e o registro de pedidos de avaliação foram acrescentados às informações tratadas, e os tipos de notificações, quando o app pede a permissão de notificações e a página da App Store que o app abre foram acrescentados ao resumo e às medidas de segurança. A data de vigência anterior era 2026-11-19.",
      "2026-11-19: A partir da versão 1.1.1, os pagamentos registrados por uma automação de Atalhos chegam como uma notificação de uma linha, por isso quando o app pede a permissão de notificações e como essas notificações são tratadas foram acrescentados ao resumo e às medidas de segurança. A data de vigência anterior era 2026-11-18.",
      "2026-11-18: Para o DailyLeft Pro na versão 1.1.0, a lista de orçamentos e os arquivos de registros de cada orçamento, a regra do período de cálculo, os ajustes dos alertas de saldo e a permissão de notificações, e valores de estado do backup no iCloud foram acrescentados às seções sobre as informações tratadas, o período de retenção, a exclusão e as medidas de segurança, e o produto Remove Ads passou a se chamar DailyLeft Pro. A data de vigência anterior era 2026-11-12."
     ],

@@ -259,7 +259,7 @@
  ],
  "privacy": {
   "title": "Datenschutzerklärung für Life Tally",
-  "effectiveDate": "2026-12-17",
+  "effectiveDate": "2026-12-19",
   "summary": "Der Entwickler erfasst keine personenbezogenen Daten. Die Einträge liegen auf Ihrem Gerät und werden, wenn Sie bei iCloud angemeldet sind, über Ihr eigenes iCloud synchronisiert. Das Werbebanner kommt von Google AdMob, das dabei Geräteinformationen wie die Werbekennung verarbeitet. Die Zahlung für Life Tally Pro wickelt Apple ab.",
   "intro": [
    "kvndh (im Folgenden der Entwickler) behandelt die personenbezogenen Daten der Nutzerinnen und Nutzer der App Life Tally (im Folgenden die App) nach dem Datenschutzgesetz der Republik Korea, wie im Folgenden dargelegt."
@@ -285,7 +285,7 @@
      "Demnächst (Titel, Art, Datum, Ort, Notiz): für die Liste Demnächst und Erinnerungen",
      "Eigene Feiern (Titel, Art, wessen Feier, Datum, Notiz) und die dort erhaltenen Umschläge: für das Gästebuch in Life Tally Pro",
      "Widget-Zusammenfassung (bis zu 10 anstehende Anlässe mit Titel, Datum, Uhrzeit und Ort sowie bis zu 3 Personen, bei denen Sie dran sind, mit Name, erhaltenem Betrag, Monat und Art, dazu deren Anzahl): für die Widgets von Life Tally Pro. Liegt in einem Speicher auf dem Gerät, den App und Widgets gemeinsam nutzen; ist die Sperre an, ohne Namen, Orte und Uhrzeiten",
-     "App-Einstellungen (ob Sperre und Erinnerungen an sind, Hanja-Beschriftung der Umschläge, Land und Währung der Einträge und ob sie der Geräteregion folgen, Reihenfolge der Personenliste, ob die Statistik nach Monat oder Jahr zeigt, ob Dankestexte den Namen enthalten, eine Kopie der Kaufprüfung für Life Tally Pro, die von Ihnen bearbeiteten Listen für Beziehungen und Arten, das Datum der letzten Sicherungsdatei, wann die App auf diesem Gerät zuerst geöffnet wurde, ob die Einführung, die Hinweise auf dem Startbildschirm und der Hinweis zum Wischen für den Dank gesehen wurden, Markierungen für einmalige Datenbereinigungen): für den Betrieb der App. Einträge wie Personen und Umschläge liegen nicht hier"
+     "App-Einstellungen (ob Sperre und Erinnerungen an sind, Hanja-Beschriftung der Umschläge, Land und Währung der Einträge und ob sie der Geräteregion folgen, Reihenfolge der Personenliste, ob die Statistik nach Monat oder Jahr zeigt, ob Dankestexte den Namen enthalten, eine Kopie der Kaufprüfung für Life Tally Pro, die von Ihnen bearbeiteten Listen für Beziehungen und Arten, das Datum der letzten Sicherungsdatei, wann die App auf diesem Gerät zuerst geöffnet wurde, wie oft Sie einen Dank abgeschlossen haben, wann und in welcher App-Version zuletzt um eine Bewertung gebeten wurde, ob die Einführung, die Hinweise auf dem Startbildschirm und der Hinweis zum Wischen für den Dank gesehen wurden, Markierungen für einmalige Datenbereinigungen): für den Betrieb der App. Einträge wie Personen und Umschläge liegen nicht hier"
     ]
    },
    {
@@ -389,7 +389,8 @@
    {
     "title": "Änderungen dieser Erklärung",
     "paragraphs": [
-     "Ändert sich diese Erklärung, zeigt diese Seite, was sich geändert hat, und das neue Datum des Inkrafttretens."
+     "Ändert sich diese Erklärung, zeigt diese Seite, was sich geändert hat, und das neue Datum des Inkrafttretens.",
+     "2026-12-19: In die verarbeiteten Daten wurden die Werte aufgenommen, die bestimmen, wann um eine Bewertung gebeten wird (wie oft Sie einen Dank abgeschlossen haben sowie wann und in welcher App-Version zuletzt um eine Bewertung gebeten wurde). Das vorige Datum des Inkrafttretens war der 2026-12-17."
     ],
     "bullets": []
    }

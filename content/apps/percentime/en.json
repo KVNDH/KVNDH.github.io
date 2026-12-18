@@ -264,7 +264,7 @@
    "q": "Dates, times and percentages by region",
    "a": [
     "Dates, times and percentages follow your device's language and region. In German, for example, a percentage reads \"53,3 %\". This week starts on the first day of the week set on your device, and the weekday list in Weekly hours starts there too. If your device calendar is Buddhist, Japanese or Republic of China, years on screen use that calendar, and only the decade stays Gregorian.",
-    "On a device with its region set to Japan, the calendar span This fiscal year, starting on April 1, is added. It is there from the first launch, and on a device that already had the app you add it from the plus button with Add Calendar Span. In Thailand, Songkran takes the place of Springs among the life units, and in southern hemisphere regions such as Brazil and Australia, spring is counted from the September equinox. In Indonesia, Malaysia and Singapore, Springs is not offered among the life units, and a timer already set to Springs keeps counting.",
+    "On a device with its region set to Japan, the calendar span This fiscal year, starting on April 1, is added. It is there from the first launch, and on a device that already had the app you add it from the plus button with Add Calendar Span. On a device with its region set to Korea, you can add This school year, starting on March 1, from the same menu. In Thailand, Songkran takes the place of Springs among the life units, and in southern hemisphere regions such as Brazil and Australia, spring is counted from the September equinox. In Indonesia, Malaysia and Singapore, Springs is not offered among the life units, and a timer already set to Springs keeps counting.",
     "When the app is in Chinese, Korean or Vietnamese, the chips in the goal field include the Lunar New Year, which sets the goal to midnight at the start of the next one. When the app is in English and the region is the US, the goal field also has Thanksgiving, Christmas and July 4, each setting the goal to midnight at the start of that day. A new Weekly hours timer opens at 9 AM to 5 PM in the US, Canada, Australia and the UK, and at 9 AM to 6 PM elsewhere."
    ]
   },
@@ -285,7 +285,7 @@
  ],
  "privacy": {
   "title": "Percentime Privacy Policy",
-  "effectiveDate": "2026-10-13",
+  "effectiveDate": "2026-12-19",
   "summary": "Percentime collects no personal data. There is no account and no sign-in, and Apple handles the Pro purchase.",
   "intro": [
    "kvndh (the developer) handles the personal data of users of the Percentime app (the app) as described below."
@@ -309,7 +309,8 @@
      "The month and day of your birthday: used only to count birthdays ahead when you pick that life unit",
      "Whether Pro was bought: used to decide which features open in the app and widgets",
      "What you say when setting a timer by voice: recognized on the device and used only to fill the start, goal and title of a new timer. The audio and the full transcript are not kept; when you tap Save, only the values in the start, goal and title fields go into your timers above (microphone and speech recognition access is optional and asked for once, on first use; if you decline, the typing field and every other feature still work, and you can turn access off in the Settings app)",
-     "Your timer names: shared with Siri and Shortcuts on your device so that Siri understands phrases such as \"Check Work hours in Percentime\". What you say to Siri is handled by Apple's Siri; the app receives only the span or timer chosen and returns the name, progress and time remaining as the answer. The developer receives neither the list of timer names nor what you say to Siri"
+     "Your timer names: shared with Siri and Shortcuts on your device so that Siri understands phrases such as \"Check Work hours in Percentime\". What you say to Siri is handled by Apple's Siri; the app receives only the span or timer chosen and returns the name, progress and time remaining as the answer. The developer receives neither the list of timer names nor what you say to Siri",
+     "Review request record (when the app was installed, how many times you saw a timer of your own reach its goal, and when and on which app version a review was last requested): used to decide when to ask for a review. Not included in iCloud sync"
     ]
    },
    {
@@ -398,6 +399,7 @@
     "title": "Changes to this policy",
     "paragraphs": [
      "If this policy changes, this page will show the new text and its new effective date.",
+     "2026-12-19: Added the review request record to Personal information processed. The previous effective date was 2026-10-13.",
      "2026-10-13: Added to Personal information processed the list of timer names shared with Siri and Shortcuts on the device so that Siri can understand them. The previous effective date was 2026-09-28.",
      "2026-09-28: Added the microphone and speech recognition used for setting a timer by voice to Personal information processed and to Security measures. The previous effective date was 2026-09-20."
     ],
