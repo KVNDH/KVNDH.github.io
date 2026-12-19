@@ -180,7 +180,7 @@
  ],
  "privacy": {
   "title": "Política de Privacidade do OnPace",
-  "effectiveDate": "2026-11-16",
+  "effectiveDate": "2026-12-20",
   "summary": "O OnPace não coleta dados pessoais. Não há conta nem login. Seus trajetos e viagens ficam guardados no seu aparelho, e a busca de lugares, as rotas, a busca de lugares próximos para nomear os checkpoints e a compra do Pro ficam a cargo da Apple.",
   "intro": [
    "kvndh (o desenvolvedor) trata os dados pessoais de quem usa o app OnPace (o app) conforme descrito a seguir."
@@ -203,13 +203,14 @@
      "Histórico de viagens (o horário previsto e o real em cada checkpoint): para as sugestões do “Ajustar pelos trajetos”",
      "O percurso da última viagem (localizações), os momentos em que você alternou entre caminhada e veículo e as marcas que você deixou durante a viagem (horário e nome): para desenhar por onde você passou ao criar um trajeto a partir de uma viagem ou ao ajustar por esta viagem, e para marcar onde você embarcou e desembarcou num trajeto criado a partir de uma viagem",
      "Registro de diagnóstico (localizações e horários, e o tipo de atividade, como caminhar ou andar de carro, com o grau de certeza): para rever como o app se comportou. Ao chegar a 20 MB começa um registro novo (só o anterior é mantido), e a versão publicada não tem como exportá-lo",
-     "Ajustes, se o Pro foi comprado e quando você mesmo escolheu um trajeto pela última vez: para montar o app, decidir quais recursos ficam abertos e escolher o trajeto para a hora do dia"
+     "Ajustes, se o Pro foi comprado e quando você mesmo escolheu um trajeto pela última vez: para montar o app, decidir quais recursos ficam abertos e escolher o trajeto para a hora do dia",
+     "Registro de pedidos de avaliação (quando você usou o app pela primeira vez, quantas vezes chegou no horário e quando foi a última, e quando e em qual versão do app uma avaliação foi pedida pela última vez): para decidir quando pedir uma avaliação. O número de chegadas e o momento de um pedido também ficam no registro de diagnóstico"
     ]
    },
    {
     "title": "Período de retenção",
     "paragraphs": [
-     "O desenvolvedor não guarda dados pessoais. Tudo que está no armazenamento do app some junto com o app. Os trajetos ficam até você apagar, e o histórico de viagens se apaga com “Limpar histórico” nos ajustes do app. Trajetos apagados ficam em “Apagados”, que guarda os três últimos."
+     "O desenvolvedor não guarda dados pessoais. Tudo que está no armazenamento do app some junto com o app. Os trajetos ficam até você apagar, e o histórico de viagens se apaga com “Limpar histórico” nos ajustes do app. Trajetos apagados ficam em “Apagados”, que guarda os três últimos. “Limpar histórico” não apaga o registro de pedidos de avaliação, que some junto com o app."
     ],
     "bullets": []
    },
@@ -244,7 +245,7 @@
    {
     "title": "Medidas de segurança",
     "paragraphs": [
-     "O que o app usa fica em arquivos no armazenamento dele no seu aparelho. O desenvolvedor não tem servidor e o app não usa o iCloud. A localização é pedida só “Durante o Uso do App”; em segundo plano ela é usada só durante um trajeto que você iniciou, e nesse tempo o cartão na Tela Bloqueada fica visível. Os dados de movimento e condicionamento físico servem só para distinguir, durante uma viagem, caminhada de deslocamento em veículo, para que um trajeto criado a partir dessa viagem marque onde você embarcou e desembarcou. Os lembretes de saída que você ativa são notificações locais: criados no aparelho e tocados no aparelho. O som de atraso é um arquivo de som do próprio app, tocado no aparelho."
+     "O que o app usa fica em arquivos no armazenamento dele no seu aparelho. O desenvolvedor não tem servidor e o app não usa o iCloud. A localização é pedida só “Durante o Uso do App”; em segundo plano ela é usada só durante um trajeto que você iniciou, e nesse tempo o cartão na Tela Bloqueada fica visível. Os dados de movimento e condicionamento físico servem só para distinguir, durante uma viagem, caminhada de deslocamento em veículo, para que um trajeto criado a partir dessa viagem marque onde você embarcou e desembarcou. Os lembretes de saída que você ativa são notificações locais: criados no aparelho e tocados no aparelho. O som de atraso é um arquivo de som do próprio app, tocado no aparelho. “Avaliar o OnPace”, nos ajustes do app, abre a página de avaliações da App Store quando você toca nele. A Apple processa as notas e avaliações que você deixa na App Store."
     ],
     "bullets": []
    },
@@ -292,6 +293,7 @@
     "title": "Mudanças nesta política",
     "paragraphs": [
      "Se esta política mudar, esta página trará o novo texto e a nova data de vigência.",
+     "2026-12-20: para os pedidos de avaliação e o “Avaliar o OnPace” da versão 1.0.9, o registro de pedidos de avaliação foi incluído em “Informações tratadas” e “Período de retenção”, e a página de avaliações da App Store, em “Medidas de segurança”. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-11-16.",
      "2026-11-16: a versão 1.0.5 explica com mais detalhe a permissão de movimento, e a frase sobre dados de movimento em “Medidas de segurança” agora diz que eles servem, durante uma viagem, para distinguir caminhada de veículo e marcar onde você embarcou e desembarcou num trajeto criado a partir dessa viagem. Em “Informações tratadas” constam agora os momentos em que você alternou entre caminhada e veículo, que o registro da sua última viagem já guardava. Nenhuma informação pessoal nova é tratada. A data de vigência anterior era 2026-10-15. Também foram acrescentadas as marcas que você deixa durante a viagem e o fato de o registro de diagnóstico manter só o anterior.",
      "2026-10-15: a versão 1.0.2 trocou os alertas de janela de horário pelo som de atraso, e a frase sobre notificações em “Medidas de segurança” foi corrigida. Nenhuma informação pessoal nova é tratada. A data de vigência anterior era 2026-10-02.",
      "2026-10-02: para a versão 1.0.1, o lembrete de saída, os dias e o momento em que você mesmo escolheu um trajeto pela última vez foram incluídos em “Informações tratadas”, a busca no Mapas da Apple de nomes para checkpoints sem nome próprio foi incluída em “Tratamento por prestadores de serviço” e os lembretes de saída foram incluídos em “Medidas de segurança”. A data de vigência anterior era 2026-09-26."

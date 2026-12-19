@@ -1,28 +1,28 @@
 {
  "name": "OnPace",
  "subtitle": "Zu früh oder zu spät je Halt",
- "summary": "An jedem Kontrollpunkt sehen Sie, ob Sie vor Ihrem Plan liegen oder dahinter",
+ "summary": "An jedem Checkpoint sehen Sie, ob Sie vor Ihrem Plan liegen oder dahinter",
  "hero": {
-  "hook": "An jedem Kontrollpunkt sehen Sie, ob Sie vor Ihrem Plan liegen oder dahinter",
-  "shotAlt": "Der Bildschirm von OnPace unterwegs. Wie viele Minuten und Sekunden Sie vor oder hinter dem Plan liegen, steht in großen Ziffern, und Punkte auf einer dünnen Linie zeigen die Kontrollpunkte und Ihren aktuellen Standort."
+  "hook": "An jedem Checkpoint sehen Sie, ob Sie vor Ihrem Plan liegen oder dahinter",
+  "shotAlt": "Der Bildschirm von OnPace unterwegs. Wie viele Minuten und Sekunden Sie vor oder hinter dem Plan liegen, steht in großen Ziffern, und Punkte auf einer dünnen Linie zeigen die Checkpoints und Ihren aktuellen Standort."
  },
  "sections": [
   {
    "layout": "feat",
    "title": "Wie spät, Punkt für Punkt",
    "body": [
-    "Legen Sie fest, wann Sie ein paar Punkte auf Ihrem Weg passieren: Haustür, Straßenecke, Bushaltestelle, Büro. Unterwegs vergleicht OnPace, wo Sie sind, mit der Stelle, an der Sie laut Plan sein sollten, und zeigt den Abstand in großen Minuten und Sekunden. Die App navigiert nicht. Sie sagt Ihnen, ob Sie sich beeilen müssen. Gehen Sie auf einen Kontrollpunkt mit „Früh ist okay“ zu oder auf eine Haltestelle, an der Ihr Bus oder Zug abfährt, sagt eine Zeile wie „Viel Zeit“ oder „Knapp“, ob Sie es im jetzigen Tempo rechtzeitig schaffen. Sobald einige Wege gespeichert sind, richtet sich die erwartete Ankunft am nächsten Kontrollpunkt nach den Abschnittszeiten an ähnlichen Wochentagen und Abfahrtszeiten."
+    "Legen Sie fest, wann Sie ein paar Punkte auf Ihrem Weg passieren: Haustür, Straßenecke, Bushaltestelle, Büro. Unterwegs vergleicht OnPace, wo Sie sind, mit der Stelle, an der Sie laut Plan sein sollten, und zeigt den Abstand in großen Minuten und Sekunden. Die App navigiert nicht. Sie sagt Ihnen, ob Sie sich beeilen müssen. Gehen Sie auf einen Checkpoint mit „Früh ist okay“ zu oder auf eine Haltestelle, an der Ihr Bus oder Zug abfährt, sagt eine Zeile wie „Viel Zeit“ oder „Knapp“, ob Sie es im jetzigen Tempo rechtzeitig schaffen. Sobald einige Wege gespeichert sind, richtet sich die erwartete Ankunft am nächsten Checkpoint nach den Abschnittszeiten an ähnlichen Wochentagen und Abfahrtszeiten."
    ],
    "bullets": [
     "Vorsprung oder Rückstand in Minuten und Sekunden",
-    "Nächster Kontrollpunkt mit Sollzeit",
+    "Nächster Checkpoint mit Sollzeit",
     "Voraussichtliche Ankunft"
    ],
    "visual": {
     "type": "crop",
     "shot": 1,
     "focus": "-250px",
-    "alt": "Der Bildschirm unterwegs. Der Abstand steht in großen Ziffern, daneben der nächste Kontrollpunkt, sein Zeitfenster und die voraussichtliche Ankunft.",
+    "alt": "Der Bildschirm unterwegs. Der Abstand steht in großen Ziffern, daneben der nächste Checkpoint, sein Zeitfenster und die voraussichtliche Ankunft.",
     "caption": "Nahansicht der App"
    }
   },
@@ -30,19 +30,19 @@
    "layout": "feat",
    "title": "Routen aus der Karte oder aus einem Weg",
    "body": [
-    "Wählen Sie Start und Ziel, und Apple Karten findet eine Route zu Fuß oder mit dem Auto; auf längeren Abschnitten werden Kontrollpunkte von selbst gesetzt. Eine Route, die keine Karte kennt, etwa ein Firmenshuttle, legen Sie an, indem Sie sie einmal zurücklegen. Orte, an denen Sie angehalten haben oder ein- und ausgestiegen sind, bleiben als Vorschläge für Kontrollpunkte. Kontrollpunkte, die Sie nicht selbst benennen, tragen den Namen einer nahen Station oder Straße. Abschnitte mit Bus oder U-Bahn legen Sie eigens fest."
+    "Wählen Sie Start und Ziel, und Apple Karten findet eine Route zu Fuß oder mit dem Auto; auf längeren Abschnitten werden Checkpoints von selbst gesetzt. Eine Route, die keine Karte kennt, etwa ein Firmenshuttle, legen Sie an, indem Sie sie einmal zurücklegen. Orte, an denen Sie angehalten haben oder ein- und ausgestiegen sind, bleiben als Vorschläge für Checkpoints. Checkpoints, die Sie nicht selbst benennen, tragen den Namen einer nahen Station oder Straße. Abschnitte mit Bus oder U-Bahn legen Sie eigens fest."
    ],
    "bullets": [
     "Routen zu Fuß und mit dem Auto",
     "Route aus einem selbst zurückgelegten Weg",
-    "Eigenes Zeitfenster für jeden Kontrollpunkt",
+    "Eigenes Zeitfenster für jeden Checkpoint",
     "Abschnitte mit Bus und U-Bahn"
    ],
    "visual": {
     "type": "crop",
     "shot": 2,
     "focus": "-250px",
-    "alt": "Der Bildschirm „Route“. Unter dem Namen der Route zeigt die Karte die Strecke mit nummerierten Kontrollpunkten.",
+    "alt": "Der Bildschirm „Route“. Unter dem Namen der Route zeigt die Karte die Strecke mit nummerierten Checkpoints.",
     "caption": "Nahansicht der App"
    }
   },
@@ -50,7 +50,7 @@
    "layout": "card",
    "title": "Ohne das iPhone herauszuholen",
    "body": [
-    "Ist es Zeit zum Aufbruch, meldet sich die Abfahrtserinnerung, die Sie für die Route eingeschaltet haben; ein Tippen darauf startet diese Route. Unterwegs zeigen die Karte auf dem Sperrbildschirm und die Dynamic Island den Abstand und den nächsten Kontrollpunkt. Auch der Smart Stack der Apple Watch und CarPlay zeigen das auf einer kleinen Karte. Geraten Sie in Verzug, erklingt bis zur fünften Minute zu jeder vollen Minute ein Ton, mit so vielen Noten wie Minuten, sodass Sie schon am Klang hören, wie spät Sie dran sind. Sind Sie früh, bleibt es still. Öffnen Sie die App oder starten Sie über das Kontrollzentrum oder Siri, ohne eine Route zu nennen, wählt OnPace die Route zur Tageszeit; zwei Minuten nach der Ankunft endet der Weg von selbst."
+    "Ist es Zeit zum Aufbruch, meldet sich die Abfahrtserinnerung, die Sie für die Route eingeschaltet haben; ein Tippen darauf startet diese Route. Unterwegs zeigen die Karte auf dem Sperrbildschirm und die Dynamic Island den Abstand und den nächsten Checkpoint. Auch der Smart Stack der Apple Watch und CarPlay zeigen das auf einer kleinen Karte. Geraten Sie in Verzug, erklingt bis zur fünften Minute zu jeder vollen Minute ein Ton, mit so vielen Noten wie Minuten, sodass Sie schon am Klang hören, wie spät Sie dran sind. Sind Sie früh, bleibt es still. Öffnen Sie die App oder starten Sie über das Kontrollzentrum oder Siri, ohne eine Route zu nennen, wählt OnPace die Route zur Tageszeit; zwei Minuten nach der Ankunft endet der Weg von selbst."
    ],
    "bullets": [
     "Abfahrtserinnerung für jede Route",
@@ -61,16 +61,16 @@
   },
   {
    "layout": "card",
-   "title": "Auf dem iPad bekommen Karte und Kontrollpunkte mehr Platz",
+   "title": "Auf dem iPad bekommen Karte und Checkpoints mehr Platz",
    "body": [
-    "Auf dem iPad und auf dem breiten Bildschirm eines aufgeklappten faltbaren iPhone steht die große Zahl in der Mitte des Wegbildschirms, links und rechts daneben der nächste Kontrollpunkt und die erwartete Ankunft. Auf der Spur darunter stehen die Namen der Kontrollpunkte, und die Karte nutzt die ganze Bildschirmbreite. Der Routenbildschirm teilt sich in zwei Seiten, sodass Sie Kontrollpunkte mit Blick auf die Karte bearbeiten."
+    "Auf dem iPad und auf dem breiten Bildschirm eines aufgeklappten faltbaren iPhone steht die große Zahl in der Mitte des Wegbildschirms, links und rechts daneben der nächste Checkpoint und die erwartete Ankunft. Auf der Spur darunter stehen die Namen der Checkpoints, und die Karte nutzt die ganze Bildschirmbreite. Der Routenbildschirm teilt sich in zwei Seiten, sodass Sie Checkpoints mit Blick auf die Karte bearbeiten."
    ],
    "bullets": [],
    "visual": {
     "type": "chips",
     "items": [
      "iPad hoch und quer",
-     "Spur mit Namen der Kontrollpunkte",
+     "Spur mit Namen der Checkpoints",
      "Routenbildschirm mit Liste und Karte nebeneinander"
     ]
    }
@@ -79,7 +79,7 @@
    "layout": "card",
    "title": "Aus Ihren Wegen abgestimmt",
    "body": [
-    "Jeder Weg fügt echte Zeiten hinzu. Abschnittszeiten zählen ab dem Moment, in dem Sie tatsächlich losgegangen sind, und ein später Aufbruch wird getrennt gezählt. Waren Sie zu spät, weil Sie spät losgegangen sind, sagt OnPace genau das, statt eine frühere Abfahrt vorzuschlagen. Die App nimmt den Median Ihrer letzten Wege, schlägt mit Pin-Nummer vor, einen Kontrollpunkt zu verschieben, an dem Sie immer zu spät sind, oder einen zu knappen Abschnitt zu lockern, und zeigt Abschnitte, die an bestimmten Wochentagen oder zu bestimmten Abfahrtszeiten länger dauern. „Deine letzte Fahrt“ auf dem Startbildschirm zeigt, wie spät Sie losgegangen sind und wie lange der Weg gedauert hat. Hat ein Weg trotz pünktlichem Aufbruch länger gedauert als geplant, steht es allen offen, die Abfahrt anhand dieses einen Wegs vorzuziehen."
+    "Jeder Weg fügt echte Zeiten hinzu. Abschnittszeiten zählen ab dem Moment, in dem Sie tatsächlich losgegangen sind, und ein später Aufbruch wird getrennt gezählt. Waren Sie zu spät, weil Sie spät losgegangen sind, sagt OnPace genau das, statt eine frühere Abfahrt vorzuschlagen. Die App nimmt den Median Ihrer letzten Wege, schlägt mit Pin-Nummer vor, einen Checkpoint zu verschieben, an dem Sie immer zu spät sind, oder einen zu knappen Abschnitt zu lockern, und zeigt Abschnitte, die an bestimmten Wochentagen oder zu bestimmten Abfahrtszeiten länger dauern. „Deine letzte Fahrt“ auf dem Startbildschirm zeigt, wie spät Sie losgegangen sind und wie lange der Weg gedauert hat. Hat ein Weg trotz pünktlichem Aufbruch länger gedauert als geplant, steht es allen offen, die Abfahrt anhand dieses einen Wegs vorzuziehen."
    ],
    "bullets": [],
    "visual": {
@@ -98,7 +98,7 @@
   "title": "Routen ohne Obergrenze,\nZeiten aus Ihren Wegen und Tage je Route",
   "items": [
    "Routen ohne Obergrenze (zum Start sind es zwei)",
-   "„An Fahrten anpassen“: Vorschläge auf die Zeiten der Kontrollpunkte anwenden",
+   "„An Fahrten anpassen“: Vorschläge auf die Zeiten der Checkpoints anwenden",
    "Tage für jede Route: Abfahrtserinnerungen und die automatische Auswahl richten sich danach"
   ]
  },
@@ -142,25 +142,25 @@
   {
    "q": "Bus- und U-Bahn-Abschnitte",
    "a": [
-    "Wählen Sie beim Bearbeiten eines Kontrollpunkts oder in „Auf der Karte bearbeiten“ unter „Bis zum nächsten Checkpoint“ „Bus“ oder „U-Bahn“. Auf diesen Abschnitten gilt der Abstand beim Einsteigen bis zum Aussteigen weiter, auch wenn unter der Erde das Signal abbricht. Echtzeitdaten zu Bus und U-Bahn werden nicht genutzt."
+    "Wählen Sie beim Bearbeiten eines Checkpoints oder in „Auf der Karte bearbeiten“ unter „Bis zum nächsten Checkpoint“ „Bus“ oder „U-Bahn“. Auf diesen Abschnitten gilt der Abstand beim Einsteigen bis zum Aussteigen weiter, auch wenn unter der Erde das Signal abbricht. Echtzeitdaten zu Bus und U-Bahn werden nicht genutzt."
    ]
   },
   {
    "q": "Warten an einer Haltestelle",
    "a": [
-    "Setzen Sie zwei Kontrollpunkte an dieselbe Stelle mit auseinanderliegenden Zeiten, dann entsteht ein Warteabschnitt. Sind Sie früh da, steht bis zur Abfahrtszeit „Hier warten“. Auf der Routenkarte werden überlappende Pins zusammengefasst. Tippen Sie darauf, zoomt die Karte heran, bis sie sich trennen."
+    "Setzen Sie zwei Checkpoints an dieselbe Stelle mit auseinanderliegenden Zeiten, dann entsteht ein Warteabschnitt. Sind Sie früh da, steht bis zur Abfahrtszeit „Hier warten“. Auf der Routenkarte werden überlappende Pins zusammengefasst. Tippen Sie darauf, zoomt die Karte heran, bis sie sich trennen."
    ]
   },
   {
    "q": "Vorschläge in „An Fahrten anpassen“",
    "a": [
-    "Tippen Sie auf dem Routenbildschirm auf die Zeile „An Fahrten anpassen“ unter der Karte, dann sehen Sie Vorschläge und „Gut zu wissen“. Abschnittszeiten zählen ab dem Moment, in dem Sie tatsächlich losgegangen sind. Ein später Aufbruch wird getrennt angezeigt, etwa als „Du fährst meist 7 Min. zu spät los“, zusammen mit der Ankunftszeit bei pünktlichem Aufbruch. Unterschiede nach Wochentag oder Abfahrtszeit erscheinen erst, wenn diese Gruppe 3 oder mehr Wege hat. Vorschläge nennen Kontrollpunkte mit ihrer Pin-Nummer, etwa #3, und ein Tippen zeigt die Änderung, bevor Sie sie übernehmen. Die Vorschläge sieht jeder. Sie zu übernehmen gehört zu Pro."
+    "Tippen Sie auf dem Routenbildschirm auf die Zeile „An Fahrten anpassen“ unter der Karte, dann sehen Sie Vorschläge und „Gut zu wissen“. Abschnittszeiten zählen ab dem Moment, in dem Sie tatsächlich losgegangen sind. Ein später Aufbruch wird getrennt angezeigt, etwa als „Du fährst meist 7 Min. zu spät los“, zusammen mit der Ankunftszeit bei pünktlichem Aufbruch. Unterschiede nach Wochentag oder Abfahrtszeit erscheinen erst, wenn diese Gruppe 3 oder mehr Wege hat. Vorschläge nennen Checkpoints mit ihrer Pin-Nummer, etwa #3, und ein Tippen zeigt die Änderung, bevor Sie sie übernehmen. Die Vorschläge sieht jeder. Sie zu übernehmen gehört zu Pro."
    ]
   },
   {
-   "q": "Eine Route oder einen Kontrollpunkt aus Versehen gelöscht",
+   "q": "Eine Route oder einen Checkpoint aus Versehen gelöscht",
    "a": [
-    "„Zuletzt gelöscht“ auf dem Startbildschirm der App behält die letzten drei gelöschten Routen. Tippen Sie auf „Wiederherstellen“, um eine zurückzuholen. Eine zurückgeholte Route zählt wieder zu Ihren Routen. Das Entfernen eines Kontrollpunkts, „Alle löschen“, „Gefahrenen Weg verwenden“ und das Übernehmen eines Zeitplans oder Vorschlags lassen sich einmal mit „Widerrufen“ oben auf dem Routenbildschirm zurücknehmen. Nach dem Beenden der App geht das nicht mehr."
+    "„Zuletzt gelöscht“ auf dem Startbildschirm der App behält die letzten drei gelöschten Routen. Tippen Sie auf „Wiederherstellen“, um eine zurückzuholen. Eine zurückgeholte Route zählt wieder zu Ihren Routen. Das Entfernen eines Checkpoints, „Alle löschen“, „Gefahrenen Weg verwenden“ und das Übernehmen eines Zeitplans oder Vorschlags lassen sich einmal mit „Widerrufen“ oben auf dem Routenbildschirm zurücknehmen. Nach dem Beenden der App geht das nicht mehr."
    ]
   },
   {
@@ -172,7 +172,7 @@
   {
    "q": "OnPace auf dem iPad und einem faltbaren iPhone",
    "a": [
-    "Auf dem iPad und auf dem breiten Bildschirm eines aufgeklappten faltbaren iPhone steht die große Zahl in der Mitte des Wegbildschirms, links und rechts daneben der nächste Kontrollpunkt und die erwartete Ankunft. Auf der Spur darunter stehen die Namen der Kontrollpunkte; reicht der Platz nicht, nur Start, Ziel und der nächste Kontrollpunkt. Die Karte nutzt die ganze Bildschirmbreite. Hat der Bildschirm seitlich einen Systemstreifen, stehen die Markierungen „Einsteigen“, „Aussteigen“, „Hinein“, „Hinaus“ und „Sonstiges“ senkrecht in diesem Streifen, sonst unten auf dem Bildschirm.",
+    "Auf dem iPad und auf dem breiten Bildschirm eines aufgeklappten faltbaren iPhone steht die große Zahl in der Mitte des Wegbildschirms, links und rechts daneben der nächste Checkpoint und die erwartete Ankunft. Auf der Spur darunter stehen die Namen der Checkpoints; reicht der Platz nicht, nur Start, Ziel und der nächste Checkpoint. Die Karte nutzt die ganze Bildschirmbreite. Hat der Bildschirm seitlich einen Systemstreifen, stehen die Markierungen „Einsteigen“, „Aussteigen“, „Hinein“, „Hinaus“ und „Sonstiges“ senkrecht in diesem Streifen, sonst unten auf dem Bildschirm.",
     "Der Routenbildschirm teilt sich in zwei Seiten: quer links die Liste und rechts die Karte, hochkant oben die Karte und darunter die Liste. Beim Erstellen oder Bearbeiten einer Route auf der Karte öffnet sich die Karte im Vollbild; das Bedienfeld steht quer neben der Karte und hochkant darunter.",
     "Zugeklappt und hochkant stehen die Kartentaste und die Markierungen im Systemstreifen, sodass die Karte auf den ersten Bildschirm passt. Zugeklappt oder in einem schmal gezogenen Fenster auf dem iPad nutzt die App das iPhone-Layout."
    ]
@@ -180,8 +180,8 @@
  ],
  "privacy": {
   "title": "OnPace Datenschutzerklärung",
-  "effectiveDate": "2026-11-16",
-  "summary": "OnPace erhebt keine personenbezogenen Daten. Es gibt kein Konto und keine Anmeldung. Routen und Wege liegen auf Ihrem Gerät, und Ortssuche, Routenplanung, die Suche nach Orten in der Nähe für Namen von Kontrollpunkten und den Kauf von Pro übernimmt Apple.",
+  "effectiveDate": "2026-12-20",
+  "summary": "OnPace erhebt keine personenbezogenen Daten. Es gibt kein Konto und keine Anmeldung. Routen und Wege liegen auf Ihrem Gerät, und Ortssuche, Routenplanung, die Suche nach Orten in der Nähe für Namen von Checkpoints und den Kauf von Pro übernimmt Apple.",
   "intro": [
    "kvndh (der Entwickler) verarbeitet personenbezogene Daten der Nutzerinnen und Nutzer der App OnPace (die App) wie folgt."
   ],
@@ -199,17 +199,18 @@
      "Der Entwickler erhebt keine personenbezogenen Daten. Die App arbeitet mit den unten genannten Daten, die alle im Speicher der App auf Ihrem Gerät bleiben. Der Entwickler erhält nichts davon."
     ],
     "bullets": [
-     "Routen (Name; Name, Ort und Zeit jedes Kontrollpunkts; Zeitfenster; Verlauf der Strecke; Abfahrtserinnerung und Tage): um Vorsprung oder Rückstand zu berechnen und Abfahrtserinnerungen zu stellen",
-     "Wegverlauf (geplante und tatsächliche Zeit an jedem Kontrollpunkt): für die Vorschläge von „An Fahrten anpassen“",
+     "Routen (Name; Name, Ort und Zeit jedes Checkpoints; Zeitfenster; Verlauf der Strecke; Abfahrtserinnerung und Tage): um Vorsprung oder Rückstand zu berechnen und Abfahrtserinnerungen zu stellen",
+     "Wegverlauf (geplante und tatsächliche Zeit an jedem Checkpoint): für die Vorschläge von „An Fahrten anpassen“",
      "Die Spur Ihres letzten Wegs (Standorte), die Zeitpunkte, an denen Sie zwischen Gehen und Fahren gewechselt haben, und die während des Wegs gesetzten Markierungen (Zeit und Name): um den zurückgelegten Weg zu zeichnen, wenn Sie eine Route aus einem Weg anlegen oder nach diesem Weg abstimmen, und um in einer Route aus einem Weg Ein- und Ausstiege zu markieren",
      "Diagnoseprotokoll (Standorte und Zeiten, Art der Bewegung wie Gehen oder Fahren mit ihrer Sicherheit): um das Verhalten der App nachzuvollziehen. Bei 20 MB beginnt ein neues Protokoll, nur das vorherige bleibt erhalten, und die veröffentlichte Version kann es nicht exportieren",
-     "Einstellungen, ob Pro gekauft wurde, und wann Sie zuletzt selbst eine Route gewählt haben: für den Aufbau der App, die verfügbaren Funktionen und die Wahl der Route zur Tageszeit"
+     "Einstellungen, ob Pro gekauft wurde, und wann Sie zuletzt selbst eine Route gewählt haben: für den Aufbau der App, die verfügbaren Funktionen und die Wahl der Route zur Tageszeit",
+     "Vermerk zu Bewertungsanfragen (wann Sie die App zuerst genutzt haben, wie oft Sie pünktlich angekommen sind und wann zuletzt sowie wann und in welcher App-Version zuletzt um eine Bewertung gebeten wurde): um zu entscheiden, wann um eine Bewertung gebeten wird. Die Zahl der Ankünfte und der Zeitpunkt einer Anfrage stehen auch im Diagnoseprotokoll"
     ]
    },
    {
     "title": "Aufbewahrungsdauer",
     "paragraphs": [
-     "Der Entwickler hält keine personenbezogenen Daten. Alles im Speicher der App wird mit der App gelöscht. Routen bleiben, bis Sie sie löschen, und den Wegverlauf löschen Sie mit „Verlauf löschen“ in den Einstellungen der App. Gelöschte Routen warten in „Zuletzt gelöscht“, das die letzten drei behält."
+     "Der Entwickler hält keine personenbezogenen Daten. Alles im Speicher der App wird mit der App gelöscht. Routen bleiben, bis Sie sie löschen, und den Wegverlauf löschen Sie mit „Verlauf löschen“ in den Einstellungen der App. Gelöschte Routen warten in „Zuletzt gelöscht“, das die letzten drei behält. Den Vermerk zu Bewertungsanfragen löscht „Verlauf löschen“ nicht; er wird mit der App gelöscht."
     ],
     "bullets": []
    },
@@ -223,7 +224,7 @@
    {
     "title": "Auftragsverarbeitung",
     "paragraphs": [
-     "Es wird keine Verarbeitung ausgelagert. Den Kauf von OnPace Pro wickelt Apple im App Store ab, Zahlungsdaten folgen der Datenschutzerklärung von Apple. Ortssuche, Routen zu Fuß und mit dem Auto und die Karte übernimmt Apple Karten, ebenfalls nach der Datenschutzerklärung von Apple. Kontrollpunkte, die Sie nicht selbst benannt haben und die nur eine Nummer wie „Checkpoint 3“ tragen, benennt die App nach einer nahen Station oder Straße; dazu sucht sie anhand ihres Orts in Apple Karten nach Orten und der Adresse in der Nähe. Das gilt für Kontrollpunkte, die die App gesetzt hat, die Sie ohne Namen auf der Karte gesetzt oder mit „Aktuellen Standort hinzufügen“ hinzugefügt haben und die aus einem Weg entstanden sind. Beim Öffnen der App sucht sie auch für solche Kontrollpunkte auf früher angelegten Routen. Der Entwickler erhält weder Zahlungsmittel noch Daten Ihres Apple Accounts noch das, wonach Sie suchen."
+     "Es wird keine Verarbeitung ausgelagert. Den Kauf von OnPace Pro wickelt Apple im App Store ab, Zahlungsdaten folgen der Datenschutzerklärung von Apple. Ortssuche, Routen zu Fuß und mit dem Auto und die Karte übernimmt Apple Karten, ebenfalls nach der Datenschutzerklärung von Apple. Checkpoints, die Sie nicht selbst benannt haben und die nur eine Nummer wie „Checkpoint 3“ tragen, benennt die App nach einer nahen Station oder Straße; dazu sucht sie anhand ihres Orts in Apple Karten nach Orten und der Adresse in der Nähe. Das gilt für Checkpoints, die die App gesetzt hat, die Sie ohne Namen auf der Karte gesetzt oder mit „Aktuellen Standort hinzufügen“ hinzugefügt haben und die aus einem Weg entstanden sind. Beim Öffnen der App sucht sie auch für solche Checkpoints auf früher angelegten Routen. Der Entwickler erhält weder Zahlungsmittel noch Daten Ihres Apple Accounts noch das, wonach Sie suchen."
     ],
     "bullets": []
    },
@@ -244,7 +245,7 @@
    {
     "title": "Maßnahmen zur Sicherheit",
     "paragraphs": [
-     "Was die App nutzt, liegt als Dateien im Speicher der App auf Ihrem Gerät. Der Entwickler betreibt keinen Server, und die App nutzt kein iCloud. Den Standort fragt die App nur „Beim Verwenden der App“ an; im Hintergrund nutzt sie ihn nur während eines Wegs, den Sie gestartet haben, und so lange bleibt die Karte auf dem Sperrbildschirm sichtbar. Bewegungs- und Fitnessdaten dienen nur dazu, während eines Wegs Gehen und Fahren zu unterscheiden, damit eine Route aus diesem Weg zeigen kann, wo Sie ein- und ausgestiegen sind. Die Abfahrtserinnerungen, die Sie einschalten, sind lokale Mitteilungen: auf dem Gerät erzeugt und auf dem Gerät zugestellt. Der Ton bei Verspätung ist eine Tondatei in der App und wird auf dem Gerät abgespielt."
+     "Was die App nutzt, liegt als Dateien im Speicher der App auf Ihrem Gerät. Der Entwickler betreibt keinen Server, und die App nutzt kein iCloud. Den Standort fragt die App nur „Beim Verwenden der App“ an; im Hintergrund nutzt sie ihn nur während eines Wegs, den Sie gestartet haben, und so lange bleibt die Karte auf dem Sperrbildschirm sichtbar. Bewegungs- und Fitnessdaten dienen nur dazu, während eines Wegs Gehen und Fahren zu unterscheiden, damit eine Route aus diesem Weg zeigen kann, wo Sie ein- und ausgestiegen sind. Die Abfahrtserinnerungen, die Sie einschalten, sind lokale Mitteilungen: auf dem Gerät erzeugt und auf dem Gerät zugestellt. Der Ton bei Verspätung ist eine Tondatei in der App und wird auf dem Gerät abgespielt. „OnPace bewerten“ in den Einstellungen der App öffnet die Rezensionsseite im App Store, wenn Sie darauf tippen. Bewertungen und Rezensionen im App Store verarbeitet Apple."
     ],
     "bullets": []
    },
@@ -292,9 +293,10 @@
     "title": "Änderungen dieser Erklärung",
     "paragraphs": [
      "Ändert sich diese Erklärung, stehen der neue Text und das neue Datum des Inkrafttretens auf dieser Seite.",
+     "2026-12-20: Für die Bewertungsanfragen und „OnPace bewerten“ in Version 1.0.9 wurde der Vermerk zu Bewertungsanfragen unter „Verarbeitete Daten“ und „Aufbewahrungsdauer“ ergänzt und die Rezensionsseite im App Store unter „Maßnahmen zur Sicherheit“. Was der Entwickler erhebt oder an Dritte weitergibt, hat sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-11-16.",
      "2026-11-16: Version 1.0.5 erklärt die Freigabe für Bewegungsdaten genauer; der Satz zu Bewegungsdaten unter „Maßnahmen zur Sicherheit“ sagt jetzt, dass sie während eines Wegs Gehen und Fahren unterscheiden, damit eine Route aus diesem Weg Ein- und Ausstiege markieren kann. Unter „Verarbeitete Daten“ stehen nun auch die Zeitpunkte der Wechsel zwischen Gehen und Fahren, die schon bisher mit Ihrem letzten Weg gespeichert wurden. Es werden keine neuen Daten verarbeitet. Das vorherige Datum des Inkrafttretens war der 2026-10-15. Ergänzt wurden außerdem die während eines Wegs gesetzten Markierungen und dass vom Diagnoseprotokoll nur das vorherige erhalten bleibt.",
      "2026-10-15: Mit Version 1.0.2 wurden die Hinweise zum Zeitfenster durch den Ton bei Verspätung ersetzt; der Satz zu Mitteilungen unter „Maßnahmen zur Sicherheit“ wurde angepasst. Es werden keine neuen Daten verarbeitet. Das vorherige Datum des Inkrafttretens war der 2026-10-02.",
-     "2026-10-02: Für Version 1.0.1 wurden Abfahrtserinnerung, Tage und der Zeitpunkt, zu dem Sie zuletzt selbst eine Route gewählt haben, unter „Verarbeitete Daten“ ergänzt, die Suche nach Namen in Apple Karten für Kontrollpunkte ohne eigenen Namen unter „Auftragsverarbeitung“ und Abfahrtserinnerungen unter „Maßnahmen zur Sicherheit“. Das vorherige Datum des Inkrafttretens war der 2026-09-26."
+     "2026-10-02: Für Version 1.0.1 wurden Abfahrtserinnerung, Tage und der Zeitpunkt, zu dem Sie zuletzt selbst eine Route gewählt haben, unter „Verarbeitete Daten“ ergänzt, die Suche nach Namen in Apple Karten für Checkpoints ohne eigenen Namen unter „Auftragsverarbeitung“ und Abfahrtserinnerungen unter „Maßnahmen zur Sicherheit“. Das vorherige Datum des Inkrafttretens war der 2026-09-26."
     ],
     "bullets": []
    }
