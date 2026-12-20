@@ -113,6 +113,7 @@
  "shots": [
   "2026-11-26 1.1.3: shots/{ko,en}/01, 02 를 DailyLeft build/site-113/{ko,en}/1-today, 2-calendar(1320x2868, IBM Plex, 상태 문구가 사용 줄 오른쪽인 1.1.3 화면)로 바꿈(import_assets.py 와 같은 -strip -resize 660x -quality 80). 03 은 site-113 3-widgets 의 중간 위젯이 1.1.3 에 없는 요일 붙은 일시(다음 판)를 보여 site-112 그대로(Commander 지시). 절 그림 자리(focus -100px, -282px)는 새 그림에서도 같은 곳을 보임(400px 폭으로 잘라 대조). iPad 그림 없음",
   "2026-11-26 1.1.3 iPad: shots/{ko,en}/04 = DailyLeft build/site-113/ipad/{ko,en-US}/02-calendar.png(13형 세로 2064x2752, 1.1.3 화면, 11월 23일을 고른 넓은 화면, 광고 동의 창 없음). import_assets.py 가 폭 2000px 넘는 세로 그림도 1320px 폭으로. iPad 절(5절)을 card(chips)에서 feat 로, chips 셋을 불릿으로, focus -262px, focusW 620px 로 막대부터 고른 날 거래까지 보인다. 다른 언어는 en 그림",
-  "2026-12-21 1.2.1: shots/en/05 = DailyLeft tmp/site-1.2.1/iphone/memo-sheet.png(거래 'Bookstore'를 눌러 연 입력 창, 메모 'Team lunch', 영어 시뮬레이터). 새 feat 절 crop focus -242px, focusW 400px 로 사용 줄부터 입력 창과 키보드 윗줄까지. ko 그림 없음(ko 페이지도 en 05)"
+  "2026-12-21 1.2.1: shots/en/05 = DailyLeft tmp/site-1.2.1/iphone/memo-sheet.png(거래 'Bookstore'를 눌러 연 입력 창, 메모 'Team lunch', 영어 시뮬레이터). 새 feat 절 crop focus -242px, focusW 400px 로 사용 줄부터 입력 창과 키보드 윗줄까지. ko 그림 없음(ko 페이지도 en 05)",
+  "2026-12-21 1.2.1 ko: shots/ko/05 = DailyLeft tmp/site-1.2.1/ko/iphone/edit-bar.png(한국어 시뮬레이터, 거래 '편의점'을 눌러 연 입력 창, 메모 '도시락과 음료'). 띠 자리가 en 05 와 같아 focus -242px 그대로. ko 페이지는 이제 ko 05"
  ]
 }
