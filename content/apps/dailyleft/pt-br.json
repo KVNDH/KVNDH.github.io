@@ -81,6 +81,26 @@
   },
   {
    "layout": "feat",
+   "title": "Edite as transações que você registrou",
+   "body": [
+    "Toque em uma transação na tela principal e uma pequena barra de entrada abre acima do teclado. Mude o nome e o valor na linha de cima e a nota na de baixo, e toque em “Salvar”. Ao mudar o valor, o saldo, o valor diário, o calendário e os widgets são recalculados com o novo valor."
+   ],
+   "bullets": [
+    "Edição do nome e do valor",
+    "Uma nota em cada transação",
+    "Recalculado com o novo valor"
+   ],
+   "visual": {
+    "type": "crop",
+    "shot": 5,
+    "focus": "-242px",
+    "alt": "A barra de entrada que abre ao tocar em uma transação. Em cima ficam o nome e o valor, embaixo um campo de nota e “Salvar”, e abaixo o teclado.",
+    "caption": "Tela do app, ampliada",
+    "focusW": "400px"
+   }
+  },
+  {
+   "layout": "feat",
    "title": "No iPad, você vê o dinheiro restante e o calendário em tamanho grande",
    "body": [
     "No iPad, o número grande, a barra do período e o calendário da tela principal ficam um embaixo do outro no centro da tela. Na horizontal, no lugar do calendário, os dias do período aparecem em uma linha, e tocar em um dia mostra na hora quanto você gastou e as transações daquele dia. A tela larga de um iPhone dobrável aberto usa o mesmo layout, e a Tela de Início do iPad pode ter widgets grandes."
@@ -219,6 +239,14 @@
    ]
   },
   {
+   "q": "Editar uma transação e adicionar uma nota",
+   "a": [
+    "Toque em uma transação na tela principal e uma barra de entrada abre acima do teclado. Mude o nome e o valor na linha de cima e a nota na de baixo, e toque em “Salvar”. “Salvar” fica desativado se nada mudou ou se o valor está vazio. Deslize a barra para baixo ou toque fora dela para fechar sem salvar.",
+    "Ao mudar o valor, o saldo, o valor diário, o calendário, os resumos do período e os widgets são recalculados com o novo valor. Um cancelamento ou reembolso continua sendo um cancelamento, e só o valor muda. A data e a forma de registro ficam iguais, e uma transação registrada a partir de uma mensagem não é registrada de novo se a mesma mensagem chegar depois da edição.",
+    "Uma nota pode ter até 60 caracteres e aparece abaixo da data na lista de transações. Apague a nota e salve para removê-la. Em uma linha de “Ajuste de saldo” não dá para mudar o nome nem o valor, mas dá para deixar uma nota."
+   ]
+  },
+  {
    "q": "Widgets",
    "a": [
     "Os widgets da Tela de Início vêm nos tamanhos pequeno e médio. Eles mostram o dinheiro restante e o que você pode gastar hoje, e o tamanho médio também lista as suas 3 transações mais recentes, com data, dia da semana e hora.",
@@ -254,7 +282,7 @@
    "a": [
     "Com o DailyLeft Pro, um período passado mostra um “Resumo do Período” abaixo do número grande: o que você gastou e o número de pagamentos, a média diária, o dia de maior gasto, o lugar de maior gasto, o dinheiro transferido, que sobrou ou que passou do orçamento, e a diferença em relação ao período anterior. Ele não aparece em um período sem pagamentos.",
     "Ative “Saldo abaixo de 10%” e “Acima do valor de hoje” em “Alertas de Saldo”, nos Ajustes. Na primeira vez, o iOS pergunta se você permite notificações. Você recebe um alerta quando um pagamento registrado cruza o limite, e um orçamento diário só recebe “Acima do valor de hoje”. Se você não permitiu notificações, ative as notificações do DailyLeft no app Ajustes do iOS.",
-    "Ative “Lembrete Diário” nos Ajustes para receber uma vez por dia, no horário que você definir, o valor de hoje ou o saldo. O horário fica em “Horário do Lembrete”, e o valor é escolhido em “Valor a Mostrar”. Um orçamento diário mostra o valor de hoje mesmo que você escolha “Saldo”. Com vários orçamentos, chega um lembrete para cada um.",
+    "Ative “Lembrete Diário” nos Ajustes para receber uma vez por dia, no horário que você definir, o valor de hoje ou o saldo. O horário fica em “Horário do Lembrete”, e o valor é escolhido em “Valor a Mostrar”. Um orçamento diário mostra o valor de hoje mesmo que você escolha “Saldo”. Com vários orçamentos, chega um lembrete para cada um. Nenhum lembrete chega nos dias que você tirou no calendário nem nos fins de semana e feriados que “Contar Só Dias de Semana” deixa de fora.",
     "Sempre que você abre o app ou registra um pagamento, os lembretes dos próximos 14 dias são programados de novo no seu aparelho. Se você passar mais de 14 dias sem abrir o app e nenhum pagamento for registrado pelos Atalhos, os lembretes param de chegar depois disso."
    ]
   },
@@ -306,7 +334,7 @@
  ],
  "privacy": {
   "title": "Política de Privacidade do DailyLeft",
-  "effectiveDate": "2026-12-19",
+  "effectiveDate": "2026-12-21",
   "summary": "Os registros do app ficam salvos em um arquivo no seu aparelho, e o desenvolvedor não recebe esse arquivo. Se você estiver conectado ao iCloud e o “Backup do iCloud” estiver ativado nos Ajustes, um backup desses registros também fica no seu próprio iCloud para que eles voltem se você reinstalar o app, e o desenvolvedor também não recebe esse backup. Se você decidir enviar um e-mail de reporte de mensagem, o desenvolvedor o recebe. Ele é usado só para ensinar esse formato de mensagem ao app e para responder. Ele é excluído sem demora depois que o desenvolvedor decide se acrescenta ou não esse formato ao app, e no máximo 1 ano depois de recebido. Os anúncios em banner vêm do Google AdMob, que trata informações do aparelho como o identificador de publicidade. A Apple processa o pagamento e a restauração do DailyLeft Pro. Os alertas de saldo, os lembretes diários e as notificações de registro de uma automação de Atalhos são notificações que o seu aparelho cria e mostra, e o desenvolvedor não recebe o conteúdo delas.",
   "intro": [
    "kvndh (a seguir, o desenvolvedor) trata as informações pessoais de quem usa o app DailyLeft (a seguir, o app) conforme a Lei de Proteção de Informações Pessoais da Coreia, como exposto abaixo."
@@ -332,7 +360,7 @@
     "bullets": [
      "Ajustes do orçamento (tipo, moeda e valor do orçamento, dia de início do período, a regra do período de cálculo e o dia em que ela mudou pela última vez, Contar só dias úteis, O que fazer com o que sobra, a unidade do valor diário, o dia a partir do qual a transferência é contada e o dinheiro transferido para esse período, se os pagamentos passam acima do orçamento, como chegam os avisos de pagamento, dias retirados no calendário, o valor do Efeito febre (Pega fogo a partir de) se estiver ativado): usados para calcular o dinheiro restante e o valor diário, guardados separadamente para cada orçamento se você usar vários",
      "4 últimos dígitos do cartão (se informados, por orçamento): usados para registrar uma mensagem de pagamento no orçamento certo e deixar de fora as mensagens de outros cartões",
-     "Transações (data, valor, estabelecimento ou nota, hora em que entraram no app, como foram registradas): usadas para calcular o dinheiro restante e para a lista de transações",
+     "Transações (data, valor, estabelecimento ou nota, uma nota deixada ao tocar na transação, hora em que entraram no app, como foram registradas): usadas para calcular o dinheiro restante e para a lista de transações",
      "O texto original das mensagens de pagamento registradas: guardado como está no arquivo salvo e usado para que a mesma mensagem não seja registrada duas vezes. Pode incluir parte do nome de quem aprovou o pagamento (por exemplo, H*D), o estabelecimento, os 4 últimos dígitos do cartão, o valor e a hora",
      "A lista de orçamentos (se você adicionou orçamentos com o DailyLeft Pro: nomes dos orçamentos e um identificador interno que o app atribui): usada para distinguir os orçamentos e mostrar os nomes",
      "O último saldo visto e quando (por orçamento), o último orçamento visto, quando foi mostrado pela última vez um aviso de registro em outro orçamento, uma marca de primeira abertura, o dia em que uma comemoração foi mostrada e se o calendário está expandido: usados para desenhar a tela",
@@ -341,7 +369,7 @@
      "Se os alertas de saldo estão ativados (“Saldo abaixo de 10%”, “Acima do valor de hoje”): usado para decidir se um alerta é enviado depois que um pagamento é registrado",
      "Ajustes do lembrete diário (se está ativado, o horário e se mostra “Valor de Hoje” ou “Saldo”): usados para programar os lembretes diários",
      "Estado do backup no iCloud (um valor aleatório que o app cria para distinguir esta instalação, se ela está ligada ao backup, quando restaurou do backup pela última vez): usado para não sobrescrever nem apagar um backup que outro aparelho enviou",
-     "Registro de pedidos de avaliação (quando o app foi aberto pela primeira vez, quantos pagamentos foram registrados dentro do orçamento, e quando e em qual versão do app uma avaliação foi pedida pela última vez): usado para decidir quando pedir uma avaliação"
+     "Registro de pedidos de avaliação (quando o app foi aberto pela primeira vez, quantos pagamentos foram registrados dentro do orçamento e quantas vezes pagamentos registrados automaticamente pelos Atalhos foram vistos no app, e quando e em qual versão do app uma avaliação foi pedida pela última vez): usado para decidir quando pedir uma avaliação"
     ]
    },
    {
@@ -457,6 +485,7 @@
     "title": "Mudanças nesta política",
     "paragraphs": [
      "Se esta política mudar, esta página mostrará o que mudou e a nova data de vigência.",
+     "2026-12-21: Como a versão 1.2.1 permite deixar uma nota ao tocar em uma transação, as notas das transações foram acrescentadas às informações tratadas, e ao registro de pedidos de avaliação foi acrescentado o número de vezes que pagamentos registrados automaticamente pelos Atalhos foram vistos no app. A data de vigência anterior era 2026-12-19.",
      "2026-12-19: Para o “Lembrete Diário” e o “Avaliar o App” na versão 1.2.0, os ajustes do lembrete diário e o registro de pedidos de avaliação foram acrescentados às informações tratadas, e os tipos de notificações, quando o app pede a permissão de notificações e a página da App Store que o app abre foram acrescentados ao resumo e às medidas de segurança. A data de vigência anterior era 2026-11-19.",
      "2026-11-19: A partir da versão 1.1.1, os pagamentos registrados por uma automação de Atalhos chegam como uma notificação de uma linha, por isso quando o app pede a permissão de notificações e como essas notificações são tratadas foram acrescentados ao resumo e às medidas de segurança. A data de vigência anterior era 2026-11-18.",
      "2026-11-18: Para o DailyLeft Pro na versão 1.1.0, a lista de orçamentos e os arquivos de registros de cada orçamento, a regra do período de cálculo, os ajustes dos alertas de saldo e a permissão de notificações, e valores de estado do backup no iCloud foram acrescentados às seções sobre as informações tratadas, o período de retenção, a exclusão e as medidas de segurança, e o produto Remove Ads passou a se chamar DailyLeft Pro. A data de vigência anterior era 2026-11-12."

@@ -81,6 +81,26 @@
   },
   {
    "layout": "feat",
+   "title": "Erfasste Transaktionen bearbeiten",
+   "body": [
+    "Tippen Sie auf dem Hauptbildschirm auf eine Transaktion, öffnet sich über der Tastatur eine kleine Eingabeleiste. Oben ändern Sie Name und Betrag, unten die Notiz, dann tippen Sie auf „Sichern“. Ändern Sie den Betrag, werden Saldo, Tagesbetrag, Kalender und Widgets mit dem neuen Betrag neu berechnet."
+   ],
+   "bullets": [
+    "Name und Betrag bearbeiten",
+    "Eine Notiz zu jeder Transaktion",
+    "Neu berechnet mit dem neuen Betrag"
+   ],
+   "visual": {
+    "type": "crop",
+    "shot": 5,
+    "focus": "-242px",
+    "alt": "Die Eingabeleiste nach dem Tippen auf eine Transaktion. Oben stehen Name und Betrag, darunter ein Notizfeld und „Sichern“, darunter die Tastatur.",
+    "caption": "App-Ansicht, vergrößert",
+    "focusW": "400px"
+   }
+  },
+  {
+   "layout": "feat",
    "title": "Auf dem iPad sehen Sie das übrige Geld und den Kalender groß",
    "body": [
     "Auf dem iPad stehen die große Zahl, der Balken des Zeitraums und der Kalender des Hauptbildschirms untereinander in der Mitte des Bildschirms. Im Querformat reihen sich statt des Kalenders die Tage des Zeitraums in einer Zeile, und ein Tipp auf einen Tag zeigt gleich die Ausgaben und Transaktionen dieses Tages. Der breite Bildschirm eines aufgeklappten faltbaren iPhone zeigt dasselbe Layout, und auf dem Home-Bildschirm des iPad können Sie große Widgets platzieren."
@@ -219,6 +239,14 @@
    ]
   },
   {
+   "q": "Eine Transaktion bearbeiten und eine Notiz hinzufügen",
+   "a": [
+    "Tippen Sie auf dem Hauptbildschirm auf eine Transaktion, öffnet sich über der Tastatur eine Eingabeleiste. Oben ändern Sie Name und Betrag, unten die Notiz, dann tippen Sie auf „Sichern“. Ohne Änderung oder bei leerem Betrag bleibt „Sichern“ aus. Wischen Sie die Leiste nach unten oder tippen Sie daneben, schließt sie sich ohne zu sichern.",
+    "Ändern Sie den Betrag, werden Saldo, Tagesbetrag, Kalender, Zeitraum-Rückblicke und Widgets mit dem neuen Betrag neu berechnet. Eine Stornierung oder Erstattung bleibt eine Stornierung, nur der Betrag ändert sich. Datum und Art der Erfassung bleiben gleich, und eine aus einer Nachricht erfasste Transaktion wird nach dem Bearbeiten nicht noch einmal erfasst, wenn dieselbe Nachricht erneut ankommt.",
+    "Eine Notiz kann bis zu 60 Zeichen lang sein und steht in der Transaktionsliste unter dem Datum. Leeren Sie die Notiz und sichern Sie, um sie zu entfernen. Bei einer Zeile „Saldokorrektur“ lassen sich Name und Betrag nicht ändern, eine Notiz können Sie aber hinterlassen."
+   ]
+  },
+  {
    "q": "Widgets",
    "a": [
     "Widgets für den Home-Bildschirm gibt es in klein und mittel. Sie zeigen das übrige Geld und was Sie heute ausgeben können, die mittlere Größe zeigt außerdem Ihre 3 letzten Transaktionen mit Datum, Wochentag und Uhrzeit.",
@@ -254,7 +282,7 @@
    "a": [
     "Mit DailyLeft Pro zeigt ein vergangener Zeitraum unter der großen Zahl einen „Abschluss des Zeitraums“: Ausgaben und Zahl der Zahlungen, Tagesdurchschnitt, den Tag mit den höchsten Ausgaben, den Ort mit den höchsten Ausgaben, den übertragenen oder übrig gebliebenen Betrag oder die Budgetüberschreitung und den Unterschied zum vorigen Zeitraum. Für einen Zeitraum ohne Zahlungen erscheint er nicht.",
     "Schalten Sie in den Einstellungen unter „Restbetrag-Hinweise“ „Restbetrag unter 10 %“ und „Über Tagesbetrag“ ein. Beim ersten Mal fragt iOS, ob Mitteilungen erlaubt sind. Sie bekommen einen Hinweis, wenn eine erfasste Zahlung die Grenze überschreitet, und ein Tagesbudget bekommt nur „Über Tagesbetrag“. Haben Sie Mitteilungen nicht erlaubt, schalten Sie die Mitteilungen von DailyLeft in der iOS-App Einstellungen ein.",
-    "Schalten Sie in den Einstellungen „Tägliche Erinnerung“ ein, um einmal am Tag zu einer festen Uhrzeit den Tagesbetrag oder den Restbetrag zu erhalten. Die Uhrzeit stellen Sie unter „Erinnerungszeit“ ein, den Betrag wählen Sie unter „Angezeigter Betrag“. Ein Tagesbudget zeigt auch bei „Restbetrag“ den Tagesbetrag. Bei mehreren Budgets kommt für jedes eine eigene Erinnerung.",
+    "Schalten Sie in den Einstellungen „Tägliche Erinnerung“ ein, um einmal am Tag zu einer festen Uhrzeit den Tagesbetrag oder den Restbetrag zu erhalten. Die Uhrzeit stellen Sie unter „Erinnerungszeit“ ein, den Betrag wählen Sie unter „Angezeigter Betrag“. Ein Tagesbudget zeigt auch bei „Restbetrag“ den Tagesbetrag. Bei mehreren Budgets kommt für jedes eine eigene Erinnerung. An Tagen, die Sie im Kalender ausgelassen haben, und an Wochenenden und Feiertagen, die „Nur Wochentage zählen“ auslässt, kommt keine Erinnerung.",
     "Jedes Mal, wenn Sie die App öffnen oder eine Zahlung erfassen, werden die Erinnerungen für die nächsten 14 Tage auf Ihrem Gerät neu geplant. Öffnen Sie die App länger als 14 Tage nicht und wird auch über Kurzbefehle keine Zahlung erfasst, kommen danach keine Erinnerungen mehr."
    ]
   },
@@ -306,7 +334,7 @@
  ],
  "privacy": {
   "title": "Datenschutzerklärung für DailyLeft",
-  "effectiveDate": "2026-12-19",
+  "effectiveDate": "2026-12-21",
   "summary": "Die Einträge der App liegen in einer Datei auf Ihrem Gerät, und der Entwickler erhält diese Datei nicht. Sind Sie bei iCloud angemeldet und ist „iCloud-Backup“ in den Einstellungen eingeschaltet, liegt außerdem eine Sicherung derselben Einträge in Ihrer eigenen iCloud, damit sie nach einer Neuinstallation zurückkommen. Auch diese Sicherung erhält der Entwickler nicht. Wenn Sie selbst eine Melde-E-Mail zu einer Nachricht senden, erhält der Entwickler sie. Sie dient nur dazu, die App auf dieses Nachrichtenformat einzustellen und zu antworten. Sie wird unverzüglich gelöscht, nachdem der Entwickler entschieden hat, ob dieses Format in die App aufgenommen wird, und spätestens 1 Jahr nach dem Eingang. Bannerwerbung kommt von Google AdMob, das dabei Geräteinformationen wie die Werbekennung verarbeitet. Zahlung und Wiederherstellung von DailyLeft Pro wickelt Apple ab. Saldo-Hinweise, tägliche Erinnerungen und die Eintragsmitteilungen einer Kurzbefehl-Automation sind Mitteilungen, die Ihr Gerät erstellt und anzeigt, und der Entwickler erhält ihren Inhalt nicht.",
   "intro": [
    "kvndh (im Folgenden der Entwickler) behandelt die personenbezogenen Daten der Nutzerinnen und Nutzer der App DailyLeft (im Folgenden die App) nach dem Datenschutzgesetz der Republik Korea, wie im Folgenden dargelegt."
@@ -332,7 +360,7 @@
     "bullets": [
      "Budgeteinstellungen (Budgetart, Währung und Betrag, Starttag des Zeitraums, die Regel des Berechnungszeitraums und der Tag ihrer letzten Änderung, Nur Werktage zählen, Umgang mit dem Rest, Einheit des Tagesbetrags, der Tag, ab dem der Übertrag gezählt wird, und der in diesen Zeitraum übertragene Betrag, ob Zahlungen auch über das Budget hinaus durchgehen, wie Zahlungshinweise ankommen, im Kalender ausgelassene Tage, der Betrag für den Fieber-Effekt (Brennt ab), wenn er eingeschaltet ist): um das übrige Geld und den Tagesbetrag zu berechnen, bei mehreren Budgets für jedes Budget getrennt gespeichert",
      "Letzte 4 Kartenziffern (falls eingetragen, pro Budget): um eine Zahlungsnachricht dem passenden Budget zuzuordnen und Nachrichten anderer Karten auszusortieren",
-     "Transaktionen (Datum, Betrag, Händler oder Notiz, Zeitpunkt der Aufnahme in die App, Art der Erfassung): um das übrige Geld zu berechnen und für die Transaktionsliste",
+     "Transaktionen (Datum, Betrag, Händler oder Notiz, eine per Tippen auf die Transaktion hinterlassene Notiz, Zeitpunkt der Aufnahme in die App, Art der Erfassung): um das übrige Geld zu berechnen und für die Transaktionsliste",
      "Der Originaltext erfasster Zahlungsnachrichten: unverändert in der Speicherdatei gesichert, damit dieselbe Nachricht nicht zweimal erfasst wird. Er kann einen Teil des Namens der zahlenden Person (zum Beispiel H*D), den Händler, die letzten 4 Kartenziffern, den Betrag und die Uhrzeit enthalten",
      "Die Budgetliste (wenn Sie mit DailyLeft Pro Budgets hinzugefügt haben: Namen der Budgets und eine interne Kennung, die die App vergibt): um Budgets zu unterscheiden und ihre Namen anzuzeigen",
      "Der zuletzt gesehene Saldo und sein Zeitpunkt (pro Budget), das zuletzt angesehene Budget, wann zuletzt ein Hinweis auf einen Eintrag in einem anderen Budget erschien, ein Vermerk zum ersten Start, der Tag, an dem eine Glückwunschanzeige erschien, und ob der Kalender aufgeklappt ist: für die Bildschirmanzeige",
@@ -341,7 +369,7 @@
      "Ob Saldo-Hinweise eingeschaltet sind („Restbetrag unter 10 %“, „Über Tagesbetrag“): um nach dem Erfassen einer Zahlung zu entscheiden, ob ein Hinweis gesendet wird",
      "Einstellungen der täglichen Erinnerung (ob sie eingeschaltet ist, die Uhrzeit und ob „Tagesbetrag“ oder „Restbetrag“ gewählt ist): um tägliche Erinnerungen zu planen",
      "Status der iCloud-Sicherung (ein Zufallswert, den die App erzeugt, um diese Installation zu unterscheiden, ob sie mit der Sicherung verbunden ist, wann zuletzt aus der Sicherung wiederhergestellt wurde): damit die App keine Sicherung überschreibt oder löscht, die ein anderes Gerät hochgeladen hat",
-     "Vermerk zu Bewertungsanfragen (wann die App zuerst geöffnet wurde, wie viele Zahlungen innerhalb des Budgets erfasst wurden sowie wann und in welcher App-Version zuletzt um eine Bewertung gebeten wurde): um zu entscheiden, wann um eine Bewertung gebeten wird"
+     "Vermerk zu Bewertungsanfragen (wann die App zuerst geöffnet wurde, wie viele Zahlungen innerhalb des Budgets erfasst wurden und wie oft per Kurzbefehl automatisch erfasste Zahlungen in der App angesehen wurden sowie wann und in welcher App-Version zuletzt um eine Bewertung gebeten wurde): um zu entscheiden, wann um eine Bewertung gebeten wird"
     ]
    },
    {
@@ -457,6 +485,7 @@
     "title": "Änderungen dieser Erklärung",
     "paragraphs": [
      "Ändert sich diese Erklärung, zeigt diese Seite, was sich geändert hat, und das neue Datum des Inkrafttretens.",
+     "2026-12-21: Da Sie seit Version 1.2.1 per Tippen auf eine Transaktion eine Notiz hinterlassen können, wurden Transaktionsnotizen in die verarbeiteten Daten aufgenommen. Der Vermerk zu Bewertungsanfragen enthält nun auch, wie oft per Kurzbefehl automatisch erfasste Zahlungen in der App angesehen wurden. Das vorige Datum des Inkrafttretens war der 2026-12-19.",
      "2026-12-19: Für „Tägliche Erinnerung“ und „App bewerten“ in Version 1.2.0 wurden die Einstellungen der täglichen Erinnerung und der Vermerk zu Bewertungsanfragen in die verarbeiteten Daten aufgenommen. Die Arten von Mitteilungen, der Zeitpunkt der Frage nach Mitteilungen und die App-Store-Seite, die die App öffnet, wurden in die Zusammenfassung und die Sicherheitsmaßnahmen aufgenommen. Das vorige Datum des Inkrafttretens war der 2026-11-19.",
      "2026-11-19: Seit Version 1.1.1 kommen Zahlungen, die eine Kurzbefehl-Automation erfasst, als Mitteilung in einer Zeile. Deshalb wurden der Zeitpunkt der Frage nach Mitteilungen und der Umgang mit diesen Mitteilungen in die Zusammenfassung und die Sicherheitsmaßnahmen aufgenommen. Das vorige Datum des Inkrafttretens war der 2026-11-18.",
      "2026-11-18: Für DailyLeft Pro in Version 1.1.0 wurden die Budgetliste und die Eintragsdateien pro Budget, die Regel des Berechnungszeitraums, die Einstellungen der Saldo-Hinweise und die Mitteilungsberechtigung sowie Statuswerte der iCloud-Sicherung in die Abschnitte zu verarbeiteten Daten, Speicherdauer, Löschung und Sicherheitsmaßnahmen aufgenommen, und das Produkt Remove Ads heißt jetzt DailyLeft Pro. Das vorige Datum des Inkrafttretens war der 2026-11-12."

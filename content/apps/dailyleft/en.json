@@ -81,6 +81,26 @@
   },
   {
    "layout": "feat",
+   "title": "Edit transactions you've recorded",
+   "body": [
+    "Tap a transaction on the main screen and a small entry bar opens above the keyboard. Change the name and amount on the top line and the memo on the bottom line, then tap Save. When you change the amount, the balance, daily amount, calendar and widgets are worked out again with the new amount."
+   ],
+   "bullets": [
+    "Edit the name and amount",
+    "A memo on each transaction",
+    "Recalculated with the new amount"
+   ],
+   "visual": {
+    "type": "crop",
+    "shot": 5,
+    "focus": "-242px",
+    "alt": "The entry bar that opens when you tap a transaction. The name and amount are on the top line, a memo field and Save below, with the keyboard underneath.",
+    "caption": "App screen, zoomed in",
+    "focusW": "400px"
+   }
+  },
+  {
+   "layout": "feat",
    "title": "On iPad, the money left and the calendar get more room",
    "body": [
     "On iPad, the big number, the period bar and the calendar on the main screen sit one after another in the middle of the screen. Turned sideways, the period's dates run in one row instead of the calendar, and tapping a date shows what you spent and your transactions that day. The wide screen of a foldable iPhone opened out uses the same layout, and you can put a large widget on the iPad Home Screen."
@@ -219,6 +239,14 @@
    ]
   },
   {
+   "q": "Editing a transaction and adding a memo",
+   "a": [
+    "Tap a transaction on the main screen and an entry bar opens above the keyboard. Change the name and amount on the top line and the memo on the bottom line, then tap Save. Save stays off when nothing has changed or the amount is empty. Swipe the bar down or tap outside it to close without saving.",
+    "When you change the amount, the balance, daily amount, calendar, period wrap-ups and widgets are worked out again with the new amount. A cancellation or refund stays a cancellation and only its amount changes. The date and how it was recorded stay the same, and a transaction recorded from a message isn't recorded again if the same message comes in after you edit it.",
+    "A memo can be up to 60 characters and appears under the date in the transaction list. Clear the memo and save to remove it. A Balance adjustment line can't have its name or amount changed, but you can leave a memo on it."
+   ]
+  },
+  {
    "q": "Widgets",
    "a": [
     "Home Screen widgets come in small and medium sizes. They show the money left and what you can spend today, and the medium size also lists your 3 latest transactions with their date, weekday and time.",
@@ -254,7 +282,7 @@
    "a": [
     "With DailyLeft Pro, a past period shows a Period Wrap-up under the big number: what you spent and the number of payments, the daily average, the biggest day, the top place, the money carried over, left unspent or over budget, and the change from the period before. It doesn't appear for a period with no payments.",
     "Turn on Balance under 10% and Over today's amount under Balance Alerts in Settings. The first time, iOS asks whether to allow notifications. You get one alert when a recorded payment crosses the line, and a daily budget only gets Over today's amount. If you didn't allow notifications, turn on DailyLeft notifications in the iOS Settings app.",
-    "Turn on Daily Reminder in Settings to get today's amount or your balance once a day at a time you set. Set the time in Reminder Time and choose which amount you get in Amount to Show. A daily budget shows today's amount even if you choose Balance. With several budgets, you get one reminder for each.",
+    "Turn on Daily Reminder in Settings to get today's amount or your balance once a day at a time you set. Set the time in Reminder Time and choose which amount you get in Amount to Show. A daily budget shows today's amount even if you choose Balance. With several budgets, you get one reminder for each. No reminder comes on days you left out in the calendar or on the weekends and holidays left out by Count Weekdays Only.",
     "Each time you open the app or record a payment, the next 14 days of reminders are scheduled again on your device. If you go more than 14 days without opening the app and no payment is recorded through Shortcuts, reminders stop after that."
    ]
   },
@@ -306,7 +334,7 @@
  ],
  "privacy": {
   "title": "DailyLeft Privacy Policy",
-  "effectiveDate": "2026-12-19",
+  "effectiveDate": "2026-12-21",
   "summary": "The app's records are saved in a file on your device, and the developer does not receive that file. If you're signed in to iCloud and iCloud Backup is on in Settings, a backup of the same records is also kept in your own iCloud so they can come back when you reinstall the app, and the developer does not receive that backup either. If you choose to send a message report email, the developer receives it. It is used only to teach the app that message format and to reply. It is deleted without delay after the developer decides whether to add that format to the app, and at most 1 year after it was received. Banner ads come from Google AdMob, which processes device information such as the advertising identifier. Apple handles payment for DailyLeft Pro and restoring it. Balance alerts, daily reminders and the record notifications from a Shortcuts automation are notifications your device makes and shows, and the developer does not receive their contents.",
   "intro": [
    "kvndh (\"the developer\") handles the personal information of people who use the DailyLeft app (\"the app\") under Korea's Personal Information Protection Act, as set out below."
@@ -332,7 +360,7 @@
     "bullets": [
      "Budget settings (budget type, currency and amount, period start day, the calculation period rule and the day it was last changed, Count weekdays only, Leftover Handling, Daily Amount Unit, the day carry-over started counting and the money carried into that period, whether payments go through over budget, how payment notices arrive, days left out in the calendar, the Fever Effect amount (Burns From) if it is on): used to work out the money left and the daily amount, kept separately for each budget if you use several",
      "Card last 4 digits (if entered, for each budget): used to record a payment message to the right budget and skip messages from other cards",
-     "Transactions (date, amount, merchant or memo, time added to the app, how it was recorded): used to work out the money left and for the transaction list",
+     "Transactions (date, amount, merchant or memo, a memo left by tapping the transaction, time added to the app, how it was recorded): used to work out the money left and for the transaction list",
      "The original text of recorded payment messages: saved as is in the saved file and used so the same message isn't recorded twice. It may include part of the approver's name (for example H*D), the merchant, the card's last 4 digits, the amount and the time",
      "The budget list (if you added budgets with DailyLeft Pro: budget names and an internal ID the app assigns): used to tell budgets apart and show their names",
      "The last balance seen and when (for each budget), the budget last viewed, when a notice about a record in another budget was last shown, a first-run mark, the day a celebration was shown, and whether the calendar is expanded: used to draw the screen",
@@ -341,7 +369,7 @@
      "Whether balance alerts are on (Balance under 10%, Over today's amount): used to decide whether to send an alert after a payment is recorded",
      "Daily reminder settings (whether it's on, the time, and whether it shows Today's Amount or Balance): used to schedule daily reminders",
      "iCloud backup state (a random value the app creates to tell this installation apart, whether it is linked to the backup, when it last restored from the backup): used so the app doesn't overwrite or delete a backup another device uploaded",
-     "Review request record (when the app was first opened, how many payments were recorded within budget, and when and on which app version a review was last requested): used to decide when to ask for a review"
+     "Review request record (when the app was first opened, how many payments were recorded within budget and how many times payments recorded automatically by Shortcuts were seen in the app, and when and on which app version a review was last requested): used to decide when to ask for a review"
     ]
    },
    {
@@ -457,6 +485,7 @@
     "title": "Changes to this policy",
     "paragraphs": [
      "If this policy changes, this page will show what changed and the new effective date.",
+     "2026-12-21: With version 1.2.1 letting you leave a memo by tapping a transaction, transaction memos were added to the information processed, and the number of times payments recorded automatically by Shortcuts were seen in the app was added to the review request record. The previous effective date was 2026-12-19.",
      "2026-12-19: For Daily Reminder and Rate the App in version 1.2.0, the daily reminder settings and the review request record were added to the information processed, and the kinds of notifications, when the app asks for notification permission and the App Store page the app opens were added to the summary and the security measures. The previous effective date was 2026-11-19.",
      "2026-11-19: In version 1.1.1, payments recorded by a Shortcuts automation arrive as a one-line notification, so when the app asks for notification permission and how record notifications are handled were added to the summary and the security measures. The previous effective date was 2026-11-18.",
      "2026-11-18: For DailyLeft Pro in version 1.1.0, the budget list and per-budget record files, the calculation period rule, balance alert settings and the notification permission, and iCloud backup state values were added to the sections on the information processed, retention, deletion and security measures, and the Remove Ads product was renamed DailyLeft Pro. The previous effective date was 2026-11-12."
