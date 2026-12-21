@@ -163,7 +163,7 @@
  ],
  "privacy": {
   "title": "Datenschutzerklärung für SpecTable",
-  "effectiveDate": "2026-11-18",
+  "effectiveDate": "2026-12-22",
   "summary": "Die App sendet keine personenbezogenen Daten an den Entwickler. Das Werbebanner unter dem Vergleichsbildschirm und die Vollbildanzeige beim Hinzufügen eines dritten oder weiteren Produkts kommen von Google AdMob, das dabei Geräteinformationen wie die Werbekennung verarbeitet. Wenn Sie selbst eine E-Mail über Produkt anfragen senden, erhält der Entwickler sie und nutzt sie nur, um die Aufnahme des Produkts zu prüfen und zu antworten. Die Zahlung für Werbung entfernen wickelt Apple ab.",
   "intro": [
    "kvndh (im Folgenden der Entwickler) behandelt die personenbezogenen Daten der Nutzerinnen und Nutzer der App SpecTable (im Folgenden die App) nach dem Datenschutzgesetz der Republik Korea, wie im Folgenden dargelegt."
@@ -192,7 +192,8 @@
      "Der Schalter Nur Unterschiede: um festzulegen, welche Zeilen die Tabelle zeigt",
      "Sprachauswahl der App: um die Sprache der Oberfläche festzulegen",
      "Ob die Einführung schon gezeigt wurde: um sie nur einmal zu zeigen",
-     "Die Zahl der Vergleiche und der Zeitpunkt der letzten Vollbildanzeige: um zu entscheiden, ob eine Vollbildanzeige erscheint"
+     "Die Zahl der Vergleiche und der Zeitpunkt der letzten Vollbildanzeige: um zu entscheiden, ob eine Vollbildanzeige erscheint",
+     "Vermerk zu Bewertungsanfragen (wann die App zuerst geöffnet wurde, wie oft eine neue Kombination gespeichert wurde sowie wann und in welcher App-Version zuletzt um eine Bewertung gebeten wurde): um zu entscheiden, wann um eine Bewertung gebeten wird. Als Zeitpunkt des ersten Öffnens gilt das Erstellungsdatum des Dokumentenordners der App"
     ]
    },
    {
@@ -245,7 +246,7 @@
    {
     "title": "Maßnahmen zur Sicherheit",
     "paragraphs": [
-     "Was die App nutzt, liegt im Speicher der App auf Ihrem Gerät. Der Entwickler betreibt keinen Server, und die App nutzt keine iCloud-Synchronisierung. Diese Daten können in Gerätebackups enthalten sein, die Sie einschalten. Die Liste der Produktdaten ist in die App eingebaut, die App lädt also keine Daten herunter. Die einzige Berechtigung, nach der die App fragt, ist Tracking (ATT). Nach Fotos, Standort, Mitteilungen, Kamera oder Kontakten fragt sie nicht. Ein Vergleichsbild entsteht auf Ihrem Gerät und geht nur dann an das Teilen-Menü des Systems, wenn Sie auf Teilen tippen, und Sie wählen das Ziel. Das Kopieren einer Quellenadresse legt sie nur in die Zwischenablage. Die App sendet selbst keine E-Mails. Produkt anfragen füllt in Ihrer Mail-App nur Empfänger, Betreff und eine Textzeile aus, und Sie entscheiden, ob Sie sie senden. An das Werbe-SDK gibt die App die Werbeanfrage und die Bannergröße weiter. Die gewählten Produkte, die Liste Zuletzt gewählt, Ihre gespeicherten Kombinationen, die Zahl der Vergleiche und Ihre Suchbegriffe gibt sie nicht weiter."
+     "Was die App nutzt, liegt im Speicher der App auf Ihrem Gerät. Der Entwickler betreibt keinen Server, und die App nutzt keine iCloud-Synchronisierung. Diese Daten können in Gerätebackups enthalten sein, die Sie einschalten. Die Liste der Produktdaten ist in die App eingebaut, die App lädt also keine Daten herunter. Die einzige Berechtigung, nach der die App fragt, ist Tracking (ATT). Nach Fotos, Standort, Mitteilungen, Kamera oder Kontakten fragt sie nicht. Ein Vergleichsbild entsteht auf Ihrem Gerät und geht nur dann an das Teilen-Menü des Systems, wenn Sie auf Teilen tippen, und Sie wählen das Ziel. Das Kopieren einer Quellenadresse legt sie nur in die Zwischenablage. Die App sendet selbst keine E-Mails. Produkt anfragen füllt in Ihrer Mail-App nur Empfänger, Betreff und eine Textzeile aus, und Sie entscheiden, ob Sie sie senden. An das Werbe-SDK gibt die App die Werbeanfrage und die Bannergröße weiter. Die gewählten Produkte, die Liste Zuletzt gewählt, Ihre gespeicherten Kombinationen, die Zahl der Vergleiche, den Vermerk zu Bewertungsanfragen und Ihre Suchbegriffe gibt sie nicht weiter. „App bewerten“ unten auf dem ersten Bildschirm öffnet die Rezensionsseite im App Store, wenn Sie darauf tippen. Bewertungen und Rezensionen im App Store verarbeitet Apple."
     ],
     "bullets": []
    },
@@ -303,6 +304,7 @@
     "title": "Änderungen dieser Erklärung",
     "paragraphs": [
      "Ändert sich diese Erklärung, zeigt diese Seite, was sich geändert hat, und das neue Datum des Inkrafttretens.",
+     "2026-12-22: Für die Bewertungsanfragen und „App bewerten“ in Version 1.0.7 wurde der Vermerk zu Bewertungsanfragen unter „Verarbeitete Daten“ ergänzt und die Rezensionsseite im App Store unter „Maßnahmen zur Sicherheit“. Was der Entwickler erhebt oder an Dritte weitergibt, hat sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-11-18.",
      "2026-11-18: Für die Vollbildanzeige und die E-Mail über Produkt anfragen in Version 1.0.3 wurden beide in den Abschnitten zu Zweck, verarbeiteten Daten, Aufbewahrung, Weitergabe an Dritte, Auftragsverarbeitung, Löschung, Rechten, Sicherheit und automatischer Erfassung ergänzt, und die auf dem Gerät gespeicherte Zahl der Vergleiche und der Zeitpunkt der letzten Vollbildanzeige wurden den verarbeiteten Daten hinzugefügt. Das vorherige Datum des Inkrafttretens war der 2026-11-11."
     ],
     "bullets": []

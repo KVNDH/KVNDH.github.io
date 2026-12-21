@@ -144,7 +144,7 @@
   {
    "q": "Conexão com a internet",
    "a": [
-    "Rolar, o histórico, as predefinições e Rolar juntos funcionam sem conexão com a internet. Só comprar e restaurar o Pro precisam de conexão com a App Store."
+    "Rolar, o histórico, as predefinições e Rolar juntos funcionam sem conexão com a internet. Só comprar o Pro, restaurá-lo e “Avaliar o app” precisam de conexão com a App Store."
    ]
   },
   {
@@ -162,7 +162,7 @@
  ],
  "privacy": {
   "title": "Política de Privacidade do Dice Master",
-  "effectiveDate": "2026-10-29",
+  "effectiveDate": "2026-12-22",
   "intro": [
    "kvndh (a seguir, o desenvolvedor) trata as informações pessoais de quem usa o app Dice Master (a seguir, o app) conforme a Lei de Proteção de Informações Pessoais da Coreia. Esta política explica como."
   ],
@@ -183,7 +183,8 @@
      "Configurações dos dados e Minhas predefinições: usadas para continuar na próxima vez de onde você parou",
      "Histórico de rolagens: usado na lista do histórico e nas estatísticas",
      "Ajustes do app (aparência, som, idioma e afins): usados para a exibição e o som",
-     "Seu nome no Rolar juntos e uma identificação aleatória de aparelho criada pelo app: usados para mostrar seu nome na sala e reconhecer um aparelho que volta a entrar"
+     "Seu nome no Rolar juntos e uma identificação aleatória de aparelho criada pelo app: usados para mostrar seu nome na sala e reconhecer um aparelho que volta a entrar",
+     "Registro de pedidos de avaliação (em quantos dias o app foi usado e qual foi o último, quantas vezes os dados foram rolados, e quando e em qual versão do app uma avaliação foi pedida pela última vez): para decidir quando pedir uma avaliação"
     ]
    },
    {
@@ -211,7 +212,7 @@
    {
     "title": "Exclusão das informações",
     "paragraphs": [
-     "O desenvolvedor não guarda informações pessoais, então não há o que excluir do lado dele. No Histórico, deslize uma rolagem e toque em Excluir para removê-la, ou use Limpar histórico para remover todas, e Redefinir app, em Config. do app, remove de uma vez ajustes, predefinições, seu nome e sua identificação de aparelho do Rolar juntos e o histórico. Excluir o app leva junto todos os dados dele."
+     "O desenvolvedor não guarda informações pessoais, então não há o que excluir do lado dele. No Histórico, deslize uma rolagem e toque em Excluir para removê-la, ou use Limpar histórico para remover todas, e Redefinir app, em Config. do app, remove de uma vez ajustes, predefinições, seu nome e sua identificação de aparelho do Rolar juntos, o registro de pedidos de avaliação e o histórico. Excluir o app leva junto todos os dados dele."
     ],
     "bullets": []
    },
@@ -225,7 +226,7 @@
    {
     "title": "Medidas de segurança",
     "paragraphs": [
-     "O app não pede acesso a fotos, localização, contatos, câmera nem microfone. A permissão de Rede Local é usada só para encontrar aparelhos por perto e se conectar a eles no Rolar juntos, e as conexões da sala são sempre criptografadas. Agitar para rolar lê o acelerômetro do aparelho apenas para perceber o movimento, e não guarda essas leituras."
+     "O app não pede acesso a fotos, localização, contatos, câmera nem microfone. A permissão de Rede Local é usada só para encontrar aparelhos por perto e se conectar a eles no Rolar juntos, e as conexões da sala são sempre criptografadas. Agitar para rolar lê o acelerômetro do aparelho apenas para perceber o movimento, e não guarda essas leituras. “Avaliar o app”, em Config. do app, abre a página de avaliações da App Store quando você toca nele. A Apple processa as notas e avaliações que você deixa na App Store."
     ],
     "bullets": []
    },
@@ -272,7 +273,8 @@
    {
     "title": "Mudanças nesta política",
     "paragraphs": [
-     "Se esta política mudar, esta página trará as mudanças e a nova data de vigência."
+     "Se esta política mudar, esta página trará as mudanças e a nova data de vigência.",
+     "2026-12-22: Para os pedidos de avaliação e o “Avaliar o app” da versão 1.2.7, o registro de pedidos de avaliação foi incluído em “Informações tratadas” e “Exclusão das informações”, e a página de avaliações da App Store, em “Medidas de segurança”. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-10-29."
     ],
     "bullets": []
    }

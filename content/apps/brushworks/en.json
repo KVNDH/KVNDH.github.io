@@ -168,13 +168,13 @@
   {
    "q": "Internet connection",
    "a": [
-    "Painting, saving and time-lapses work without an internet connection. Buying Pro and restoring purchases need a connection to the App Store."
+    "Painting, saving and time-lapses work without an internet connection. Buying Pro, restoring purchases and Rate BrushWorks need a connection to the App Store."
    ]
   }
  ],
  "privacy": {
   "title": "BrushWorks Privacy Policy",
-  "effectiveDate": "2026-09-19",
+  "effectiveDate": "2026-12-22",
   "intro": [
    "This policy explains how kvndh (\"we\") handles personal information in the BrushWorks app (\"the app\"). We follow the Personal Information Protection Act of the Republic of Korea."
   ],
@@ -193,7 +193,8 @@
     ],
     "bullets": [
      "Copy of the photo you picked: used to reopen your painting",
-     "Stroke record and settings: used to redraw your painting"
+     "Stroke record and settings: used to redraw your painting",
+     "Review request record (when version 1.0.7 or later was first opened, how many times a painting was saved to Photos, and when and on which app version a review was last requested): used to decide when to ask for a review"
     ]
    },
    {
@@ -220,7 +221,7 @@
    {
     "title": "Deletion",
     "paragraphs": [
-     "We hold no personal information, so there is nothing for us to delete. The copy of the photo you picked is deleted when you tap Start over in Settings, and all app data is deleted when you delete the app."
+     "We hold no personal information, so there is nothing for us to delete. The copy of the photo you picked is deleted when you tap Start over in Settings, and all app data is deleted when you delete the app. Start over does not remove the review request record, which is deleted when you delete the app."
     ],
     "bullets": []
    },
@@ -234,7 +235,7 @@
    {
     "title": "Security measures",
     "paragraphs": [
-     "The iOS photo picker passes only the one photo you choose to the app. Saving a finished painting uses permission to add photos only, and no prompt asking for access to your whole photo library appears."
+     "The iOS photo picker passes only the one photo you choose to the app. Saving a finished painting uses permission to add photos only, and no prompt asking for access to your whole photo library appears. Rate BrushWorks in the app's settings opens the App Store review page when you tap it. Apple handles the ratings and reviews you leave on the App Store."
     ],
     "bullets": []
    },
@@ -281,7 +282,8 @@
    {
     "title": "Changes to this policy",
     "paragraphs": [
-     "If this policy changes, we will post the changes and the new effective date on this page."
+     "If this policy changes, we will post the changes and the new effective date on this page.",
+     "2026-12-22: For review requests and Rate BrushWorks in version 1.0.7, the review request record was added to Personal information we process and Deletion, and the App Store review page was added to Security measures. What we collect or provide to third parties has not changed. The previous effective date was 2026-09-19."
     ],
     "bullets": []
    }

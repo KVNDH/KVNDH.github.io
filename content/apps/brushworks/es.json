@@ -168,13 +168,13 @@
   {
    "q": "Conexión a internet",
    "a": [
-    "Pintar, guardar y los time-lapses funcionan sin conexión a internet. Comprar Pro y restaurar compras necesitan conexión con el App Store."
+    "Pintar, guardar y los time-lapses funcionan sin conexión a internet. Comprar Pro, restaurar compras y «Valorar BrushWorks» necesitan conexión con el App Store."
    ]
   }
  ],
  "privacy": {
   "title": "Política de privacidad de BrushWorks",
-  "effectiveDate": "2026-09-19",
+  "effectiveDate": "2026-12-22",
   "intro": [
    "kvndh (en adelante, el desarrollador) trata la información personal de quienes usan la app BrushWorks (en adelante, la app) conforme a la Ley de Protección de Información Personal de Corea, y expone a continuación sus criterios."
   ],
@@ -193,7 +193,8 @@
     ],
     "bullets": [
      "Copia de la foto elegida: sirve para volver a abrir tu cuadro",
-     "Registro de pinceladas y ajustes: sirven para volver a dibujar tu cuadro"
+     "Registro de pinceladas y ajustes: sirven para volver a dibujar tu cuadro",
+     "Registro de solicitudes de reseña (cuándo se abrió por primera vez la versión 1.0.7 o posterior, cuántas veces se guardó un cuadro en Fotos, y cuándo y en qué versión de la app se pidió una reseña por última vez): para decidir cuándo pedir una reseña"
     ]
    },
    {
@@ -220,7 +221,7 @@
    {
     "title": "Procedimiento de destrucción",
     "paragraphs": [
-     "El desarrollador no conserva información personal, así que no hay nada que destruir. La copia de la foto elegida se borra al tocar Volver a empezar en Ajustes, y todos los datos de la app se borran al eliminar la app."
+     "El desarrollador no conserva información personal, así que no hay nada que destruir. La copia de la foto elegida se borra al tocar Volver a empezar en Ajustes, y todos los datos de la app se borran al eliminar la app. Volver a empezar no borra el registro de solicitudes de reseña, que se borra al eliminar la app."
     ],
     "bullets": []
    },
@@ -234,7 +235,7 @@
    {
     "title": "Medidas de seguridad",
     "paragraphs": [
-     "El selector de fotos de iOS entrega a la app solo la foto que eliges. Para guardar un cuadro terminado, la app usa únicamente el permiso de añadir fotos y no aparece ninguna solicitud de acceso a toda la fototeca."
+     "El selector de fotos de iOS entrega a la app solo la foto que eliges. Para guardar un cuadro terminado, la app usa únicamente el permiso de añadir fotos y no aparece ninguna solicitud de acceso a toda la fototeca. «Valorar BrushWorks», en los ajustes de la app, abre la página de reseñas del App Store cuando lo tocas. Apple gestiona las valoraciones y reseñas que dejas en el App Store."
     ],
     "bullets": []
    },
@@ -281,7 +282,8 @@
    {
     "title": "Cambios en esta política",
     "paragraphs": [
-     "Si esta política cambia, se publicarán en esta página los cambios y la nueva fecha de entrada en vigor."
+     "Si esta política cambia, se publicarán en esta página los cambios y la nueva fecha de entrada en vigor.",
+     "2026-12-22: Por las solicitudes de reseña y «Valorar BrushWorks» de la versión 1.0.7, se añadió el registro de solicitudes de reseña a «Información que se trata» y «Procedimiento de destrucción», y la página de reseñas del App Store a «Medidas de seguridad». Lo que el desarrollador recoge o facilita a terceros no ha cambiado. La fecha de entrada en vigor anterior era el 2026-09-19."
     ],
     "bullets": []
    }

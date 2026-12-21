@@ -163,7 +163,7 @@
  ],
  "privacy": {
   "title": "Política de Privacidade do SpecTable",
-  "effectiveDate": "2026-11-18",
+  "effectiveDate": "2026-12-22",
   "summary": "O app não envia informações pessoais ao desenvolvedor. O banner de anúncio abaixo da tela de comparação e o anúncio em tela cheia que aparece ao adicionar o terceiro produto ou mais vêm do Google AdMob, que trata informações do aparelho como o identificador de publicidade. Se você mesmo enviar um e-mail de “Pedir um produto”, o desenvolvedor o recebe e o usa só para avaliar se adiciona o produto e para responder. O pagamento de “Remover anúncios” é processado pela Apple.",
   "intro": [
    "kvndh (a seguir, o desenvolvedor) trata as informações pessoais de quem usa o app SpecTable (a seguir, o app) conforme a Lei de Proteção de Informações Pessoais da Coreia, como exposto abaixo."
@@ -192,7 +192,8 @@
      "A chave “Só diferenças”: usada para escolher quais linhas a tabela mostra",
      "A escolha de idioma do app: usada para definir o idioma da tela",
      "Se a introdução já foi vista: usado para mostrá-la só uma vez",
-     "O número de comparações e o horário do último anúncio em tela cheia: usados para decidir se um anúncio em tela cheia aparece"
+     "O número de comparações e o horário do último anúncio em tela cheia: usados para decidir se um anúncio em tela cheia aparece",
+     "Registro de pedidos de avaliação (quando o app foi aberto pela primeira vez, quantas vezes uma nova combinação foi salva, e quando e em qual versão do app uma avaliação foi pedida pela última vez): para decidir quando pedir uma avaliação. A data da primeira abertura vem da data de criação da pasta de documentos do app"
     ]
    },
    {
@@ -245,7 +246,7 @@
    {
     "title": "Medidas de segurança",
     "paragraphs": [
-     "O que o app usa fica no armazenamento do app no seu aparelho. O desenvolvedor não mantém nenhum servidor, e o app não usa a sincronização do iCloud. Esses dados podem entrar nos backups do aparelho que você ativar. A lista de especificações dos produtos vem embutida no app, então o app não baixa especificações. A única permissão que o app pede é a de rastreamento (ATT). Ele não pede fotos, localização, notificações, câmera nem contatos. Uma imagem de comparação é criada no seu aparelho e passa para a tela de compartilhamento do sistema só quando você toca em compartilhar, e você escolhe para onde ela vai. Copiar um endereço de fonte apenas o coloca na área de transferência. O app não envia e-mails por conta própria. “Pedir um produto” só preenche o destinatário, o assunto e uma linha de texto no seu app de e-mail, e você decide se envia. O que o app passa ao SDK de anúncios é o pedido de anúncio e o tamanho do banner. Ele não passa os produtos escolhidos, a lista “Escolhidos recentemente”, as combinações salvas, o número de comparações nem o que você busca."
+     "O que o app usa fica no armazenamento do app no seu aparelho. O desenvolvedor não mantém nenhum servidor, e o app não usa a sincronização do iCloud. Esses dados podem entrar nos backups do aparelho que você ativar. A lista de especificações dos produtos vem embutida no app, então o app não baixa especificações. A única permissão que o app pede é a de rastreamento (ATT). Ele não pede fotos, localização, notificações, câmera nem contatos. Uma imagem de comparação é criada no seu aparelho e passa para a tela de compartilhamento do sistema só quando você toca em compartilhar, e você escolhe para onde ela vai. Copiar um endereço de fonte apenas o coloca na área de transferência. O app não envia e-mails por conta própria. “Pedir um produto” só preenche o destinatário, o assunto e uma linha de texto no seu app de e-mail, e você decide se envia. O que o app passa ao SDK de anúncios é o pedido de anúncio e o tamanho do banner. Ele não passa os produtos escolhidos, a lista “Escolhidos recentemente”, as combinações salvas, o número de comparações, o registro de pedidos de avaliação nem o que você busca. “Avaliar o app”, no fim da primeira tela, abre a página de avaliações da App Store quando você toca nele. A Apple processa as notas e avaliações que você deixa na App Store."
     ],
     "bullets": []
    },
@@ -303,6 +304,7 @@
     "title": "Mudanças nesta política",
     "paragraphs": [
      "Se esta política mudar, esta página mostrará o que mudou e a nova data de vigência.",
+     "2026-12-22: Para os pedidos de avaliação e o “Avaliar o app” da versão 1.0.7, o registro de pedidos de avaliação foi incluído em “Informações tratadas”, e a página de avaliações da App Store, em “Medidas de segurança”. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-11-18.",
      "2026-11-18: Por causa do anúncio em tela cheia e do e-mail de Request a product da versão 1.0.3, os dois foram acrescentados às seções de finalidade, informações tratadas, retenção, divulgação a terceiros, prestadores de serviço, exclusão, direitos, medidas de segurança e coleta automática, e o número de comparações e o horário do último anúncio em tela cheia, guardados no aparelho, foram acrescentados às informações tratadas. A data de vigência anterior era 2026-11-11."
     ],
     "bullets": []

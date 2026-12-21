@@ -163,7 +163,7 @@
  ],
  "privacy": {
   "title": "SpecTable Privacy Policy",
-  "effectiveDate": "2026-11-18",
+  "effectiveDate": "2026-12-22",
   "summary": "The app does not send personal information to the developer. The banner ad under the comparison screen and the full-screen ad shown when you add a third or later product come from Google AdMob, which processes device information such as the advertising identifier. If you send a Request a product email yourself, the developer receives it and uses it only to consider adding the product and to reply. Apple handles payment for Remove ads.",
   "intro": [
    "kvndh (\"the developer\") handles the personal information of people who use the SpecTable app (\"the app\") under Korea's Personal Information Protection Act, as set out below."
@@ -192,7 +192,8 @@
      "The Differences only switch: used to choose which rows the table shows",
      "App language choice: used to set the screen language",
      "Whether the intro has been seen: used to show it only once",
-     "The number of comparisons and when a full-screen ad was last shown: used to decide whether to show a full-screen ad"
+     "The number of comparisons and when a full-screen ad was last shown: used to decide whether to show a full-screen ad",
+     "Review request record (when the app was first opened, how many times a new combo was saved, and when and on which app version a review was last requested): used to decide when to ask for a review. The first-opened date is taken from the creation date of the app's documents folder"
     ]
    },
    {
@@ -245,7 +246,7 @@
    {
     "title": "Security measures",
     "paragraphs": [
-     "What the app uses sits in the app's storage on your device. The developer runs no server, and the app does not use iCloud sync. This data can be included in device backups you turn on. The product spec list is built into the app, so the app does not download specs. The only permission the app asks for is tracking (ATT). It does not ask for photos, location, notifications, camera or contacts. A comparison image is made on your device and passed to the system share sheet only when you tap share, and you choose where it goes. Copying a source address only places it on the clipboard. The app does not send email itself. Request a product only fills in the recipient, subject and a one-line body in your mail app, and you decide whether to send it. What the app passes to the ad SDK is the ad request and the banner size. It does not pass the products you chose, the Recently picked list, your saved combos, the number of comparisons or your search words."
+     "What the app uses sits in the app's storage on your device. The developer runs no server, and the app does not use iCloud sync. This data can be included in device backups you turn on. The product spec list is built into the app, so the app does not download specs. The only permission the app asks for is tracking (ATT). It does not ask for photos, location, notifications, camera or contacts. A comparison image is made on your device and passed to the system share sheet only when you tap share, and you choose where it goes. Copying a source address only places it on the clipboard. The app does not send email itself. Request a product only fills in the recipient, subject and a one-line body in your mail app, and you decide whether to send it. What the app passes to the ad SDK is the ad request and the banner size. It does not pass the products you chose, the Recently picked list, your saved combos, the number of comparisons, the review request record or your search words. Rate the app at the bottom of the first screen opens the App Store review page when you tap it. Apple handles the ratings and reviews you leave on the App Store."
     ],
     "bullets": []
    },
@@ -303,6 +304,7 @@
     "title": "Changes to this policy",
     "paragraphs": [
      "If this policy changes, this page will show what changed and the new effective date.",
+     "2026-12-22: For review requests and Rate the app in version 1.0.7, the review request record was added to Information processed, and the App Store review page was added to Security measures. What the developer collects or provides to third parties has not changed. The previous effective date was 2026-11-18.",
      "2026-11-18: For the full-screen ad and the Request a product email in version 1.0.3, both were added to the sections on purpose, information processed, retention, disclosure to third parties, outsourcing, destruction, users' rights, security measures and automatic collection, and the number of comparisons and the time a full-screen ad was last shown, stored on the device, were added to the information processed. The previous effective date was 2026-11-11."
     ],
     "bullets": []

@@ -168,13 +168,13 @@
   {
    "q": "Conexão com a internet",
    "a": [
-    "Pintar, salvar e gerar time-lapses funcionam sem conexão com a internet. Comprar o Pro e restaurar compras precisam de conexão com a App Store."
+    "Pintar, salvar e gerar time-lapses funcionam sem conexão com a internet. Comprar o Pro, restaurar compras e “Avaliar o BrushWorks” precisam de conexão com a App Store."
    ]
   }
  ],
  "privacy": {
   "title": "Política de Privacidade do BrushWorks",
-  "effectiveDate": "2026-09-19",
+  "effectiveDate": "2026-12-22",
   "intro": [
    "kvndh (a seguir, o desenvolvedor) trata as informações pessoais de quem usa o app BrushWorks (a seguir, o app) conforme a Lei de Proteção de Informações Pessoais da Coreia, e apresenta a seguir os seus critérios."
   ],
@@ -193,7 +193,8 @@
     ],
     "bullets": [
      "Cópia da foto escolhida: usada para reabrir a pintura",
-     "Registro das pinceladas e ajustes: usados para redesenhar a pintura"
+     "Registro das pinceladas e ajustes: usados para redesenhar a pintura",
+     "Registro de pedidos de avaliação (quando a versão 1.0.7 ou posterior foi aberta pela primeira vez, quantas vezes uma pintura foi salva no app Fotos, e quando e em qual versão do app uma avaliação foi pedida pela última vez): para decidir quando pedir uma avaliação"
     ]
    },
    {
@@ -220,7 +221,7 @@
    {
     "title": "Exclusão das informações",
     "paragraphs": [
-     "O desenvolvedor não guarda informações pessoais, então não há o que excluir do lado dele. A cópia da foto escolhida é apagada ao tocar em Recomeçar do zero nos Ajustes, e todos os dados do app somem quando você exclui o app."
+     "O desenvolvedor não guarda informações pessoais, então não há o que excluir do lado dele. A cópia da foto escolhida é apagada ao tocar em Recomeçar do zero nos Ajustes, e todos os dados do app somem quando você exclui o app. Recomeçar do zero não apaga o registro de pedidos de avaliação, que some quando você exclui o app."
     ],
     "bullets": []
    },
@@ -234,7 +235,7 @@
    {
     "title": "Medidas de segurança",
     "paragraphs": [
-     "O seletor de fotos do iOS entrega ao app apenas a foto que você escolhe. Para salvar uma pintura pronta, o app usa somente a permissão de adicionar fotos e não aparece nenhum pedido de acesso à fototeca inteira."
+     "O seletor de fotos do iOS entrega ao app apenas a foto que você escolhe. Para salvar uma pintura pronta, o app usa somente a permissão de adicionar fotos e não aparece nenhum pedido de acesso à fototeca inteira. “Avaliar o BrushWorks”, nos ajustes do app, abre a página de avaliações da App Store quando você toca nele. A Apple processa as notas e avaliações que você deixa na App Store."
     ],
     "bullets": []
    },
@@ -281,7 +282,8 @@
    {
     "title": "Mudanças nesta política",
     "paragraphs": [
-     "Se esta política mudar, esta página trará as mudanças e a nova data de vigência."
+     "Se esta política mudar, esta página trará as mudanças e a nova data de vigência.",
+     "2026-12-22: Para os pedidos de avaliação e o “Avaliar o BrushWorks” da versão 1.0.7, o registro de pedidos de avaliação foi incluído em “Informações tratadas” e “Exclusão das informações”, e a página de avaliações da App Store, em “Medidas de segurança”. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-09-19."
     ],
     "bullets": []
    }

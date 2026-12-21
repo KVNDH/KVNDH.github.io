@@ -168,13 +168,13 @@
   {
    "q": "Internetverbindung",
    "a": [
-    "Malen, Sichern und Zeitraffer laufen ohne Internetverbindung. Der Kauf von Pro und das Wiederherstellen von Käufen brauchen eine Verbindung zum App Store."
+    "Malen, Sichern und Zeitraffer laufen ohne Internetverbindung. Der Kauf von Pro, das Wiederherstellen von Käufen und „BrushWorks bewerten“ brauchen eine Verbindung zum App Store."
    ]
   }
  ],
  "privacy": {
   "title": "Datenschutzerklärung für BrushWorks",
-  "effectiveDate": "2026-09-19",
+  "effectiveDate": "2026-12-22",
   "intro": [
    "kvndh (im Folgenden der Entwickler) behandelt die personenbezogenen Daten der Nutzerinnen und Nutzer der App BrushWorks (im Folgenden die App) nach dem Datenschutzgesetz der Republik Korea und legt die Grundsätze dafür wie folgt dar."
   ],
@@ -193,7 +193,8 @@
     ],
     "bullets": [
      "Kopie des gewählten Fotos: zum erneuten Öffnen des Gemäldes",
-     "Strichaufzeichnung und Einstellungen: zum erneuten Zeichnen des Gemäldes"
+     "Strichaufzeichnung und Einstellungen: zum erneuten Zeichnen des Gemäldes",
+     "Vermerk zu Bewertungsanfragen (wann Version 1.0.7 oder neuer zuerst geöffnet wurde, wie oft ein Gemälde in Fotos gesichert wurde sowie wann und in welcher App-Version zuletzt um eine Bewertung gebeten wurde): um zu entscheiden, wann um eine Bewertung gebeten wird"
     ]
    },
    {
@@ -220,7 +221,7 @@
    {
     "title": "Löschung",
     "paragraphs": [
-     "Der Entwickler bewahrt keine personenbezogenen Daten auf, es gibt also nichts zu löschen. Die Kopie des gewählten Fotos wird entfernt, sobald Sie in den Einstellungen auf Neu beginnen tippen, und alle Daten der App werden mit dem Löschen der App entfernt."
+     "Der Entwickler bewahrt keine personenbezogenen Daten auf, es gibt also nichts zu löschen. Die Kopie des gewählten Fotos wird entfernt, sobald Sie in den Einstellungen auf Neu beginnen tippen, und alle Daten der App werden mit dem Löschen der App entfernt. Den Vermerk zu Bewertungsanfragen entfernt Neu beginnen nicht; er wird mit dem Löschen der App entfernt."
     ],
     "bullets": []
    },
@@ -234,7 +235,7 @@
    {
     "title": "Maßnahmen zur Sicherheit",
     "paragraphs": [
-     "Die Fotoauswahl von iOS übergibt der App nur das eine Foto, das Sie auswählen. Zum Sichern eines fertigen Gemäldes nutzt die App allein die Berechtigung, Fotos hinzuzufügen; eine Abfrage nach Zugriff auf die gesamte Fotomediathek erscheint nicht."
+     "Die Fotoauswahl von iOS übergibt der App nur das eine Foto, das Sie auswählen. Zum Sichern eines fertigen Gemäldes nutzt die App allein die Berechtigung, Fotos hinzuzufügen; eine Abfrage nach Zugriff auf die gesamte Fotomediathek erscheint nicht. „BrushWorks bewerten“ in den Einstellungen der App öffnet die Rezensionsseite im App Store, wenn Sie darauf tippen. Bewertungen und Rezensionen im App Store verarbeitet Apple."
     ],
     "bullets": []
    },
@@ -281,7 +282,8 @@
    {
     "title": "Änderungen dieser Erklärung",
     "paragraphs": [
-     "Ändert sich diese Erklärung, werden die Änderungen und das neue Datum des Inkrafttretens auf dieser Seite veröffentlicht."
+     "Ändert sich diese Erklärung, werden die Änderungen und das neue Datum des Inkrafttretens auf dieser Seite veröffentlicht.",
+     "2026-12-22: Für die Bewertungsanfragen und „BrushWorks bewerten“ in Version 1.0.7 wurde der Vermerk zu Bewertungsanfragen unter „Verarbeitete Daten“ und „Löschung“ ergänzt und die Rezensionsseite im App Store unter „Maßnahmen zur Sicherheit“. Was der Entwickler erhebt oder an Dritte weitergibt, hat sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-09-19."
     ],
     "bullets": []
    }

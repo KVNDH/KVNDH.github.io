@@ -144,7 +144,7 @@
   {
    "q": "Conexión a internet",
    "a": [
-    "Lanzar, el historial, los preajustes y Tirar juntos funcionan sin conexión a internet. Solo comprar y restaurar Pro necesitan conexión con el App Store."
+    "Lanzar, el historial, los preajustes y Tirar juntos funcionan sin conexión a internet. Solo comprar Pro, restaurarlo y «Valorar la app» necesitan conexión con el App Store."
    ]
   },
   {
@@ -162,7 +162,7 @@
  ],
  "privacy": {
   "title": "Política de privacidad de Dice Master",
-  "effectiveDate": "2026-10-29",
+  "effectiveDate": "2026-12-22",
   "intro": [
    "kvndh (en adelante, el desarrollador) trata la información personal de quienes usan la app Dice Master (en adelante, la app) conforme a la Ley de Protección de Información Personal de Corea. Esta política explica cómo lo hace."
   ],
@@ -183,7 +183,8 @@
      "Configuración de dados y Mis preajustes: para retomar la próxima vez donde lo dejaste",
      "Historial de lanzamientos: para la lista del historial y las estadísticas",
      "Ajustes de la app (apariencia, sonido, idioma y similares): para la presentación y el sonido",
-     "Tu nombre para Tirar juntos y una etiqueta aleatoria de dispositivo que crea la app: para mostrar tu nombre en la sala y reconocer un dispositivo que vuelve a entrar"
+     "Tu nombre para Tirar juntos y una etiqueta aleatoria de dispositivo que crea la app: para mostrar tu nombre en la sala y reconocer un dispositivo que vuelve a entrar",
+     "Registro de solicitudes de reseña (cuántos días se usó la app y cuál fue el último, cuántas veces se lanzaron los dados, y cuándo y en qué versión de la app se pidió una reseña por última vez): para decidir cuándo pedir una reseña"
     ]
    },
    {
@@ -211,7 +212,7 @@
    {
     "title": "Destrucción de la información",
     "paragraphs": [
-     "El desarrollador no conserva información personal, así que no hay nada que destruir por su parte. En el Historial, desliza un lanzamiento y toca Eliminar para quitarlo, o usa Borrar historial para quitarlos todos, y Restablecer app, en Ajustes de app, quita a la vez ajustes, preajustes, tu nombre y tu etiqueta de dispositivo de Tirar juntos, e historial. Al eliminar la app desaparecen todos sus datos."
+     "El desarrollador no conserva información personal, así que no hay nada que destruir por su parte. En el Historial, desliza un lanzamiento y toca Eliminar para quitarlo, o usa Borrar historial para quitarlos todos, y Restablecer app, en Ajustes de app, quita a la vez ajustes, preajustes, tu nombre y tu etiqueta de dispositivo de Tirar juntos, el registro de solicitudes de reseña e historial. Al eliminar la app desaparecen todos sus datos."
     ],
     "bullets": []
    },
@@ -225,7 +226,7 @@
    {
     "title": "Medidas de seguridad",
     "paragraphs": [
-     "La app no pide acceso a fotos, ubicación, contactos, cámara ni micrófono. El permiso de Red local se usa solo para encontrar dispositivos cercanos y conectarse con ellos en Tirar juntos, y las conexiones de la sala siempre van cifradas. Agitar para lanzar lee el acelerómetro del dispositivo solo para detectar el meneo, y no guarda esas lecturas."
+     "La app no pide acceso a fotos, ubicación, contactos, cámara ni micrófono. El permiso de Red local se usa solo para encontrar dispositivos cercanos y conectarse con ellos en Tirar juntos, y las conexiones de la sala siempre van cifradas. Agitar para lanzar lee el acelerómetro del dispositivo solo para detectar el meneo, y no guarda esas lecturas. «Valorar la app», en Ajustes de app, abre la página de reseñas del App Store cuando lo tocas. Apple gestiona las valoraciones y reseñas que dejas en el App Store."
     ],
     "bullets": []
    },
@@ -272,7 +273,8 @@
    {
     "title": "Cambios en esta política",
     "paragraphs": [
-     "Si esta política cambia, en esta página aparecerán los cambios y la nueva fecha de entrada en vigor."
+     "Si esta política cambia, en esta página aparecerán los cambios y la nueva fecha de entrada en vigor.",
+     "2026-12-22: Por las solicitudes de reseña y «Valorar la app» de la versión 1.2.7, se añadió el registro de solicitudes de reseña a «Información que se trata» y «Destrucción de la información», y la página de reseñas del App Store a «Medidas de seguridad». Lo que el desarrollador recoge o facilita a terceros no ha cambiado. La fecha de entrada en vigor anterior era el 2026-10-29."
     ],
     "bullets": []
    }

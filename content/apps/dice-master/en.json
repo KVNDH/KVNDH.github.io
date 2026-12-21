@@ -144,7 +144,7 @@
   {
    "q": "Internet connection",
    "a": [
-    "Rolling, history, presets and Roll together work without an internet connection. Only buying and restoring Pro need a connection to the App Store."
+    "Rolling, history, presets and Roll together work without an internet connection. Only buying Pro, restoring it and Rate the App need a connection to the App Store."
    ]
   },
   {
@@ -162,7 +162,7 @@
  ],
  "privacy": {
   "title": "Dice Master Privacy Policy",
-  "effectiveDate": "2026-10-29",
+  "effectiveDate": "2026-12-22",
   "intro": [
    "kvndh (\"the developer\") handles the personal information of people who use the Dice Master app (\"the app\") in line with Korea's Personal Information Protection Act. This policy sets out how."
   ],
@@ -183,7 +183,8 @@
      "Dice settings and My Presets: used to pick up where you left off next time",
      "Roll history: used for the history list and statistics",
      "App settings (skin, sound, language and similar): used for display and sound",
-     "Your name for Roll together and a random device tag the app creates: used to show your name in a room and to recognize a device that rejoins"
+     "Your name for Roll together and a random device tag the app creates: used to show your name in a room and to recognize a device that rejoins",
+     "Review request record (how many days the app was used and the last day it was used, how many times dice were rolled, and when and on which app version a review was last requested): used to decide when to ask for a review"
     ]
    },
    {
@@ -211,7 +212,7 @@
    {
     "title": "Deletion",
     "paragraphs": [
-     "The developer holds no personal information, so there is nothing to delete on the developer's side. In Roll History, swipe a roll and tap Delete to remove it, or use Clear History to remove them all, and Reset App in App Settings removes settings, presets, your Roll together name and device tag, and history together. Deleting the app removes all of its data."
+     "The developer holds no personal information, so there is nothing to delete on the developer's side. In Roll History, swipe a roll and tap Delete to remove it, or use Clear History to remove them all, and Reset App in App Settings removes settings, presets, your Roll together name and device tag, the review request record and history together. Deleting the app removes all of its data."
     ],
     "bullets": []
    },
@@ -225,7 +226,7 @@
    {
     "title": "Security measures",
     "paragraphs": [
-     "The app does not ask for access to photos, location, contacts, the camera or the microphone. The Local Network permission is used only to find and connect to nearby devices for Roll together, and connections in a room are always encrypted. Shake to Roll reads the device's accelerometer only to detect shaking and does not store those readings."
+     "The app does not ask for access to photos, location, contacts, the camera or the microphone. The Local Network permission is used only to find and connect to nearby devices for Roll together, and connections in a room are always encrypted. Shake to Roll reads the device's accelerometer only to detect shaking and does not store those readings. Rate the App in App Settings opens the App Store review page when you tap it. Apple handles the ratings and reviews you leave on the App Store."
     ],
     "bullets": []
    },
@@ -272,7 +273,8 @@
    {
     "title": "Changes to this policy",
     "paragraphs": [
-     "If this policy changes, this page will show the changes and the new effective date."
+     "If this policy changes, this page will show the changes and the new effective date.",
+     "2026-12-22: For review requests and Rate the App in version 1.2.7, the review request record was added to Personal information processed and Deletion, and the App Store review page was added to Security measures. What the developer collects or provides to third parties has not changed. The previous effective date was 2026-10-29."
     ],
     "bullets": []
    }

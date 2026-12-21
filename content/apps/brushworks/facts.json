@@ -1,5 +1,5 @@
 {
- "describesVersion": "1.0.6",
+ "describesVersion": "1.0.7",
  "purchase": "one-time",
  "ads": false,
  "account": false,
@@ -21,7 +21,8 @@
  ],
  "network": [
   "App Store 결제(Pro)와 구매 복원, 상품 불러오기(StoreKit 2)",
-  "그 밖의 네트워크 코드 없음. 서드파티 SDK 없음"
+  "그 밖의 네트워크 코드 없음. 서드파티 SDK 없음",
+  "1.0.7: 설정 'App Store' 카드의 'BrushWorks 평가하기'는 App Store 리뷰 쓰기 화면을 연다(v1.0.7 Sources/App/SettingsSheet.swift:62-63, ReviewPrompt.swift:38). 리뷰 요청은 Apple 시스템 창이고 뜰지는 iOS 가 정하므로 사이트 소개와 FAQ 에 쓰지 않는다. 별점과 리뷰는 Apple 이 받는다. 처리방침 8절"
  ],
  "permissions": [
   "사진 선택: PhotosPicker(PHPicker), 고른 한 장만 전달",
@@ -32,7 +33,8 @@
   "고른 사진의 사본: 앱 Documents(underlay-fit.bin), 다른 사진을 고르거나 설정의 처음 상태로를 누르면 삭제",
   "붓질 기록: 앱 Documents(strokes.bin), 처음 상태로를 누르면 삭제",
   "설정(붓, 크기, 정밀 제어, 고정색, Pro 캐시와 저장 설정, 언어, 온보딩): UserDefaults",
-  "타임랩스 영상: 임시 폴더에 만든 뒤 공유 시트로 넘김"
+  "타임랩스 영상: 임시 폴더에 만든 뒤 공유 시트로 넘김",
+  "1.0.7: UserDefaults 키 넷(ReviewPrompt.swift:26-29): review.firstSeenDate(이 기능이 든 버전을 처음 연 때, 전부터 쓰던 기기는 올린 뒤 처음 연 때), review.successfulSaveCount(그림이 바뀐 저장 횟수), review.lastRequestedVersion, review.lastRequestedDate. 처음 상태로는 지우지 않고 앱을 지우면 함께 사라진다. 처리방침 2, 6절"
  ],
  "tracking": "NSPrivacyTracking false, 수집 데이터 없음, 광고 식별자와 분석 도구 없음",
  "replaySpeeds": [
@@ -64,7 +66,8 @@
   "Save without the watermark": "워터마크 없이 저장",
   "Save size": "저장 크기",
   "File format": "파일 형식",
-  "Restore Purchases": "구입 항목 복원"
+  "Restore Purchases": "구입 항목 복원",
+  "Rate BrushWorks": "BrushWorks 평가하기"
  },
  "numbers": [
   "1",
@@ -89,6 +92,7 @@
   "3072"
  ],
  "sources": [
+  "BrushWorks 1.0.7 기준(2026-12-22 사이트 갱신). 태그 v1.0.7 1a91d6a, git diff v1.0.6 v1.0.7 의 앱 코드와 BrushWorks tmp/site-1.0.7/facts.md 대조. 바뀐 것은 리뷰 요청과 설정의 평가하기 줄뿐. whatsNew ko(ASC GET) '• 설정에 'BrushWorks 평가하기' 추가 • 세부 다듬기와 안정성 개선'",
   "BrushWorks 1.0.6 기준(2026-11-20 사이트 갱신). 커밋 범위 3015f8e(1.0.5 제출 기록)..72602ae(1.0.6 제출 기록), project.yml MARKETING_VERSION 1.0.6, TARGETED_DEVICE_FAMILY \"1,2\"(ed45ff6 아카이브 점검). SamplePhoto lighthouse, orange, cosmos(SamplePhotos.swift), 첫 화면 조건 !hasPhoto && !canUndo && !restoring(CanvasScreen.swift:602), 문구 Or start with one of these(ko 또는 아래 사진으로 시작해 보세요). UserDefaults, 네트워크, 권한, PrivacyInfo, 상품 변경 없음", "BrushWorks 1.0.5 기준(2026-11-12 사이트 갱신). 커밋 범위 2f5587a(1.0.4 제출 기록)..3015f8e(1.0.5 제출 기록), project.yml MARKETING_VERSION 1.0.5. Sources 변경은 붓 질감과 조명(Engine, Shaders, StampFactory, Brush, PaintColor, StrokeLog)과 앱 아이콘(AppIcon.png 흰 바탕 해 지는 바다 강모, 다크, 틴트 판)뿐. UserDefaults, 네트워크, 권한, PrivacyInfo, 상품 변경 없음. whatsNew ko '• 붓 질감 표현 조정 • 나이프 광택 조정 • 얇은 칠과 붓결 색 선명도 조정'(docs/store/metadata.json)",
   "BrushWorks 1.0.4 기준(2026-10-28 사이트 갱신). 커밋 범위 3795448(1.0.3 출시 기록)..9bc5a2d(아카이브 172601, 마지막 앱 코드 커밋), 제출 기록 2f5587a(NEXT, STATUS). project.yml MARKETING_VERSION 1.0.4. Sources 변경 3개 파일: Sources/Engine/CanvasRenderer.swift:603 undo 와 :627 redo 가 제스처 단위(:612 gestureStart, Sources/Model/StrokeLog.swift:480 continuesGesture), Sources/App/ReplaySheet.swift:126 끌기는 지난 이벤트와의 차이만 더하고 :189 배율 0.05 를 없애 캔버스 폭 전체가 영상 전체, 오른쪽에서 왼쪽 언어는 부호를 바꿈, CanvasRenderer.restoreSliceLimit(:1182) 앱을 켤 때 다시 그리기를 칠하는 면적으로 나눔. UserDefaults, 네트워크, 권한, PrivacyInfo 변경 없음. whatsNew ko '• 되돌리기를 한 획 단위로 개선 • 리플레이 끌기 개선 • 그리던 그림 불러오기 개선'(docs/store/metadata.json)",
   "BrushWorks 1.0.3 기준(2026-10-20 사이트 갱신). 커밋 범위 8a79890(1.0.2, 09-28)..1bd0ae9(마지막 코드 커밋, 10-16), 출시 기록 3795448(NEXT, STATUS). project.yml MARKETING_VERSION 1.0.3, TARGETED_DEVICE_FAMILY 1, UISupportedInterfaceOrientations 세로와 가로 좌우. 1.0.2(8a79890) 뒤 Sources 변경 7개 파일에 UserDefaults, 네트워크, 권한 줄 추가 없음. Sources/App/CanvasLayout.swift(usesRail, minStripWidth, iconStripEdge), Sources/App/CanvasScreen.swift(iconButtonsHead, iconButtonsTail, sideStripColumn). 단추 이름은 Sources/Resources/Localizable.xcstrings(Photo, Undo, Redo, Save, Original photo, Replay, Underlay, Settings). whatsNew ko '• iPhone Duo 지원 • 붓 질감 세기 조정 • 다크 모드에서 잠금 해제 버튼 글자색 조정'(docs/store/metadata.json)",
@@ -115,5 +119,5 @@
   "BrushWorks/docs/STATUS.md",
   "support/brushworks.html"
  ],
- "versionNote": "BrushWorks 1.0.6 이 2026-11-20 출시(ASC READY_FOR_SALE 확인). 1.0.5 뒤 바뀐 것: iPad 지원(세로와 가로, 창 크기 조절, 캔버스 3:4 그대로), 사진도 그림도 없는 첫 캔버스에 CC0 예시 사진 셋(등대, 귤나무, 코스모스, Sources/App/SamplePhotos.swift, 한 번 그으면 다시 안 뜸), en-US 부제 Rub to turn pictures into art. 사이트는 바로 그리기 카드에 예시 사진 한 문장, 가로 화면 FAQ 에 iPad 한 문장을 여덟 언어에 더함. 무료와 Pro 경계, 권한, 네트워크, 처리방침은 그대로. 이전 기록: BrushWorks 1.0.5 가 2026-11-12 출시(ASC READY_FOR_SALE 확인). 1.0.4 뒤 바뀐 것: 붓 질감과 조명(얇은 칠과 붓결의 색 선명도, 나이프 광택), 흰 바탕 앱 아이콘. 사이트 아이콘(icon-180, 360, 640, og)과 첫 화면 store 그림을 1.0.5 로 바꿨다. 사이트 문장은 기능, 이름, 무료와 Pro 경계, 권한, 네트워크가 같아 바꾸지 않았고 처리방침도 그대로다"
+ "versionNote": "BrushWorks 1.0.7(빌드 1)이 출시(ASC READY_FOR_SALE, Commander 가 2026-12-22 07시대 KST 확인). 사이트 반영(여덟 언어): 처리방침 2, 6, 8, 12절과 시행일 2026-12-22, FAQ 인터넷 연결에 'BrushWorks 평가하기'. 소개와 그림은 그대로. 이전 기록: BrushWorks 1.0.6 이 2026-11-20 출시(ASC READY_FOR_SALE 확인). 1.0.5 뒤 바뀐 것: iPad 지원(세로와 가로, 창 크기 조절, 캔버스 3:4 그대로), 사진도 그림도 없는 첫 캔버스에 CC0 예시 사진 셋(등대, 귤나무, 코스모스, Sources/App/SamplePhotos.swift, 한 번 그으면 다시 안 뜸), en-US 부제 Rub to turn pictures into art. 사이트는 바로 그리기 카드에 예시 사진 한 문장, 가로 화면 FAQ 에 iPad 한 문장을 여덟 언어에 더함. 무료와 Pro 경계, 권한, 네트워크, 처리방침은 그대로. 이전 기록: BrushWorks 1.0.5 가 2026-11-12 출시(ASC READY_FOR_SALE 확인). 1.0.4 뒤 바뀐 것: 붓 질감과 조명(얇은 칠과 붓결의 색 선명도, 나이프 광택), 흰 바탕 앱 아이콘. 사이트 아이콘(icon-180, 360, 640, og)과 첫 화면 store 그림을 1.0.5 로 바꿨다. 사이트 문장은 기능, 이름, 무료와 Pro 경계, 권한, 네트워크가 같아 바꾸지 않았고 처리방침도 그대로다"
 }
