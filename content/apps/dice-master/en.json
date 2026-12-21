@@ -274,7 +274,7 @@
     "title": "Changes to this policy",
     "paragraphs": [
      "If this policy changes, this page will show the changes and the new effective date.",
-     "2026-12-22: For review requests and Rate the App in version 1.2.7, the review request record was added to Personal information processed and Deletion, and the App Store review page was added to Security measures. What the developer collects or provides to third parties has not changed. The previous effective date was 2026-10-29."
+     "2026-12-22: The review request record was added to Personal information processed and Deletion. Of the values in it, the number of days the app was used, the last day it was used, the number of times dice were rolled and the time a review was last requested were already stored on the device by the app before version 1.2.7, and the app version at the last request is stored from version 1.2.7. The App Store review page that Rate the App opens in version 1.2.7 was added to Security measures. What the developer collects or provides to third parties has not changed. The previous effective date was 2026-10-29."
     ],
     "bullets": []
    }

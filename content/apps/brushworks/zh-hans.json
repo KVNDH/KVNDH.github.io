@@ -235,7 +235,7 @@
    {
     "title": "安全保障措施",
     "paragraphs": [
-     "照片只有通过 iOS 照片选取器选中的那一张会交给 App。存储完成的画作时只用添加照片的权限，不会出现申请读取整个照片图库的授权界面。点按App 设置里的“评价 BrushWorks”，会打开 App Store 评论页面。用户在 App Store 留下的评分和评论由 Apple 处理。"
+     "照片只有通过 iOS 照片选取器选中的那一张会交给 App。存储完成的画作时只用添加照片的权限，不会出现申请读取整个照片图库的授权界面。点按 App 设置里的“评价 BrushWorks”，会打开 App Store 评论页面。用户在 App Store 留下的评分和评论由 Apple 处理。"
     ],
     "bullets": []
    },

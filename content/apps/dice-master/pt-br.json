@@ -274,7 +274,7 @@
     "title": "Mudanças nesta política",
     "paragraphs": [
      "Se esta política mudar, esta página trará as mudanças e a nova data de vigência.",
-     "2026-12-22: Para os pedidos de avaliação e o “Avaliar o app” da versão 1.2.7, o registro de pedidos de avaliação foi incluído em “Informações tratadas” e “Exclusão das informações”, e a página de avaliações da App Store, em “Medidas de segurança”. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-10-29."
+     "2026-12-22: O registro de pedidos de avaliação foi incluído em “Informações tratadas” e “Exclusão das informações”. Desses dados, o número de dias em que o app foi usado, o último dia de uso, o número de rolagens e o momento do último pedido de avaliação já eram guardados pelo app no aparelho antes da versão 1.2.7, e a versão do app no último pedido é guardada a partir da 1.2.7. Em “Medidas de segurança” foi incluída a página de avaliações da App Store que “Avaliar o app” abre na versão 1.2.7. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-10-29."
     ],
     "bullets": []
    }

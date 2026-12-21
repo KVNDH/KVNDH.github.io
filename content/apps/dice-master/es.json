@@ -274,7 +274,7 @@
     "title": "Cambios en esta política",
     "paragraphs": [
      "Si esta política cambia, en esta página aparecerán los cambios y la nueva fecha de entrada en vigor.",
-     "2026-12-22: Por las solicitudes de reseña y «Valorar la app» de la versión 1.2.7, se añadió el registro de solicitudes de reseña a «Información que se trata» y «Destrucción de la información», y la página de reseñas del App Store a «Medidas de seguridad». Lo que el desarrollador recoge o facilita a terceros no ha cambiado. La fecha de entrada en vigor anterior era el 2026-10-29."
+     "2026-12-22: Se añadió el registro de solicitudes de reseña a «Información que se trata» y «Destrucción de la información». De esos datos, el número de días en que se usó la app, el último día de uso, el número de lanzamientos y el momento de la última solicitud de reseña ya los guardaba la app en el dispositivo antes de la versión 1.2.7, y la versión de la app en la última solicitud se guarda desde la 1.2.7. A «Medidas de seguridad» se añadió la página de reseñas del App Store que abre «Valorar la app» en la versión 1.2.7. Lo que el desarrollador recoge o facilita a terceros no ha cambiado. La fecha de entrada en vigor anterior era el 2026-10-29."
     ],
     "bullets": []
    }
