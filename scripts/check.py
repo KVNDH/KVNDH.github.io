@@ -63,6 +63,11 @@ MARKETING_KEYS = ("summary", "subtitle", "hero", "sections", "pro")
 HAEYO_END = re.compile(r"(?<=[가-힣])요(?=$|\s|[.,!?…·~\"'”’」』)\]}])")
 HAEYO_NOUNS = ("필요", "중요", "주요", "수요", "개요", "강요", "소요", "동요")
 JYO_END = re.compile(r"(?<=[가-힣])죠(?=$|\s|[.,!?…·~\"'”’」』)\]}])")
+# 조사가 앞 글자 받침과 맞는지 본다(2026-12-22 "버튼로"). 조사로 끝나는 꼴이지만 한 낱말인 것은 뺀다.
+KO_WORD = re.compile(r"[가-힣]+")
+JOSA_OK = {"가을", "마을", "노을", "고을", "지을", "나을", "이을", "부을",
+           "효과", "사과", "초과", "한도초과", "투과", "치과", "내과", "외과", "부과", "여과", "이과", "교과", "다과",
+           "경로", "통로", "진로", "선로", "서현로"}
 NUMBER = re.compile(r"\d+(?:[.,]\d+)*")
 REQUIRED_KEYS = ("name", "subtitle", "summary", "hero", "sections", "faq", "privacy")
 LAYOUTS = {"feat": ("crop", "kit"), "card": ("play", "chips", None)}
@@ -92,6 +97,18 @@ def is_haeyo(text: str) -> bool:
     return bool(JYO_END.search(text))
 
 
+def is_bad_josa(word: str) -> bool:
+    m = re.fullmatch(r"(.*[가-힣])([로을를과와])", word)
+    if not m or word in JOSA_OK:
+        return False
+    final = (ord(m[1][-1]) - 0xAC00) % 28  # 받침 번호. 0 은 없음, 8 은 ㄹ
+    if m[2] == "로":
+        if m[1].endswith("으") and len(m[1]) > 1:
+            return (ord(m[1][-2]) - 0xAC00) % 28 in (0, 8)
+        return final not in (0, 8)
+    return (final == 0) == (m[2] in ("을", "과"))
+
+
 def rule_problems(lang: str, text: str, marketing: bool) -> list[str]:
     found = [f"{label} '{ch}'" for ch, label in BANNED_CHARS.items()
              if ch in text and not (lang == "ko" and ch in KO_WARN_CHARS)]
@@ -101,6 +118,8 @@ def rule_problems(lang: str, text: str, marketing: bool) -> list[str]:
         found += [f"금지 구문 /{rx}/" for rx in BANNED_REGEX.get(lang, []) if re.search(rx, text, re.I)]
     if lang == "ko" and is_haeyo(text):
         found.append("해요체")
+    if lang == "ko":
+        found += [f"조사 '{w}'" for w in KO_WORD.findall(text) if is_bad_josa(w)]
     return found
 
 

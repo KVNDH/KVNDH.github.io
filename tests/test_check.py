@@ -49,6 +49,13 @@ class CopyRulesTest(unittest.TestCase):
         self.assertEqual(check.check_copy(site_with("ko", "summary", "필요한 것만 남깁니다.")), [])
         self.assertEqual(check.check_copy(site_with("ko", "summary", "메일로 보내 주세요.")), [])
 
+    def test_ko_josa(self):
+        for word in ["버튼로", "버튼를", "줄으로", "메모으로", "메모을", "탭와", "메모과"]:
+            self.assertTrue(check.check_copy(site_with("ko", "summary", f"위의 {word} 엽니다.")), word)
+        for word in ["버튼으로", "버튼을", "줄로", "메모로", "메모를", "탭과", "메모와", "Pro로", "Vision으로", *check.JOSA_OK]:
+            self.assertEqual(check.check_copy(site_with("ko", "summary", f"위의 {word} 엽니다.")), [], word)
+        self.assertEqual(check.check_copy(site_with("en", "summary", "버튼로")), [])
+
     def test_ko_bullets_must_be_noun_endings(self):
         site = Site(make_site())
         site.copy[("demo", "ko")]["sections"][0]["bullets"] = ["붓이 세 자루입니다"]
