@@ -1,12 +1,33 @@
 {
  "name": "Set & Burn",
- "subtitle": "Intervall-Timer für Runden und Sätze",
- "summary": "Legen Sie Training und Pause fest und folgen Sie Signalen und Stimme durch Runden und Sätze",
+ "subtitle": "Zähler fürs Seilspringen und Intervall-Timer",
+ "summary": "AirPods einsetzen oder iPhone in die Tasche stecken: Ihre Sprünge werden beim Seilspringen gezählt",
  "hero": {
-  "hook": "Legen Sie Training und Pause fest und folgen Sie Signalen und Stimme durch Runden und Sätze",
-  "shotAlt": "Der Workout-Bildschirm von Set & Burn. Der Name der Phase und die verbleibende Zeit stehen in großen Zahlen da, darunter die Rundennummer und die gesamte Restzeit. Die schwarze Tinte sinkt mit der verbleibenden Zeit nach unten. Auf dem Punkt der aktuellen Runde sitzt eine kleine Glut-Figur."
+  "hook": "AirPods einsetzen oder iPhone in die Tasche stecken: Ihre Sprünge werden beim Seilspringen gezählt",
+  "shotAlt": "Der Bildschirm von Set & Burn beim Seilspringen. Die verbleibende Zeit, 00:33, steht in großen Zahlen da, darunter die Zahl von 62 Sprüngen, der Hinweis, dass mit AirPods gezählt wird, und die nächste Phase, Erholung 00:30. Der untere Teil des Bildschirms ist schwarz mit Tinte gefüllt, darin stehen Runde 3 / 5 und die Rundenpunkte. Auf dem Punkt der aktuellen Runde sitzt eine kleine Glut-Figur."
  },
  "sections": [
+  {
+   "layout": "feat",
+   "title": "Die App zählt Ihre Sprünge",
+   "body": [
+    "Ist „Sprünge zählen“ eingeschaltet, zählt die Bewegung Ihrer AirPods oder Ihres iPhone Seilsprünge und Laufschritte und zeigt beides als „Sprünge“. Welches der beiden Geräte zählt, wählt die App. Wenn Sie pro Seilumdrehung zweimal hüpfen, schalten Sie im Workout-Editor „Zwei Hüpfer pro Seilumdrehung“ ein. Legen Sie als Endbedingung eine Anzahl fest, endet eine Runde erst, wenn Sie ihre Zahl erreichen."
+   ],
+   "bullets": [
+    "Seilsprünge und Laufschritte",
+    "Runden, die nach Zeit oder Anzahl enden",
+    "AirPods mit Bewegungssensoren oder iPhone"
+   ],
+   "visual": {
+    "type": "crop",
+    "shot": 2,
+    "focus": "-96px",
+    "alt": "Der Bildschirm von „Sprünge zählen“. Die verbleibende Anzahl steht in großen Zahlen da, darunter, was gerade zählt, und die nächste Phase.",
+    "caption": "App-Ansicht, vergrößert",
+    "focusX": "0px",
+    "focusW": "390px"
+   }
+  },
   {
    "layout": "feat",
    "title": "Ein Workout, Ihre Form",
@@ -28,31 +49,10 @@
    }
   },
   {
-   "layout": "feat",
-   "title": "Die App zählt Ihre Sprünge",
-   "body": [
-    "Ist „Sprünge zählen“ eingeschaltet, zählt die Bewegung Ihrer AirPods oder Ihres iPhone Seilsprünge und Laufschritte und zeigt beides als „Sprünge“. Welches der beiden Geräte zählt, wählt die App. Legen Sie als Endbedingung eine Anzahl fest, endet eine Runde erst, wenn Sie ihre Zahl erreichen."
-   ],
-   "bullets": [
-    "Seilsprünge und Laufschritte",
-    "Runden, die nach Zeit oder Anzahl enden",
-    "AirPods mit Bewegungssensoren oder iPhone"
-   ],
-   "visual": {
-    "type": "crop",
-    "shot": 2,
-    "focus": "-60px",
-    "alt": "Der Bildschirm von „Sprünge zählen“. Die verbleibende Anzahl steht in großen Zahlen da, darunter, was gerade zählt, und die nächste Phase.",
-    "caption": "App-Ansicht, vergrößert",
-    "focusX": "0px",
-    "focusW": "390px"
-   }
-  },
-  {
    "layout": "card",
    "title": "Ohne auf den Bildschirm zu schauen",
    "body": [
-    "Jeder Wechsel zwischen Training und Pause kommt mit Signalton und Sprachansage, und Runden und Sätze werden für Sie mitgezählt. Die 14 Signaltöne sind in der App enthalten, und die Sprachansagen spricht die iOS-Stimme auf Ihrem Gerät. Die Uhr läuft bei ausgeschaltetem Bildschirm weiter. Musik, die Sie gerade hören, spielt nebenbei weiter. Während der Timer läuft, zeigen die Dynamic Island und der Sperrbildschirm die aktuelle Phase und die verbleibende Zeit."
+    "Jeder Wechsel zwischen Training und Pause kommt mit Signalton und Sprachansage, und ab der zweiten Runde sagt die Stimme auch, welche Runde läuft. In Workouts, die Sprünge zählen, hören Sie alle 100 Sprünge die bisherige Zahl. Die 14 Signaltöne sind in der App enthalten, und die Sprachansagen spricht die iOS-Stimme auf Ihrem Gerät. Die Uhr läuft bei ausgeschaltetem Bildschirm weiter. Musik, die Sie gerade hören, spielt nebenbei weiter. Während der Timer läuft, zeigen die Dynamic Island und der Sperrbildschirm die aktuelle Phase und die verbleibende Zeit."
    ],
    "bullets": [
     "Phasensignale und Sprachansagen",
@@ -133,7 +133,9 @@
    "q": "Ein Workout erstellen",
    "a": [
     "Tippen Sie oben links auf dem Hauptbildschirm auf den Workout-Namen, um die Workout-Liste zu öffnen, und dann auf „Neues Workout“. Der Bearbeitungsbildschirm öffnet sich. Mit „Sichern“ oben kommt das Workout in die Liste, mit „Abbrechen“ wird es nicht angelegt. Um die Werte des aktuellen Workouts zu ändern, tippen Sie auf dem Hauptbildschirm auf „Bearbeiten“ und behalten die Änderungen mit „Sichern“. Tippen Sie nach einer Änderung auf „Abbrechen“, fragt die App einmal, ob die Änderungen verworfen werden sollen.",
-    "Anfangs können Sie 1 Workout behalten, das Beispiel eingerechnet. Für mehr brauchen Sie Pro. Vorhandene Workouts lassen sich weiter nutzen und bearbeiten. Mit Pro machen „Belastung je Runde“ und „Erholung je Runde“ unter „Mehr“ im Bearbeitungsbildschirm Training und Pause in jeder Runde um dieselbe Zahl an Sekunden länger oder kürzer. Ein Workout, das diese Werte schon nutzt, läuft auch ohne Pro wie eingestellt."
+    "Wenn Sie die App neu installieren, wählen Sie im Einstiegshinweis unter „Erstes Workout auswählen“ zwischen „Seilspringen“, „Seilspringen 500“ und „Tabata“ und beginnen mit diesem Workout. Anfangs können Sie 1 Workout behalten, das Beispiel eingerechnet. Für mehr brauchen Sie Pro. Vorhandene Workouts lassen sich weiter nutzen und bearbeiten.",
+    "Auch ohne Pro können Sie Ihr aktuelles Workout gegen ein anderes Beispiel tauschen. Tippen Sie in der Workout-Liste auf „Neues Workout“ und dann auf dem Pro-Bildschirm auf „Stattdessen aktuelles Workout wechseln“. Wählen Sie ein Beispiel und tippen Sie auf „Wechseln“, dann ersetzt es Ihr aktuelles Workout. Das bisherige Workout wird gelöscht, und das kann nicht widerrufen werden.",
+    "Mit Pro machen „Belastung je Runde“ und „Erholung je Runde“ unter „Mehr“ im Bearbeitungsbildschirm Training und Pause in jeder Runde um dieselbe Zahl an Sekunden länger oder kürzer. Ein Workout, das diese Werte schon nutzt, läuft auch ohne Pro wie eingestellt."
    ]
   },
   {
@@ -146,8 +148,15 @@
   {
    "q": "Sprünge zählen",
    "a": [
-    "Schalten Sie im Workout-Editor „Sprünge zählen“ ein und legen Sie als Endbedingung Zeit oder Anzahl fest. Wenn Sie zum ersten Mal ein Workout mit eingeschaltetem „Sprünge zählen“ starten, fragt die App einmal nach der Berechtigung für Bewegung & Fitness, um die Bewegung der AirPods zu nutzen. Erlauben Sie das nicht, wird die Bewegung des iPhone verwendet.",
+    "Schalten Sie im Workout-Editor „Sprünge zählen“ ein und legen Sie als Endbedingung Zeit oder Anzahl fest. Wenn Sie ein Workout mit eingeschaltetem „Sprünge zählen“ zum ersten Mal mit AirPods mit Bewegungssensoren starten, fragt die App einmal nach der Berechtigung für Bewegung & Fitness. Ohne AirPods fragt sie nicht und zählt mit der Bewegung des iPhone. Erlauben Sie es nicht, zählt sie ebenfalls mit dem iPhone.",
     "Kommt Bewegung von Ihren AirPods an, zählen diese. Bricht sie ab, wechselt das Zählen zum iPhone. Eine Zeile auf dem Bildschirm zeigt, was gerade zählt. Kopfhörer, die keine Bewegung senden, können nicht zählen. Seilsprünge und Laufschritte erscheinen beide als „Sprünge“."
+   ]
+  },
+  {
+   "q": "Wenn die Zahl doppelt so hoch ist",
+   "a": [
+    "Jede Landung zählt als ein Sprung. Wenn Sie pro Seilumdrehung zweimal hüpfen, ist die Zahl deshalb doppelt so hoch. Schalten Sie im Workout-Editor unter „Mehr“ die Option „Zwei Hüpfer pro Seilumdrehung“ ein, dann zählen zwei Landungen als ein Sprung. Den Schalter gibt es nur in Workouts mit eingeschaltetem „Sprünge zählen“.",
+    "Sind Sie gesprungen, ohne ihn einzuschalten, erscheint auf dem Abschlussbildschirm unter der Gesamtzahl eine Taste wie „Zwei Hüpfer pro Seilumdrehung? Auf 250 Sprünge ändern“. Wenn Sie darauf tippen, ändert sich die Gesamtzahl von eben, und das Workout zählt von da an zwei Landungen als einen Sprung. Haben Sie sich vertippt, tippen Sie auf „Widerrufen“. Die Taste zum Ändern erscheint nur die ersten drei Male."
    ]
   },
   {
@@ -167,7 +176,7 @@
    "q": "Signaltöne und Stimme",
    "a": [
     "In der App sind 14 Marimba-Signaltöne enthalten, erstellt mit ElevenLabs. Sie erklingen, wenn Aufwärmen, Training oder Pause beginnt, in den letzten 3 Sekunden und am Ende. Zum Ausschalten schalten Sie „Signaltöne“ in den Einstellungen aus. „Ticken“ in den Einstellungen gibt jede Sekunde ein leises Ticken, und „Doppeltes Ticken“, das darunter erscheint, solange „Ticken“ an ist, tickt jede halbe Sekunde. Ist Vibration an, vibrieren auch Tasten und Schalter beim Antippen leicht.",
-    "Die Sprachansagen kommen in der Sprache des App-Bildschirms. Hat das Gerät keine iOS-Stimme für diese Sprache, kommen sie auf Englisch, und das (i) neben „Sprachansagen“ in den Einstellungen nennt den Grund. Es spricht die iOS-Stimme auf Ihrem Gerät, keine Aufnahme, daher ist keine Verbindung nötig, und Stimme und Qualität unterscheiden sich je nach Gerät. Die App nimmt die Stimme mit der höchsten Qualität, die auf dem Gerät geladen ist. Ist keine erweiterte Stimme installiert, erscheint in den Einstellungen neben „Sprachansagen“ ein (i), das zeigt, wo Sie eine bekommen. Zum Ausschalten der Sprachansagen schalten Sie „Sprachansagen“ in den Einstellungen aus."
+    "Die Sprachansagen kommen in der Sprache des App-Bildschirms. Hat das Gerät keine iOS-Stimme für diese Sprache, kommen sie auf Englisch, und das (i) neben „Sprachansagen“ in den Einstellungen nennt den Grund. Es spricht die iOS-Stimme auf Ihrem Gerät, keine Aufnahme, daher ist keine Verbindung nötig, und Stimme und Qualität unterscheiden sich je nach Gerät. Die App nimmt die Stimme mit der höchsten Qualität, die auf dem Gerät geladen ist. Ist keine erweiterte Stimme installiert, erscheint in den Einstellungen neben „Sprachansagen“ ein (i), das zeigt, wo Sie eine bekommen. In Workouts, die Sprünge zählen, wird alle 100 Sprünge die bisherige Zahl angesagt, etwa „Gesamt: 100 Sprünge“. Kurz vor dem Ende einer Runde und während einer anderen Ansage entfällt das. Zum Ausschalten schalten Sie in den Einstellungen unter „Sprachansagen“ „Zahl alle 100 Sprünge ansagen“ aus. Zum Ausschalten der Sprachansagen schalten Sie „Sprachansagen“ in den Einstellungen aus."
    ]
   },
   {
@@ -211,7 +220,7 @@
   {
    "q": "Mit der Apple Watch nutzen",
    "a": [
-    "Ist Set & Burn auf Ihrer Apple Watch installiert, werden die auf dem iPhone erstellten Workouts und Ketten auf die Watch übertragen. Ist die Liste leer, öffnen Sie Set & Burn einmal auf dem iPhone. Die Liste auf der Watch und der Bildschirm vor dem Start zeigen für jedes Workout die Gesamtdauer und die Abfolge der Abschnitte. Wählen Sie auf der Watch ein Workout und tippen Sie auf „Start“, dann läuft es auch ohne iPhone. Während des Workouts tippen Sie direkt auf „Zurück“, „Anhalten“ oder „Weiter“, und im angehaltenen Zustand wählen Sie „Zurücksetzen“ oder „Beenden“. Workouts erstellen und bearbeiten Sie nur auf dem iPhone.",
+    "Ist Set & Burn auf Ihrer Apple Watch installiert, werden die auf dem iPhone erstellten Workouts und Ketten auf die Watch übertragen. Ist die Liste leer, öffnen Sie Set & Burn einmal auf dem iPhone. Die Liste auf der Watch und der Bildschirm vor dem Start zeigen für jedes Workout die Gesamtdauer und die Abfolge der Abschnitte. Wählen Sie auf der Watch ein Workout und tippen Sie auf „Start“, dann läuft es auch ohne iPhone. Während des Workouts tippen Sie direkt auf „Zurück“, „Anhalten“ oder „Weiter“, und im angehaltenen Zustand wählen Sie „Zurücksetzen“ oder „Beenden“. Workouts erstellen und bearbeiten Sie nur auf dem iPhone. Die Apple Watch zählt keine Sprünge.",
     "Starten Sie ein Workout auf dem iPhone, öffnet sich die Watch-App und läuft mit demselben Workout mit. Halten Sie auf einem Gerät an oder springen Sie mit „Zurück“ und „Weiter“, zieht das andere Gerät mit. Signaltöne und Sprachansagen kommen dann vom iPhone, die Watch meldet sich mit Vibration.",
     "Die Watch vibriert, wenn Belastung und Pause wechseln, in den letzten 3 Sekunden und wenn das Workout endet. Sind „Signaltöne“ in den Einstellungen auf dem iPhone an, spielen auf der Watch gestartete Workouts die Signaltöne auch über den Lautsprecher der Watch. Die auf der Watch trainierte Zeit wird zur gesamten Trainingszeit addiert, sobald die Watch mit dem iPhone verbunden ist.",
     "Wenn die Watch-App zum ersten Mal ein Workout ausführt, fragt sie nach dem Health-Zugriff. Erlauben Sie ihn, laufen Timer und Vibration auch mit gesenktem Handgelenk weiter, und beendete Workouts werden in Health gespeichert. Auch ohne Erlaubnis können Sie den Timer nutzen. Die App liest keine Health-Daten und zeigt weder Herzfrequenz noch Kalorien oder Aktivitätsringe.",
@@ -221,7 +230,7 @@
   {
    "q": "iPad und faltbares iPhone",
    "a": [
-    "Auf dem iPad stehen Restzeit, Tintenstand und Rundenpunkte groß in der Bildschirmmitte, im Hoch- und Querformat. Workout-Liste und Einstellungen öffnen sich als Karte in der Bildschirmmitte. Wenn Sie das Fenster schmal machen, wechselt die App zur iPhone-Ansicht.",
+    "Auf dem iPad stehen Restzeit, Tintenstand und Rundenpunkte groß in der Bildschirmmitte, im Hoch- und Querformat. Workout-Liste und Einstellungen öffnen sich als Karte in der Bildschirmmitte. Wenn Sie das Fenster schmal machen, wechselt die App zur iPhone-Ansicht. Auf dem iPad werden Sprünge gezählt, wenn Sie AirPods tragen. Die Bewegung eines iPhone in Ihrer Tasche fließt nicht in die Zahl auf dem iPad ein.",
     "Auf einem faltbaren iPhone funktioniert die App auf dem Außenbildschirm und aufgeklappt. Aufgeklappt richten sich die großen Zahlen und die Rundenpunkte am Falz in der Mitte aus.",
     "Workout-Liste und gesamte Trainingszeit werden auf jedem Gerät getrennt gespeichert und zwischen iPhone und iPad nicht abgeglichen."
    ]
@@ -241,7 +250,7 @@
  ],
  "privacy": {
   "title": "Datenschutzerklärung für Set & Burn",
-  "effectiveDate": "2026-12-18",
+  "effectiveDate": "2026-12-23",
   "summary": "Der Entwickler erfasst keine personenbezogenen Daten. Bannerwerbung kommt von Google AdMob, das dabei Geräteinformationen wie die Werbekennung verarbeitet. Bewegungswerte dienen dem Zählen der Sprünge, und der Entwickler erhält sie nicht. Die Zahlung für Pro wickelt Apple ab. Wenn Sie es erlauben, speichert die Apple Watch-App beendete Workouts in Health, und der Entwickler erhält diese Daten nicht.",
   "intro": [
    "kvndh (im Folgenden der Entwickler) behandelt die personenbezogenen Daten der Nutzerinnen und Nutzer der App Set & Burn (im Folgenden die App) nach dem Datenschutzgesetz der Republik Korea, wie im Folgenden dargelegt."
@@ -269,6 +278,8 @@
      "Einstellungen zu Ton, Sprachansagen, Vibration und Anzeige: für das Verhalten der App",
      "„Belastung gesamt“: eine einzige Summe der Sekunden in Trainingsphasen, Aufzeichnungen nach Datum gibt es nicht",
      "Ob der Einstiegshinweis schon gesehen wurde: damit er nur einmal erscheint",
+     "Das Beispiel-Workout, das Sie im Einstiegshinweis oder auf dem Pro-Bildschirm gewählt haben: um dieses Beispiel nach dem Löschen zurückzuholen",
+     "Wie oft der Abschlussbildschirm die Taste für zwei Hüpfer pro Seilumdrehung gezeigt hat: damit sie höchstens dreimal erscheint",
      "Zeitpunkt der Bewertungsanfrage (erster Start, Zahl der zu Ende geführten Workouts, Datum und App-Version der letzten Anfrage): damit die App-Store-Bewertungsanfrage zur passenden Zeit erscheint",
      "Eine Kopie einer Speicherdatei, die nicht gelesen werden konnte: dieselben Arten von Daten wie oben, aufbewahrt, wenn eine Speicherdatei beschädigt ist",
      "Apple Watch-App: eine Kopie der Workout-Liste und der Einstellungen vom iPhone, die auf der Watch trainierte Zeit und der Stand eines laufenden Workouts: zum Auswählen und Fortsetzen von Workouts auf der Watch und zum Addieren der Zeit zur gesamten Trainingszeit auf dem iPhone"
@@ -323,7 +334,7 @@
     "paragraphs": [
      "Was die App nutzt, liegt als Dateien im Speicher der App auf Ihrem Gerät. Der Entwickler betreibt keinen Server, und die App nutzt keine iCloud-Synchronisierung. Diese Dateien können in iCloud- oder Mac-Backups enthalten sein, die Sie eingeschaltet haben.",
      "Bewegungswerte werden nur empfangen, während ein Workout mit eingeschaltetem „Sprünge zählen“ läuft, einschließlich Aufwärmen und Pause, und der Empfang stoppt, wenn es pausiert oder endet. Die Bewegung der AirPods wird nur empfangen, wenn Sie Bewegung & Fitness erlauben. Die Bewegung des iPhone ist ein Wert, für den iOS nicht um Erlaubnis fragt. Die iPhone-App fragt nach zwei Berechtigungen: Bewegung & Fitness und Tracking (ATT). Die Apple Watch-App fragt nach einer Health-Berechtigung, um beendete Workouts in Health zu schreiben, und nicht nach dem Lesen von Health-Daten. Nach Standort, Kamera, Mikrofon, Fotos, Kontakten oder Mitteilungen fragt die App nicht.",
-     "Während ein Workout mit „Sprünge zählen“ läuft oder pausiert ist, ist der Näherungssensor eingeschaltet, um Berührungen des Bildschirms in der Tasche zu verhindern, und seine Werte werden nicht gespeichert. Um den passenden Zählhinweis zu wählen, liest die App die Art der verwendeten Audioausgabe, und auch das wird nicht gespeichert."
+     "Während ein Workout mit „Sprünge zählen“ läuft oder pausiert ist, ist der Näherungssensor eingeschaltet, um Berührungen des Bildschirms in der Tasche zu verhindern, und seine Werte werden nicht gespeichert. Um den passenden Zählhinweis zu wählen, liest die App die Art der verwendeten Audioausgabe. Wenn sie entscheidet, ob sie nach der Berechtigung für Bewegung & Fitness fragt, liest sie diesen Wert ebenfalls und prüft auch, ob Kopfhörer mit Bewegungssensoren verbunden sind. Beides wird nicht gespeichert."
     ],
     "bullets": []
    },
@@ -379,7 +390,8 @@
    {
     "title": "Änderungen dieser Erklärung",
     "paragraphs": [
-     "Ändert sich diese Erklärung, zeigt diese Seite, was sich geändert hat, und das neue Datum des Inkrafttretens."
+     "Ändert sich diese Erklärung, zeigt diese Seite, was sich geändert hat, und das neue Datum des Inkrafttretens.",
+     "2026-12-23: Für Version 1.1.3 geändert. Unter „Verarbeitete Daten“ wurden das gewählte Beispiel-Workout und die Zahl der Anzeigen der Taste für zwei Hüpfer ergänzt, unter „Maßnahmen zur Sicherheit“ das, was die App prüft, bevor sie nach der Berechtigung fragt. Was der Entwickler erhebt oder an Dritte weitergibt, hat sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-12-18."
     ],
     "bullets": []
    }

@@ -1,12 +1,33 @@
 {
  "name": "Set & Burn",
- "subtitle": "Timer de intervalos para rodadas e séries",
- "summary": "Defina exercício e descanso e siga os sinais e a voz por rodadas e séries",
+ "subtitle": "Contador de pulos de corda e timer de intervalos",
+ "summary": "Use AirPods ou deixe o iPhone no bolso, e seus pulos são contados enquanto você pula corda",
  "hero": {
-  "hook": "Defina exercício e descanso e siga os sinais e a voz por rodadas e séries",
-  "shotAlt": "A tela de treino do Set & Burn. O nome da fase e o tempo restante aparecem em números grandes, com o número da rodada e o tempo total restante embaixo. A tinta preta desce conforme o tempo restante. Um pequeno personagem de brasa fica no ponto da rodada atual."
+  "hook": "Use AirPods ou deixe o iPhone no bolso, e seus pulos são contados enquanto você pula corda",
+  "shotAlt": "A tela do Set & Burn ao pular corda. O tempo restante, 00:33, aparece em números grandes, com a contagem de 62 pulos, uma linha que diz que a contagem é pelos AirPods e a fase seguinte, Descanso 00:30, embaixo. A parte de baixo da tela é tinta preta, e nela estão Rodada 3 / 5 e a fileira de pontos das rodadas. Um pequeno personagem de brasa fica no ponto da rodada atual."
  },
  "sections": [
+  {
+   "layout": "feat",
+   "title": "Ele conta seus pulos",
+   "body": [
+    "Com “Contagem de pulos” ligado, o movimento dos seus AirPods ou do iPhone conta pulos de corda e passos de corrida, e mostra os dois como “pulos”. O app escolhe com qual dos dois contar. Se você dá dois pulinhos por volta da corda, ligue “Dois pulinhos por volta da corda” no editor de treino. Se você definir o critério de término como contagem, a rodada só termina quando você chegar ao número dela."
+   ],
+   "bullets": [
+    "Pulos de corda e passos de corrida",
+    "Rodadas que terminam por tempo ou por contagem",
+    "AirPods com sensores de movimento ou iPhone"
+   ],
+   "visual": {
+    "type": "crop",
+    "shot": 2,
+    "focus": "-96px",
+    "alt": "A tela de “Contagem de pulos”. A contagem restante aparece em números grandes, com o que está contando e a fase seguinte embaixo.",
+    "caption": "Tela do app, ampliada",
+    "focusX": "0px",
+    "focusW": "390px"
+   }
+  },
   {
    "layout": "feat",
    "title": "Um treino, do seu jeito",
@@ -28,31 +49,10 @@
    }
   },
   {
-   "layout": "feat",
-   "title": "Ele conta seus pulos",
-   "body": [
-    "Com “Contagem de pulos” ligado, o movimento dos seus AirPods ou do iPhone conta pulos de corda e passos de corrida, e mostra os dois como “pulos”. O app escolhe com qual dos dois contar. Se você definir o critério de término como contagem, a rodada só termina quando você chegar ao número dela."
-   ],
-   "bullets": [
-    "Pulos de corda e passos de corrida",
-    "Rodadas que terminam por tempo ou por contagem",
-    "AirPods com sensores de movimento ou iPhone"
-   ],
-   "visual": {
-    "type": "crop",
-    "shot": 2,
-    "focus": "-60px",
-    "alt": "A tela de “Contagem de pulos”. A contagem restante aparece em números grandes, com o que está contando e a fase seguinte embaixo.",
-    "caption": "Tela do app, ampliada",
-    "focusX": "0px",
-    "focusW": "390px"
-   }
-  },
-  {
    "layout": "card",
    "title": "Sem olhar para a tela",
    "body": [
-    "Cada troca entre exercício e descanso vem com um som de sinal e um aviso de voz, e as rodadas e séries são contadas para você. Os 14 sons de sinal vêm dentro do app, e quem lê os avisos de voz é a voz do iOS do seu aparelho. O relógio continua com a tela apagada. A música que você está ouvindo continua tocando junto. Enquanto o timer roda, a Dynamic Island e a Tela Bloqueada mostram a fase atual e o tempo restante."
+    "Cada troca entre exercício e descanso vem com um som de sinal e um aviso de voz, e a partir da segunda rodada a voz também diz qual é a rodada. Nos treinos que contam pulos, você ouve a contagem a cada 100 pulos. Os 14 sons de sinal vêm dentro do app, e quem lê os avisos de voz é a voz do iOS do seu aparelho. O relógio continua com a tela apagada. A música que você está ouvindo continua tocando junto. Enquanto o timer roda, a Dynamic Island e a Tela Bloqueada mostram a fase atual e o tempo restante."
    ],
    "bullets": [
     "Sinais de fase e avisos de voz",
@@ -133,7 +133,9 @@
    "q": "Criar um treino",
    "a": [
     "Toque no nome do treino no canto superior esquerdo da tela principal para abrir a lista de treinos e depois toque em “Novo treino” para abrir a tela de edição. Toque em “Salvar” no topo para colocá-lo na lista, ou em “Cancelar” para não criá-lo. Para mudar os valores do treino atual, toque em “Editar” na tela principal e guarde as mudanças com “Salvar”. Se você tocar em “Cancelar” depois de mudar algo, o app pergunta uma vez se quer descartar as mudanças.",
-    "No começo você pode manter 1 treino, incluindo o exemplo. Para criar mais é preciso ter o Pro. Os treinos que você já tem continuam podendo ser usados e editados. Com o Pro, “Exercício a cada round” e “Descanso a cada round”, em “Mais” na tela de edição, deixam o exercício e o descanso mais longos ou mais curtos pelo mesmo número de segundos a cada rodada. Um treino que já usa esses valores continua rodando como foi definido, mesmo sem o Pro."
+    "Quando você instala o app pela primeira vez, em “Escolha seu primeiro treino”, no guia inicial, você escolhe “Pular corda”, “Pular corda 500” ou “Tabata” e começa com esse treino. No começo você pode manter 1 treino, incluindo o exemplo. Para criar mais é preciso ter o Pro. Os treinos que você já tem continuam podendo ser usados e editados.",
+    "Mesmo sem o Pro, você pode trocar o treino atual por outro exemplo. Na lista de treinos, toque em “Novo treino” e, quando a tela do Pro abrir, toque em “Ou trocar o treino atual”. Escolha um exemplo e toque em “Trocar”, e ele substitui o treino atual. O treino anterior é apagado, e esta ação não pode ser desfeita.",
+    "Com o Pro, “Exercício a cada round” e “Descanso a cada round”, em “Mais” na tela de edição, deixam o exercício e o descanso mais longos ou mais curtos pelo mesmo número de segundos a cada rodada. Um treino que já usa esses valores continua rodando como foi definido, mesmo sem o Pro."
    ]
   },
   {
@@ -146,8 +148,15 @@
   {
    "q": "Contar pulos",
    "a": [
-    "No editor de treino, ligue “Contagem de pulos” e defina o critério de término como tempo ou contagem. Na primeira vez que você inicia um treino com “Contagem de pulos” ligado, o app pede uma vez a permissão de Movimento e Preparo Físico para o movimento dos AirPods. Se você não permitir, é usado o movimento do iPhone.",
+    "No editor de treino, ligue “Contagem de pulos” e defina o critério de término como tempo ou contagem. Na primeira vez que você inicia um treino com “Contagem de pulos” ligado usando AirPods com sensores de movimento, o app pede uma vez a permissão de Movimento e Preparo Físico. Sem AirPods, ele não pede e conta com o movimento do iPhone. Se você não permitir, ele também conta com o iPhone.",
     "Quando chega movimento dos seus AirPods, eles fazem a contagem. Se parar de chegar, a contagem passa para o iPhone. Uma linha na tela mostra o que está contando. Fones que não enviam movimento não conseguem contar. Pulos de corda e passos de corrida aparecem como “pulos”."
+   ]
+  },
+  {
+   "q": "Quando a contagem sai em dobro",
+   "a": [
+    "Cada vez que seus pés tocam o chão conta como um pulo. Por isso, se você dá dois pulinhos por volta da corda, a contagem sai em dobro. No editor de treino, ligue “Dois pulinhos por volta da corda” em “Mais”, e duas aterrissagens contam como um pulo. Esse interruptor só aparece nos treinos com “Contagem de pulos” ligado.",
+    "Se você pulou sem ligar essa opção, a tela final mostra, abaixo do total, um botão como “Dois pulinhos por volta da corda? Mudar para 250 pulos”. Ao tocar nele, o total que você acabou de fazer muda e, dali em diante, esse treino conta duas aterrissagens como um pulo. Se tocou sem querer, toque em “Desfazer”. O botão para mudar só aparece nas três primeiras vezes."
    ]
   },
   {
@@ -167,7 +176,7 @@
    "q": "Sons de sinal e voz",
    "a": [
     "O app traz 14 sons de sinal de marimba, feitos com o ElevenLabs. Eles tocam quando começam o aquecimento, o exercício e o descanso, nos últimos 3 segundos e no fim. Para desligá-los, desligue “Sinais sonoros” em Ajustes. “Tique” em Ajustes acrescenta um tique suave a cada segundo, e “Tique duplo”, que aparece logo abaixo enquanto “Tique” está ligado, faz o tique a cada meio segundo. Com “Vibração” ligada, os botões e os interruptores também vibram de leve ao toque.",
-    "Os avisos de voz são lidos no idioma da tela do app. Se o aparelho não tiver uma voz do iOS para esse idioma, eles são lidos em inglês, e o (i) ao lado de “Avisos de voz” em Ajustes explica o motivo. Quem lê é a voz do iOS do seu aparelho, não uma gravação, então não é preciso conexão, e a voz e a qualidade mudam de aparelho para aparelho. O app usa a voz de maior qualidade baixada no aparelho. Se nenhuma voz aprimorada estiver instalada, aparece um (i) ao lado de “Avisos de voz” em Ajustes, mostrando onde baixar uma. Para desligar os avisos de voz, desligue “Avisos de voz” em Ajustes."
+    "Os avisos de voz são lidos no idioma da tela do app. Se o aparelho não tiver uma voz do iOS para esse idioma, eles são lidos em inglês, e o (i) ao lado de “Avisos de voz” em Ajustes explica o motivo. Quem lê é a voz do iOS do seu aparelho, não uma gravação, então não é preciso conexão, e a voz e a qualidade mudam de aparelho para aparelho. O app usa a voz de maior qualidade baixada no aparelho. Se nenhuma voz aprimorada estiver instalada, aparece um (i) ao lado de “Avisos de voz” em Ajustes, mostrando onde baixar uma. Nos treinos que contam pulos, a contagem é lida a cada 100 pulos, por exemplo “Total: 100 pulos”. Ela é pulada logo antes do fim de uma rodada e enquanto outro aviso de voz está tocando. Para desligá-la, desligue “Falar a contagem a cada 100 pulos”, abaixo de “Avisos de voz” em Ajustes. Para desligar os avisos de voz, desligue “Avisos de voz” em Ajustes."
    ]
   },
   {
@@ -211,7 +220,7 @@
   {
    "q": "Usar no Apple Watch",
    "a": [
-    "Com o Set & Burn instalado no Apple Watch, os treinos e sequências que você criou no iPhone vão para o relógio. Se a lista estiver vazia, abra o Set & Burn uma vez no iPhone. A lista do relógio e a tela antes de começar mostram o tempo total de cada treino e a ordem dos intervalos. Escolha um treino no relógio e toque em “Iniciar” para fazer sem o iPhone. Durante o treino, toque em “Anterior”, “Pausar” ou “Próximo” ali mesmo e, com o treino pausado, escolha “Redefinir” ou “Encerrar”. Os treinos só são criados e editados no iPhone.",
+    "Com o Set & Burn instalado no Apple Watch, os treinos e sequências que você criou no iPhone vão para o relógio. Se a lista estiver vazia, abra o Set & Burn uma vez no iPhone. A lista do relógio e a tela antes de começar mostram o tempo total de cada treino e a ordem dos intervalos. Escolha um treino no relógio e toque em “Iniciar” para fazer sem o iPhone. Durante o treino, toque em “Anterior”, “Pausar” ou “Próximo” ali mesmo e, com o treino pausado, escolha “Redefinir” ou “Encerrar”. Os treinos só são criados e editados no iPhone. O Apple Watch não conta pulos.",
     "Quando você começa um treino no iPhone, o app do relógio abre e acompanha o mesmo treino. Se você pausar ou avançar com “Anterior” e “Próximo” em um aparelho, o outro acompanha. Nesse caso, os sinais sonoros e a voz saem do iPhone, e o relógio avisa com vibração.",
     "O relógio vibra quando treino e descanso se alternam, nos últimos 3 segundos e quando o treino termina. Se “Sinais sonoros” estiver ligado nos ajustes do iPhone, os treinos iniciados no relógio também tocam os sinais pelo alto-falante do relógio. O tempo de treino no relógio entra no tempo acumulado quando o relógio se conecta ao iPhone.",
     "Na primeira vez que o app do relógio faz um treino, ele pede acesso ao Saúde. Se você permitir, o timer e a vibração continuam com o pulso abaixado, e os treinos terminados são salvos no app Saúde. Sem a permissão, o timer continua funcionando. O app não lê dados do Saúde nem mostra frequência cardíaca, calorias ou anéis de atividade.",
@@ -221,7 +230,7 @@
   {
    "q": "iPad e iPhone dobrável",
    "a": [
-    "No iPad, o tempo restante, o nível de tinta e os pontos das rodadas ficam grandes no centro da tela, em retrato e paisagem. A lista de treinos e os ajustes abrem como um cartão no centro da tela. Se você deixar a janela estreita, o app passa para o layout de iPhone.",
+    "No iPad, o tempo restante, o nível de tinta e os pontos das rodadas ficam grandes no centro da tela, em retrato e paisagem. A lista de treinos e os ajustes abrem como um cartão no centro da tela. Se você deixar a janela estreita, o app passa para o layout de iPhone. No iPad, os pulos são contados quando você usa AirPods. O movimento de um iPhone no bolso não entra na contagem do iPad.",
     "Em um iPhone dobrável, o app funciona na tela externa e com o aparelho aberto. Aberto, os números grandes e os pontos das rodadas se alinham com a dobra no meio.",
     "A lista de treinos e o tempo acumulado ficam salvos separadamente em cada aparelho e não são sincronizados entre iPhone e iPad."
    ]
@@ -241,7 +250,7 @@
  ],
  "privacy": {
   "title": "Política de Privacidade do Set & Burn",
-  "effectiveDate": "2026-12-18",
+  "effectiveDate": "2026-12-23",
   "summary": "O desenvolvedor não coleta informações pessoais. Os anúncios em banner vêm do Google AdMob, que trata informações do aparelho como o identificador de publicidade. Os valores de movimento são usados para contar pulos, e o desenvolvedor não os recebe. O pagamento do Pro é processado pela Apple. Se você permitir, o app do Apple Watch salva os treinos terminados no app Saúde, e o desenvolvedor não recebe esses dados.",
   "intro": [
    "kvndh (a seguir, o desenvolvedor) trata as informações pessoais de quem usa o app Set & Burn (a seguir, o app) conforme a Lei de Proteção de Informações Pessoais da Coreia, como exposto abaixo."
@@ -269,6 +278,8 @@
      "Ajustes de som, avisos de voz, vibração e tela: usados para o comportamento do app",
      "“Tempo acumulado”: uma única soma de segundos nas fases de exercício, sem registros por data",
      "Se o guia inicial já foi visto: usado para mostrá-lo só uma vez",
+     "O treino de exemplo escolhido no guia inicial ou na tela do Pro: usado para trazer esse exemplo de volta depois que você o apaga",
+     "Quantas vezes a tela final mostrou o botão de dois pulinhos por volta da corda: usado para mostrá-lo no máximo três vezes",
      "Momento do pedido de avaliação (data da primeira abertura, número de treinos concluídos, data e versão do app do último pedido): usado para decidir quando mostrar o pedido de avaliação da App Store",
      "Uma cópia de um arquivo salvo que não pôde ser lido: os mesmos tipos de dados acima, mantida quando um arquivo salvo está danificado",
      "App do Apple Watch: uma cópia da lista de treinos e dos ajustes enviada pelo iPhone, o tempo de treino no relógio e o estado de um treino em andamento: usados para escolher e continuar treinos no relógio e somar tempo ao tempo acumulado do iPhone"
@@ -323,7 +334,7 @@
     "paragraphs": [
      "O que o app usa fica em arquivos no armazenamento do app no seu aparelho. O desenvolvedor não mantém nenhum servidor, e o app não usa a sincronização do iCloud. Esses arquivos podem entrar nos backups do iCloud ou do Mac que você ativar.",
      "Os valores de movimento só são recebidos enquanto um treino com “Contagem de pulos” ligado está rodando, incluindo aquecimento e descanso, e o recebimento para quando ele é pausado ou termina. O movimento dos AirPods só é recebido se você permitir Movimento e Preparo Físico. O movimento do iPhone é um valor para o qual o iOS não pede permissão. O app do iPhone pede duas permissões, Movimento e Preparo Físico e rastreamento (ATT). O app do Apple Watch pede uma permissão do Saúde, para gravar os treinos terminados no app Saúde, e não pede para ler dados do Saúde. O app não pede localização, câmera, microfone, fotos, contatos nem notificações.",
-     "Enquanto um treino com “Contagem de pulos” está rodando ou pausado, o sensor de proximidade fica ligado para evitar toques na tela dentro do bolso, e os valores dele não são armazenados. Para escolher a mensagem de contagem, o app lê o tipo de saída de áudio em uso, e isso também não é armazenado."
+     "Enquanto um treino com “Contagem de pulos” está rodando ou pausado, o sensor de proximidade fica ligado para evitar toques na tela dentro do bolso, e os valores dele não são armazenados. Para escolher a mensagem que diz qual aparelho está contando, o app lê o tipo de saída de áudio em uso. Ao decidir se pede a permissão de Movimento e Preparo Físico, ele também lê esse valor e verifica se há fones com sensores de movimento conectados. Nenhum dos dois é armazenado."
     ],
     "bullets": []
    },
@@ -379,7 +390,8 @@
    {
     "title": "Mudanças nesta política",
     "paragraphs": [
-     "Se esta política mudar, esta página mostrará o que mudou e a nova data de vigência."
+     "Se esta política mudar, esta página mostrará o que mudou e a nova data de vigência.",
+     "2026-12-23: Atualizada para a versão 1.1.3. O treino de exemplo escolhido e o número de vezes que o botão de dois pulinhos foi mostrado foram incluídos em “Informações tratadas”, e o que o app verifica ao decidir se pede a permissão, em “Medidas de segurança”. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-12-18."
     ],
     "bullets": []
    }
