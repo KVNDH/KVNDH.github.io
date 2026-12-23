@@ -99,11 +99,11 @@
    "layout": "feat",
    "title": "Cuenta tus saltos",
    "body": [
-    "Con «Contar saltos» activado, el movimiento de tus AirPods o tu iPhone cuenta los saltos de comba y los pasos de carrera, y muestra ambos como «saltos». La app elige con cuál de los dos contar. Si das dos botes por vuelta de comba, activa «Dos botes por vuelta de comba» en el editor del entrenamiento. Si la condición de fin es un conteo, la ronda solo termina al llegar a su número."
+    "Con «Contar saltos» activado, la app cuenta los saltos de comba y los pasos de carrera a partir del movimiento de tus AirPods o de tu iPhone, y muestra ambos como «saltos». La app elige cuál de los dos dispositivos usar para contar. Si das dos botes por vuelta de comba, activa «Dos botes por vuelta de comba» en el editor del entrenamiento. Si la condición de fin es «Cantidad», la ronda solo termina al llegar a su número."
    ],
    "bullets": [
     "Saltos de comba y pasos de carrera",
-    "Rondas que terminan por tiempo o por conteo",
+    "Rondas que terminan por tiempo o por cantidad",
     "AirPods con sensores de movimiento, o iPhone"
    ],
    "visual": {
@@ -135,7 +135,7 @@
     "Toca el nombre del entrenamiento arriba a la izquierda de la pantalla principal para abrir la lista de entrenamientos, y luego toca «Nuevo entreno» para abrir la pantalla de edición. Toca «Guardar» arriba para añadirlo a la lista, o «Cancelar» para no crearlo. Para cambiar los valores del entrenamiento actual, toca «Editar» en la pantalla principal y conserva los cambios con «Guardar». Si tocas «Cancelar» después de cambiar algo, la app pregunta una vez si quieres descartar los cambios.",
     "Al instalar la app por primera vez, en «Elige tu primer entreno», dentro de la guía inicial, eliges «Comba», «Comba 500» o «Tabata» y empiezas con ese entrenamiento. Al principio puedes tener 1 entrenamiento, incluido el de ejemplo. Para crear más necesitas Pro. Los entrenamientos que ya tienes se pueden seguir usando y editando.",
     "Sin Pro también puedes cambiar el entrenamiento actual por otro ejemplo. En la lista de entrenamientos, toca «Nuevo entreno» y, cuando se abra la pantalla de Pro, toca «O cambiar el entreno actual». Elige un ejemplo y toca «Cambiar», y ese ejemplo sustituye al entrenamiento actual. El entrenamiento anterior se elimina y esta acción no se puede deshacer.",
-    "Con Pro, «Trabajo en cada ronda» y «Descanso en cada ronda», dentro de «Más» en la pantalla de edición, alargan o acortan el trabajo y el descanso los mismos segundos en cada ronda. Un entrenamiento que ya los usa sigue funcionando tal como está sin Pro."
+    "Con Pro, «Trabajo en cada ronda» y «Descanso en cada ronda», dentro de «Más» en la pantalla de edición, alargan o acortan el trabajo y el descanso los mismos segundos en cada ronda. Un entrenamiento que ya los usa sigue funcionando tal como está aunque no tengas Pro."
    ]
   },
   {
@@ -148,15 +148,15 @@
   {
    "q": "Contar saltos",
    "a": [
-    "En el editor del entrenamiento, activa «Contar saltos» y elige como condición de fin el tiempo o el conteo. La primera vez que empiezas un entrenamiento con «Contar saltos» activado y llevas unos AirPods con sensores de movimiento, la app pide una vez el permiso de Movimiento y forma física. Sin AirPods no lo pide y cuenta con el movimiento del iPhone. Si no lo permites, también cuenta con el iPhone.",
+    "En el editor del entrenamiento, activa «Contar saltos» y elige «Tiempo» o «Cantidad» en «Fin por». La primera vez que empiezas un entrenamiento con «Contar saltos» activado y llevas unos AirPods con sensores de movimiento, la app pide una vez el permiso de Actividad física. Sin AirPods no lo pide y cuenta los saltos con el movimiento del iPhone. Si no lo permites, los cuenta igualmente con el iPhone.",
     "Cuando llega movimiento de tus AirPods, ellos cuentan. Si deja de llegar, el conteo pasa al iPhone. Una línea en la pantalla muestra qué está contando. Los auriculares que no envían movimiento no pueden contar. Los saltos de comba y los pasos de carrera se muestran como «saltos»."
    ]
   },
   {
-   "q": "Si la cuenta sale doble",
+   "q": "Si los saltos se cuentan dos veces",
    "a": [
     "Cada vez que tus pies tocan el suelo cuenta como un salto, así que si das dos botes por vuelta de comba, la cuenta sale doble. En el editor del entrenamiento, activa «Dos botes por vuelta de comba» dentro de «Más» y dos apoyos en el suelo contarán como un salto. Este interruptor solo aparece en los entrenamientos con «Contar saltos» activado.",
-    "Si saltaste sin activarlo, en la pantalla final aparece debajo del total un botón como «¿Dos botes por vuelta de comba? Cambiar a 250 saltos». Al tocarlo cambia el total que acabas de hacer y, a partir de entonces, ese entrenamiento cuenta dos apoyos como un salto. Si lo tocaste por error, toca «Deshacer». El botón para cambiarlo solo aparece las tres primeras veces."
+    "Si saltaste sin activarlo, en la pantalla final aparece debajo del total un botón como «¿Dos botes por vuelta de comba? Cambiar a 250 saltos». Al tocarlo cambia el total que acabas de hacer y, a partir de entonces, ese entrenamiento cuenta dos apoyos como un salto. Si lo tocaste por error, toca «Deshacer». El botón para cambiarlo solo aparece las tres primeras veces y, una vez que lo tocas, no vuelve a aparecer, ni siquiera si tocas «Deshacer»."
    ]
   },
   {
@@ -168,14 +168,14 @@
   {
    "q": "Actividades en directo",
    "a": [
-    "Mientras el temporizador corre, la pantalla bloqueada y la Dynamic Island muestran la fase actual, el tiempo restante y la ronda. Si la condición de fin es un conteo, muestran los saltos que faltan. La actividad desaparece al pausar o al terminar. Para apagarla, desactiva «Actividades en directo» en Ajustes. Si está activada y no aparece nada, revisa Ajustes > Set & Burn > Actividades en directo.",
-    "En un iPhone enlazado con un Apple Watch, también aparece en pequeño en la pila inteligente del reloj. Si no aparece, la (i) junto a «Actividades en directo» en Ajustes indica dónde activarla."
+    "Mientras el temporizador corre, la pantalla bloqueada y la Dynamic Island muestran la fase actual, el tiempo restante y la ronda. Si la condición de fin es «Cantidad», muestran los saltos que faltan. La actividad desaparece al pausar o al terminar. Para apagarla, desactiva «Actividades en directo» en Ajustes. Si está activada y no aparece nada, revisa Ajustes > Set & Burn > Actividades en directo.",
+    "En un iPhone enlazado con un Apple Watch, también aparece en pequeño en el grupo inteligente del reloj. Si no aparece, la (i) junto a «Actividades en directo» en Ajustes indica dónde activarla."
    ]
   },
   {
    "q": "Sonidos de señal y voz",
    "a": [
-    "La app trae 14 sonidos de señal de marimba, creados con ElevenLabs. Suenan al empezar el calentamiento, el trabajo y el descanso, en los últimos 3 segundos y al final. Para apagarlos, desactiva «Señales sonoras» en Ajustes. «Tictac» en Ajustes añade un tictac suave cada segundo, y «Tictac doble», que aparece debajo mientras «Tictac» está activado, lo hace cada medio segundo. Con «Vibración» activada, los botones y los interruptores también vibran un poco al tocarlos.",
+    "La app trae 14 sonidos de señal de marimba, creados con ElevenLabs. Suenan al empezar el calentamiento, el trabajo y el descanso, en los últimos 3 segundos (en las rondas que terminan por cantidad, en los 3 últimos saltos) y al final. Para apagarlos, desactiva «Señales sonoras» en Ajustes. «Tictac» en Ajustes añade un tictac suave cada segundo, y «Tictac doble», que aparece debajo mientras «Tictac» está activado, lo hace cada medio segundo. Con «Vibración» activada, los botones y los interruptores también vibran un poco al tocarlos.",
     "Los avisos de voz se leen en el idioma de la pantalla de la app. Si el dispositivo no tiene una voz de iOS para ese idioma, se leen en inglés, y la (i) junto a «Indicaciones de voz» en Ajustes explica por qué. Los lee la voz de iOS de tu dispositivo, no una grabación, así que no necesitan conexión, y la voz y su calidad cambian según el dispositivo. La app usa la voz de mayor calidad descargada en el dispositivo. Si no hay ninguna voz mejorada instalada, aparece una (i) junto a «Indicaciones de voz» en Ajustes que indica dónde conseguirla. En los entrenamientos que cuentan saltos, la cuenta se lee cada 100 saltos, por ejemplo «Total: 100 saltos». Se omite justo antes de que termine una ronda y mientras suena otro aviso de voz. Para apagarla, desactiva «Decir la cuenta cada 100 saltos», debajo de «Indicaciones de voz» en Ajustes. Para apagar los avisos de voz, desactiva «Indicaciones de voz» en Ajustes."
    ]
   },
@@ -220,17 +220,18 @@
   {
    "q": "Usar el Apple Watch",
    "a": [
-    "Si Set & Burn está instalada en el Apple Watch, los entrenamientos y cadenas que creaste en el iPhone pasan al reloj. Si la lista está vacía, abre Set & Burn una vez en el iPhone. La lista del reloj y la pantalla antes de empezar muestran el tiempo total de cada entrenamiento y el orden de sus intervalos. Elige un entrenamiento en el reloj y toca «Iniciar» para hacerlo sin el iPhone. Durante el entrenamiento, toca «Anterior», «Pausar» o «Siguiente» ahí mismo, y en pausa elige «Restablecer» o «Terminar». Los entrenamientos solo se crean y editan en el iPhone. El Apple Watch no cuenta saltos.",
+    "Si Set & Burn está instalada en el Apple Watch, los entrenamientos y cadenas que creaste en el iPhone pasan al reloj. Si la lista está vacía, abre Set & Burn una vez en el iPhone. La lista del reloj y la pantalla antes de empezar muestran el tiempo total de cada entrenamiento y el orden de sus intervalos. Elige un entrenamiento en el reloj y toca «Iniciar» para hacerlo sin el iPhone. Durante el entrenamiento, toca «Anterior», «Pausar» o «Siguiente» ahí mismo, y en pausa elige «Restablecer» o «Terminar». Los entrenamientos solo se crean y editan en el iPhone.",
+    "El Apple Watch no cuenta saltos. Si empiezas un entrenamiento en el reloj, tampoco los cuentan los AirPods ni el iPhone, así que las rondas que terminan por cantidad no acaban hasta que tocas «Fin de ronda» (o «Terminar», si es la última fase). Para contar los saltos, empieza el entrenamiento en el iPhone.",
     "Si empiezas un entrenamiento en el iPhone, la app del reloj se abre y sigue el mismo entrenamiento. Si pausas o te mueves con «Anterior» y «Siguiente» en un dispositivo, el otro se ajusta. En ese caso, las señales sonoras y la voz salen del iPhone y el reloj avisa con vibración.",
     "El reloj vibra cuando cambian el trabajo y el descanso, en los últimos 3 segundos y cuando termina el entrenamiento. Si «Señales sonoras» está activado en los ajustes del iPhone, los entrenamientos iniciados en el reloj también suenan por el altavoz del reloj. El tiempo entrenado en el reloj se suma al trabajo acumulado cuando el reloj se conecta con el iPhone.",
     "La primera vez que la app del reloj hace un entrenamiento, pide acceso a Salud. Si lo permites, el temporizador y la vibración siguen con la muñeca bajada, y los entrenamientos terminados se guardan en la app Salud. Si no lo permites, puedes usar el temporizador igualmente. La app no lee datos de Salud ni muestra frecuencia cardiaca, calorías ni anillos de actividad.",
-    "Añade el acceso directo «Set & Burn» a una esfera o a la pila inteligente para abrir la app con un toque."
+    "Añade el acceso directo «Set & Burn» a una esfera o al grupo inteligente para abrir la app con un toque."
    ]
   },
   {
    "q": "iPad y iPhone plegable",
    "a": [
-    "En el iPad, el tiempo restante, el nivel de tinta y los puntos de las rondas ocupan el centro de la pantalla en grande, en vertical y en horizontal. La lista de entrenamientos y los ajustes se abren como una tarjeta en el centro. Si estrechas la ventana, la app pasa al diseño de iPhone. En el iPad, los saltos se cuentan si llevas unos AirPods. El movimiento de un iPhone en el bolsillo no entra en la cuenta del iPad.",
+    "En el iPad, el tiempo restante, el nivel de tinta y los puntos de las rondas ocupan el centro de la pantalla en grande, en vertical y en horizontal. La lista de entrenamientos y los ajustes se abren como una tarjeta en el centro. Si estrechas la ventana, la app pasa al diseño de iPhone. En el iPad, los saltos se cuentan si llevas unos AirPods. El movimiento de un iPhone en el bolsillo no suma saltos en el iPad.",
     "En un iPhone plegable, la app funciona en la pantalla exterior y desplegada. Desplegado, los números grandes y los puntos de las rondas se alinean con el pliegue central.",
     "La lista de entrenamientos y el trabajo acumulado se guardan por separado en cada dispositivo y no se sincronizan entre el iPhone y el iPad."
    ]
@@ -276,7 +277,7 @@
      "La lista de entrenamientos (nombres, tiempos, rondas, series, interruptores, condición de fin, conteos) y el entrenamiento elegido: para ejecutar el temporizador y al volver a abrir la app",
      "Las cadenas de entrenamientos (nombres, entrenamientos incluidos y su orden, descanso entre entrenamientos) y la cadena elegida: para hacer varios entrenamientos seguidos",
      "Ajustes de sonido, avisos de voz, vibración y pantalla: para el comportamiento de la app",
-     "«Trabajo acumulado»: una única suma de segundos en fases de trabajo, sin registros por fecha",
+     "«Trabajo acumulado» (una única suma de segundos en fases de trabajo), las veces que se ha borrado y los segundos sumados de cada entrenamiento iniciado en el Apple Watch (como máximo, de los 200 entrenamientos más recientes): se usan para mostrar el total y no volver a sumar tiempo ya sumado o borrado, sin registros por fecha",
      "Si ya se vio la guía inicial: para mostrarla solo una vez",
      "El entrenamiento de ejemplo elegido en la guía inicial o en la pantalla de Pro: para recuperar ese ejemplo si lo eliminas",
      "Cuántas veces ha mostrado la pantalla final el botón de dos botes por vuelta de comba: para mostrarlo tres veces como máximo",
@@ -333,8 +334,8 @@
     "title": "Medidas de seguridad",
     "paragraphs": [
      "Lo que usa la app está en forma de archivos en el almacenamiento de la app en tu dispositivo. El desarrollador no tiene ningún servidor, y la app no usa la sincronización de iCloud. Estos archivos pueden incluirse en las copias de seguridad de iCloud o del Mac que tengas activadas.",
-     "Los valores de movimiento solo se reciben mientras se ejecuta un entrenamiento con «Contar saltos» activado, incluidos el calentamiento y el descanso, y la recepción se detiene cuando se pausa o termina. El movimiento de los AirPods solo se recibe si permites Movimiento y forma física. El movimiento del iPhone es un valor para el que iOS no pide permiso. La app del iPhone pide dos permisos, Movimiento y forma física y rastreo (ATT). La app del Apple Watch pide un permiso de Salud, para escribir los entrenamientos terminados en la app Salud, y no pide leer datos de Salud. La app no pide ubicación, cámara, micrófono, fotos, contactos ni notificaciones.",
-     "Mientras un entrenamiento con «Contar saltos» está en marcha o en pausa, el sensor de proximidad se mantiene activado para evitar toques en la pantalla dentro del bolsillo, y sus valores no se guardan. Para elegir el mensaje que indica qué dispositivo cuenta, la app lee el tipo de salida de audio en uso. Al decidir si pide el permiso de Movimiento y forma física, también lee ese valor y comprueba si hay conectados unos auriculares con sensores de movimiento. Ninguno de los dos datos se guarda."
+     "Los valores de movimiento solo se reciben mientras se ejecuta un entrenamiento con «Contar saltos» activado, incluidos el calentamiento y el descanso, y la recepción se detiene cuando se pausa o termina. El movimiento de los AirPods solo se recibe si permites Actividad física. El movimiento del iPhone es un valor para el que iOS no pide permiso. La app del iPhone pide dos permisos, Actividad física y rastreo (ATT). La app del Apple Watch pide un permiso de Salud, para escribir los entrenamientos terminados en la app Salud, y no pide leer datos de Salud. La app no pide ubicación, cámara, micrófono, fotos, contactos ni notificaciones.",
+     "Mientras un entrenamiento con «Contar saltos» está en marcha o en pausa, el sensor de proximidad se mantiene activado para evitar toques en la pantalla dentro del bolsillo, y sus valores no se guardan. Para elegir el mensaje que indica qué dispositivo cuenta, la app lee el tipo de salida de audio en uso. Al decidir si pide el permiso de Actividad física, también lee ese valor y comprueba si hay conectados unos auriculares con sensores de movimiento. Ninguno de los dos datos se guarda."
     ],
     "bullets": []
    },
@@ -391,7 +392,7 @@
     "title": "Cambios en esta política",
     "paragraphs": [
      "Si esta política cambia, en esta página aparecerá qué ha cambiado y la nueva fecha de entrada en vigor.",
-     "2026-12-23: Actualizada para la versión 1.1.3. Se añadieron a «Información que se trata» el entrenamiento de ejemplo elegido y las veces que se mostró el botón de dos botes, y a «Medidas de seguridad», lo que la app comprueba al decidir si pide el permiso. Lo que el desarrollador recoge o facilita a terceros no ha cambiado. La fecha de entrada en vigor anterior era el 2026-12-18."
+     "2026-12-23: Actualizada para la versión 1.1.3. Se añadieron a «Información que se trata» el entrenamiento de ejemplo elegido y las veces que se mostró el botón de dos botes, además de dos datos que faltaban: las veces que se ha borrado «Trabajo acumulado» y los segundos sumados de cada entrenamiento iniciado en el Apple Watch. A «Medidas de seguridad» se añadió lo que la app comprueba al decidir si pide el permiso. Lo que el desarrollador recoge o facilita a terceros no ha cambiado. La fecha de entrada en vigor anterior era el 2026-12-18."
     ],
     "bullets": []
    }

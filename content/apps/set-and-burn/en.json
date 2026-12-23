@@ -156,7 +156,7 @@
    "q": "When the count comes out doubled",
    "a": [
     "Each time your feet land counts as one jump, so if you bounce twice per rope turn, the count comes out doubled. In the workout editor, turn on Two bounces per rope turn under More, and two landings count as one jump. The switch appears only in workouts with Count jumps on.",
-    "If you jumped without turning it on, the finish screen shows a button below the total, such as \"Two bounces per rope turn? Change to 250 jumps\". Tap it to change the total you just got, and from then on that workout counts two landings as one jump. If you tapped it by mistake, tap Undo. The change button appears only the first three times."
+    "If you jumped without turning it on, the finish screen shows a button below the total, such as \"Two bounces per rope turn? Change to 250 jumps\". Tap it to change the total you just got, and from then on that workout counts two landings as one jump. If you tapped it by mistake, tap Undo. The change button appears only the first three times, and once you tap it, it doesn't come back, even if you tap Undo."
    ]
   },
   {
@@ -175,7 +175,7 @@
   {
    "q": "Signal sounds and voice",
    "a": [
-    "A set of 14 marimba signal sounds is built into the app, made with ElevenLabs. They play when Get ready starts, when work starts, when rest starts, in the last 3 seconds and at the finish. To turn them off, switch off Signal sound in Settings. Tick in Settings adds a soft tick every second, and Double tick, shown under it while Tick is on, ticks every half second. With Vibration on, buttons and switches also give a light tap.",
+    "A set of 14 marimba signal sounds is built into the app, made with ElevenLabs. They play when Get ready starts, when work starts, when rest starts, in the last 3 seconds (from 3 jumps left in rounds that end on a count) and at the finish. To turn them off, switch off Signal sound in Settings. Tick in Settings adds a soft tick every second, and Double tick, shown under it while Tick is on, ticks every half second. With Vibration on, buttons and switches also give a light tap.",
     "Voice cues are read in the language of the app's screen. If the device has no iOS voice for that language, they are read in English, and the (i) next to Voice cues in Settings explains why. They are read by the iOS voice on your device, not a recording, so they need no connection, and the voice and its quality differ by device. The app uses the highest-quality voice downloaded on the device. If no enhanced voice is installed, an (i) appears next to Voice cues in Settings and shows where to get one. In workouts that count jumps, your count so far is read every 100 jumps, such as Total 100 jumps. It is skipped just before a round ends and while another voice cue is playing. To turn it off, switch off Say the count every 100 jumps under Voice cues in Settings. To turn voice cues off, switch off Voice cues in Settings."
    ]
   },
@@ -220,7 +220,8 @@
   {
    "q": "Using Apple Watch",
    "a": [
-    "When Set & Burn is installed on your Apple Watch, the workouts and chains you made on iPhone are copied to the watch. If the list is empty, open Set & Burn on your iPhone once. The watch list and the screen before you start show each workout's total time and how its intervals are laid out. Pick a workout on the watch and tap Start to run it without your iPhone. During a workout, tap Back, Pause or Next right there, and when paused, choose Reset or End. Workouts can be made and edited only on iPhone. Apple Watch does not count jumps.",
+    "When Set & Burn is installed on your Apple Watch, the workouts and chains you made on iPhone are copied to the watch. If the list is empty, open Set & Burn on your iPhone once. The watch list and the screen before you start show each workout's total time and how its intervals are laid out. Pick a workout on the watch and tap Start to run it without your iPhone. During a workout, tap Back, Pause or Next right there, and when paused, choose Reset or End. Workouts can be made and edited only on iPhone.",
+    "Apple Watch does not count jumps. When you start a workout on the watch, your AirPods and iPhone don't count them either, so rounds that end on a count keep going until you tap End round (or End workout in the last segment). To count jumps, start the workout on iPhone.",
     "When you start a workout on iPhone, the watch app opens and runs the same workout along with it. Pausing or moving with Back and Next on either device keeps the other in step. In that case the signal sounds and voice come from the iPhone, and the watch uses haptics.",
     "The watch taps your wrist when work and rest switch, in the last 3 seconds, and when the workout ends. If Signal sound is on in the iPhone settings, workouts started on the watch also play the signal sounds through the watch speaker. Time worked out on the watch is added to your lifetime work time once the watch connects to your iPhone.",
     "The first time the watch app runs a workout, it asks for Health access. If you allow it, the timer and haptics keep going with your wrist down, and finished workouts are saved to the Health app. The timer still works if you don't allow it. The app does not read Health data and does not show heart rate, calories or Activity rings.",
@@ -276,7 +277,7 @@
      "The workout list (names, times, rounds, sets, switches, end rule, counts) and the chosen workout: used to run the timer and when the app reopens",
      "Workout chains (names, the workouts in them and their order, rest between workouts) and the chosen chain: used to run several workouts in a row",
      "Sound, voice cue, vibration and display settings: used for how the app behaves",
-     "Lifetime work time: a single sum of seconds in work segments, with no records by date",
+     "Lifetime work time (a single sum of seconds in work segments), how many times it has been cleared, and the seconds added from each workout started on Apple Watch (up to the 200 most recent workouts): used to show the total and to avoid adding time that was already added or cleared, with no records by date",
      "Whether the first-run guide has been seen: used to show it only once",
      "The example workout chosen in the first-run guide or on the Pro screen: used to bring that example back after you delete it",
      "How many times the finish screen has shown the button for two bounces per rope turn: used to show it no more than three times",
@@ -391,7 +392,7 @@
     "title": "Changes to this policy",
     "paragraphs": [
      "If this policy changes, this page will show what changed and the new effective date.",
-     "2026-12-23: Updated for version 1.1.3. The chosen example workout and the number of times the two-bounces button was shown were added to Information processed, and what the app checks when deciding whether to ask for permission was added to Security measures. What the developer collects or provides to third parties has not changed. The previous effective date was 2026-12-18."
+     "2026-12-23: Updated for version 1.1.3. The chosen example workout and the number of times the two-bounces button was shown were added to Information processed, along with two values that had been missing: how many times Lifetime work time has been cleared and the seconds added from each workout started on Apple Watch. What the app checks when deciding whether to ask for permission was added to Security measures. What the developer collects or provides to third parties has not changed. The previous effective date was 2026-12-18."
     ],
     "bullets": []
    }
