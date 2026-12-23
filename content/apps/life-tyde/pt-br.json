@@ -31,7 +31,7 @@
    "layout": "feat",
    "title": "Uma hashtag, uma crônica",
    "body": [
-    "Marque os registros com hashtags como #escola ou #trabalho. Escolha uma única tag no filtro e a Crônica da tag se abre, com os registros daquela tag do primeiro ao mais recente. No alto ficam a quantidade de registros e o período que eles cobrem. Em Tags, nos Ajustes, você adiciona, renomeia, une e exclui tags. Toque na lupa no alto para buscar palavras em títulos, notas e nomes de tags, e toque num resultado para ir até aquele registro. Enquanto o filtro de tags está ativo, o botão de tags fica preenchido de vermelho."
+    "Marque os registros com hashtags como #escola ou #trabalho. Escolha uma única tag no filtro, toque em Crônica e a Crônica da tag se abre, com os registros daquela tag do primeiro ao mais recente. No alto ficam a quantidade de registros e o período que eles cobrem. Em Tags, nos Ajustes, você adiciona, renomeia, une e exclui tags. Toque na lupa no alto para buscar palavras em títulos, notas e nomes de tags, e toque num resultado para ir até aquele registro. Enquanto o filtro de tags está ativo, o botão de tags fica preenchido de vermelho."
    ],
    "bullets": [
     "Filtro de tags e visão só dos destaques",
@@ -168,10 +168,10 @@
    ]
   },
   {
-   "q": "Eventos em breve e lembretes",
+   "q": "Eventos agendados e lembretes",
    "a": [
-    "Um registro com data de amanhã em diante vira um evento em breve. Assim que ele tem mês e dia, Lembrar-me oferece No dia, 1 dia, 1 semana ou 1 mês antes. O app pede permissão de notificações na primeira vez que você salva um evento com lembrete.",
-    "Quando a data passa, toque em Marcar como concluído e o evento vira um registro comum. Se você definiu repetição, é nesse momento que a próxima rodada entra na agenda."
+    "Um registro com data de amanhã em diante vira um evento agendado. Assim que ele tem mês e dia, Lembrar-me oferece No dia, 1 dia, 1 semana ou 1 mês antes. No iPhone e no iPad, as opções cujo horário já passou aparecem apagadas e não podem ser escolhidas, como 1 semana antes para um evento de amanhã. O app pede permissão de notificações na primeira vez que você salva um evento com lembrete.",
+    "Quando a data passa, toque em Marcar como concluído e o evento vira um registro comum. Se você definiu repetição, é nesse momento que a próxima vez é agendada."
    ]
   },
   {
@@ -220,7 +220,7 @@
  ],
  "privacy": {
   "title": "Política de Privacidade do Life Tyde",
-  "effectiveDate": "2026-11-29",
+  "effectiveDate": "2026-12-23",
   "intro": [
    "kvndh (a seguir, o desenvolvedor) trata as informações pessoais de quem usa o app Life Tyde (a seguir, o app) conforme a Lei de Proteção de Informações Pessoais da Coreia. Esta política explica como."
   ],
@@ -239,9 +239,12 @@
     ],
     "bullets": [
      "Eventos (ano, mês, dia, título, nota, destaque, ajustes de data e lembrete), tags e nomes de linhas do tempo: usados para exibir sua linha do tempo",
+     "Uma cópia do texto que você ainda não salvou: usada para continuar de onde parou se você sair do app ou fechar a janela no meio da escrita",
      "Fotos adicionadas aos eventos, com pequenas imagens de prévia: usadas para exibir as fotos junto aos seus registros",
      "Ajustes como data de nascimento ou ano-base, opções de exibição e idioma do app: usados para o que aparece na tela",
+     "Situação da compra do Pro e país ou região da App Store (a partir da versão 1.5.2): usados para definir quais recursos ficam disponíveis",
      "Títulos e rascunhos de livro: usados para retomar o trabalho num livro (PDF)",
+     "Registro de pedidos de avaliação (se uma avaliação já foi pedida): usado para pedir só uma vez",
      "Títulos, datas, tags e notas dos eventos: usados nos índices de busca do aparelho enquanto a Busca do Spotlight está ligada (os resultados mostram só títulos e anos)",
      "Itens de Neste dia: usados para exibir os widgets da Tela de Início e da Tela Bloqueada"
     ]
@@ -249,7 +252,7 @@
    {
     "title": "Período de retenção",
     "paragraphs": [
-     "O desenvolvedor não guarda informações pessoais. Os dados no armazenamento do app somem quando você exclui o app. Os registros sincronizados com o iCloud continuam na sua conta do iCloud, e apagar um registro no app o remove também das cópias sincronizadas. As imagens da linha do tempo salvas em Fotos e os arquivos exportados ficam por sua conta."
+     "O desenvolvedor não guarda informações pessoais. Os dados no armazenamento do app somem quando você exclui o app. Os registros sincronizados com o iCloud continuam na sua conta do iCloud, e apagar um registro no app o remove também das cópias sincronizadas. Cabe a você excluir as imagens da linha do tempo salvas em Fotos e os arquivos exportados."
     ],
     "bullets": []
    },
@@ -257,7 +260,7 @@
     "title": "Fornecimento a terceiros",
     "paragraphs": [
      "Informações pessoais não são fornecidas a terceiros.",
-     "Trocar por perto é um recurso que você mesmo inicia. Quando os dois aparelhos aceitam, eles trocam o nome e o emoji da linha do tempo atual, o ano-base da idade (normalmente o ano de nascimento) e os registros dela (título, nota, data, tags, destaque). Os registros recebidos são apenas para visualização e só são salvos no aparelho que recebe se você tocar em Manter como linha do tempo."
+     "Trocar por perto é um recurso que você mesmo inicia. Enquanto a tela Trocar por perto está aberta, os aparelhos próximos que também estão com ela aberta veem o nome da linha do tempo atual. Quando os dois aparelhos aceitam, eles trocam o nome e o emoji da linha do tempo atual, o ano-base da idade (normalmente o ano de nascimento) e os registros dela (título, nota, data, tags, destaque e se é um evento agendado). Os registros recebidos são apenas para visualização e só são salvos no aparelho que recebe se você tocar em Manter como linha do tempo."
     ],
     "bullets": []
    },
@@ -286,8 +289,8 @@
    {
     "title": "Medidas de segurança",
     "paragraphs": [
-     "A sincronização com iCloud usa o banco de dados privado da sua própria conta do iCloud. Trocar por perto funciona apenas por uma conexão criptografada. O app pede somente a permissão de adicionar imagens da linha do tempo a Fotos e não pede permissão para ler a sua fototeca. A permissão de notificações é pedida apenas quando você salva um evento com lembrete.",
-     "As fotos chegam apenas pelo seletor de fotos do sistema, e só as que você escolhe. O app não usa a permissão de leitura da fototeca nem a permissão de câmera. Antes de salvar, as fotos são reduzidas, e os metadados do original, como localização e dados do aparelho, não são mantidos. Com a Busca do Spotlight ligada, uma pequena prévia da primeira foto aparece nos resultados de busca do aparelho. As fotos não entram nos resumos e rascunhos de IA, no Trocar por perto, nas imagens da linha do tempo nem nos arquivos CSV. Com Incluir fotos ligado em Criar um livro, a primeira foto de cada registro é reduzida ainda mais no aparelho e colocada no livro (PDF).",
+     "A sincronização com iCloud usa o banco de dados privado da sua própria conta do iCloud. Trocar por perto funciona apenas por uma conexão criptografada. O app pede somente a permissão de adicionar imagens da linha do tempo a Fotos e não pede permissão para ler a sua fototeca. A permissão de notificações é pedida apenas quando o lembrete de um evento é agendado.",
+     "O app recebe apenas as fotos que você escolhe no seletor de fotos do sistema ou que arrasta para um registro no Mac. O app não usa a permissão de leitura da fototeca nem a permissão de câmera. Antes de salvar, as fotos são reduzidas, e os metadados do original, como localização e dados do aparelho, não são mantidos. Com a Busca do Spotlight ligada, uma pequena prévia da primeira foto aparece nos resultados de busca do aparelho. As fotos não entram nos resumos e rascunhos de IA, no Trocar por perto, nas imagens da linha do tempo nem nos arquivos CSV. Com Incluir fotos ligado em Criar um livro, a primeira foto de cada registro é reduzida ainda mais no aparelho e colocada no livro (PDF).",
      "Com a Busca do Spotlight ligada, o único texto que aparece nos resultados de busca do aparelho são os títulos e anos dos eventos. Com esse mesmo ajuste ligado, no iOS 18.4 e macOS 15.4 ou posterior, títulos, datas, tags e notas também entram num índice semântico no aparelho que a Siri usa para encontrar seus registros. O conteúdo dele não aparece nos resultados de busca. Os eventos movidos para a Lixeira saem dos dois índices, e desligar a Busca do Spotlight nos Ajustes apaga os dois. O app não envia esses índices para lugar nenhum, e o desenvolvedor não os coleta. Os resumos e rascunhos de IA são escritos pelo modelo da Apple Intelligence no seu aparelho."
     ],
     "bullets": []
@@ -335,7 +338,8 @@
    {
     "title": "Mudanças nesta política",
     "paragraphs": [
-     "Se esta política mudar, esta página mostrará o que mudou e a nova data de vigência."
+     "Se esta política mudar, esta página mostrará o que mudou e a nova data de vigência.",
+     "2026-12-23: Em “Informações tratadas”, incluímos uma cópia do texto que você ainda não salvou, a situação da compra do Pro, o país ou região da App Store e o registro de pedidos de avaliação. A cópia do texto não salvo já era guardada no Mac e, no iPhone e no iPad, é guardada a partir da versão 1.5.3; o país ou região da App Store é guardado a partir da versão 1.5.2; os outros dois dados já eram guardados, mas faltavam nesta política. Em “Fornecimento a terceiros”, incluímos que o nome da linha do tempo fica visível para os aparelhos próximos enquanto a tela Trocar por perto está aberta e que também é enviada a informação de que um registro é ou não um evento agendado. Em “Medidas de segurança”, incluímos que o app também recebe as fotos que você arrasta para um registro no Mac e corrigimos a descrição de quando a permissão de notificações é pedida. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-11-29."
     ],
     "bullets": []
    }

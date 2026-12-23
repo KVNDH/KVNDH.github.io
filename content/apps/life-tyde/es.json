@@ -31,7 +31,7 @@
    "layout": "feat",
    "title": "Un hashtag, una crónica",
    "body": [
-    "Marca las entradas con hashtags como #escuela o #trabajo. Elige una sola etiqueta en el filtro y se abre su Crónica de etiqueta, con las entradas de esa etiqueta desde la primera hasta la última. Arriba están el número de entradas y el periodo que abarcan. En Etiquetas, dentro de Ajustes, añades etiquetas, les cambias el nombre, las combinas o las eliminas. Toca la lupa de arriba para buscar palabras en títulos, notas y nombres de etiquetas, y toca un resultado para ir a esa entrada. Mientras el filtro de etiquetas está activo, el botón de etiquetas se ve relleno de rojo."
+    "Marca las entradas con hashtags como #escuela o #trabajo. Elige una sola etiqueta en el filtro, toca Crónica y se abre su Crónica de etiqueta, con las entradas de esa etiqueta desde la primera hasta la última. Arriba están el número de entradas y el periodo que abarcan. En Etiquetas, dentro de Ajustes, añades etiquetas, les cambias el nombre, las combinas o las eliminas. Toca la lupa de arriba para buscar palabras en títulos, notas y nombres de etiquetas, y toca un resultado para ir a esa entrada. Mientras el filtro de etiquetas está activo, el botón de etiquetas se ve relleno de rojo."
    ],
    "bullets": [
     "Filtro de etiquetas y vista solo de destacados",
@@ -170,7 +170,7 @@
   {
    "q": "Eventos próximos y recordatorios",
    "a": [
-    "Una entrada fechada mañana o más adelante pasa a ser un evento próximo. En cuanto tiene mes y día, Recordarme ofrece Mismo día, 1 día, 1 semana o 1 mes antes. La app pide permiso de notificaciones la primera vez que guardas un evento con recordatorio.",
+    "Una entrada fechada mañana o más adelante pasa a ser un evento próximo. En cuanto tiene mes y día, Recordarme ofrece Mismo día, 1 día, 1 semana o 1 mes antes. En el iPhone y el iPad, las opciones cuya hora ya ha pasado aparecen atenuadas y no se pueden elegir, por ejemplo, 1 semana antes para un evento de mañana. La app pide permiso de notificaciones la primera vez que guardas un evento con recordatorio.",
     "Cuando la fecha ya ha pasado, toca Marcar como hecho y el evento se convierte en una entrada normal. Si le pusiste repetición, en ese momento se programa la siguiente."
    ]
   },
@@ -220,7 +220,7 @@
  ],
  "privacy": {
   "title": "Política de privacidad de Life Tyde",
-  "effectiveDate": "2026-11-29",
+  "effectiveDate": "2026-12-23",
   "intro": [
    "kvndh (en adelante, el desarrollador) trata la información personal de quienes usan la app Life Tyde (en adelante, la app) conforme a la Ley de Protección de Información Personal de Corea. Esta política explica cómo lo hace."
   ],
@@ -239,9 +239,12 @@
     ],
     "bullets": [
      "Eventos (año, mes, día, título, nota, destacado, ajustes de fecha y recordatorio), etiquetas y nombres de líneas de tiempo: para mostrar tu línea de tiempo",
+     "Una copia del texto que aún no has guardado: para seguir escribiendo donde lo dejaste si sales de la app o cierras la ventana mientras escribes",
      "Fotos añadidas a los eventos, con pequeñas imágenes de vista previa: para mostrar las fotos junto a tus entradas",
      "Ajustes como tu fecha de nacimiento o año base, opciones de visualización e idioma de la app: para lo que aparece en pantalla",
+     "Estado de compra de Pro y país o región del App Store (desde la versión 1.5.2): para decidir qué funciones están disponibles",
      "Títulos y borradores de libro: para retomar el trabajo en un libro (PDF)",
+     "Registro de solicitudes de reseña (si ya se pidió una reseña): para que la app la pida solo una vez",
      "Títulos, fechas, etiquetas y notas de los eventos: para los índices de búsqueda del dispositivo mientras la Búsqueda de Spotlight está activada (los resultados solo muestran títulos y años)",
      "Elementos de En este día: para mostrar los widgets de la pantalla de inicio y de la pantalla de bloqueo"
     ]
@@ -257,7 +260,7 @@
     "title": "Cesión a terceros",
     "paragraphs": [
      "La información personal no se cede a terceros.",
-     "Intercambiar cerca es una función que inicias tú. Cuando los dos dispositivos aceptan, se envían el nombre y el emoji de la línea de tiempo actual, su año base de edad (normalmente el año de nacimiento) y sus entradas (título, nota, fecha, etiquetas, destacado). Las entradas recibidas solo se pueden ver, y únicamente se guardan en el dispositivo receptor si tocas Guardar como línea de tiempo."
+     "Intercambiar cerca es una función que inicias tú. Mientras la pantalla de Intercambiar cerca está abierta, los dispositivos cercanos que también la tienen abierta ven el nombre de la línea de tiempo actual. Cuando los dos dispositivos aceptan, se envían el nombre y el emoji de la línea de tiempo actual, su año base de edad (normalmente el año de nacimiento) y sus entradas (título, nota, fecha, etiquetas, destacado y si es un evento próximo). Las entradas recibidas solo se pueden ver, y únicamente se guardan en el dispositivo receptor si tocas Guardar como línea de tiempo."
     ],
     "bullets": []
    },
@@ -286,8 +289,8 @@
    {
     "title": "Medidas de seguridad",
     "paragraphs": [
-     "La sincronización con iCloud usa la base de datos privada de tu propia cuenta de iCloud. Intercambiar cerca funciona solo sobre una conexión cifrada. La app pide únicamente permiso para añadir imágenes de la línea de tiempo a Fotos y no pide permiso para leer tu fototeca. El permiso de notificaciones se pide solo cuando guardas un evento con recordatorio.",
-     "Las fotos llegan solo desde el selector de fotos del sistema, y solo las que eliges. La app no usa permiso de lectura de la fototeca ni permiso de cámara. Antes de guardarlas se reduce su tamaño, y los metadatos del original, como la ubicación y los datos del dispositivo, no se conservan. Con la Búsqueda de Spotlight activada, una pequeña vista previa de la primera foto aparece en los resultados de búsqueda del dispositivo. Las fotos no se incluyen en los resúmenes y borradores de IA, Intercambiar cerca, las imágenes de la línea de tiempo ni los archivos CSV. Con Incluir fotos activado en Crear un libro, la primera foto de cada entrada se reduce aún más en el dispositivo y se coloca en el libro (PDF).",
+     "La sincronización con iCloud usa la base de datos privada de tu propia cuenta de iCloud. Intercambiar cerca funciona solo sobre una conexión cifrada. La app pide únicamente permiso para añadir imágenes de la línea de tiempo a Fotos y no pide permiso para leer tu fototeca. El permiso de notificaciones se pide solo cuando se programa el recordatorio de un evento.",
+     "La app solo recibe las fotos que eliges en el selector de fotos del sistema o que arrastras a una entrada en el Mac. La app no usa permiso de lectura de la fototeca ni permiso de cámara. Antes de guardarlas se reduce su tamaño, y los metadatos del original, como la ubicación y los datos del dispositivo, no se conservan. Con la Búsqueda de Spotlight activada, una pequeña vista previa de la primera foto aparece en los resultados de búsqueda del dispositivo. Las fotos no se incluyen en los resúmenes y borradores de IA, Intercambiar cerca, las imágenes de la línea de tiempo ni los archivos CSV. Con Incluir fotos activado en Crear un libro, la primera foto de cada entrada se reduce aún más en el dispositivo y se coloca en el libro (PDF).",
      "Con la Búsqueda de Spotlight activada, el único texto que aparece en los resultados de búsqueda del dispositivo son los títulos y años de los eventos. Con ese mismo ajuste activado, en iOS 18.4 y macOS 15.4 o posterior, los títulos, fechas, etiquetas y notas también entran en un índice semántico del dispositivo que Siri usa para encontrar tus registros. Su contenido no aparece en los resultados de búsqueda. Los eventos que mueves a la Papelera salen de ambos índices, y al desactivar la Búsqueda de Spotlight en Ajustes se borran los dos. La app no envía estos índices a ninguna parte y el desarrollador no los recopila. Los resúmenes y borradores de IA los escribe el modelo de Apple Intelligence de tu dispositivo."
     ],
     "bullets": []
@@ -335,7 +338,8 @@
    {
     "title": "Cambios en esta política",
     "paragraphs": [
-     "Si esta política cambia, en esta página aparecerá qué ha cambiado y la nueva fecha de entrada en vigor."
+     "Si esta política cambia, en esta página aparecerá qué ha cambiado y la nueva fecha de entrada en vigor.",
+     "2026-12-23: Se añadieron a «Información que se trata» una copia del texto que aún no has guardado, el estado de compra de Pro, el país o la región del App Store y el registro de solicitudes de reseña. La copia del texto sin guardar ya se conservaba en el Mac, y en el iPhone y el iPad se conserva desde la versión 1.5.3; el país o la región del App Store se conserva desde la versión 1.5.2; los otros dos datos ya se conservaban, pero faltaban en esta política. En «Cesión a terceros» se añadió que el nombre de la línea de tiempo es visible para los dispositivos cercanos mientras la pantalla de Intercambiar cerca está abierta y que también se envía el dato de si una entrada es un evento próximo. En «Medidas de seguridad» se añadió que la app también recibe las fotos que arrastras a una entrada en el Mac, y se corrigió la explicación de cuándo se pide el permiso de notificaciones. Lo que el desarrollador recoge o facilita a terceros no ha cambiado. La fecha de entrada en vigor anterior era el 2026-11-29."
     ],
     "bullets": []
    }

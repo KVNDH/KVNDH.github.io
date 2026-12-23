@@ -11,7 +11,7 @@
    "layout": "feat",
    "title": "Nur die Momente, auf die es ankam",
    "body": [
-    "Die Ereignisse eines Lebens stehen nach Jahren geordnet auf einer Linie. Ein Jahr und ein Titel ergeben schon einen Eintrag; Monat, Tag und eine Notiz dürfen warten, bis Sie sich erinnern. Welche Momente ein Highlight bekommen, entscheiden Sie, und die behalten roten Punkt und roten Titel. Ein Tipp auf die Notiz eines Eintrags öffnet sie direkt zum Bearbeiten. Fügen Sie einem Eintrag Fotos hinzu, zeigt ein hervorgehobener Eintrag eines breit unter der Notiz, die übrigen Einträge ein kleines am rechten Rand. Mit der Taste + unten rechts auf der Zeitleiste legen Sie sofort einen neuen Eintrag an."
+    "Die Ereignisse eines Lebens stehen nach Jahren geordnet auf einer Linie. Ein Jahr und ein Titel ergeben schon einen Eintrag; Monat, Tag und eine Notiz dürfen warten, bis Sie sich erinnern. Welche Momente ein Highlight bekommen, entscheiden Sie, und die behalten roten Punkt und roten Titel. Ein Tipp auf die Notiz eines Eintrags öffnet sie direkt zum Bearbeiten. Fügen Sie einem Eintrag Fotos hinzu, zeigt ein hervorgehobener Eintrag eines breit unter der Notiz, die übrigen Einträge ein kleines am rechten Rand. Mit der Taste + unten rechts auf der Timeline legen Sie sofort einen neuen Eintrag an."
    ],
    "bullets": [
     "Alter oder Jahre neben jedem Eintrag",
@@ -31,7 +31,7 @@
    "layout": "feat",
    "title": "Ein Hashtag, eine Chronik",
    "body": [
-    "Versehen Sie Einträge mit Hashtags wie #Schule oder #Arbeit. Wählen Sie im Tag-Filter einen einzigen Tag, öffnet sich seine Tag-Chronik, in der nur die Einträge dieses Tags vom ersten bis zum letzten laufen. Oben stehen die Zahl der Einträge und der Zeitraum. Unter Tags in den Einstellungen fügen Sie Tags hinzu, benennen sie um, führen sie zusammen oder löschen sie. Ein Tipp auf die Lupe oben öffnet die Suche, die in Titeln, Notizen und Tag-Namen nach Wörtern sucht; ein Tipp auf einen Treffer springt zu diesem Eintrag. Solange der Tag-Filter aktiv ist, ist die Tag-Taste rot gefüllt."
+    "Versehen Sie Einträge mit Hashtags wie #Schule oder #Arbeit. Wählen Sie im Tag-Filter einen einzigen Tag und tippen dann auf Chronik, öffnet sich seine Tag-Chronik, in der nur die Einträge dieses Tags vom ersten bis zum letzten laufen. Oben stehen die Zahl der Einträge und der Zeitraum. Unter Tags in den Einstellungen fügen Sie Tags hinzu, benennen sie um, führen sie zusammen oder löschen sie. Ein Tipp auf die Lupe oben öffnet die Suche, die in Titeln, Notizen und Tag-Namen nach Wörtern sucht; ein Tipp auf einen Treffer springt zu diesem Eintrag. Solange der Tag-Filter aktiv ist, ist die Tag-Taste rot gefüllt."
    ],
    "bullets": [
     "Tag-Filter und Ansicht nur mit Highlights",
@@ -170,7 +170,7 @@
   {
    "q": "Anstehendes und Erinnerungen",
    "a": [
-    "Ein Eintrag mit einem Datum ab morgen wird zu einem anstehenden Ereignis. Sobald Monat und Tag feststehen, bietet Erinnere mich Am Tag selbst, 1 Tag vorher, 1 Woche vorher oder 1 Monat vorher an. Die App fragt beim ersten Sichern eines Ereignisses mit Erinnerung nach der Mitteilungsberechtigung.",
+    "Ein Eintrag mit einem Datum ab morgen wird zu einem anstehenden Ereignis. Sobald Monat und Tag feststehen, bietet Erinnere mich Am Tag selbst, 1 Tag vorher, 1 Woche vorher oder 1 Monat vorher an. Auf iPhone und iPad sind Optionen, deren Zeitpunkt schon vorbei ist, ausgegraut und nicht wählbar, zum Beispiel 1 Woche vorher bei einem Ereignis am nächsten Tag. Die App fragt beim ersten Sichern eines Ereignisses mit Erinnerung nach der Mitteilungsberechtigung.",
     "Ist das Datum vorbei, tippen Sie auf Als erledigt markieren, und das Ereignis wird zu einem gewöhnlichen Eintrag. Haben Sie eine Wiederholung gesetzt, wird in diesem Moment der nächste Termin eingeplant."
    ]
   },
@@ -190,7 +190,7 @@
   {
    "q": "Ein Buch erstellen",
    "a": [
-    "Öffnen Sie Buch erstellen über das Menü Mehr oben auf der Zeitleiste oder in den Einstellungen, und legen Sie Buchtitel, Jahre und Tags fest. Das Seitenformat ist standardmäßig A5, Sie können auf A4 wechseln. Umfasst das Buch zwei oder mehr Jahrzehnte, bekommt es ein Inhaltsverzeichnis und für jedes Jahrzehnt eine eigene Titelseite. Oben auf jeder Textseite stehen immer Buchtitel und Kapitelname, und eine Schlussseite nennt Buchtitel, Zeitraum und das Datum der Zusammenstellung.",
+    "Öffnen Sie Buch erstellen im Menü Mehr über der Timeline oder in den Einstellungen, und legen Sie Buchtitel, Jahre und Tags fest. Das Seitenformat ist standardmäßig A5, Sie können auf A4 wechseln. Umfasst das Buch zwei oder mehr Jahrzehnte, bekommt es ein Inhaltsverzeichnis und für jedes Jahrzehnt eine eigene Titelseite. Oben auf jeder Textseite stehen immer Buchtitel und Kapitelname, und eine Schlussseite nennt Buchtitel, Zeitraum und das Datum der Zusammenstellung.",
     "Ist Fotos einbeziehen eingeschaltet, kommt das erste Foto jedes Eintrags unter dessen Notiz. Die Vorschau zeigt die ersten 6 Seiten kostenlos. Das ganze Buch mit PDF exportieren zu sichern oder zu senden gehört zu Life Tyde Pro, ebenso KI-Vorworte und Essays.",
     "Auf dem Mac gehört Buch erstellen samt Vorschau zu Pro und verwendet A4-Seiten ohne Inhaltsverzeichnis, Titelseiten der Jahrzehnte und Fotos."
    ]
@@ -214,13 +214,13 @@
    "a": [
     "Die Mac-Version läuft ab macOS 14. Sie ist dieselbe App wie auf iPhone und iPad, daher wird Pro mit demselben Apple-Account nicht erneut abgebucht. Die Einstellungen öffnen Sie in einem eigenen Fenster über Einstellungen im App-Menü, und die Timeline wechseln Sie über den Timeline-Namen oben links im Fenster.",
     "Mit Command-Return schließen Sie die Bearbeitung eines Eintrags ab, mit Esc brechen Sie sie ab. Mit Control-Command-Pfeil nach oben und Control-Command-Pfeil nach unten gehen Sie zum vorigen und nächsten Eintrag, und ein groß geöffnetes Foto blättern Sie mit den Pfeiltasten nach links und rechts weiter. Timeline-Bild exportieren finden Sie im Menü Ablage; es sichert die Timeline als PNG-Datei.",
-    "Die Lebenskarte öffnet sich in einem eigenen Fenster. Im Menü Ablage finden Sie CSV importieren und Als CSV exportieren, im Menü Darstellung Text vergrößern und Text verkleinern. Ein Eintrag, den Sie ohne Titel begonnen haben, ist auch nach dem Schließen des Fensters beim nächsten Öffnen der Zeitleiste wieder da."
+    "Die Lebenskarte öffnet sich in einem eigenen Fenster. Im Menü Ablage finden Sie CSV importieren und Als CSV exportieren, im Menü Darstellung Text vergrößern und Text verkleinern. Ein Eintrag, den Sie ohne Titel begonnen haben, ist auch nach dem Schließen des Fensters beim nächsten Öffnen der Timeline wieder da."
    ]
   }
  ],
  "privacy": {
   "title": "Datenschutzerklärung für Life Tyde",
-  "effectiveDate": "2026-11-29",
+  "effectiveDate": "2026-12-23",
   "intro": [
    "kvndh (im Folgenden der Entwickler) behandelt die personenbezogenen Daten der Nutzerinnen und Nutzer der App Life Tyde (im Folgenden die App) nach dem Datenschutzgesetz der Republik Korea. Diese Erklärung legt dar, wie."
   ],
@@ -239,9 +239,12 @@
     ],
     "bullets": [
      "Ereignisse (Jahr, Monat, Tag, Titel, Notiz, Highlight, Termin- und Erinnerungseinstellungen), Tags und Timeline-Namen: für die Anzeige Ihrer Timeline",
+     "Eine Kopie von Text, den Sie noch nicht gesichert haben: damit Sie später weiterschreiben können, wenn Sie beim Schreiben die App verlassen oder das Fenster schließen",
      "Fotos zu Ereignissen samt kleinen Vorschaubildern: um Fotos mit Ihren Einträgen anzuzeigen",
      "Einstellungen wie Geburtstag oder Basisjahr, Anzeigeoptionen und App-Sprache: für das, was auf dem Bildschirm erscheint",
+     "Ob Pro gekauft wurde, und das Land oder die Region im App Store (ab Version 1.5.2): um festzulegen, welche Funktionen verfügbar sind",
      "Buchtitel und Entwürfe: um die Arbeit an einem Buch (PDF) fortzusetzen",
+     "Vermerk zu Bewertungsanfragen (ob schon um eine Bewertung gebeten wurde): damit die App nur einmal fragt",
      "Ereignistitel, Daten, Tags und Notizen: für die Suchindizes auf dem Gerät, solange die Spotlight-Suche eingeschaltet ist (in Suchergebnissen erscheinen nur Titel und Jahre)",
      "Einträge für An diesem Tag: für die Anzeige der Widgets auf dem Home-Bildschirm und dem Sperrbildschirm"
     ]
@@ -257,7 +260,7 @@
     "title": "Weitergabe an Dritte",
     "paragraphs": [
      "Personenbezogene Daten werden nicht an Dritte weitergegeben.",
-     "In der Nähe austauschen ist eine Funktion, die Sie selbst starten. Sobald beide Geräte zustimmen, tauschen sie Namen und Emoji der aktuellen Timeline, das Basisjahr für das Alter (meist das Geburtsjahr) sowie deren Einträge (Titel, Notiz, Datum, Tags, Highlight). Empfangene Einträge lassen sich nur ansehen und werden nur dann auf dem empfangenden Gerät gesichert, wenn Sie auf Als Timeline behalten tippen."
+     "In der Nähe austauschen ist eine Funktion, die Sie selbst starten. Solange In der Nähe austauschen geöffnet ist, sehen Geräte in der Nähe, auf denen es ebenfalls geöffnet ist, den Namen der aktuellen Timeline. Sobald beide Geräte zustimmen, tauschen sie Namen und Emoji der aktuellen Timeline, das Basisjahr für das Alter (meist das Geburtsjahr) sowie deren Einträge (Titel, Notiz, Datum, Tags, Highlight und ob es ein anstehendes Ereignis ist). Empfangene Einträge lassen sich nur ansehen und werden nur dann auf dem empfangenden Gerät gesichert, wenn Sie auf Als Timeline behalten tippen."
     ],
     "bullets": []
    },
@@ -286,8 +289,8 @@
    {
     "title": "Maßnahmen zur Sicherheit",
     "paragraphs": [
-     "Der iCloud-Sync nutzt die private Datenbank in Ihrem eigenen iCloud-Account. In der Nähe austauschen arbeitet nur über eine verschlüsselte Verbindung. Die App bittet allein um die Berechtigung, Timeline-Bilder zu Fotos hinzuzufügen, und fordert keine Leseberechtigung für Ihre Mediathek an. Nach der Mitteilungsberechtigung fragt sie erst, wenn Sie ein Ereignis mit Erinnerung sichern.",
-     "Fotos erhält die App nur über die Fotoauswahl des Systems, und nur die, die Sie auswählen. Eine Leseberechtigung für die Mediathek und den Kamerazugriff nutzt sie nicht. Vor dem Sichern werden Fotos verkleinert, und Metadaten des Originals wie Ort und Geräteangaben werden nicht übernommen. Bei eingeschalteter Spotlight-Suche erscheint eine kleine Vorschau des ersten Fotos in den Suchergebnissen des Geräts. Fotos fließen nicht in KI-Zusammenfassungen und Entwürfe, In der Nähe austauschen, Timeline-Bilder oder CSV-Dateien ein. Ist in Buch erstellen die Option Fotos einbeziehen eingeschaltet, wird das erste Foto jedes Eintrags auf dem Gerät weiter verkleinert und in das Buch (PDF) gesetzt.",
+     "Der iCloud-Sync nutzt die private Datenbank in Ihrem eigenen iCloud-Account. In der Nähe austauschen arbeitet nur über eine verschlüsselte Verbindung. Die App bittet allein um die Berechtigung, Timeline-Bilder zu Fotos hinzuzufügen, und fordert keine Leseberechtigung für Ihre Mediathek an. Nach der Mitteilungsberechtigung fragt sie erst, wenn eine Erinnerung für ein Ereignis eingeplant wird.",
+     "Die App erhält nur Fotos, die Sie in der Fotoauswahl des Systems auswählen oder auf dem Mac auf einen Eintrag ziehen. Eine Leseberechtigung für die Mediathek und den Kamerazugriff nutzt sie nicht. Vor dem Sichern werden Fotos verkleinert, und Metadaten des Originals wie Ort und Geräteangaben werden nicht übernommen. Bei eingeschalteter Spotlight-Suche erscheint eine kleine Vorschau des ersten Fotos in den Suchergebnissen des Geräts. Fotos fließen nicht in KI-Zusammenfassungen und Entwürfe, In der Nähe austauschen, Timeline-Bilder oder CSV-Dateien ein. Ist in Buch erstellen die Option Fotos einbeziehen eingeschaltet, wird das erste Foto jedes Eintrags auf dem Gerät weiter verkleinert und in das Buch (PDF) gesetzt.",
      "Bei eingeschalteter Spotlight-Suche erscheinen in den Suchergebnissen des Geräts als Text nur Ereignistitel und Jahre. Ist dieselbe Einstellung eingeschaltet, kommen unter iOS 18.4 und macOS 15.4 oder neuer Titel, Daten, Tags und Notizen außerdem in einen semantischen Index auf dem Gerät, mit dem Siri Ihre Einträge findet. Sein Inhalt erscheint nicht in Suchergebnissen. In den Papierkorb verschobene Ereignisse fallen aus beiden Indizes heraus, und wenn Sie die Spotlight-Suche in den Einstellungen ausschalten, werden beide gelöscht. Die App sendet diese Indizes nirgendwohin, und der Entwickler erhebt sie nicht. KI-Zusammenfassungen und Entwürfe schreibt das Apple-Intelligence-Modell auf Ihrem Gerät."
     ],
     "bullets": []
@@ -335,7 +338,8 @@
    {
     "title": "Änderungen dieser Erklärung",
     "paragraphs": [
-     "Ändert sich diese Erklärung, zeigt diese Seite, was sich geändert hat, und das neue Datum des Inkrafttretens."
+     "Ändert sich diese Erklärung, zeigt diese Seite, was sich geändert hat, und das neue Datum des Inkrafttretens.",
+     "2026-12-23: Unter „Verarbeitete Daten“ wurden ergänzt: eine Kopie von noch nicht gesichertem Text, ob Pro gekauft wurde, das Land oder die Region im App Store und der Vermerk zu Bewertungsanfragen. Auf dem Mac gibt es die Kopie von nicht gesichertem Text schon länger, auf iPhone und iPad ab Version 1.5.3; das Land oder die Region im App Store wird seit Version 1.5.2 aufbewahrt; die beiden übrigen Angaben wurden schon vorher aufbewahrt, fehlten aber in dieser Erklärung. Unter „Weitergabe an Dritte“ steht nun, dass der Name der Timeline für Geräte in der Nähe sichtbar ist, solange In der Nähe austauschen geöffnet ist, und dass auch übertragen wird, ob ein Eintrag ein anstehendes Ereignis ist. Unter „Maßnahmen zur Sicherheit“ steht nun, dass die App auf dem Mac auch Fotos erhält, die Sie auf einen Eintrag ziehen; berichtigt wurde dort die Angabe, wann sie nach der Mitteilungsberechtigung fragt. Was der Entwickler erhebt oder an Dritte weitergibt, hat sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-11-29."
     ],
     "bullets": []
    }

@@ -31,7 +31,7 @@
    "layout": "feat",
    "title": "One hashtag, one chronicle",
    "body": [
-    "Tag entries with hashtags such as #school or #work. Choose a single tag in the tag filter and its Tag Chronicle opens, with only that tag's entries running from the first to the latest. The entry count and the time span sit at the top. Tags in Settings is where you add, rename, merge, and delete tags. Tap the magnifying glass at the top to search titles, notes, and tag names, then tap a result to jump to that entry. While the tag filter is on, the tag button is filled in red."
+    "Tag entries with hashtags such as #school or #work. Choose a single tag in the tag filter, then tap Chronicle, and its Tag Chronicle opens, with only that tag's entries running from the first to the latest. The entry count and the time span sit at the top. Tags in Settings is where you add, rename, merge, and delete tags. Tap the magnifying glass at the top to search titles, notes, and tag names, then tap a result to jump to that entry. While the tag filter is on, the tag button is filled in red."
    ],
    "bullets": [
     "Tag filter with a highlights-only view",
@@ -170,7 +170,7 @@
   {
    "q": "Upcoming events and reminders",
    "a": [
-    "An entry dated tomorrow or later becomes an upcoming event. Once it has a month and a day, Remind me offers Same day, 1 day, 1 week, or 1 month before. The app asks for notification permission the first time you save an event with a reminder.",
+    "An entry dated tomorrow or later becomes an upcoming event. Once it has a month and a day, Remind me offers Same day, 1 day, 1 week, or 1 month before. On iPhone and iPad, options whose reminder time has already passed are dimmed and can't be selected, such as 1 week before for an event tomorrow. The app asks for notification permission the first time you save an event with a reminder.",
     "When the date has passed, tap Mark as done to turn the event into a regular entry. If you set it to repeat, the next round is scheduled at that point."
    ]
   },
@@ -220,7 +220,7 @@
  ],
  "privacy": {
   "title": "Life Tyde Privacy Policy",
-  "effectiveDate": "2026-11-29",
+  "effectiveDate": "2026-12-23",
   "intro": [
    "kvndh (\"the developer\") handles the personal information of people who use the Life Tyde app (\"the app\") in accordance with the Personal Information Protection Act of Korea. This policy explains how."
   ],
@@ -239,9 +239,12 @@
     ],
     "bullets": [
      "Events (year, month, day, title, note, highlight, schedule and reminder settings), tags, and timeline names: used to show your timeline",
+     "A copy of text you haven't saved: used to pick up where you left off if you leave the app or close the window while writing",
      "Photos attached to events, with small preview images: used to show photos with your entries",
      "Settings such as your birthday or base year, display options, and app language: used for what appears on screen",
+     "Whether Pro was bought, and the App Store country or region (from version 1.5.2): used to decide which features are available",
      "Book titles and drafts: used to pick up work on a book (PDF)",
+     "Review request record (whether a review has been requested): used so the app asks only once",
      "Event titles, dates, tags and notes: used for the search indexes on the device while Spotlight search is on (search results show only titles and years)",
      "On this day items: used to show the Home Screen and Lock Screen widgets"
     ]
@@ -257,7 +260,7 @@
     "title": "Sharing with third parties",
     "paragraphs": [
      "Personal information is not shared with third parties.",
-     "Exchange nearby is a feature you start yourself. Once both devices accept, they swap the current timeline's name and emoji, its age base year (usually the birth year), and its entries (title, note, date, tags, highlight). Received entries are view-only and are saved on the receiving device only if you tap Keep as timeline."
+     "Exchange nearby is a feature you start yourself. While the Exchange nearby screen is open, the current timeline's name is visible to nearby devices that have the same screen open. Once both devices accept, they swap the current timeline's name and emoji, its age base year (usually the birth year), and its entries (title, note, date, tags, highlight, and whether each is an upcoming event). Received entries are view-only and are saved on the receiving device only if you tap Keep as timeline."
     ],
     "bullets": []
    },
@@ -286,8 +289,8 @@
    {
     "title": "Security measures",
     "paragraphs": [
-     "iCloud sync uses the private database in your own iCloud account. Exchange nearby works only over an encrypted connection. The app asks only for permission to add timeline images to Photos and does not ask to read your photo library. Notification permission is requested only when you save an event with a reminder.",
-     "Photos come only from the system photo picker, and only the ones you choose. The app does not use photo library read permission or camera permission. Photos are resized before saving, and metadata from the original such as location and device information is not carried over. With Spotlight search on, a small preview of an event's first photo appears in device search results. Photos are not included in AI summaries and drafts, Exchange nearby, timeline images, or CSV files. With Include photos on in Make a book, the first photo of each entry is reduced further on the device and placed in the book (PDF).",
+     "iCloud sync uses the private database in your own iCloud account. Exchange nearby works only over an encrypted connection. The app asks only for permission to add timeline images to Photos and does not ask to read your photo library. Notification permission is requested only when a reminder for an event is scheduled.",
+     "The app receives only the photos you choose in the system photo picker or, on a Mac, drag onto an entry. It does not use photo library read permission or camera permission. Photos are resized before saving, and metadata from the original such as location and device information is not carried over. With Spotlight search on, a small preview of an event's first photo appears in device search results. Photos are not included in AI summaries and drafts, Exchange nearby, timeline images, or CSV files. With Include photos on in Make a book, the first photo of each entry is reduced further on the device and placed in the book (PDF).",
      "With Spotlight search on, the only text in device search results is event titles and years. With the same setting on, on iOS 18.4 and macOS 15.4 or later, titles, dates, tags and notes also go into an on-device semantic index that Siri uses to find your records. Its contents do not appear in search results. Events moved to the Trash are left out of both indexes, and turning off Spotlight search in Settings clears both. The app does not send these indexes anywhere, and the developer does not collect them. AI summaries and drafts are written by the Apple Intelligence model on your device."
     ],
     "bullets": []
@@ -335,7 +338,8 @@
    {
     "title": "Changes to this policy",
     "paragraphs": [
-     "If this policy changes, this page will show what changed and the new effective date."
+     "If this policy changes, this page will show what changed and the new effective date.",
+     "2026-12-23: Added to Information processed: a copy of text you haven't saved, whether Pro was bought, the App Store country or region, and the review request record. The copy of unsaved text was already kept on the Mac and is kept on iPhone and iPad starting with version 1.5.3; the App Store country or region has been kept since version 1.5.2; the other two were already kept but had been missing from this policy. The Sharing with third parties section now says that the timeline's name is visible to nearby devices while the Exchange nearby screen is open, and that the exchange also includes whether each entry is an upcoming event. The Security measures section now says that photos you drag onto an entry on a Mac are also received, and corrects the description of when notification permission is requested. What the developer collects or provides to third parties has not changed. The previous effective date was 2026-11-29."
     ],
     "bullets": []
    }
