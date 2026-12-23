@@ -148,8 +148,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pts{margin-top:28px;border-top:1px solid var(--ln)}
 .pts li{position:relative;padding:13px 0 13px 24px;border-bottom:1px solid var(--ln);font-size:15.5px}
 .pts li::before{content:"";position:absolute;left:3px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--k)}
-.crop{position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
-.crop img{position:absolute;left:50%;top:var(--cy,-200px);width:var(--cw,560px);margin-left:calc(var(--cw,560px) / -2 + var(--cx,0px));border-radius:6px}
+.crop{--u:1px;position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
+.crop img{position:absolute;left:50%;top:calc(var(--cy,-200) * var(--u));width:calc(var(--cw,560) * var(--u));margin-left:calc((var(--cw,560) / -2 + var(--cx,0)) * var(--u));border-radius:6px}
 .crop figcaption{position:absolute;left:0;bottom:0;padding:6px 10px 0 0;background:var(--pl);font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--t2)}
 @media (prefers-color-scheme:dark){.crop{box-shadow:0 0 0 1px var(--ln)}}
 .kit{padding:22px;border:1px solid var(--ln);background:var(--pl)}
@@ -319,8 +319,7 @@ html{scroll-padding-top:72px}
 .body,.card .body{margin-top:12px;font-size:16px}
 .pts{margin-top:20px}
 .pts li{font-size:15px}
-.crop{height:330px;border-width:10px}
-.crop img{top:calc(var(--cy,-200px) * .75);width:calc(var(--cw,560px) * .75);margin-left:calc(var(--cw,560px) * -.375 + var(--cx,0px) * .75)}
+.crop{--u:.75px;height:330px;border-width:10px}
 .kit{padding:12px}
 .kit-b{grid-template-columns:1fr;gap:8px}
 .kit-b li{display:grid;grid-template-columns:40px 1fr;gap:0 14px;align-items:center;padding:14px}
@@ -438,6 +437,15 @@ html{scroll-padding-top:72px}
 .doc .toc a{text-decoration:none}
 /* 8: 폰에서 바닥의 '문의 메일 / 처리방침' 은 '/' 없이 두 줄 */
 @media (max-width:720px){.foot-s p span[aria-hidden]{display:none}.foot-s p a:last-child{display:flex}}
+/* 2026-12-23: 절 그림(.crop). 그림 폭과 자르는 자리는 --u 의 배수(render.py 가 단위 없이 적는다). PC(1192px 부터)는 칸 안쪽이 400px 이라 --u 가 1px,
+   칸이 그보다 좁아지는 721~1191px 과 374px 이하에서는 --u 가 칸 안쪽 폭의 1/400 이라 PC 와 같은 범위가 보인다(전에는 좌우가 잘렸다).
+   높이는 PC 의 472px 에 해당하는 118cqw 에 설명 줄 몫 22px 을 더한 값. 그림은 PC 와 같은 범위까지 보이고,
+   글 크기가 그대로인 설명 줄은 그 아래에 칸 폭 전체를 쓰는 한 줄로 놓여 그림의 글자를 가리지 않는다 */
+@supports (width:1cqw){@media (min-width:721px) and (max-width:1191px),(max-width:374px){
+.crop{--u:.25cqw;container-type:inline-size;height:auto}
+.crop::before{content:"";display:block;height:calc(118cqw + 22px)}
+.crop figcaption{right:0;padding-right:0}
+}}
 </style>
 
 </head>
@@ -466,10 +474,10 @@ html{scroll-padding-top:72px}
 </div>
 </section>
 <section class="pano"><figure class="print"><img src="/assets/readride/store/ja/01.webp" alt="文章が一か所に 次々と届く"><span class="lab" aria-hidden="true">Pl. 01</span></figure><figure class="print"><img src="/assets/readride/store/ja/02.webp" alt="止めると 前後の本文が広がる" loading="lazy"><span class="lab" aria-hidden="true">Pl. 02</span></figure><figure class="print"><img src="/assets/readride/store/ja/03.webp" alt="取り除いたものを 読む前に確認" loading="lazy"><span class="lab" aria-hidden="true">Pl. 03</span></figure></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-650px"><img src="/assets/readride/shots/en/01.webp" alt="Get Ready の画面。Taken Out に、PDF のヘッダーとフッターがオンのスイッチとして、あったページと一緒に並んでいます。" loading="lazy"><figcaption>アプリ画面の拡大</figcaption></figure><div><p class="kick">01</p><h2>取り除いたものを先に見せます</h2><p class="body">読むものを追加すると、Readride はまず整えます。PDF のヘッダーやページ番号、ウェブ記事の広告や関連記事の一覧を取り除き、文の途中で切れた行をつなぎます。取り除いたものはすべて「準備」画面に並び、どれでも元に戻せます。読む言語も本文から判定し、「準備」画面で変えられます。</p><ul class="pts"><li>ヘッダー、フッター、ページ番号の除去</li><li>文の途中で切れた行の連結</li><li>取り除いたものの復元</li></ul></div></section>
-<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-160px"><img src="/assets/readride/shots/en/02.webp" alt="一時停止した読書画面。真ん中に The が大きく表示され、その下に前後の本文が開いて、今の語に色が付いています。" loading="lazy"><figcaption>アプリ画面の拡大</figcaption></figure><div><p class="kick">02</p><h2>同じ場所で読み、止めると前後が開きます</h2><p class="body">言葉は画面の真ん中の同じ場所に短いまとまりごとに現れ、読点や文の終わりで短く間を置きます。まとめ方は44の言語それぞれに合わせてあり、分かち書きのない日本語は文節、中国語とタイ語は単語で区切り、アラビア語、ヘブライ語、ウルドゥー語は右から左に表示します。止めると、読んでいた箇所の前後の本文が開きます。そこで語をタップすると、その語から読み直します。</p><ul class="pts"><li>同じ場所に短いまとまりごと</li><li>止めると開く前後の本文</li><li>タップした語からの再開</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-650"><img src="/assets/readride/shots/en/01.webp" alt="Get Ready の画面。Taken Out に、PDF のヘッダーとフッターがオンのスイッチとして、あったページと一緒に並んでいます。" loading="lazy"><figcaption>アプリ画面の拡大</figcaption></figure><div><p class="kick">01</p><h2>取り除いたものを先に見せます</h2><p class="body">読むものを追加すると、Readride はまず整えます。PDF のヘッダーやページ番号、ウェブ記事の広告や関連記事の一覧を取り除き、文の途中で切れた行をつなぎます。取り除いたものはすべて「準備」画面に並び、どれでも元に戻せます。読む言語も本文から判定し、「準備」画面で変えられます。</p><ul class="pts"><li>ヘッダー、フッター、ページ番号の除去</li><li>文の途中で切れた行の連結</li><li>取り除いたものの復元</li></ul></div></section>
+<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-160"><img src="/assets/readride/shots/en/02.webp" alt="一時停止した読書画面。真ん中に The が大きく表示され、その下に前後の本文が開いて、今の語に色が付いています。" loading="lazy"><figcaption>アプリ画面の拡大</figcaption></figure><div><p class="kick">02</p><h2>同じ場所で読み、止めると前後が開きます</h2><p class="body">言葉は画面の真ん中の同じ場所に短いまとまりごとに現れ、読点や文の終わりで短く間を置きます。まとめ方は44の言語それぞれに合わせてあり、分かち書きのない日本語は文節、中国語とタイ語は単語で区切り、アラビア語、ヘブライ語、ウルドゥー語は右から左に表示します。止めると、読んでいた箇所の前後の本文が開きます。そこで語をタップすると、その語から読み直します。</p><ul class="pts"><li>同じ場所に短いまとまりごと</li><li>止めると開く前後の本文</li><li>タップした語からの再開</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">03</p><h2>Safari の記事も、手元のファイルも</h2><p class="body">Safari で読んでいた記事を共有ボタンで Readride に送ると、記事の本文だけを取り出して「準備」画面で開きます。テキストファイル（txt、md）、PDF、DRM のない ePub、コピーした文章も追加できます。</p><ul class="pts"><li>Safari から共有した記事</li><li>txt、md、PDF、DRM のない ePub</li><li>コピーした文章の貼り付け</li></ul></div></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-22px;--cw:620px"><img src="/assets/readride/shots/en/04.webp" alt="iPad の縦画面で読むのを止めたところ。上に「The letter」が大きく表示され、その下で前後の本文が見開きに広がり、左のページに文書の題名、右のページに読んでいた段落が表示されています。" loading="lazy"><figcaption>iPad 画面の拡大</figcaption></figure><div><p class="kick">04</p><h2>iPad では広い画面に合わせて表示します</h2><p class="body">iPad と、折りたたみ式 iPhone を開いた広い画面では、本棚では左に文書の一覧が、右に選んだ文書の止めた場所が表示されます。読んでいる途中で止めると、前後の本文が本のように見開きで広がります。iPad ではファイルを本棚にドラッグして追加でき、キーボードで再生と停止、文の移動、速度の調整ができます。</p><ul class="pts"><li>止めると本のように広がる見開き</li><li>ファイルを本棚へドラッグして追加</li><li>iPad のキーボードショートカット</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-22;--cw:620"><img src="/assets/readride/shots/en/04.webp" alt="iPad の縦画面で読むのを止めたところ。上に「The letter」が大きく表示され、その下で前後の本文が見開きに広がり、左のページに文書の題名、右のページに読んでいた段落が表示されています。" loading="lazy"><figcaption>iPad 画面の拡大</figcaption></figure><div><p class="kick">04</p><h2>iPad では広い画面に合わせて表示します</h2><p class="body">iPad と、折りたたみ式 iPhone を開いた広い画面では、本棚では左に文書の一覧が、右に選んだ文書の止めた場所が表示されます。読んでいる途中で止めると、前後の本文が本のように見開きで広がります。iPad ではファイルを本棚にドラッグして追加でき、キーボードで再生と停止、文の移動、速度の調整ができます。</p><ul class="pts"><li>止めると本のように広がる見開き</li><li>ファイルを本棚へドラッグして追加</li><li>iPad のキーボードショートカット</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">05</p><h2>読んでいた場所と速さ</h2><p class="body">止めた場所や閉じた場所を、整えた本文の文字位置として保存するので、文字サイズを変えても同じ語から続きを読めます。速さは言語ごとに記憶し、英語などは毎分100語から1,000語まで、日本語は毎分の文字数で選びます。読点と文の終わりで置く間の長さは5段階から選びます。同じ iCloud アカウントのデバイス間では本棚、読んでいた位置、読んだところを同じに保つので、あるデバイスで読んでいた文書を別のデバイスでその場所から続けて読めます。</p><ul class="chips"><li>文字単位で覚える読書位置</li><li>言語ごとに記憶する速さ</li><li>5段階の間</li><li>文字サイズの調整</li></ul></div></section>
 <section class="pro">
 <p class="kick">Readride Pro</p><h2>文書の数に制限なく、<br>長い文章は地図で</h2>

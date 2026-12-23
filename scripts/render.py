@@ -402,16 +402,21 @@ def glyph(site: Site, slug: str, name: str) -> str:
     return f'<span class="g-svg">{svg}</span>'
 
 
+def crop_units(value: str) -> str:
+    """"-57px" -> "-57". style.css 가 화면 폭에 맞는 단위(--u)를 곱한다."""
+    return re.sub(r"px$", "", value)
+
+
 def render_visual(site: Site, lang: str, slug: str, visual: dict) -> str:
     kind = visual["type"]
     if kind == "crop":
         offsets = []
         if visual.get("focus"):
-            offsets.append(f'--cy:{esc(visual["focus"])}')
+            offsets.append(f'--cy:{esc(crop_units(visual["focus"]))}')
         if visual.get("focusX"):
-            offsets.append(f'--cx:{esc(visual["focusX"])}')
+            offsets.append(f'--cx:{esc(crop_units(visual["focusX"]))}')
         if visual.get("focusW"):
-            offsets.append(f'--cw:{esc(visual["focusW"])}')
+            offsets.append(f'--cw:{esc(crop_units(visual["focusW"]))}')
         focus = f' style="{";".join(offsets)}"' if offsets else ""
         return (
             f'<figure class="feat-vis crop"{focus}><img src="{shot_path(site, slug, lang, visual.get("shot", 1))}" '

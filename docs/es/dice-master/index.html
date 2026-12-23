@@ -148,8 +148,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pts{margin-top:28px;border-top:1px solid var(--ln)}
 .pts li{position:relative;padding:13px 0 13px 24px;border-bottom:1px solid var(--ln);font-size:15.5px}
 .pts li::before{content:"";position:absolute;left:3px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--k)}
-.crop{position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
-.crop img{position:absolute;left:50%;top:var(--cy,-200px);width:var(--cw,560px);margin-left:calc(var(--cw,560px) / -2 + var(--cx,0px));border-radius:6px}
+.crop{--u:1px;position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
+.crop img{position:absolute;left:50%;top:calc(var(--cy,-200) * var(--u));width:calc(var(--cw,560) * var(--u));margin-left:calc((var(--cw,560) / -2 + var(--cx,0)) * var(--u));border-radius:6px}
 .crop figcaption{position:absolute;left:0;bottom:0;padding:6px 10px 0 0;background:var(--pl);font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--t2)}
 @media (prefers-color-scheme:dark){.crop{box-shadow:0 0 0 1px var(--ln)}}
 .kit{padding:22px;border:1px solid var(--ln);background:var(--pl)}
@@ -319,8 +319,7 @@ html{scroll-padding-top:72px}
 .body,.card .body{margin-top:12px;font-size:16px}
 .pts{margin-top:20px}
 .pts li{font-size:15px}
-.crop{height:330px;border-width:10px}
-.crop img{top:calc(var(--cy,-200px) * .75);width:calc(var(--cw,560px) * .75);margin-left:calc(var(--cw,560px) * -.375 + var(--cx,0px) * .75)}
+.crop{--u:.75px;height:330px;border-width:10px}
 .kit{padding:12px}
 .kit-b{grid-template-columns:1fr;gap:8px}
 .kit-b li{display:grid;grid-template-columns:40px 1fr;gap:0 14px;align-items:center;padding:14px}
@@ -438,6 +437,15 @@ html{scroll-padding-top:72px}
 .doc .toc a{text-decoration:none}
 /* 8: 폰에서 바닥의 '문의 메일 / 처리방침' 은 '/' 없이 두 줄 */
 @media (max-width:720px){.foot-s p span[aria-hidden]{display:none}.foot-s p a:last-child{display:flex}}
+/* 2026-12-23: 절 그림(.crop). 그림 폭과 자르는 자리는 --u 의 배수(render.py 가 단위 없이 적는다). PC(1192px 부터)는 칸 안쪽이 400px 이라 --u 가 1px,
+   칸이 그보다 좁아지는 721~1191px 과 374px 이하에서는 --u 가 칸 안쪽 폭의 1/400 이라 PC 와 같은 범위가 보인다(전에는 좌우가 잘렸다).
+   높이는 PC 의 472px 에 해당하는 118cqw 에 설명 줄 몫 22px 을 더한 값. 그림은 PC 와 같은 범위까지 보이고,
+   글 크기가 그대로인 설명 줄은 그 아래에 칸 폭 전체를 쓰는 한 줄로 놓여 그림의 글자를 가리지 않는다 */
+@supports (width:1cqw){@media (min-width:721px) and (max-width:1191px),(max-width:374px){
+.crop{--u:.25cqw;container-type:inline-size;height:auto}
+.crop::before{content:"";display:block;height:calc(118cqw + 22px)}
+.crop figcaption{right:0;padding-right:0}
+}}
 </style>
 
 </head>
@@ -466,7 +474,7 @@ html{scroll-padding-top:72px}
 </div>
 </section>
 <section class="pano"><figure class="print"><img src="/assets/dice-master/store/es/01.webp" alt="Tira con tus amigos que están cerca"><span class="lab" aria-hidden="true">Pl. 01</span></figure><figure class="print"><img src="/assets/dice-master/store/es/02.webp" alt="Tira y la suma aparece al instante" loading="lazy"><span class="lab" aria-hidden="true">Pl. 02</span></figure><figure class="print"><img src="/assets/dice-master/store/es/03.webp" alt="Diez dados sumados, subtotales por color" loading="lazy"><span class="lab" aria-hidden="true">Pl. 03</span></figure></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-80px"><img src="/assets/dice-master/shots/es/01.webp" alt="Primer plano del total con los valores debajo. Arriba cruzan la pantalla los chips de caras, número de dados, modo de lanzamiento y fórmula." loading="lazy"><figcaption>Pantalla de la app, ampliada</figcaption></figure><div><p class="kick">01</p><h2>Lanzas y la cuenta ya está hecha</h2><p class="body">Cuando los dados se paran, el resultado sale en grande y debajo se alinean los valores uno a uno. Como fórmula eliges la que pide el juego, por ejemplo Suma, Producto, Mayor o Menor. Si repartes colores entre los dados, cada color recibe su propio subtotal.</p><ul class="pts"><li>6 fórmulas, entre ellas Suma y Suma × Lanzamientos</li><li>Subtotales por color de dado</li><li>Cambio entre dados en 3D y vista 2D</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-80"><img src="/assets/dice-master/shots/es/01.webp" alt="Primer plano del total con los valores debajo. Arriba cruzan la pantalla los chips de caras, número de dados, modo de lanzamiento y fórmula." loading="lazy"><figcaption>Pantalla de la app, ampliada</figcaption></figure><div><p class="kick">01</p><h2>Lanzas y la cuenta ya está hecha</h2><p class="body">Cuando los dados se paran, el resultado sale en grande y debajo se alinean los valores uno a uno. Como fórmula eliges la que pide el juego, por ejemplo Suma, Producto, Mayor o Menor. Si repartes colores entre los dados, cada color recibe su propio subtotal.</p><ul class="pts"><li>6 fórmulas, entre ellas Suma y Suma × Lanzamientos</li><li>Subtotales por color de dado</li><li>Cambio entre dados en 3D y vista 2D</li></ul></div></section>
 <section class="feat feat-rev"><div class="feat-vis kit" role="img" aria-label="Modos Simultáneo y Uno a uno, Límite de lanzamientos de 2 a 20 y Límite de suma de 1 a 999"><ul class="kit-b kit-b--plain"><li class="on"><b>Simultáneo</b><small>Lanzas todos y bloqueas los que te quedas</small></li><li><b>Uno a uno</b><small>Cada lanzamiento suma al total acumulado</small></li><li><b>Límite de suma</b><small>Si lo pasas, la ronda acaba en Pierde</small></li></ul><div class="kit-r"><p>Límite de lanzamientos<b>De 2 a 20 lanzamientos</b></p></div><div class="kit-r"><p>Límite de suma<b>De 1 a 999</b></p></div></div><div><p class="kick">02</p><h2>Las reglas que pide el juego</h2><p class="body">Ajusta las caras, el número de dados y el modo de lanzamiento a las reglas del juego. En Simultáneo tocas un dado para bloquearlo y vuelves a lanzar el resto. En Uno a uno cada lanzamiento suma al total acumulado, y pasarse del Límite de suma cierra la ronda en Pierde. Guarda la configuración en Mis preajustes y recupérala más tarde.</p><ul class="pts"><li>Modos Simultáneo y Uno a uno</li><li>Bloqueo de dados y límite de lanzamientos</li><li>Límite de suma con Pierde</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">03</p><h2>Ajustes rápidos para muchos juegos</h2><p class="body">Vienen de serie configuraciones de dados para juegos de mesa, juegos de fiesta, juegos de casino y juegos de rol. Toca un ajuste rápido para aplicarlo al instante o mantenlo pulsado para añadirlo a Mis preajustes. En juegos como Craps, Sic Bo y Farkle, cada lanzamiento recibe su resultado. Tirar juntos conecta dispositivos cercanos por la misma Wi-Fi o Bluetooth para que hasta 8 personas tiren en una misma sala. Tire quien tire, todos ven los mismos dados en pantalla, y si el anfitrión activa Tiradas ocultas, cada uno tira por su cuenta y los dados de los demás quedan ocultos hasta revelarlos.</p><ul class="pts"><li>17 ajustes rápidos</li><li>Resultado de la tirada en 10 juegos</li><li>Buscar y ocultar juegos</li></ul></div><div class="card"><p class="kick">04</p><h2>Sigue donde lo dejaste</h2><p class="body">La app abre con la configuración de dados de la última vez. Sin cuenta, y se lanza aunque no haya conexión. En la pantalla ancha de un iPhone plegable abierto, la disposición se amplía como en el iPad. Si la pantalla tiene una franja del sistema a un lado, los botones del número de dados se colocan en vertical en esa franja.</p><ul class="chips"><li>Sin cuenta</li><li>Funciona sin conexión</li></ul></div></section>
 <section class="pro">

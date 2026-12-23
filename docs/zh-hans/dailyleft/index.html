@@ -148,8 +148,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pts{margin-top:28px;border-top:1px solid var(--ln)}
 .pts li{position:relative;padding:13px 0 13px 24px;border-bottom:1px solid var(--ln);font-size:15.5px}
 .pts li::before{content:"";position:absolute;left:3px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--k)}
-.crop{position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
-.crop img{position:absolute;left:50%;top:var(--cy,-200px);width:var(--cw,560px);margin-left:calc(var(--cw,560px) / -2 + var(--cx,0px));border-radius:6px}
+.crop{--u:1px;position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
+.crop img{position:absolute;left:50%;top:calc(var(--cy,-200) * var(--u));width:calc(var(--cw,560) * var(--u));margin-left:calc((var(--cw,560) / -2 + var(--cx,0)) * var(--u));border-radius:6px}
 .crop figcaption{position:absolute;left:0;bottom:0;padding:6px 10px 0 0;background:var(--pl);font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--t2)}
 @media (prefers-color-scheme:dark){.crop{box-shadow:0 0 0 1px var(--ln)}}
 .kit{padding:22px;border:1px solid var(--ln);background:var(--pl)}
@@ -319,8 +319,7 @@ html{scroll-padding-top:72px}
 .body,.card .body{margin-top:12px;font-size:16px}
 .pts{margin-top:20px}
 .pts li{font-size:15px}
-.crop{height:330px;border-width:10px}
-.crop img{top:calc(var(--cy,-200px) * .75);width:calc(var(--cw,560px) * .75);margin-left:calc(var(--cw,560px) * -.375 + var(--cx,0px) * .75)}
+.crop{--u:.75px;height:330px;border-width:10px}
 .kit{padding:12px}
 .kit-b{grid-template-columns:1fr;gap:8px}
 .kit-b li{display:grid;grid-template-columns:40px 1fr;gap:0 14px;align-items:center;padding:14px}
@@ -438,6 +437,15 @@ html{scroll-padding-top:72px}
 .doc .toc a{text-decoration:none}
 /* 8: 폰에서 바닥의 '문의 메일 / 처리방침' 은 '/' 없이 두 줄 */
 @media (max-width:720px){.foot-s p span[aria-hidden]{display:none}.foot-s p a:last-child{display:flex}}
+/* 2026-12-23: 절 그림(.crop). 그림 폭과 자르는 자리는 --u 의 배수(render.py 가 단위 없이 적는다). PC(1192px 부터)는 칸 안쪽이 400px 이라 --u 가 1px,
+   칸이 그보다 좁아지는 721~1191px 과 374px 이하에서는 --u 가 칸 안쪽 폭의 1/400 이라 PC 와 같은 범위가 보인다(전에는 좌우가 잘렸다).
+   높이는 PC 의 472px 에 해당하는 118cqw 에 설명 줄 몫 22px 을 더한 값. 그림은 PC 와 같은 범위까지 보이고,
+   글 크기가 그대로인 설명 줄은 그 아래에 칸 폭 전체를 쓰는 한 줄로 놓여 그림의 글자를 가리지 않는다 */
+@supports (width:1cqw){@media (min-width:721px) and (max-width:1191px),(max-width:374px){
+.crop{--u:.25cqw;container-type:inline-size;height:auto}
+.crop::before{content:"";display:block;height:calc(118cqw + 22px)}
+.crop figcaption{right:0;padding-right:0}
+}}
 </style>
 
 </head>
@@ -466,12 +474,12 @@ html{scroll-padding-top:72px}
 </div>
 </section>
 <section class="pano"><figure class="print"><img src="/assets/dailyleft/store/zh-hans/01.webp" alt="今日预算 一眼看清"><span class="lab" aria-hidden="true">Pl. 01</span></figure><figure class="print"><img src="/assets/dailyleft/store/zh-hans/02.webp" alt="在日历上 查看剩余预算" loading="lazy"><span class="lab" aria-hidden="true">Pl. 02</span></figure><figure class="print"><img src="/assets/dailyleft/store/zh-hans/03.webp" alt="小组件上 也能快速查看" loading="lazy"><span class="lab" aria-hidden="true">Pl. 03</span></figure></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-100px;--cw:400px"><img src="/assets/dailyleft/shots/en/01.webp" alt="主界面的上部。金额以大号数字显示，下方是横条。" loading="lazy"><figcaption>App 画面放大</figcaption></figure><div><p class="kick">01</p><h2>算出今天能花多少</h2><p class="body">输入月度预算后，App 用剩下的钱除以剩下的天数，显示每天能花的金额。花了钱，每日金额也会重新计算。遇到超出预算、剩下的钱已花完等需要提醒的情况时，下方会用一行文字告诉你。选择每日预算时，今天剩下的金额以大号数字显示。</p><ul class="pts"><li>月度预算和每日预算</li><li>按剩余天数算出的每日金额</li><li>从一个金额开始</li></ul></div></section>
-<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-289px;--cw:400px"><img src="/assets/dailyleft/shots/en/02.webp" alt="周期日历。星期下方排着日期格。" loading="lazy"><figcaption>App 画面放大</figcaption></figure><div><p class="kick">02</p><h2>选择要计入的日子</h2><p class="body">默认每天都计入。打开“仅统计工作日”后，周末不计入。iPhone 地区为韩国时，韩国的公共假日也不计入。不花钱的日子，在日历上点一下就能去掉。使用月度预算时，每日金额会按剩下的天数重新分配。日历上过去的日子显示当天花了多少。点一下记有消费地点的日子会显示地点名称，长按过去的日子或今天可以按那个日期添加付款。</p><ul class="pts"><li>仅统计工作日</li><li>在日历上去掉某一天</li><li>显示每天花的金额和地点</li></ul></div></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-64px;--cw:400px"><img src="/assets/dailyleft/shots/en/03.webp" alt="主屏幕上的 DailyLeft 小组件，显示本期剩下的钱和每日金额。" loading="lazy"><figcaption>App 画面放大</figcaption></figure><div><p class="kick">03</p><h2>按你的预算来设置</h2><p class="body">默认会提醒你不要超出预算。月度预算在周期结束时，会把剩下的钱加到下一期的预算里。如果钱在周期结束后就没了，比如福利积分或补贴，在“余额处理方式”里选“作废”，剩下的钱就不转入下一期，App 会提醒你在周期内用完。预算的起始日可以在 1 日到 28 日之间选择。剩下的钱也能在主屏幕和锁定屏幕的小组件上看到。</p><ul class="pts"><li>选择结转或作废</li><li>周期起始日 1 日到 28 日</li><li>主屏幕和锁定屏幕小组件</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-100;--cw:400"><img src="/assets/dailyleft/shots/en/01.webp" alt="主界面的上部。金额以大号数字显示，下方是横条。" loading="lazy"><figcaption>App 画面放大</figcaption></figure><div><p class="kick">01</p><h2>算出今天能花多少</h2><p class="body">输入月度预算后，App 用剩下的钱除以剩下的天数，显示每天能花的金额。花了钱，每日金额也会重新计算。遇到超出预算、剩下的钱已花完等需要提醒的情况时，下方会用一行文字告诉你。选择每日预算时，今天剩下的金额以大号数字显示。</p><ul class="pts"><li>月度预算和每日预算</li><li>按剩余天数算出的每日金额</li><li>从一个金额开始</li></ul></div></section>
+<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-289;--cw:400"><img src="/assets/dailyleft/shots/en/02.webp" alt="周期日历。星期下方排着日期格。" loading="lazy"><figcaption>App 画面放大</figcaption></figure><div><p class="kick">02</p><h2>选择要计入的日子</h2><p class="body">默认每天都计入。打开“仅统计工作日”后，周末不计入。iPhone 地区为韩国时，韩国的公共假日也不计入。不花钱的日子，在日历上点一下就能去掉。使用月度预算时，每日金额会按剩下的天数重新分配。日历上过去的日子显示当天花了多少。点一下记有消费地点的日子会显示地点名称，长按过去的日子或今天可以按那个日期添加付款。</p><ul class="pts"><li>仅统计工作日</li><li>在日历上去掉某一天</li><li>显示每天花的金额和地点</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-64;--cw:400"><img src="/assets/dailyleft/shots/en/03.webp" alt="主屏幕上的 DailyLeft 小组件，显示本期剩下的钱和每日金额。" loading="lazy"><figcaption>App 画面放大</figcaption></figure><div><p class="kick">03</p><h2>按你的预算来设置</h2><p class="body">默认会提醒你不要超出预算。月度预算在周期结束时，会把剩下的钱加到下一期的预算里。如果钱在周期结束后就没了，比如福利积分或补贴，在“余额处理方式”里选“作废”，剩下的钱就不转入下一期，App 会提醒你在周期内用完。预算的起始日可以在 1 日到 28 日之间选择。剩下的钱也能在主屏幕和锁定屏幕的小组件上看到。</p><ul class="pts"><li>选择结转或作废</li><li>周期起始日 1 日到 28 日</li><li>主屏幕和锁定屏幕小组件</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">04</p><h2>记录付款</h2><p class="body">在任何地区都可以手动添加付款。iPhone 地区为韩国时，还可以从短信记录银行卡付款。如果付款通知以短信发来，可以设置快捷指令自动化，不打开 App 也能记录。如果通知来自发卡公司 App 或 KakaoTalk 通知消息，粘贴通知内容，或者自己输入金额。输入卡号后 4 位就只记录这张卡的短信，留空则记录所有卡的付款短信。</p><ul class="pts"><li>快捷指令自动化</li><li>粘贴付款通知</li><li>手动添加</li></ul></div></section>
-<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-242px;--cw:400px"><img src="/assets/dailyleft/shots/en/05.webp" alt="点交易后打开的输入栏。上面一行是名称和金额，下面一行从左到右是备注栏、垃圾桶按钮和“保存”按钮，下方是键盘。" loading="lazy"><figcaption>App 画面放大</figcaption></figure><div><p class="kick">05</p><h2>修改已记录的交易</h2><p class="body">在主界面点一笔交易，键盘上方会打开一个小输入栏。在上面一行修改名称和金额，在下面一行修改备注，然后点“保存”。修改金额后，余额、每日金额、日历和小组件都会按新金额重新计算。点同一输入栏里的垃圾桶会删除这笔交易，可以用随即出现的“撤销”恢复。</p><ul class="pts"><li>修改名称和金额</li><li>每笔交易可加备注</li><li>删除交易和“撤销”</li></ul></div></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-216px;--cw:550px"><img src="/assets/dailyleft/shots/en/04.webp" alt="iPad 竖屏上的 DailyLeft 主界面。横条下方展开周期日历，再往下显示所选日期花的钱和交易。" loading="lazy"><figcaption>iPad 画面放大</figcaption></figure><div><p class="kick">06</p><h2>在 iPad 上，剩下的钱和日历显示得更大</h2><p class="body">在 iPad 上，主界面的大号数字、周期进度条和日历在画面中间依次排列。横过来时，周期内的日期代替日历排成一行。点一个过去的日子，就能马上看到当天花的钱和交易。在折叠 iPhone 展开后的宽屏上也是同样的布局，iPad 主屏幕上还可以放大号小组件。</p><ul class="pts"><li>iPad 竖屏和横屏</li><li>按日期查看花的钱和交易</li><li>iPad 主屏幕大号小组件</li></ul></div></section>
+<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-242;--cw:400"><img src="/assets/dailyleft/shots/en/05.webp" alt="点交易后打开的输入栏。上面一行是名称和金额，下面一行从左到右是备注栏、垃圾桶按钮和“保存”按钮，下方是键盘。" loading="lazy"><figcaption>App 画面放大</figcaption></figure><div><p class="kick">05</p><h2>修改已记录的交易</h2><p class="body">在主界面点一笔交易，键盘上方会打开一个小输入栏。在上面一行修改名称和金额，在下面一行修改备注，然后点“保存”。修改金额后，余额、每日金额、日历和小组件都会按新金额重新计算。点同一输入栏里的垃圾桶会删除这笔交易，可以用随即出现的“撤销”恢复。</p><ul class="pts"><li>修改名称和金额</li><li>每笔交易可加备注</li><li>删除交易和“撤销”</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-216;--cw:550"><img src="/assets/dailyleft/shots/en/04.webp" alt="iPad 竖屏上的 DailyLeft 主界面。横条下方展开周期日历，再往下显示所选日期花的钱和交易。" loading="lazy"><figcaption>iPad 画面放大</figcaption></figure><div><p class="kick">06</p><h2>在 iPad 上，剩下的钱和日历显示得更大</h2><p class="body">在 iPad 上，主界面的大号数字、周期进度条和日历在画面中间依次排列。横过来时，周期内的日期代替日历排成一行。点一个过去的日子，就能马上看到当天花的钱和交易。在折叠 iPhone 展开后的宽屏上也是同样的布局，iPad 主屏幕上还可以放大号小组件。</p><ul class="pts"><li>iPad 竖屏和横屏</li><li>按日期查看花的钱和交易</li><li>iPad 主屏幕大号小组件</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">07</p><h2>余额不对时校正</h2><p class="body">记录和实际余额不一致时，点大号数字，输入实际金额。差额记为一行“余额调整”，原来的交易保持不变。</p><ul class="chips"><li>没有账户</li><li>竖屏和横屏</li><li>浅色和深色</li></ul></div></section>
 <section class="pro">
 <p class="kick">DailyLeft Pro</p><h2>分开管理多个预算，<br>自选周期和提醒</h2>

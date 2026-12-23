@@ -148,8 +148,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pts{margin-top:28px;border-top:1px solid var(--ln)}
 .pts li{position:relative;padding:13px 0 13px 24px;border-bottom:1px solid var(--ln);font-size:15.5px}
 .pts li::before{content:"";position:absolute;left:3px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--k)}
-.crop{position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
-.crop img{position:absolute;left:50%;top:var(--cy,-200px);width:var(--cw,560px);margin-left:calc(var(--cw,560px) / -2 + var(--cx,0px));border-radius:6px}
+.crop{--u:1px;position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
+.crop img{position:absolute;left:50%;top:calc(var(--cy,-200) * var(--u));width:calc(var(--cw,560) * var(--u));margin-left:calc((var(--cw,560) / -2 + var(--cx,0)) * var(--u));border-radius:6px}
 .crop figcaption{position:absolute;left:0;bottom:0;padding:6px 10px 0 0;background:var(--pl);font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--t2)}
 @media (prefers-color-scheme:dark){.crop{box-shadow:0 0 0 1px var(--ln)}}
 .kit{padding:22px;border:1px solid var(--ln);background:var(--pl)}
@@ -319,8 +319,7 @@ html{scroll-padding-top:72px}
 .body,.card .body{margin-top:12px;font-size:16px}
 .pts{margin-top:20px}
 .pts li{font-size:15px}
-.crop{height:330px;border-width:10px}
-.crop img{top:calc(var(--cy,-200px) * .75);width:calc(var(--cw,560px) * .75);margin-left:calc(var(--cw,560px) * -.375 + var(--cx,0px) * .75)}
+.crop{--u:.75px;height:330px;border-width:10px}
 .kit{padding:12px}
 .kit-b{grid-template-columns:1fr;gap:8px}
 .kit-b li{display:grid;grid-template-columns:40px 1fr;gap:0 14px;align-items:center;padding:14px}
@@ -438,6 +437,15 @@ html{scroll-padding-top:72px}
 .doc .toc a{text-decoration:none}
 /* 8: 폰에서 바닥의 '문의 메일 / 처리방침' 은 '/' 없이 두 줄 */
 @media (max-width:720px){.foot-s p span[aria-hidden]{display:none}.foot-s p a:last-child{display:flex}}
+/* 2026-12-23: 절 그림(.crop). 그림 폭과 자르는 자리는 --u 의 배수(render.py 가 단위 없이 적는다). PC(1192px 부터)는 칸 안쪽이 400px 이라 --u 가 1px,
+   칸이 그보다 좁아지는 721~1191px 과 374px 이하에서는 --u 가 칸 안쪽 폭의 1/400 이라 PC 와 같은 범위가 보인다(전에는 좌우가 잘렸다).
+   높이는 PC 의 472px 에 해당하는 118cqw 에 설명 줄 몫 22px 을 더한 값. 그림은 PC 와 같은 범위까지 보이고,
+   글 크기가 그대로인 설명 줄은 그 아래에 칸 폭 전체를 쓰는 한 줄로 놓여 그림의 글자를 가리지 않는다 */
+@supports (width:1cqw){@media (min-width:721px) and (max-width:1191px),(max-width:374px){
+.crop{--u:.25cqw;container-type:inline-size;height:auto}
+.crop::before{content:"";display:block;height:calc(118cqw + 22px)}
+.crop figcaption{right:0;padding-right:0}
+}}
 </style>
 
 </head>
@@ -466,11 +474,11 @@ html{scroll-padding-top:72px}
 </div>
 </section>
 <section class="pano"><figure class="print"><img src="/assets/tailorcolor/shots/en/01.webp" alt="TailorColor の今日タブ。アーチの舞台の前でキャラクターがストライプのシャツとベージュのパンツを着てショルダーバッグを掛けています。下には配色を選んだ理由の 1 行と、トップス、ボトムス、アウター、シューズ、小物のタブがあります。"><span class="lab" aria-hidden="true">Pl. 01</span></figure><figure class="print"><img src="/assets/tailorcolor/shots/en/02.webp" alt="" loading="lazy"><span class="lab" aria-hidden="true">Pl. 02</span></figure><figure class="print"><img src="/assets/tailorcolor/shots/en/03.webp" alt="" loading="lazy"><span class="lab" aria-hidden="true">Pl. 03</span></figure></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-370px;--cw:400px"><img src="/assets/tailorcolor/shots/en/04.webp" alt="トップスタブの拡大。色に Sky Blue が選ばれていて、その下に Recently worn の列と、T-shirt、Shirt、Knit、Sweatshirt、Blouse、Dress などのトップスの種類の格子、Length と Details の行があります。" loading="lazy"><figcaption>アプリ画面の拡大</figcaption></figure><div><p class="kick">01</p><h2>服を選んでキャラクターに着せます</h2><p class="body">マイキャラクターで体型と肌の色、髪型を決め、トップスとボトムス、アウター、シューズ、小物を選んで着せます。服ごとに種類と色、柄を選び、トップスとボトムスは詳細で袖やシルエットなどをさらに選べます。コートは前合わせとウエストベルト、キャップなどは向きを選べます。最近着た服はいちばん上の列から選び直せ、柄はチェックやドット、ヒョウ柄など13種類です。</p><ul class="pts"><li>体型3種類、肌の色6段階、髪型20種類</li><li>トップス16種、ボトムス15種、アウター21種、シューズ22種</li><li>トップスとボトムスの詳細、コートの前合わせとウエストベルト、キャップの向き</li></ul></div></section>
-<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-220px;--cw:400px"><img src="/assets/tailorcolor/shots/en/02.webp" alt="シャツをタップして開いた色のシート。上にキャラクターがそのまま見え、下から現れた Top colors のシートに Piece color と Pattern color、Recent colors、Grid と Spectrum と Sliders の切り替え、色の格子があります。" loading="lazy"><figcaption>アプリ画面の拡大</figcaption></figure><div><p class="kick">02</p><h2>服をタップすると、キャラクターを見ながら色を選べます</h2><p class="body">キャラクターの服をタップすると、画面の下から色のシートが半分の高さまで現れます。キャラクターを見ながらグリッドやスペクトル、スライダーで色を選ぶと、すぐに着せられます。配色を提案は肌の色とパーソナルカラーを反映して色を選び、提案ごとに選んだ理由を 1 行で添えます。着ない色は提案から外れ、固定した服はそのままに残りだけが変わります。ランダムに着せるも配色ルールに沿ったコーデだけを着せます。</p><ul class="pts"><li>グリッド、スペクトル、スライダーで色選び</li><li>理由が添えられる配色を提案</li><li>着ない色と固定、配色ルールに沿ったランダムに着せる</li></ul></div></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-110px;--cw:400px"><img src="/assets/tailorcolor/shots/en/03.webp" alt="記録タブの 11 月 30 日のカード。ストライプのシャツとジーンズ姿のキャラクターの横に、その日の予定とトップス、ボトムス、シューズ、バッグが書かれ、下に似たコーデとこのコーデに合うものがあります。" loading="lazy"><figcaption>アプリ画面の拡大</figcaption></figure><div><p class="kick">03</p><h2>1日1着ずつカレンダーに残します</h2><p class="body">今日のコーデを保存をタップすると、その日の服装が記録タブのカレンダーに日付ごとに残ります。日付のカードには着た服が部位ごとに書かれ、同じ種類で近い色の似たコーデと、このコーデに合うものも並びます。日付を選ぶで過ぎた日を埋めたり、これから着る服を先に保存したりでき、マイクローゼットから着た服やコーデをもう一度着せられます。</p><ul class="pts"><li>日付ごとに1着ずつ残る記録のカレンダー</li><li>似たコーデとこのコーデに合うもの</li><li>マイクローゼットとカレンダーの予定を表示</li></ul></div></section>
-<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-100px;--cw:400px"><img src="/assets/tailorcolor/shots/en/05.webp" alt="拡大表示の画面。緑のひさしのあるカフェの前に、ストライプのシャツとジーンズ姿でショルダーバッグを掛けたキャラクターが立っています。" loading="lazy"><figcaption>アプリ画面の拡大</figcaption></figure><div><p class="kick">04</p><h2>背景の前に立たせて大きく見ます</h2><p class="body">キャラクターの服以外のところをタップすると、画面いっぱいに大きく見られます。基本の舞台はアーチで、背景から部屋とカフェ、漢江の橋の下のランニングコースに替えて着せてみられます。背景の光は、その場所の日の出と日の入りに合わせて昼と夕方、夜に変わります。アーチ以外の背景と一緒に保存するのは TailorColor Pro に含まれます。</p><ul class="pts"><li>服以外をタップして拡大して見る</li><li>アーチと部屋、カフェ、漢江の背景</li><li>昼と夕方、夜の光</li></ul></div></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:0px;--cx:-60px;--cw:620px"><img src="/assets/tailorcolor/shots/en/06.webp" alt="iPad 横向きの今日タブ。左にアーチの前のキャラクター、右に服のタブと色、最近着た服、種類の格子が並んでいます。" loading="lazy"><figcaption>iPad 画面の拡大</figcaption></figure><div><p class="kick">05</p><h2>iPad ではキャラクターと服を並べて見られます</h2><p class="body">iPad では今日タブのキャラクターと服選びが横に並び、記録タブではカレンダーとその日の服装を同じ画面で見られます。iPad は縦向きでも横向きでも使え、折りたたみ式の iPhone を開いた広い画面でも同じレイアウトになります。</p><ul class="pts"><li>今日タブでキャラクターと服を横並びで表示</li><li>記録タブでカレンダーとその日の服を一緒に確認</li><li>iPad の縦向きと横向き、開いた折りたたみ式 iPhone</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-370;--cw:400"><img src="/assets/tailorcolor/shots/en/04.webp" alt="トップスタブの拡大。色に Sky Blue が選ばれていて、その下に Recently worn の列と、T-shirt、Shirt、Knit、Sweatshirt、Blouse、Dress などのトップスの種類の格子、Length と Details の行があります。" loading="lazy"><figcaption>アプリ画面の拡大</figcaption></figure><div><p class="kick">01</p><h2>服を選んでキャラクターに着せます</h2><p class="body">マイキャラクターで体型と肌の色、髪型を決め、トップスとボトムス、アウター、シューズ、小物を選んで着せます。服ごとに種類と色、柄を選び、トップスとボトムスは詳細で袖やシルエットなどをさらに選べます。コートは前合わせとウエストベルト、キャップなどは向きを選べます。最近着た服はいちばん上の列から選び直せ、柄はチェックやドット、ヒョウ柄など13種類です。</p><ul class="pts"><li>体型3種類、肌の色6段階、髪型20種類</li><li>トップス16種、ボトムス15種、アウター21種、シューズ22種</li><li>トップスとボトムスの詳細、コートの前合わせとウエストベルト、キャップの向き</li></ul></div></section>
+<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-220;--cw:400"><img src="/assets/tailorcolor/shots/en/02.webp" alt="シャツをタップして開いた色のシート。上にキャラクターがそのまま見え、下から現れた Top colors のシートに Piece color と Pattern color、Recent colors、Grid と Spectrum と Sliders の切り替え、色の格子があります。" loading="lazy"><figcaption>アプリ画面の拡大</figcaption></figure><div><p class="kick">02</p><h2>服をタップすると、キャラクターを見ながら色を選べます</h2><p class="body">キャラクターの服をタップすると、画面の下から色のシートが半分の高さまで現れます。キャラクターを見ながらグリッドやスペクトル、スライダーで色を選ぶと、すぐに着せられます。配色を提案は肌の色とパーソナルカラーを反映して色を選び、提案ごとに選んだ理由を 1 行で添えます。着ない色は提案から外れ、固定した服はそのままに残りだけが変わります。ランダムに着せるも配色ルールに沿ったコーデだけを着せます。</p><ul class="pts"><li>グリッド、スペクトル、スライダーで色選び</li><li>理由が添えられる配色を提案</li><li>着ない色と固定、配色ルールに沿ったランダムに着せる</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-110;--cw:400"><img src="/assets/tailorcolor/shots/en/03.webp" alt="記録タブの 11 月 30 日のカード。ストライプのシャツとジーンズ姿のキャラクターの横に、その日の予定とトップス、ボトムス、シューズ、バッグが書かれ、下に似たコーデとこのコーデに合うものがあります。" loading="lazy"><figcaption>アプリ画面の拡大</figcaption></figure><div><p class="kick">03</p><h2>1日1着ずつカレンダーに残します</h2><p class="body">今日のコーデを保存をタップすると、その日の服装が記録タブのカレンダーに日付ごとに残ります。日付のカードには着た服が部位ごとに書かれ、同じ種類で近い色の似たコーデと、このコーデに合うものも並びます。日付を選ぶで過ぎた日を埋めたり、これから着る服を先に保存したりでき、マイクローゼットから着た服やコーデをもう一度着せられます。</p><ul class="pts"><li>日付ごとに1着ずつ残る記録のカレンダー</li><li>似たコーデとこのコーデに合うもの</li><li>マイクローゼットとカレンダーの予定を表示</li></ul></div></section>
+<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-100;--cw:400"><img src="/assets/tailorcolor/shots/en/05.webp" alt="拡大表示の画面。緑のひさしのあるカフェの前に、ストライプのシャツとジーンズ姿でショルダーバッグを掛けたキャラクターが立っています。" loading="lazy"><figcaption>アプリ画面の拡大</figcaption></figure><div><p class="kick">04</p><h2>背景の前に立たせて大きく見ます</h2><p class="body">キャラクターの服以外のところをタップすると、画面いっぱいに大きく見られます。基本の舞台はアーチで、背景から部屋とカフェ、漢江の橋の下のランニングコースに替えて着せてみられます。背景の光は、その場所の日の出と日の入りに合わせて昼と夕方、夜に変わります。アーチ以外の背景と一緒に保存するのは TailorColor Pro に含まれます。</p><ul class="pts"><li>服以外をタップして拡大して見る</li><li>アーチと部屋、カフェ、漢江の背景</li><li>昼と夕方、夜の光</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:0;--cx:-60;--cw:620"><img src="/assets/tailorcolor/shots/en/06.webp" alt="iPad 横向きの今日タブ。左にアーチの前のキャラクター、右に服のタブと色、最近着た服、種類の格子が並んでいます。" loading="lazy"><figcaption>iPad 画面の拡大</figcaption></figure><div><p class="kick">05</p><h2>iPad ではキャラクターと服を並べて見られます</h2><p class="body">iPad では今日タブのキャラクターと服選びが横に並び、記録タブではカレンダーとその日の服装を同じ画面で見られます。iPad は縦向きでも横向きでも使え、折りたたみ式の iPhone を開いた広い画面でも同じレイアウトになります。</p><ul class="pts"><li>今日タブでキャラクターと服を横並びで表示</li><li>記録タブでカレンダーとその日の服を一緒に確認</li><li>iPad の縦向きと横向き、開いた折りたたみ式 iPhone</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">06</p><h2>46の言語とダークモード</h2><p class="body">アプリの画面は46の言語で表示されます。最初は端末の言語に従い、情報画面の言語で別の言語を選べます。外観はシステム、ライト、ダークから選びます。会員登録とログインはなく、服と記録は使っている iPhone または iPad に保存されます。</p><ul class="chips"><li>46の言語</li><li>ライトとダークの外観</li><li>会員登録なしで iPhone または iPad に保存</li></ul></div></section>
 <section class="pro">
 <p class="kick">TailorColor Pro</p><h2>広告をなくし、<br>背景と写真から着せるが加わります</h2>

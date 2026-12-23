@@ -148,8 +148,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pts{margin-top:28px;border-top:1px solid var(--ln)}
 .pts li{position:relative;padding:13px 0 13px 24px;border-bottom:1px solid var(--ln);font-size:15.5px}
 .pts li::before{content:"";position:absolute;left:3px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--k)}
-.crop{position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
-.crop img{position:absolute;left:50%;top:var(--cy,-200px);width:var(--cw,560px);margin-left:calc(var(--cw,560px) / -2 + var(--cx,0px));border-radius:6px}
+.crop{--u:1px;position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
+.crop img{position:absolute;left:50%;top:calc(var(--cy,-200) * var(--u));width:calc(var(--cw,560) * var(--u));margin-left:calc((var(--cw,560) / -2 + var(--cx,0)) * var(--u));border-radius:6px}
 .crop figcaption{position:absolute;left:0;bottom:0;padding:6px 10px 0 0;background:var(--pl);font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--t2)}
 @media (prefers-color-scheme:dark){.crop{box-shadow:0 0 0 1px var(--ln)}}
 .kit{padding:22px;border:1px solid var(--ln);background:var(--pl)}
@@ -319,8 +319,7 @@ html{scroll-padding-top:72px}
 .body,.card .body{margin-top:12px;font-size:16px}
 .pts{margin-top:20px}
 .pts li{font-size:15px}
-.crop{height:330px;border-width:10px}
-.crop img{top:calc(var(--cy,-200px) * .75);width:calc(var(--cw,560px) * .75);margin-left:calc(var(--cw,560px) * -.375 + var(--cx,0px) * .75)}
+.crop{--u:.75px;height:330px;border-width:10px}
 .kit{padding:12px}
 .kit-b{grid-template-columns:1fr;gap:8px}
 .kit-b li{display:grid;grid-template-columns:40px 1fr;gap:0 14px;align-items:center;padding:14px}
@@ -438,6 +437,15 @@ html{scroll-padding-top:72px}
 .doc .toc a{text-decoration:none}
 /* 8: 폰에서 바닥의 '문의 메일 / 처리방침' 은 '/' 없이 두 줄 */
 @media (max-width:720px){.foot-s p span[aria-hidden]{display:none}.foot-s p a:last-child{display:flex}}
+/* 2026-12-23: 절 그림(.crop). 그림 폭과 자르는 자리는 --u 의 배수(render.py 가 단위 없이 적는다). PC(1192px 부터)는 칸 안쪽이 400px 이라 --u 가 1px,
+   칸이 그보다 좁아지는 721~1191px 과 374px 이하에서는 --u 가 칸 안쪽 폭의 1/400 이라 PC 와 같은 범위가 보인다(전에는 좌우가 잘렸다).
+   높이는 PC 의 472px 에 해당하는 118cqw 에 설명 줄 몫 22px 을 더한 값. 그림은 PC 와 같은 범위까지 보이고,
+   글 크기가 그대로인 설명 줄은 그 아래에 칸 폭 전체를 쓰는 한 줄로 놓여 그림의 글자를 가리지 않는다 */
+@supports (width:1cqw){@media (min-width:721px) and (max-width:1191px),(max-width:374px){
+.crop{--u:.25cqw;container-type:inline-size;height:auto}
+.crop::before{content:"";display:block;height:calc(118cqw + 22px)}
+.crop figcaption{right:0;padding-right:0}
+}}
 </style>
 
 </head>
@@ -470,7 +478,7 @@ html{scroll-padding-top:72px}
 <section class="feat feat-rev"><div class="feat-vis kit" role="img" aria-label="マスの三つの状態と、区間ごとに違うマスの数"><ul class="kit-b kit-b--plain"><li><b>過ぎたマス</b><small>インクで固まった時間</small></li><li class="on"><b>いまのマス</b><small>強調色が座るただひとつの場所</small></li><li><b>残りのマス</b><small>淡い線で空けてある場所</small></li></ul><div class="kit-r"><p>一日<b>時間24マス</b></p><div class="cells"><i class="past"></i><i class="past"></i><i class="past"></i><i class="past"></i><i class="past"></i><i class="past"></i><i class="past"></i><i class="past"></i><i class="past"></i><i class="on"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i></div></div><div class="kit-r"><p>今年<b>月12マス</b></p><div class="cells"><i class="past"></i><i class="past"></i><i class="past"></i><i class="past"></i><i class="past"></i><i class="past"></i><i class="on"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i></div></div></div><div><p class="kick">02</p><h2>区間をマスで刻みます</h2><p class="body">パーセントだけでは今どこかがつかみにくくなります。そこで区間をひとつ下の単位で刻みます。一日は時間24マス、今週は日7マス、今四半期は週14マス、今年は月12マスです。カレンダーで割り切れない区間は単位をまとめて分けます。</p><ul class="pts"><li>ひとつ下の単位で刻んだマス</li><li>期間に合わせた小数の桁</li><li>マスで囲んだひとつの輪で見る全画面</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">03</p><h2>ロック画面からそのまま見ます</h2><p class="body">ロック画面のウィジェット三つとホーム画面のウィジェット三つ、それに複数の区間をまとめて見せる積み重ねウィジェットがあります。どの大きさにもタイマーの名前が入るので、何のパーセントか分かります。ウィジェットを長押しして「ウィジェットを編集」で「最新のタイマー」を選ぶと、いちばん最近作ったタイマーに合わせて表示します。スタンバイでも同じウィジェットを大きく見られます。iPhone を横向きにすると、アプリも黒い背景にリングと大きなパーセントが出る画面に切り替わります。パーセントの数字が変わるその瞬間に描き直すので、正午には一日がちょうど50パーセントです。</p><ul class="pts"><li>ロック画面の円形と長方形、インライン</li><li>ホーム画面の小と中、大</li><li>パーセントが変わる瞬間に合わせた更新</li></ul></div><div class="card"><p class="kick">04</p><h2>読み方を選びます</h2><p class="body">同じ区間をいくつもの読み方で見ます。全画面で下の数字を押すと、選んだ表示が順に回ります。真ん中の大きな文字は、押すたびに進み具合、残り時間、経過時間に切り替わります。残り時間は区間が進んでいるあいだだけ出ます。進捗の小数の桁は、0から6まで並んだマスを一度押して決めます。一桁まではそのまま、二桁目からは Pro です。</p><ul class="chips"><li>年月日と時分秒</li><li>ひとつの単位を小数で</li><li>進捗のパーセント</li><li>満月と週末、春、誕生日の回数 (Pro)</li></ul></div></section>
 <section class="feat"><div class="feat-vis kit" role="img" aria-label="話したひとことが開始と目標に変わる三つの例と、「今から」のホイールで選べる長さ"><ul class="kit-b kit-b--plain"><li><b>2時まで</b><small>この先いちばん近い2時まで</small></li><li><b>3時間</b><small>今から3時間後まで</small></li><li class="on"><b>会議 1時間半</b><small>名前は会議、長さは1時間30分</small></li></ul><div class="kit-r"><p>「今から」のホイール<b>1分~23時間59分</b></p></div></div><div><p class="kick">05</p><h2>「今から」のホイールか、話してタイマーを決めます</h2><p class="body">新しいタイマーの画面で右上の三本の糸のアイコンを押すと、すぐに聞き取ります。「2時まで」「3時間」「会議 1時間半」のように話して止まると、開始と目標、名前の欄が埋まります。保存は自分で押します。このアイコンは、Apple の音声認識がない11の言語を除く、すべてのアプリの言語で出ます。</p><p class="body">手で決めるときは「今から」と「開始と目標」のどちらかを選びます。「今から」は時間と分のホイールを回すだけで、保存した瞬間から数えます。名前を空けておくと「タイマー 1」「タイマー 2」のように番号が付きます。</p><p class="body">コントロールセンターやロック画面下のコントロール、アクションボタンに「声でタイマー」のボタンを置くと、押してすぐ新しいタイマーの画面が開き、そのまま聞き取ります。ショートカット App の「タイマーを作成」アクションに「金曜の18時まで」のように書き込めば、アプリを開かずにタイマーができます。</p><ul class="pts"><li>ひとことで埋まる開始と目標、名前</li><li>時間と分だけを回す「今から」のホイール</li><li>空けた名前に付くタイマーの番号</li></ul></div></section>
-<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:0px;--cw:420px"><img src="/assets/percentime/shots/en/06.webp" alt="iPad を縦向きにしたホーム画面。「今どこまで」の下に今日、今月、今年、2020年代が、その下に「勤務時間」「50歳になる年」などのタイマーが一行ずつ並びます。行ごとに右にパーセント、下に角ばったマスの列があります。" loading="lazy"><figcaption>iPad 画面の拡大</figcaption></figure><div><p class="kick">06</p><h2>iPad では広い画面に合わせてより細かく見られます</h2><p class="body">iPad や、折りたたみ式 iPhone を開いた広い画面では、ホームのタイマーがカードではなく一行ずつ並び、行ごとに大きなパーセントと角ばったマスの列が表示されます。全画面では、輪の横か下に、マスを一段細かく分けた行が積み重なります。今年なら、月ごとにその月の日が一行になります。「その他」のメニューで「スタンバイ」を選ぶと、黒い背景の大きな画面に切り替わります。iPad では、新しいタイマーの開始と目標を横に並べて決められます。</p><ul class="pts"><li>iPad の縦向きと横向きに対応</li><li>一行ずつ並ぶタイマーと角ばったマス</li><li>輪の横に積み重なる細かいマス</li></ul></div></section>
+<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:0;--cw:420"><img src="/assets/percentime/shots/en/06.webp" alt="iPad を縦向きにしたホーム画面。「今どこまで」の下に今日、今月、今年、2020年代が、その下に「勤務時間」「50歳になる年」などのタイマーが一行ずつ並びます。行ごとに右にパーセント、下に角ばったマスの列があります。" loading="lazy"><figcaption>iPad 画面の拡大</figcaption></figure><div><p class="kick">06</p><h2>iPad では広い画面に合わせてより細かく見られます</h2><p class="body">iPad や、折りたたみ式 iPhone を開いた広い画面では、ホームのタイマーがカードではなく一行ずつ並び、行ごとに大きなパーセントと角ばったマスの列が表示されます。全画面では、輪の横か下に、マスを一段細かく分けた行が積み重なります。今年なら、月ごとにその月の日が一行になります。「その他」のメニューで「スタンバイ」を選ぶと、黒い背景の大きな画面に切り替わります。iPad では、新しいタイマーの開始と目標を横に並べて決められます。</p><ul class="pts"><li>iPad の縦向きと横向きに対応</li><li>一行ずつ並ぶタイマーと角ばったマス</li><li>輪の横に積み重なる細かいマス</li></ul></div></section>
 <section class="pro">
 <p class="kick">Percentime Pro</p><h2>個数の上限のないタイマーと繰り返し、人生の単位、<br>そして区間の通知が開きます</h2>
 <ul class="chk chk-pro"><li>曜日ごとに違う時刻 (月~木 9時~18時、金 9時~15時)、Pro なしでも一つは作れます</li><li>個数の上限のないタイマー (自分で作るタイマーは三つまで)</li><li>毎日と毎週、毎月、毎年に始まり直す繰り返しタイマー</li><li>人生の単位: 満月と週末、春、誕生日</li><li>小数の二桁目から六桁目まで</li><li>25、50、75、100パーセントに届くと来る区間の通知</li></ul>

@@ -148,8 +148,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pts{margin-top:28px;border-top:1px solid var(--ln)}
 .pts li{position:relative;padding:13px 0 13px 24px;border-bottom:1px solid var(--ln);font-size:15.5px}
 .pts li::before{content:"";position:absolute;left:3px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--k)}
-.crop{position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
-.crop img{position:absolute;left:50%;top:var(--cy,-200px);width:var(--cw,560px);margin-left:calc(var(--cw,560px) / -2 + var(--cx,0px));border-radius:6px}
+.crop{--u:1px;position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
+.crop img{position:absolute;left:50%;top:calc(var(--cy,-200) * var(--u));width:calc(var(--cw,560) * var(--u));margin-left:calc((var(--cw,560) / -2 + var(--cx,0)) * var(--u));border-radius:6px}
 .crop figcaption{position:absolute;left:0;bottom:0;padding:6px 10px 0 0;background:var(--pl);font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--t2)}
 @media (prefers-color-scheme:dark){.crop{box-shadow:0 0 0 1px var(--ln)}}
 .kit{padding:22px;border:1px solid var(--ln);background:var(--pl)}
@@ -319,8 +319,7 @@ html{scroll-padding-top:72px}
 .body,.card .body{margin-top:12px;font-size:16px}
 .pts{margin-top:20px}
 .pts li{font-size:15px}
-.crop{height:330px;border-width:10px}
-.crop img{top:calc(var(--cy,-200px) * .75);width:calc(var(--cw,560px) * .75);margin-left:calc(var(--cw,560px) * -.375 + var(--cx,0px) * .75)}
+.crop{--u:.75px;height:330px;border-width:10px}
 .kit{padding:12px}
 .kit-b{grid-template-columns:1fr;gap:8px}
 .kit-b li{display:grid;grid-template-columns:40px 1fr;gap:0 14px;align-items:center;padding:14px}
@@ -438,6 +437,15 @@ html{scroll-padding-top:72px}
 .doc .toc a{text-decoration:none}
 /* 8: 폰에서 바닥의 '문의 메일 / 처리방침' 은 '/' 없이 두 줄 */
 @media (max-width:720px){.foot-s p span[aria-hidden]{display:none}.foot-s p a:last-child{display:flex}}
+/* 2026-12-23: 절 그림(.crop). 그림 폭과 자르는 자리는 --u 의 배수(render.py 가 단위 없이 적는다). PC(1192px 부터)는 칸 안쪽이 400px 이라 --u 가 1px,
+   칸이 그보다 좁아지는 721~1191px 과 374px 이하에서는 --u 가 칸 안쪽 폭의 1/400 이라 PC 와 같은 범위가 보인다(전에는 좌우가 잘렸다).
+   높이는 PC 의 472px 에 해당하는 118cqw 에 설명 줄 몫 22px 을 더한 값. 그림은 PC 와 같은 범위까지 보이고,
+   글 크기가 그대로인 설명 줄은 그 아래에 칸 폭 전체를 쓰는 한 줄로 놓여 그림의 글자를 가리지 않는다 */
+@supports (width:1cqw){@media (min-width:721px) and (max-width:1191px),(max-width:374px){
+.crop{--u:.25cqw;container-type:inline-size;height:auto}
+.crop::before{content:"";display:block;height:calc(118cqw + 22px)}
+.crop figcaption{right:0;padding-right:0}
+}}
 </style>
 
 </head>
@@ -466,8 +474,8 @@ html{scroll-padding-top:72px}
 </div>
 </section>
 <section class="pano"><figure class="print"><img src="/assets/codematic/store/ja/01.webp" alt="コードを渡したあとのカード。コード、QR コード、日時、受け取る人が書かれています。"><span class="lab" aria-hidden="true">Pl. 01</span></figure><figure class="print"><img src="/assets/codematic/store/ja/02.webp" alt="セットの画面でコードをひとつ発行しているところ。" loading="lazy"><span class="lab" aria-hidden="true">Pl. 02</span></figure><figure class="print"><img src="/assets/codematic/store/ja/03.webp" alt="セットの画面。下にセットの一覧とそれぞれの残り数があります。" loading="lazy"><span class="lab" aria-hidden="true">Pl. 03</span></figure></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-122px;--cx:-14px;--cw:480px"><img src="/assets/codematic/shots/en/01.webp" alt="コードを追加する「New codes」の画面。「Import CSV file」「Paste directly」「Issue from App Store Connect」が順に並んでいます。" loading="lazy"><figcaption>アプリ画面の拡大</figcaption></figure><div><p class="kick">01</p><h2>コードを入れる三つの方法</h2><p class="body">App Store Connect からダウンロードしたオファーコードの CSV をそのまま読み込みます。ファイルからアプリとコードの種類を読み取ります。ファイルがなければコードを貼り付けても構いません。貼り付けたコードのうち、すでに入れたものは除いて追加します。API キーを登録していれば、アプリで発行してそのまま追加します。</p><ul class="pts"><li>「CSVファイルを読み込む」</li><li>「直接ペースト」</li><li>入れたコードの重複を除外</li></ul></div></section>
-<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-245px"><img src="/assets/codematic/shots/en/02.webp" alt="コードを渡したあとのカード。アプリ名、セット名、コード、QR コード、日時、受け取る人が書かれています。" loading="lazy"><figcaption>アプリ画面の拡大</figcaption></figure><div><p class="kick">02</p><h2>「発行」を押すと次のコードがコピーされます</h2><p class="body">コピーしたコードは、渡したものとして記録されます。引き換えリンクでコピーするか、コードでコピーするか、両方をコピーするかは、セットごとに決めます。直接会って渡すときは QR コードの入ったカードを見せるか、画像として保存して送ります。折りたたみ式の iPhone を開いた広い画面では、画面が左右に分かれ、カードが左、案内とボタンが右に並びます。</p><ul class="pts"><li>コードや引き換えリンクのコピー</li><li>QR カードと画像の保存</li><li>セットごとの残り数</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-122;--cx:-14;--cw:480"><img src="/assets/codematic/shots/en/01.webp" alt="コードを追加する「New codes」の画面。「Import CSV file」「Paste directly」「Issue from App Store Connect」が順に並んでいます。" loading="lazy"><figcaption>アプリ画面の拡大</figcaption></figure><div><p class="kick">01</p><h2>コードを入れる三つの方法</h2><p class="body">App Store Connect からダウンロードしたオファーコードの CSV をそのまま読み込みます。ファイルからアプリとコードの種類を読み取ります。ファイルがなければコードを貼り付けても構いません。貼り付けたコードのうち、すでに入れたものは除いて追加します。API キーを登録していれば、アプリで発行してそのまま追加します。</p><ul class="pts"><li>「CSVファイルを読み込む」</li><li>「直接ペースト」</li><li>入れたコードの重複を除外</li></ul></div></section>
+<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-245"><img src="/assets/codematic/shots/en/02.webp" alt="コードを渡したあとのカード。アプリ名、セット名、コード、QR コード、日時、受け取る人が書かれています。" loading="lazy"><figcaption>アプリ画面の拡大</figcaption></figure><div><p class="kick">02</p><h2>「発行」を押すと次のコードがコピーされます</h2><p class="body">コピーしたコードは、渡したものとして記録されます。引き換えリンクでコピーするか、コードでコピーするか、両方をコピーするかは、セットごとに決めます。直接会って渡すときは QR コードの入ったカードを見せるか、画像として保存して送ります。折りたたみ式の iPhone を開いた広い画面では、画面が左右に分かれ、カードが左、案内とボタンが右に並びます。</p><ul class="pts"><li>コードや引き換えリンクのコピー</li><li>QR カードと画像の保存</li><li>セットごとの残り数</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">03</p><h2>誰に渡したかが残ります</h2><p class="body">渡すときに受け取る人の名前を書いておくと、コードごとに相手と日時が残ります。間違えて渡したコードは取り消せて、記録は CSV で書き出せます。セットとコードは iCloud に保存され、同じ Apple Account のほかの iPhone や iPad でも見られます。</p><ul class="pts"><li>渡した記録と取り消し</li><li>CSV の書き出し</li><li>iCloud 同期</li></ul></div><div class="card"><p class="kick">04</p><h2>iPad ではセットの一覧と渡した記録を一緒に見られます</h2><p class="body">iPad では左にセットの一覧が並び、中央で選んだセットのコードを発行します。画面が広いときは右に残りのコードと渡した記録が別の列で表示され、それより狭いときは渡した記録がセットの一覧の下に入ります。App Store Connect から発行するときは、アプリ、商品、オファーを横に並べて選べます。</p><ul class="chips"><li>iPad の縦向きと横向きに対応</li><li>セットの一覧と渡した記録を一緒に表示</li><li>アプリ、商品、オファーを並べて選択</li></ul></div><div class="card"><p class="kick">05</p><h2>App Store Connect から発行します</h2><p class="body">App Store Connect API キーを登録すると、アプリ内でオファーを作成してワンタイムコードを発行できます。発行したコードはそのままセットになります。キーがなくても、CSV と貼り付けでほかの機能は同じように使えます。</p><ul class="pts"><li>ワンタイムコードのバッチ発行</li><li>作成済みバッチの読み込み</li><li>新しいオファーの作成</li></ul></div></section>
 <section class="pro">
 <p class="kick">Codematic Pro</p><h2>App Store Connect と<br>直接つなぎます</h2>

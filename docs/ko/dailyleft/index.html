@@ -148,8 +148,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pts{margin-top:28px;border-top:1px solid var(--ln)}
 .pts li{position:relative;padding:13px 0 13px 24px;border-bottom:1px solid var(--ln);font-size:15.5px}
 .pts li::before{content:"";position:absolute;left:3px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--k)}
-.crop{position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
-.crop img{position:absolute;left:50%;top:var(--cy,-200px);width:var(--cw,560px);margin-left:calc(var(--cw,560px) / -2 + var(--cx,0px));border-radius:6px}
+.crop{--u:1px;position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
+.crop img{position:absolute;left:50%;top:calc(var(--cy,-200) * var(--u));width:calc(var(--cw,560) * var(--u));margin-left:calc((var(--cw,560) / -2 + var(--cx,0)) * var(--u));border-radius:6px}
 .crop figcaption{position:absolute;left:0;bottom:0;padding:6px 10px 0 0;background:var(--pl);font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--t2)}
 @media (prefers-color-scheme:dark){.crop{box-shadow:0 0 0 1px var(--ln)}}
 .kit{padding:22px;border:1px solid var(--ln);background:var(--pl)}
@@ -319,8 +319,7 @@ html{scroll-padding-top:72px}
 .body,.card .body{margin-top:12px;font-size:16px}
 .pts{margin-top:20px}
 .pts li{font-size:15px}
-.crop{height:330px;border-width:10px}
-.crop img{top:calc(var(--cy,-200px) * .75);width:calc(var(--cw,560px) * .75);margin-left:calc(var(--cw,560px) * -.375 + var(--cx,0px) * .75)}
+.crop{--u:.75px;height:330px;border-width:10px}
 .kit{padding:12px}
 .kit-b{grid-template-columns:1fr;gap:8px}
 .kit-b li{display:grid;grid-template-columns:40px 1fr;gap:0 14px;align-items:center;padding:14px}
@@ -438,6 +437,15 @@ html{scroll-padding-top:72px}
 .doc .toc a{text-decoration:none}
 /* 8: 폰에서 바닥의 '문의 메일 / 처리방침' 은 '/' 없이 두 줄 */
 @media (max-width:720px){.foot-s p span[aria-hidden]{display:none}.foot-s p a:last-child{display:flex}}
+/* 2026-12-23: 절 그림(.crop). 그림 폭과 자르는 자리는 --u 의 배수(render.py 가 단위 없이 적는다). PC(1192px 부터)는 칸 안쪽이 400px 이라 --u 가 1px,
+   칸이 그보다 좁아지는 721~1191px 과 374px 이하에서는 --u 가 칸 안쪽 폭의 1/400 이라 PC 와 같은 범위가 보인다(전에는 좌우가 잘렸다).
+   높이는 PC 의 472px 에 해당하는 118cqw 에 설명 줄 몫 22px 을 더한 값. 그림은 PC 와 같은 범위까지 보이고,
+   글 크기가 그대로인 설명 줄은 그 아래에 칸 폭 전체를 쓰는 한 줄로 놓여 그림의 글자를 가리지 않는다 */
+@supports (width:1cqw){@media (min-width:721px) and (max-width:1191px),(max-width:374px){
+.crop{--u:.25cqw;container-type:inline-size;height:auto}
+.crop::before{content:"";display:block;height:calc(118cqw + 22px)}
+.crop figcaption{right:0;padding-right:0}
+}}
 </style>
 
 </head>
@@ -466,12 +474,12 @@ html{scroll-padding-top:72px}
 </div>
 </section>
 <section class="pano"><figure class="print"><img src="/assets/dailyleft/store/ko/01.webp" alt="오늘의 예산을 바로 확인 가능합니다"><span class="lab" aria-hidden="true">Pl. 01</span></figure><figure class="print"><img src="/assets/dailyleft/store/ko/02.webp" alt="달력으로 남은 예산을 확인합니다" loading="lazy"><span class="lab" aria-hidden="true">Pl. 02</span></figure><figure class="print"><img src="/assets/dailyleft/store/ko/03.webp" alt="위젯으로도 빠른 확인이 가능합니다" loading="lazy"><span class="lab" aria-hidden="true">Pl. 03</span></figure></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-57px;--cw:400px"><img src="/assets/dailyleft/shots/ko/01.webp" alt="첫 화면 윗부분. 금액이 큰 숫자로 뜨고 그 아래에 막대가 있습니다." loading="lazy"><figcaption>앱 화면 확대</figcaption></figure><div><p class="kick">01</p><h2>오늘 쓸 수 있는 돈을 알려 줍니다</h2><p class="body">한 달 예산을 넣으면 남은 돈을 남은 날로 나눠 하루에 쓸 금액을 보여 줍니다. 돈을 쓰면 하루 금액도 다시 계산됩니다. 예산을 넘었거나 남은 돈을 다 썼을 때처럼 알릴 것이 있으면 아래 한 줄로 알려 줍니다. 하루 예산을 선택하면 오늘 남은 금액이 큰 숫자로 나옵니다.</p><ul class="pts"><li>한 달 예산과 하루 예산</li><li>남은 날 기준 하루 금액</li><li>금액 하나로 시작</li></ul></div></section>
-<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-245px;--cw:400px"><img src="/assets/dailyleft/shots/ko/02.webp" alt="기간 달력. 요일 아래에 날짜 칸이 놓여 있습니다." loading="lazy"><figcaption>앱 화면 확대</figcaption></figure><div><p class="kick">02</p><h2>계산할 날을 선택합니다</h2><p class="body">기본은 매일 계산합니다. &#x27;평일만 계산&#x27;을 켜면 주말을 빼고 계산합니다. iPhone 지역이 대한민국이면 공휴일도 뺍니다. 돈을 쓰지 않을 날은 달력에서 눌러 제외합니다. 한 달 예산이면 남은 날로 하루 금액을 다시 나눕니다. 달력의 지난 날에는 그날 쓴 돈이 나옵니다. 쓴 곳이 기록된 날을 누르면 그 이름이 나오고, 지난 날이나 오늘을 길게 누르면 그 날짜로 결제를 넣습니다.</p><ul class="pts"><li>평일만 계산</li><li>달력에서 날 제외</li><li>날마다 쓴 돈과 쓴 곳</li></ul></div></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-64px;--cw:400px"><img src="/assets/dailyleft/shots/ko/03.webp" alt="홈 화면의 하루 얼마 위젯. 이번 기간 잔액과 하루 금액이 적혀 있습니다." loading="lazy"><figcaption>앱 화면 확대</figcaption></figure><div><p class="kick">03</p><h2>내 예산에 맞게 정합니다</h2><p class="body">기본은 예산을 넘지 않게 알려 줍니다. 한 달 예산이면 기간이 끝날 때 남은 돈을 다음 기간 예산에 더합니다. 복지 포인트나 지원금처럼 기간이 끝나면 없어지는 돈이면 &#x27;잔액 처리 방식&#x27;에서 &#x27;사라짐&#x27;을 선택합니다. 그러면 남은 돈을 넘기지 않고 기간 안에 다 쓰도록 알려 줍니다. 예산이 시작되는 날은 1~28일 중에서 선택합니다. 남은 돈은 홈 화면과 잠금 화면 위젯에서도 볼 수 있습니다.</p><ul class="pts"><li>이월이나 사라짐 선택</li><li>기간 시작일 1~28일</li><li>홈 화면과 잠금 화면 위젯</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-57;--cw:400"><img src="/assets/dailyleft/shots/ko/01.webp" alt="첫 화면 윗부분. 금액이 큰 숫자로 뜨고 그 아래에 막대가 있습니다." loading="lazy"><figcaption>앱 화면 확대</figcaption></figure><div><p class="kick">01</p><h2>오늘 쓸 수 있는 돈을 알려 줍니다</h2><p class="body">한 달 예산을 넣으면 남은 돈을 남은 날로 나눠 하루에 쓸 금액을 보여 줍니다. 돈을 쓰면 하루 금액도 다시 계산됩니다. 예산을 넘었거나 남은 돈을 다 썼을 때처럼 알릴 것이 있으면 아래 한 줄로 알려 줍니다. 하루 예산을 선택하면 오늘 남은 금액이 큰 숫자로 나옵니다.</p><ul class="pts"><li>한 달 예산과 하루 예산</li><li>남은 날 기준 하루 금액</li><li>금액 하나로 시작</li></ul></div></section>
+<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-245;--cw:400"><img src="/assets/dailyleft/shots/ko/02.webp" alt="기간 달력. 요일 아래에 날짜 칸이 놓여 있습니다." loading="lazy"><figcaption>앱 화면 확대</figcaption></figure><div><p class="kick">02</p><h2>계산할 날을 선택합니다</h2><p class="body">기본은 매일 계산합니다. &#x27;평일만 계산&#x27;을 켜면 주말을 빼고 계산합니다. iPhone 지역이 대한민국이면 공휴일도 뺍니다. 돈을 쓰지 않을 날은 달력에서 눌러 제외합니다. 한 달 예산이면 남은 날로 하루 금액을 다시 나눕니다. 달력의 지난 날에는 그날 쓴 돈이 나옵니다. 쓴 곳이 기록된 날을 누르면 그 이름이 나오고, 지난 날이나 오늘을 길게 누르면 그 날짜로 결제를 넣습니다.</p><ul class="pts"><li>평일만 계산</li><li>달력에서 날 제외</li><li>날마다 쓴 돈과 쓴 곳</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-64;--cw:400"><img src="/assets/dailyleft/shots/ko/03.webp" alt="홈 화면의 하루 얼마 위젯. 이번 기간 잔액과 하루 금액이 적혀 있습니다." loading="lazy"><figcaption>앱 화면 확대</figcaption></figure><div><p class="kick">03</p><h2>내 예산에 맞게 정합니다</h2><p class="body">기본은 예산을 넘지 않게 알려 줍니다. 한 달 예산이면 기간이 끝날 때 남은 돈을 다음 기간 예산에 더합니다. 복지 포인트나 지원금처럼 기간이 끝나면 없어지는 돈이면 &#x27;잔액 처리 방식&#x27;에서 &#x27;사라짐&#x27;을 선택합니다. 그러면 남은 돈을 넘기지 않고 기간 안에 다 쓰도록 알려 줍니다. 예산이 시작되는 날은 1~28일 중에서 선택합니다. 남은 돈은 홈 화면과 잠금 화면 위젯에서도 볼 수 있습니다.</p><ul class="pts"><li>이월이나 사라짐 선택</li><li>기간 시작일 1~28일</li><li>홈 화면과 잠금 화면 위젯</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">04</p><h2>결제를 기록합니다</h2><p class="body">결제는 어느 지역에서나 직접 넣을 수 있습니다. iPhone 지역이 대한민국이면 카드 결제 문자로도 기록합니다. 결제 문자를 받는다면 단축어 자동화를 만들어 앱을 열지 않고도 기록할 수 있습니다. 카드사 앱이나 알림톡으로 받는다면 알림 글을 붙여넣거나 금액을 직접 넣습니다. 카드 끝 4자리를 넣으면 그 카드 문자만 기록하고, 비우면 모든 카드의 결제 문자를 기록합니다.</p><ul class="pts"><li>단축어 자동화</li><li>알림 글 붙여넣기</li><li>직접 추가</li></ul></div></section>
-<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-242px;--cw:400px"><img src="/assets/dailyleft/shots/ko/05.webp" alt="거래를 눌러 연 입력 창. 윗줄에 이름과 금액, 아랫줄에 메모와 휴지통, &#x27;저장&#x27;이 있고 그 아래에 키보드가 올라와 있습니다." loading="lazy"><figcaption>앱 화면 확대</figcaption></figure><div><p class="kick">05</p><h2>기록한 거래를 수정합니다</h2><p class="body">첫 화면에서 거래를 누르면 키보드 위에 작은 입력 창이 열립니다. 윗줄에서 이름과 금액을, 아랫줄에서 메모를 수정한 뒤 &#x27;저장&#x27;을 누릅니다. 금액을 수정하면 잔액과 하루 금액, 달력, 위젯도 수정한 금액으로 다시 계산됩니다. 같은 창의 휴지통을 누르면 거래가 삭제되고, 바로 나오는 &#x27;실행 취소&#x27;로 되돌릴 수 있습니다.</p><ul class="pts"><li>이름 및 금액 수정</li><li>거래별 메모 추가</li><li>거래 삭제와 실행 취소</li></ul></div></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-216px;--cw:550px"><img src="/assets/dailyleft/shots/ko/04.webp" alt="iPad 세로 화면의 하루 얼마 첫 화면. 막대 아래에 기간 달력이 펼쳐져 있고, 그 아래에 선택한 날에 쓴 돈과 거래가 나와 있습니다." loading="lazy"><figcaption>iPad 화면 확대</figcaption></figure><div><p class="kick">06</p><h2>iPad에서는 남은 돈과 달력을 크게 봅니다</h2><p class="body">iPad에서는 첫 화면의 큰 숫자와 기간 막대, 달력이 화면 가운데에 차례로 놓입니다. 가로로 돌리면 달력 대신 기간의 날짜가 한 줄로 이어집니다. 지난 날을 누르면 그날 쓴 돈과 거래를 바로 확인할 수 있습니다. 접는 iPhone을 펼친 넓은 화면에서도 같은 배치로 보이며, iPad 홈 화면에는 큰 위젯을 둘 수 있습니다.</p><ul class="pts"><li>iPad 세로와 가로 지원</li><li>날짜별 쓴 돈과 거래 확인</li><li>iPad 홈 화면 큰 위젯 지원</li></ul></div></section>
+<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-242;--cw:400"><img src="/assets/dailyleft/shots/ko/05.webp" alt="거래를 눌러 연 입력 창. 윗줄에 이름과 금액, 아랫줄에 메모와 휴지통, &#x27;저장&#x27;이 있고 그 아래에 키보드가 올라와 있습니다." loading="lazy"><figcaption>앱 화면 확대</figcaption></figure><div><p class="kick">05</p><h2>기록한 거래를 수정합니다</h2><p class="body">첫 화면에서 거래를 누르면 키보드 위에 작은 입력 창이 열립니다. 윗줄에서 이름과 금액을, 아랫줄에서 메모를 수정한 뒤 &#x27;저장&#x27;을 누릅니다. 금액을 수정하면 잔액과 하루 금액, 달력, 위젯도 수정한 금액으로 다시 계산됩니다. 같은 창의 휴지통을 누르면 거래가 삭제되고, 바로 나오는 &#x27;실행 취소&#x27;로 되돌릴 수 있습니다.</p><ul class="pts"><li>이름 및 금액 수정</li><li>거래별 메모 추가</li><li>거래 삭제와 실행 취소</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-216;--cw:550"><img src="/assets/dailyleft/shots/ko/04.webp" alt="iPad 세로 화면의 하루 얼마 첫 화면. 막대 아래에 기간 달력이 펼쳐져 있고, 그 아래에 선택한 날에 쓴 돈과 거래가 나와 있습니다." loading="lazy"><figcaption>iPad 화면 확대</figcaption></figure><div><p class="kick">06</p><h2>iPad에서는 남은 돈과 달력을 크게 봅니다</h2><p class="body">iPad에서는 첫 화면의 큰 숫자와 기간 막대, 달력이 화면 가운데에 차례로 놓입니다. 가로로 돌리면 달력 대신 기간의 날짜가 한 줄로 이어집니다. 지난 날을 누르면 그날 쓴 돈과 거래를 바로 확인할 수 있습니다. 접는 iPhone을 펼친 넓은 화면에서도 같은 배치로 보이며, iPad 홈 화면에는 큰 위젯을 둘 수 있습니다.</p><ul class="pts"><li>iPad 세로와 가로 지원</li><li>날짜별 쓴 돈과 거래 확인</li><li>iPad 홈 화면 큰 위젯 지원</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">07</p><h2>실제 잔액과 다르면 바로 맞춥니다</h2><p class="body">기록과 실제 잔액이 다르면 큰 숫자를 눌러 실제 금액을 넣습니다. 차이만큼 &#x27;잔액 조정&#x27; 한 줄이 남고 원래 거래는 그대로입니다.</p><ul class="chips"><li>계정 없음</li><li>세로와 가로</li><li>밝은 화면과 어두운 화면</li></ul></div></section>
 <section class="pro">
 <p class="kick">하루 얼마 Pro</p><h2>카드마다 예산을 따로 관리하고,<br>기간과 알림을 선택합니다</h2>

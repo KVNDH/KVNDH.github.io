@@ -148,8 +148,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pts{margin-top:28px;border-top:1px solid var(--ln)}
 .pts li{position:relative;padding:13px 0 13px 24px;border-bottom:1px solid var(--ln);font-size:15.5px}
 .pts li::before{content:"";position:absolute;left:3px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--k)}
-.crop{position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
-.crop img{position:absolute;left:50%;top:var(--cy,-200px);width:var(--cw,560px);margin-left:calc(var(--cw,560px) / -2 + var(--cx,0px));border-radius:6px}
+.crop{--u:1px;position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
+.crop img{position:absolute;left:50%;top:calc(var(--cy,-200) * var(--u));width:calc(var(--cw,560) * var(--u));margin-left:calc((var(--cw,560) / -2 + var(--cx,0)) * var(--u));border-radius:6px}
 .crop figcaption{position:absolute;left:0;bottom:0;padding:6px 10px 0 0;background:var(--pl);font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--t2)}
 @media (prefers-color-scheme:dark){.crop{box-shadow:0 0 0 1px var(--ln)}}
 .kit{padding:22px;border:1px solid var(--ln);background:var(--pl)}
@@ -319,8 +319,7 @@ html{scroll-padding-top:72px}
 .body,.card .body{margin-top:12px;font-size:16px}
 .pts{margin-top:20px}
 .pts li{font-size:15px}
-.crop{height:330px;border-width:10px}
-.crop img{top:calc(var(--cy,-200px) * .75);width:calc(var(--cw,560px) * .75);margin-left:calc(var(--cw,560px) * -.375 + var(--cx,0px) * .75)}
+.crop{--u:.75px;height:330px;border-width:10px}
 .kit{padding:12px}
 .kit-b{grid-template-columns:1fr;gap:8px}
 .kit-b li{display:grid;grid-template-columns:40px 1fr;gap:0 14px;align-items:center;padding:14px}
@@ -438,6 +437,15 @@ html{scroll-padding-top:72px}
 .doc .toc a{text-decoration:none}
 /* 8: 폰에서 바닥의 '문의 메일 / 처리방침' 은 '/' 없이 두 줄 */
 @media (max-width:720px){.foot-s p span[aria-hidden]{display:none}.foot-s p a:last-child{display:flex}}
+/* 2026-12-23: 절 그림(.crop). 그림 폭과 자르는 자리는 --u 의 배수(render.py 가 단위 없이 적는다). PC(1192px 부터)는 칸 안쪽이 400px 이라 --u 가 1px,
+   칸이 그보다 좁아지는 721~1191px 과 374px 이하에서는 --u 가 칸 안쪽 폭의 1/400 이라 PC 와 같은 범위가 보인다(전에는 좌우가 잘렸다).
+   높이는 PC 의 472px 에 해당하는 118cqw 에 설명 줄 몫 22px 을 더한 값. 그림은 PC 와 같은 범위까지 보이고,
+   글 크기가 그대로인 설명 줄은 그 아래에 칸 폭 전체를 쓰는 한 줄로 놓여 그림의 글자를 가리지 않는다 */
+@supports (width:1cqw){@media (min-width:721px) and (max-width:1191px),(max-width:374px){
+.crop{--u:.25cqw;container-type:inline-size;height:auto}
+.crop::before{content:"";display:block;height:calc(118cqw + 22px)}
+.crop figcaption{right:0;padding-right:0}
+}}
 </style>
 
 </head>
@@ -466,7 +474,7 @@ html{scroll-padding-top:72px}
 </div>
 </section>
 <section class="pano"><figure class="print"><img src="/assets/tapey/store/zh-hans/01.webp" alt="贴上喜欢的照片 做成锁屏"><span class="lab" aria-hidden="true">Pl. 01</span></figure><figure class="print"><img src="/assets/tapey/store/zh-hans/02.webp" alt="亲手记下 那天发生的事" loading="lazy"><span class="lab" aria-hidden="true">Pl. 02</span></figure><figure class="print"><img src="/assets/tapey/store/zh-hans/03.webp" alt="挑一款胶带 贴在照片上" loading="lazy"><span class="lab" aria-hidden="true">Pl. 03</span></figure></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-720px"><img src="/assets/tapey/shots/zh-hans/01.webp" alt="布局步骤放大。排着一排布局选项（自动、网格、阶梯、心形、圆形、照片串、胶片），选中的是网格，照片串和胶片上有锁形标记，下面一行写着星形 10+。最下面是照片、时钟、布局、背景、胶带、相框几个步骤。" loading="lazy"><figcaption>App 画面放大</figcaption></figure><div><p class="kick">01</p><h2>照片自己找位置</h2><p class="body">选好照片，Tapey 会把它们像冲印照片一样排在墙上。拖动可以换位置，先点选的照片可以用两根手指调整大小和角度。在其他地方，用两根手指可以放大画面。在 iPhone 上，编辑画面一开始会把整面墙显示在一屏里，打开放大视图后会按步骤放大显示。在自动布局里，用手移动过的照片会固定在放下的位置。在网格、心形、圆形、星形布局里，把一张照片拖到另一张上放下，两张照片就会互换位置。照片在框里放不下时，可以点取景，选择框内显示的部分。</p><ul class="pts"><li>最多 12 张照片，Tapey Pro 最多 30 张</li><li>自动、网格、阶梯、心形、圆形、星形布局</li><li>撤销和重做</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-720"><img src="/assets/tapey/shots/zh-hans/01.webp" alt="布局步骤放大。排着一排布局选项（自动、网格、阶梯、心形、圆形、照片串、胶片），选中的是网格，照片串和胶片上有锁形标记，下面一行写着星形 10+。最下面是照片、时钟、布局、背景、胶带、相框几个步骤。" loading="lazy"><figcaption>App 画面放大</figcaption></figure><div><p class="kick">01</p><h2>照片自己找位置</h2><p class="body">选好照片，Tapey 会把它们像冲印照片一样排在墙上。拖动可以换位置，先点选的照片可以用两根手指调整大小和角度。在其他地方，用两根手指可以放大画面。在 iPhone 上，编辑画面一开始会把整面墙显示在一屏里，打开放大视图后会按步骤放大显示。在自动布局里，用手移动过的照片会固定在放下的位置。在网格、心形、圆形、星形布局里，把一张照片拖到另一张上放下，两张照片就会互换位置。照片在框里放不下时，可以点取景，选择框内显示的部分。</p><ul class="pts"><li>最多 12 张照片，Tapey Pro 最多 30 张</li><li>自动、网格、阶梯、心形、圆形、星形布局</li><li>撤销和重做</li></ul></div></section>
 <section class="feat feat-rev"><div class="feat-vis kit" role="img" aria-label="胶带、相框、背景三个工具，8 种胶带颜色，10 种背景"><ul class="kit-b kit-b--plain"><li><b>胶带</b><small>颜色、位置、图案、撕边、图钉</small></li><li class="on"><b>相框</b><small>边框、拍立得、黑白</small></li><li><b>背景</b><small>背景色调、软木板、布纹、我的照片、纹理</small></li></ul><div class="kit-r"><p>胶带颜色<b>8 种</b></p></div><div class="kit-r"><p>背景<b>10 种</b></p><div class="lv"><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i></div></div></div><div><p class="kick">02</p><h2>胶带和相框</h2><p class="body">选一个胶带颜色，胶带就贴上去。贴的位置和图案都可以更换，边缘也能做成撕开的样子。点胶带步骤里的重新排列按钮，位置、图案和颜色会一起更换。也可以用图钉代替胶带，图钉颜色也能选。换成拍立得相框后，每张照片都能写上自己的备注，点拍摄日期还能把拍摄的日子加进备注。选中照片后点胶带，可以只为这张照片单独设置胶带和相框。背景、胶带和相框的更改也都能撤销。</p><ul class="pts"><li>8 种胶带颜色，8 种图案，另有 12 种 Pro 图案</li><li>白边框和拍立得相框</li><li>整面黑白和单张黑白</li><li>35 种语言的手写备注</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">03</p><h2>贴合锁定屏幕</h2><p class="body">画布上浮着当前时间，和锁定屏幕上的时钟一样。拖动手柄定好时钟空间，照片就会让到下方，小组件的位置也可以另外留出。分辨率从一开始就按照所用设备设定。在可折叠的 iPhone 上，可以在分辨率里分别选择 Duo 外屏和 Duo 内屏。合上时，步骤按钮竖着排在屏幕旁边的窄条里；展开成宽屏时，编辑画面放在正中间。</p><ul class="pts"><li>时钟空间调节</li><li>预留小组件空间</li><li>iPhone、iPad 和可折叠 iPhone 分辨率</li></ul></div><div class="card"><p class="kick">04</p><h2>先从照片开始</h2><p class="body">没有注册手续，也不需要登录。按照片、时钟、布局、背景、胶带、相框的顺序一路点下一步，到最后一步就是保存。做到一半的作品在重新打开 App 后依然保留，保存之后点新建，它就会收进最近作品。重新开始时选择保留并重新开始，当前的作品会留在最近作品里。下方面板的文字跟随 iOS 的文字大小设置，用 VoiceOver 也能移动照片、调整大小和角度。</p><ul class="chips"><li>没有账户</li><li>46 种语言</li></ul></div></section>
 <section class="pro">

@@ -148,8 +148,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pts{margin-top:28px;border-top:1px solid var(--ln)}
 .pts li{position:relative;padding:13px 0 13px 24px;border-bottom:1px solid var(--ln);font-size:15.5px}
 .pts li::before{content:"";position:absolute;left:3px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--k)}
-.crop{position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
-.crop img{position:absolute;left:50%;top:var(--cy,-200px);width:var(--cw,560px);margin-left:calc(var(--cw,560px) / -2 + var(--cx,0px));border-radius:6px}
+.crop{--u:1px;position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
+.crop img{position:absolute;left:50%;top:calc(var(--cy,-200) * var(--u));width:calc(var(--cw,560) * var(--u));margin-left:calc((var(--cw,560) / -2 + var(--cx,0)) * var(--u));border-radius:6px}
 .crop figcaption{position:absolute;left:0;bottom:0;padding:6px 10px 0 0;background:var(--pl);font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--t2)}
 @media (prefers-color-scheme:dark){.crop{box-shadow:0 0 0 1px var(--ln)}}
 .kit{padding:22px;border:1px solid var(--ln);background:var(--pl)}
@@ -319,8 +319,7 @@ html{scroll-padding-top:72px}
 .body,.card .body{margin-top:12px;font-size:16px}
 .pts{margin-top:20px}
 .pts li{font-size:15px}
-.crop{height:330px;border-width:10px}
-.crop img{top:calc(var(--cy,-200px) * .75);width:calc(var(--cw,560px) * .75);margin-left:calc(var(--cw,560px) * -.375 + var(--cx,0px) * .75)}
+.crop{--u:.75px;height:330px;border-width:10px}
 .kit{padding:12px}
 .kit-b{grid-template-columns:1fr;gap:8px}
 .kit-b li{display:grid;grid-template-columns:40px 1fr;gap:0 14px;align-items:center;padding:14px}
@@ -438,6 +437,15 @@ html{scroll-padding-top:72px}
 .doc .toc a{text-decoration:none}
 /* 8: 폰에서 바닥의 '문의 메일 / 처리방침' 은 '/' 없이 두 줄 */
 @media (max-width:720px){.foot-s p span[aria-hidden]{display:none}.foot-s p a:last-child{display:flex}}
+/* 2026-12-23: 절 그림(.crop). 그림 폭과 자르는 자리는 --u 의 배수(render.py 가 단위 없이 적는다). PC(1192px 부터)는 칸 안쪽이 400px 이라 --u 가 1px,
+   칸이 그보다 좁아지는 721~1191px 과 374px 이하에서는 --u 가 칸 안쪽 폭의 1/400 이라 PC 와 같은 범위가 보인다(전에는 좌우가 잘렸다).
+   높이는 PC 의 472px 에 해당하는 118cqw 에 설명 줄 몫 22px 을 더한 값. 그림은 PC 와 같은 범위까지 보이고,
+   글 크기가 그대로인 설명 줄은 그 아래에 칸 폭 전체를 쓰는 한 줄로 놓여 그림의 글자를 가리지 않는다 */
+@supports (width:1cqw){@media (min-width:721px) and (max-width:1191px),(max-width:374px){
+.crop{--u:.25cqw;container-type:inline-size;height:auto}
+.crop::before{content:"";display:block;height:calc(118cqw + 22px)}
+.crop figcaption{right:0;padding-right:0}
+}}
 </style>
 
 </head>
@@ -466,10 +474,10 @@ html{scroll-padding-top:72px}
 </div>
 </section>
 <section class="pano"><figure class="print"><img src="/assets/readride/store/zh-hans/01.webp" alt="文字在同一处 依次出现"><span class="lab" aria-hidden="true">Pl. 01</span></figure><figure class="print"><img src="/assets/readride/store/zh-hans/02.webp" alt="暂停时 前后文随即展开" loading="lazy"><span class="lab" aria-hidden="true">Pl. 02</span></figure><figure class="print"><img src="/assets/readride/store/zh-hans/03.webp" alt="阅读之前 先看已移除的内容" loading="lazy"><span class="lab" aria-hidden="true">Pl. 03</span></figure></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-650px"><img src="/assets/readride/shots/en/01.webp" alt="Get Ready 界面。Taken Out 下，PDF 的页眉和页脚以打开的开关列出，并注明所在的页。" loading="lazy"><figcaption>应用界面放大</figcaption></figure><div><p class="kick">01</p><h2>先给你看去掉了什么</h2><p class="body">添加要读的内容后，Readride 会先整理。它去掉 PDF 的页眉和页码、网页文章里的广告和相关文章列表，并把在句子中间断开的行接起来。去掉的内容全部列在“准备”界面上，任何一项都可以恢复。阅读语言也根据正文自动选择，可以在“准备”界面更改。</p><ul class="pts"><li>去掉页眉、页脚和页码</li><li>接上句子中间断开的行</li><li>去掉的内容可逐项恢复</li></ul></div></section>
-<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-160px"><img src="/assets/readride/shots/en/02.webp" alt="暂停的阅读界面。中间大字显示 The，下方展开前后正文，当前的词带有底色。" loading="lazy"><figcaption>应用界面放大</figcaption></figure><div><p class="kick">02</p><h2>在同一处读，暂停就展开前后文</h2><p class="body">文字一次几个词地出现在屏幕中间的同一个位置，遇到逗号和句末会稍作停顿。分组方式针对 44 种语言分别调整，不用空格分隔的中文、日语和泰语按词切分，阿拉伯语、希伯来语和乌尔都语从右向左显示。暂停时，读到之处的前后正文会展开。点按其中任何一个词，就从那个词接着读。</p><ul class="pts"><li>同一位置，一次几个词</li><li>暂停时展开的前后正文</li><li>从点按的词接着读</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-650"><img src="/assets/readride/shots/en/01.webp" alt="Get Ready 界面。Taken Out 下，PDF 的页眉和页脚以打开的开关列出，并注明所在的页。" loading="lazy"><figcaption>应用界面放大</figcaption></figure><div><p class="kick">01</p><h2>先给你看去掉了什么</h2><p class="body">添加要读的内容后，Readride 会先整理。它去掉 PDF 的页眉和页码、网页文章里的广告和相关文章列表，并把在句子中间断开的行接起来。去掉的内容全部列在“准备”界面上，任何一项都可以恢复。阅读语言也根据正文自动选择，可以在“准备”界面更改。</p><ul class="pts"><li>去掉页眉、页脚和页码</li><li>接上句子中间断开的行</li><li>去掉的内容可逐项恢复</li></ul></div></section>
+<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-160"><img src="/assets/readride/shots/en/02.webp" alt="暂停的阅读界面。中间大字显示 The，下方展开前后正文，当前的词带有底色。" loading="lazy"><figcaption>应用界面放大</figcaption></figure><div><p class="kick">02</p><h2>在同一处读，暂停就展开前后文</h2><p class="body">文字一次几个词地出现在屏幕中间的同一个位置，遇到逗号和句末会稍作停顿。分组方式针对 44 种语言分别调整，不用空格分隔的中文、日语和泰语按词切分，阿拉伯语、希伯来语和乌尔都语从右向左显示。暂停时，读到之处的前后正文会展开。点按其中任何一个词，就从那个词接着读。</p><ul class="pts"><li>同一位置，一次几个词</li><li>暂停时展开的前后正文</li><li>从点按的词接着读</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">03</p><h2>Safari 里的文章，手边的文件</h2><p class="body">在 Safari 中用共享按钮把正在读的文章发送到 Readride，它会只提取文章正文，并在“准备”界面中打开。文本文件（txt、md）、PDF、无 DRM 的 ePub 以及复制的文字也都能添加。</p><ul class="pts"><li>从 Safari 共享的文章</li><li>txt、md、PDF、无 DRM 的 ePub</li><li>粘贴复制的文字</li></ul></div></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-22px;--cw:620px"><img src="/assets/readride/shots/en/04.webp" alt="在 iPad 竖屏上暂停阅读的样子。上方大字显示“The letter”，下方前后的正文展开成两页，左页是文档标题，右页是正在读的段落。" loading="lazy"><figcaption>iPad 画面放大</figcaption></figure><div><p class="kick">04</p><h2>在 iPad 上按大屏幕来排版</h2><p class="body">在 iPad 和折叠屏 iPhone 展开后的宽屏上，书架左边是文档列表，右边显示所选文档停下的位置。读到一半暂停时，前后的正文会像书一样展开成两页。在 iPad 上可以把文件拖到书架里添加，也可以用键盘播放和暂停、在句子间移动、调整速度。</p><ul class="pts"><li>暂停时像书一样展开的两页</li><li>拖到书架里添加文件</li><li>iPad 键盘快捷键</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-22;--cw:620"><img src="/assets/readride/shots/en/04.webp" alt="在 iPad 竖屏上暂停阅读的样子。上方大字显示“The letter”，下方前后的正文展开成两页，左页是文档标题，右页是正在读的段落。" loading="lazy"><figcaption>iPad 画面放大</figcaption></figure><div><p class="kick">04</p><h2>在 iPad 上按大屏幕来排版</h2><p class="body">在 iPad 和折叠屏 iPhone 展开后的宽屏上，书架左边是文档列表，右边显示所选文档停下的位置。读到一半暂停时，前后的正文会像书一样展开成两页。在 iPad 上可以把文件拖到书架里添加，也可以用键盘播放和暂停、在句子间移动、调整速度。</p><ul class="pts"><li>暂停时像书一样展开的两页</li><li>拖到书架里添加文件</li><li>iPad 键盘快捷键</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">05</p><h2>读到的位置和速度</h2><p class="body">Readride 把暂停或关闭时的位置保存为整理后正文中的字符位置，所以改变字号也不会找不到读到哪里。速度按语言分别记住，英语等可在每分钟 100 到 1,000 个词之间选择，中文按每分钟字数选择，逗号和句末的停顿长短有 5 档可选。登录同一 iCloud 账户的设备之间会保持书架、阅读位置和已读内容一致，在一台设备上读到一半的文档，可以在另一台设备上从那里接着读。</p><ul class="chips"><li>精确到字符的阅读位置</li><li>每种语言分别记住的速度</li><li>5 档停顿</li><li>可调字号</li></ul></div></section>
 <section class="pro">
 <p class="kick">Readride Pro</p><h2>文档数量不限，<br>长文用地图看</h2>

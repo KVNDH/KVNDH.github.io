@@ -148,8 +148,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pts{margin-top:28px;border-top:1px solid var(--ln)}
 .pts li{position:relative;padding:13px 0 13px 24px;border-bottom:1px solid var(--ln);font-size:15.5px}
 .pts li::before{content:"";position:absolute;left:3px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--k)}
-.crop{position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
-.crop img{position:absolute;left:50%;top:var(--cy,-200px);width:var(--cw,560px);margin-left:calc(var(--cw,560px) / -2 + var(--cx,0px));border-radius:6px}
+.crop{--u:1px;position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
+.crop img{position:absolute;left:50%;top:calc(var(--cy,-200) * var(--u));width:calc(var(--cw,560) * var(--u));margin-left:calc((var(--cw,560) / -2 + var(--cx,0)) * var(--u));border-radius:6px}
 .crop figcaption{position:absolute;left:0;bottom:0;padding:6px 10px 0 0;background:var(--pl);font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--t2)}
 @media (prefers-color-scheme:dark){.crop{box-shadow:0 0 0 1px var(--ln)}}
 .kit{padding:22px;border:1px solid var(--ln);background:var(--pl)}
@@ -319,8 +319,7 @@ html{scroll-padding-top:72px}
 .body,.card .body{margin-top:12px;font-size:16px}
 .pts{margin-top:20px}
 .pts li{font-size:15px}
-.crop{height:330px;border-width:10px}
-.crop img{top:calc(var(--cy,-200px) * .75);width:calc(var(--cw,560px) * .75);margin-left:calc(var(--cw,560px) * -.375 + var(--cx,0px) * .75)}
+.crop{--u:.75px;height:330px;border-width:10px}
 .kit{padding:12px}
 .kit-b{grid-template-columns:1fr;gap:8px}
 .kit-b li{display:grid;grid-template-columns:40px 1fr;gap:0 14px;align-items:center;padding:14px}
@@ -438,6 +437,15 @@ html{scroll-padding-top:72px}
 .doc .toc a{text-decoration:none}
 /* 8: 폰에서 바닥의 '문의 메일 / 처리방침' 은 '/' 없이 두 줄 */
 @media (max-width:720px){.foot-s p span[aria-hidden]{display:none}.foot-s p a:last-child{display:flex}}
+/* 2026-12-23: 절 그림(.crop). 그림 폭과 자르는 자리는 --u 의 배수(render.py 가 단위 없이 적는다). PC(1192px 부터)는 칸 안쪽이 400px 이라 --u 가 1px,
+   칸이 그보다 좁아지는 721~1191px 과 374px 이하에서는 --u 가 칸 안쪽 폭의 1/400 이라 PC 와 같은 범위가 보인다(전에는 좌우가 잘렸다).
+   높이는 PC 의 472px 에 해당하는 118cqw 에 설명 줄 몫 22px 을 더한 값. 그림은 PC 와 같은 범위까지 보이고,
+   글 크기가 그대로인 설명 줄은 그 아래에 칸 폭 전체를 쓰는 한 줄로 놓여 그림의 글자를 가리지 않는다 */
+@supports (width:1cqw){@media (min-width:721px) and (max-width:1191px),(max-width:374px){
+.crop{--u:.25cqw;container-type:inline-size;height:auto}
+.crop::before{content:"";display:block;height:calc(118cqw + 22px)}
+.crop figcaption{right:0;padding-right:0}
+}}
 </style>
 
 </head>
@@ -466,7 +474,7 @@ html{scroll-padding-top:72px}
 </div>
 </section>
 <section class="pano"><figure class="print"><img src="/assets/dice-master/store/zh-hant/01.webp" alt="和身邊的朋友 一起擲骰"><span class="lab" aria-hidden="true">Pl. 01</span></figure><figure class="print"><img src="/assets/dice-master/store/zh-hant/02.webp" alt="擲出的瞬間 加總已經算好" loading="lazy"><span class="lab" aria-hidden="true">Pl. 02</span></figure><figure class="print"><img src="/assets/dice-master/store/zh-hant/03.webp" alt="10顆骰子一起加總 依顏色分別小計" loading="lazy"><span class="lab" aria-hidden="true">Pl. 03</span></figure></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-80px"><img src="/assets/dice-master/shots/zh-hant/01.webp" alt="合計數字和下方算式的放大圖，上方為面數、骰子數量、進行方式和計算式的標籤。" loading="lazy"><figcaption>App 畫面放大</figcaption></figure><div><p class="kick">01</p><h2>擲完，計算也隨之完成</h2><p class="body">骰子停下後，結果以大字顯示，下方依序排列參與計算的點數。計算式可依遊戲選擇加總、乘積、最大值或最小值。為骰子分別上色後，還會一併給出依顏色劃分的小計。</p><ul class="pts"><li>加總、乘積、最大值等 6 種計算式</li><li>依骰子顏色分的小計</li><li>3D 骰子和 2D 檢視切換</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-80"><img src="/assets/dice-master/shots/zh-hant/01.webp" alt="合計數字和下方算式的放大圖，上方為面數、骰子數量、進行方式和計算式的標籤。" loading="lazy"><figcaption>App 畫面放大</figcaption></figure><div><p class="kick">01</p><h2>擲完，計算也隨之完成</h2><p class="body">骰子停下後，結果以大字顯示，下方依序排列參與計算的點數。計算式可依遊戲選擇加總、乘積、最大值或最小值。為骰子分別上色後，還會一併給出依顏色劃分的小計。</p><ul class="pts"><li>加總、乘積、最大值等 6 種計算式</li><li>依骰子顏色分的小計</li><li>3D 骰子和 2D 檢視切換</li></ul></div></section>
 <section class="feat feat-rev"><div class="feat-vis kit" role="img" aria-label="進行方式一次全部和逐一擲骰，擲骰限制 2 到 20 次，合計限制 1 到 999"><ul class="kit-b kit-b--plain"><li class="on"><b>一次全部</b><small>全部擲完後選擇要鎖定的骰子</small></li><li><b>逐一擲骰</b><small>每擲一次便隨之增加的累計加總</small></li><li><b>合計限制</b><small>超過上限即為爆牌</small></li></ul><div class="kit-r"><p>擲骰限制<b>2 到 20 次</b></p></div><div class="kit-r"><p>合計限制<b>1 到 999</b></p></div></div><div><p class="kick">02</p><h2>規則依遊戲而定</h2><p class="body">面數、骰子數量和進行方式均按遊戲規則設定。在一次全部中，輕點骰子即可將其鎖定，其餘骰子重新擲出。在逐一擲骰中，每擲一次累計加總便隨之增加，超過合計限制則本輪以爆牌結束。設定好的配置可存入我的預設，日後隨時調用。</p><ul class="pts"><li>一次全部和逐一擲骰兩種進行方式</li><li>骰子鎖定和擲骰限制</li><li>合計限制與爆牌</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">03</p><h2>各種遊戲的快速預設</h2><p class="body">桌遊、派對、賭場和桌上角色扮演所用的骰子設定均已內建。點擊快速預設即可立即套用，長按可加入我的預設。花旗骰、骰寶、Farkle 等遊戲每擲一次即給出一次判定。一起擲骰透過同一個 Wi-Fi 或藍牙連接附近的裝置，最多 8 人可在同一房間擲骰。無論誰擲骰，所有人的螢幕上都會顯示相同的骰子。房主開啟暗擲後，大家各自擲骰，公開前看不到別人的骰子。</p><ul class="pts"><li>17 種快速預設</li><li>10 種遊戲的結果判定</li><li>遊戲搜尋和隱藏</li></ul></div><div class="card"><p class="kick">04</p><h2>沿用上次的設定繼續擲骰</h2><p class="body">打開 App，上次的骰子設定依然保留。不需要帳號，沒有網路也能擲骰。在摺疊 iPhone 展開後的寬螢幕上，版面會像在 iPad 上一樣展開。螢幕旁邊有系統邊條時，骰子數按鈕會沿著邊條直向排列。</p><ul class="chips"><li>沒有帳號</li><li>離線可用</li></ul></div></section>
 <section class="pro">

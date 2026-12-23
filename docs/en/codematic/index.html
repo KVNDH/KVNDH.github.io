@@ -148,8 +148,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pts{margin-top:28px;border-top:1px solid var(--ln)}
 .pts li{position:relative;padding:13px 0 13px 24px;border-bottom:1px solid var(--ln);font-size:15.5px}
 .pts li::before{content:"";position:absolute;left:3px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--k)}
-.crop{position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
-.crop img{position:absolute;left:50%;top:var(--cy,-200px);width:var(--cw,560px);margin-left:calc(var(--cw,560px) / -2 + var(--cx,0px));border-radius:6px}
+.crop{--u:1px;position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
+.crop img{position:absolute;left:50%;top:calc(var(--cy,-200) * var(--u));width:calc(var(--cw,560) * var(--u));margin-left:calc((var(--cw,560) / -2 + var(--cx,0)) * var(--u));border-radius:6px}
 .crop figcaption{position:absolute;left:0;bottom:0;padding:6px 10px 0 0;background:var(--pl);font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--t2)}
 @media (prefers-color-scheme:dark){.crop{box-shadow:0 0 0 1px var(--ln)}}
 .kit{padding:22px;border:1px solid var(--ln);background:var(--pl)}
@@ -319,8 +319,7 @@ html{scroll-padding-top:72px}
 .body,.card .body{margin-top:12px;font-size:16px}
 .pts{margin-top:20px}
 .pts li{font-size:15px}
-.crop{height:330px;border-width:10px}
-.crop img{top:calc(var(--cy,-200px) * .75);width:calc(var(--cw,560px) * .75);margin-left:calc(var(--cw,560px) * -.375 + var(--cx,0px) * .75)}
+.crop{--u:.75px;height:330px;border-width:10px}
 .kit{padding:12px}
 .kit-b{grid-template-columns:1fr;gap:8px}
 .kit-b li{display:grid;grid-template-columns:40px 1fr;gap:0 14px;align-items:center;padding:14px}
@@ -438,6 +437,15 @@ html{scroll-padding-top:72px}
 .doc .toc a{text-decoration:none}
 /* 8: 폰에서 바닥의 '문의 메일 / 처리방침' 은 '/' 없이 두 줄 */
 @media (max-width:720px){.foot-s p span[aria-hidden]{display:none}.foot-s p a:last-child{display:flex}}
+/* 2026-12-23: 절 그림(.crop). 그림 폭과 자르는 자리는 --u 의 배수(render.py 가 단위 없이 적는다). PC(1192px 부터)는 칸 안쪽이 400px 이라 --u 가 1px,
+   칸이 그보다 좁아지는 721~1191px 과 374px 이하에서는 --u 가 칸 안쪽 폭의 1/400 이라 PC 와 같은 범위가 보인다(전에는 좌우가 잘렸다).
+   높이는 PC 의 472px 에 해당하는 118cqw 에 설명 줄 몫 22px 을 더한 값. 그림은 PC 와 같은 범위까지 보이고,
+   글 크기가 그대로인 설명 줄은 그 아래에 칸 폭 전체를 쓰는 한 줄로 놓여 그림의 글자를 가리지 않는다 */
+@supports (width:1cqw){@media (min-width:721px) and (max-width:1191px),(max-width:374px){
+.crop{--u:.25cqw;container-type:inline-size;height:auto}
+.crop::before{content:"";display:block;height:calc(118cqw + 22px)}
+.crop figcaption{right:0;padding-right:0}
+}}
 </style>
 
 </head>
@@ -466,8 +474,8 @@ html{scroll-padding-top:72px}
 </div>
 </section>
 <section class="pano"><figure class="print"><img src="/assets/codematic/store/en/01.webp" alt="The card shown after a code is handed out, with the code, a QR code, the time and the recipient."><span class="lab" aria-hidden="true">Pl. 01</span></figure><figure class="print"><img src="/assets/codematic/store/en/02.webp" alt="A roll&#x27;s screen while a code is being issued." loading="lazy"><span class="lab" aria-hidden="true">Pl. 02</span></figure><figure class="print"><img src="/assets/codematic/store/en/03.webp" alt="A roll&#x27;s screen, with the list of rolls and the codes left in each below." loading="lazy"><span class="lab" aria-hidden="true">Pl. 03</span></figure></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-122px;--cx:-14px;--cw:480px"><img src="/assets/codematic/shots/en/01.webp" alt="The New codes screen, with Import CSV file, Paste directly and Issue from App Store Connect in order, and a short note under the first and the last." loading="lazy"><figcaption>Close view of the app</figcaption></figure><div><p class="kick">01</p><h2>Three ways to add codes</h2><p class="body">Import the offer code CSV you download from App Store Connect as it is. Codematic reads the code type and which app the codes are for from the file. Without a file, paste the codes in, and any you have already added are skipped. With an API key added, issue codes in the app and they go straight in.</p><ul class="pts"><li>Import CSV file</li><li>Paste directly</li><li>Duplicates skipped</li></ul></div></section>
-<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-245px"><img src="/assets/codematic/shots/en/02.webp" alt="The card shown after a code is handed out, with the app name, the roll name, the code, a QR code, the time and the recipient." loading="lazy"><figcaption>Close view of the app</figcaption></figure><div><p class="kick">02</p><h2>Tap Issue and the next code is copied</h2><p class="body">The copied code is marked as handed out. Each roll can copy the redeem link, the code, or both. In person, show the card with its QR code, or save it as an image and send it. On the wide screen of a foldable iPhone opened out, the screen splits into two columns, with the card on the left and the guide and buttons on the right.</p><ul class="pts"><li>Code or redeem link copied</li><li>A QR card you can save as an image</li><li>Codes left in each roll</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-122;--cx:-14;--cw:480"><img src="/assets/codematic/shots/en/01.webp" alt="The New codes screen, with Import CSV file, Paste directly and Issue from App Store Connect in order, and a short note under the first and the last." loading="lazy"><figcaption>Close view of the app</figcaption></figure><div><p class="kick">01</p><h2>Three ways to add codes</h2><p class="body">Import the offer code CSV you download from App Store Connect as it is. Codematic reads the code type and which app the codes are for from the file. Without a file, paste the codes in, and any you have already added are skipped. With an API key added, issue codes in the app and they go straight in.</p><ul class="pts"><li>Import CSV file</li><li>Paste directly</li><li>Duplicates skipped</li></ul></div></section>
+<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-245"><img src="/assets/codematic/shots/en/02.webp" alt="The card shown after a code is handed out, with the app name, the roll name, the code, a QR code, the time and the recipient." loading="lazy"><figcaption>Close view of the app</figcaption></figure><div><p class="kick">02</p><h2>Tap Issue and the next code is copied</h2><p class="body">The copied code is marked as handed out. Each roll can copy the redeem link, the code, or both. In person, show the card with its QR code, or save it as an image and send it. On the wide screen of a foldable iPhone opened out, the screen splits into two columns, with the card on the left and the guide and buttons on the right.</p><ul class="pts"><li>Code or redeem link copied</li><li>A QR card you can save as an image</li><li>Codes left in each roll</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">03</p><h2>Who got which code</h2><p class="body">Add the recipient&#x27;s name when you hand a code out, and each code keeps who got it and when. Undo a code handed out by mistake, and export the record as CSV. Rolls and codes are stored in iCloud and show up on other iPhones and iPads signed in to the same Apple Account.</p><ul class="pts"><li>Handed out list and Undo</li><li>Export as CSV</li><li>iCloud sync</li></ul></div><div class="card"><p class="kick">04</p><h2>On iPad, see your rolls and what you handed out together</h2><p class="body">On iPad, the list of rolls sits on the left, and you issue codes from the chosen roll in the middle. On a wide screen, the remaining codes and the handed-out record get their own column on the right; on a narrower one, the handed-out record moves under the list of rolls. When you issue from App Store Connect, apps, products and offers appear side by side for you to pick from.</p><ul class="chips"><li>iPad upright and sideways</li><li>Rolls and handed-out record together</li><li>Apps, products and offers side by side</li></ul></div><div class="card"><p class="kick">05</p><h2>Issue from App Store Connect</h2><p class="body">Add your App Store Connect API key to create offers and issue one-time use codes in the app. Issued codes become a roll right away. Without a key, CSV import and pasting work the same.</p><ul class="pts"><li>One-time use code batches</li><li>Existing batches imported</li><li>New offers</li></ul></div></section>
 <section class="pro">
 <p class="kick">Codematic Pro</p><h2>Connect directly to<br>App Store Connect</h2>

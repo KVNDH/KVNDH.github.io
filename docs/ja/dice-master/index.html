@@ -148,8 +148,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pts{margin-top:28px;border-top:1px solid var(--ln)}
 .pts li{position:relative;padding:13px 0 13px 24px;border-bottom:1px solid var(--ln);font-size:15.5px}
 .pts li::before{content:"";position:absolute;left:3px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--k)}
-.crop{position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
-.crop img{position:absolute;left:50%;top:var(--cy,-200px);width:var(--cw,560px);margin-left:calc(var(--cw,560px) / -2 + var(--cx,0px));border-radius:6px}
+.crop{--u:1px;position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
+.crop img{position:absolute;left:50%;top:calc(var(--cy,-200) * var(--u));width:calc(var(--cw,560) * var(--u));margin-left:calc((var(--cw,560) / -2 + var(--cx,0)) * var(--u));border-radius:6px}
 .crop figcaption{position:absolute;left:0;bottom:0;padding:6px 10px 0 0;background:var(--pl);font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--t2)}
 @media (prefers-color-scheme:dark){.crop{box-shadow:0 0 0 1px var(--ln)}}
 .kit{padding:22px;border:1px solid var(--ln);background:var(--pl)}
@@ -319,8 +319,7 @@ html{scroll-padding-top:72px}
 .body,.card .body{margin-top:12px;font-size:16px}
 .pts{margin-top:20px}
 .pts li{font-size:15px}
-.crop{height:330px;border-width:10px}
-.crop img{top:calc(var(--cy,-200px) * .75);width:calc(var(--cw,560px) * .75);margin-left:calc(var(--cw,560px) * -.375 + var(--cx,0px) * .75)}
+.crop{--u:.75px;height:330px;border-width:10px}
 .kit{padding:12px}
 .kit-b{grid-template-columns:1fr;gap:8px}
 .kit-b li{display:grid;grid-template-columns:40px 1fr;gap:0 14px;align-items:center;padding:14px}
@@ -438,6 +437,15 @@ html{scroll-padding-top:72px}
 .doc .toc a{text-decoration:none}
 /* 8: 폰에서 바닥의 '문의 메일 / 처리방침' 은 '/' 없이 두 줄 */
 @media (max-width:720px){.foot-s p span[aria-hidden]{display:none}.foot-s p a:last-child{display:flex}}
+/* 2026-12-23: 절 그림(.crop). 그림 폭과 자르는 자리는 --u 의 배수(render.py 가 단위 없이 적는다). PC(1192px 부터)는 칸 안쪽이 400px 이라 --u 가 1px,
+   칸이 그보다 좁아지는 721~1191px 과 374px 이하에서는 --u 가 칸 안쪽 폭의 1/400 이라 PC 와 같은 범위가 보인다(전에는 좌우가 잘렸다).
+   높이는 PC 의 472px 에 해당하는 118cqw 에 설명 줄 몫 22px 을 더한 값. 그림은 PC 와 같은 범위까지 보이고,
+   글 크기가 그대로인 설명 줄은 그 아래에 칸 폭 전체를 쓰는 한 줄로 놓여 그림의 글자를 가리지 않는다 */
+@supports (width:1cqw){@media (min-width:721px) and (max-width:1191px),(max-width:374px){
+.crop{--u:.25cqw;container-type:inline-size;height:auto}
+.crop::before{content:"";display:block;height:calc(118cqw + 22px)}
+.crop figcaption{right:0;padding-right:0}
+}}
 </style>
 
 </head>
@@ -466,7 +474,7 @@ html{scroll-padding-top:72px}
 </div>
 </section>
 <section class="pano"><figure class="print"><img src="/assets/dice-master/store/ja/01.webp" alt="近くの友だちと みんなで振ります"><span class="lab" aria-hidden="true">Pl. 01</span></figure><figure class="print"><img src="/assets/dice-master/store/ja/02.webp" alt="振った瞬間に 合計が出ます" loading="lazy"><span class="lab" aria-hidden="true">Pl. 02</span></figure><figure class="print"><img src="/assets/dice-master/store/ja/03.webp" alt="ダイス10個を合計し カラー別に小計します" loading="lazy"><span class="lab" aria-hidden="true">Pl. 03</span></figure></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-80px"><img src="/assets/dice-master/shots/ja/01.webp" alt="合計の数字と、その下の計算の中身の拡大。上には面数、ダイス数、進め方、計算式のチップが並んでいます。" loading="lazy"><figcaption>アプリ画面の拡大</figcaption></figure><div><p class="kick">01</p><h2>振れば計算が終わります</h2><p class="body">サイコロが止まると結果が大きく出て、その下に計算に使った目が順に並びます。計算式は合計、積、最大値、最小値からゲームに合うものを選びます。サイコロにカラーを分けて塗ると、カラー別の小計も一緒に出ます。</p><ul class="pts"><li>合計、積、最大値など計算式6種類</li><li>カラー別の小計の表示</li><li>3D のサイコロと 2D 表示の切り替え</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-80"><img src="/assets/dice-master/shots/ja/01.webp" alt="合計の数字と、その下の計算の中身の拡大。上には面数、ダイス数、進め方、計算式のチップが並んでいます。" loading="lazy"><figcaption>アプリ画面の拡大</figcaption></figure><div><p class="kick">01</p><h2>振れば計算が終わります</h2><p class="body">サイコロが止まると結果が大きく出て、その下に計算に使った目が順に並びます。計算式は合計、積、最大値、最小値からゲームに合うものを選びます。サイコロにカラーを分けて塗ると、カラー別の小計も一緒に出ます。</p><ul class="pts"><li>合計、積、最大値など計算式6種類</li><li>カラー別の小計の表示</li><li>3D のサイコロと 2D 表示の切り替え</li></ul></div></section>
 <section class="feat feat-rev"><div class="feat-vis kit" role="img" aria-label="進め方の一括と順番に、ロール回数制限2〜20回、合計制限1〜999"><ul class="kit-b kit-b--plain"><li class="on"><b>一括</b><small>まとめて振ってから選んでロック</small></li><li><b>順番に</b><small>振るたびに積み上がる累計</small></li><li><b>合計制限</b><small>上限を超えるとバースト</small></li></ul><div class="kit-r"><p>ロール回数制限<b>2〜20回</b></p></div><div class="kit-r"><p>合計制限<b>1〜999</b></p></div></div><div><p class="kick">02</p><h2>ルールはゲームに合わせます</h2><p class="body">面数とダイス数、進め方をゲームの決まりどおりに設定します。一括では、サイコロをタップしてロックし、残りだけを振り直します。順番にでは、振るたびに累計が積み上がり、合計制限を超えるとバーストで終わります。決めた設定はマイプリセットに保存して呼び出します。</p><ul class="pts"><li>一括と順番にの二つの進め方</li><li>サイコロのロックとロール回数制限</li><li>合計制限とバースト</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">03</p><h2>ゲームごとのクイックプリセットが入っています</h2><p class="body">ボードゲーム、パーティー、カジノ、TRPG で使うサイコロの組み合わせが入っています。クイックプリセットはタップするとすぐ適用され、長押しでマイプリセットに追加できます。クラップス、シックボー、ファークルのようなゲームは、振るたびに結果を判定します。みんなで振るでは、同じ Wi-Fi か Bluetooth で近くの端末をつなぎ、最大8人が同じルームで振れます。誰が振っても全員の画面に同じサイコロが表示され、ホストが伏せて振るをオンにすると各自で振り、公開までは他の人のサイコロが見えません。</p><ul class="pts"><li>クイックプリセット17種類</li><li>10のゲームの判定</li><li>ゲーム検索と非表示</li></ul></div><div class="card"><p class="kick">04</p><h2>前の設定のまま続けて振れます</h2><p class="body">アプリを開くと、前回のサイコロの設定がそのまま残っています。アカウントなしで使え、インターネットが切れていても振れます。折りたたみ式の iPhone を開いた広い画面では、iPad と同じように広いレイアウトになります。画面の横にシステムの帯があるときは、ダイス数のボタンがその帯に縦に並びます。</p><ul class="chips"><li>アカウントなし</li><li>オフラインで利用</li></ul></div></section>
 <section class="pro">

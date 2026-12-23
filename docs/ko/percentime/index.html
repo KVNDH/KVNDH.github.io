@@ -148,8 +148,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pts{margin-top:28px;border-top:1px solid var(--ln)}
 .pts li{position:relative;padding:13px 0 13px 24px;border-bottom:1px solid var(--ln);font-size:15.5px}
 .pts li::before{content:"";position:absolute;left:3px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--k)}
-.crop{position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
-.crop img{position:absolute;left:50%;top:var(--cy,-200px);width:var(--cw,560px);margin-left:calc(var(--cw,560px) / -2 + var(--cx,0px));border-radius:6px}
+.crop{--u:1px;position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
+.crop img{position:absolute;left:50%;top:calc(var(--cy,-200) * var(--u));width:calc(var(--cw,560) * var(--u));margin-left:calc((var(--cw,560) / -2 + var(--cx,0)) * var(--u));border-radius:6px}
 .crop figcaption{position:absolute;left:0;bottom:0;padding:6px 10px 0 0;background:var(--pl);font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--t2)}
 @media (prefers-color-scheme:dark){.crop{box-shadow:0 0 0 1px var(--ln)}}
 .kit{padding:22px;border:1px solid var(--ln);background:var(--pl)}
@@ -319,8 +319,7 @@ html{scroll-padding-top:72px}
 .body,.card .body{margin-top:12px;font-size:16px}
 .pts{margin-top:20px}
 .pts li{font-size:15px}
-.crop{height:330px;border-width:10px}
-.crop img{top:calc(var(--cy,-200px) * .75);width:calc(var(--cw,560px) * .75);margin-left:calc(var(--cw,560px) * -.375 + var(--cx,0px) * .75)}
+.crop{--u:.75px;height:330px;border-width:10px}
 .kit{padding:12px}
 .kit-b{grid-template-columns:1fr;gap:8px}
 .kit-b li{display:grid;grid-template-columns:40px 1fr;gap:0 14px;align-items:center;padding:14px}
@@ -438,6 +437,15 @@ html{scroll-padding-top:72px}
 .doc .toc a{text-decoration:none}
 /* 8: 폰에서 바닥의 '문의 메일 / 처리방침' 은 '/' 없이 두 줄 */
 @media (max-width:720px){.foot-s p span[aria-hidden]{display:none}.foot-s p a:last-child{display:flex}}
+/* 2026-12-23: 절 그림(.crop). 그림 폭과 자르는 자리는 --u 의 배수(render.py 가 단위 없이 적는다). PC(1192px 부터)는 칸 안쪽이 400px 이라 --u 가 1px,
+   칸이 그보다 좁아지는 721~1191px 과 374px 이하에서는 --u 가 칸 안쪽 폭의 1/400 이라 PC 와 같은 범위가 보인다(전에는 좌우가 잘렸다).
+   높이는 PC 의 472px 에 해당하는 118cqw 에 설명 줄 몫 22px 을 더한 값. 그림은 PC 와 같은 범위까지 보이고,
+   글 크기가 그대로인 설명 줄은 그 아래에 칸 폭 전체를 쓰는 한 줄로 놓여 그림의 글자를 가리지 않는다 */
+@supports (width:1cqw){@media (min-width:721px) and (max-width:1191px),(max-width:374px){
+.crop{--u:.25cqw;container-type:inline-size;height:auto}
+.crop::before{content:"";display:block;height:calc(118cqw + 22px)}
+.crop figcaption{right:0;padding-right:0}
+}}
 </style>
 
 </head>
@@ -470,7 +478,7 @@ html{scroll-padding-top:72px}
 <section class="feat feat-rev"><div class="feat-vis kit" role="img" aria-label="칸의 세 가지 상태와 구간마다 다른 칸 수"><ul class="kit-b kit-b--plain"><li><b>지나온 칸</b><small>지나간 시간</small></li><li class="on"><b>지금 칸</b><small>현재 진행 중인 칸</small></li><li><b>남은 칸</b><small>남은 시간</small></li></ul><div class="kit-r"><p>하루<b>시간 24칸</b></p><div class="cells"><i class="past"></i><i class="past"></i><i class="past"></i><i class="past"></i><i class="past"></i><i class="past"></i><i class="past"></i><i class="past"></i><i class="past"></i><i class="on"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i></div></div><div class="kit-r"><p>올해<b>달 12칸</b></p><div class="cells"><i class="past"></i><i class="past"></i><i class="past"></i><i class="past"></i><i class="past"></i><i class="past"></i><i class="on"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i></div></div></div><div><p class="kick">02</p><h2>구간을 칸으로 끊어 봅니다</h2><p class="body">진행 상황을 한눈에 알 수 있도록 구간을 한 단계 아래 단위로 나눠 표시합니다. 하루는 시간 24칸, 이번 주는 날 7칸, 이번 분기는 주 14칸, 올해는 달 12칸입니다. 달력에 딱 떨어지지 않는 구간은 단위를 묶어 나눕니다.</p><ul class="pts"><li>한 단계 아래 단위로 끊은 칸</li><li>기간에 맞춘 퍼센트 소수 자릿수</li><li>칸으로 두른 고리 하나로 보는 전체 화면</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">03</p><h2>잠금 화면에서 바로 봅니다</h2><p class="body">잠금 화면 위젯 셋과 홈 화면 위젯 셋이 있고 여러 구간을 한 번에 보여 주는 쌓임 위젯이 따로 있습니다. 어느 크기든 타이머 이름이 함께 들어가 무엇의 퍼센트인지 알 수 있습니다. 타이머 위젯을 길게 눌러 여는 위젯 편집에서 &#x27;가장 최근 타이머&#x27;를 고르면 가장 최근에 만든 타이머를 따라 보여 줍니다. 대기 화면(StandBy)에서도 같은 위젯을 큼직하게 봅니다. iPhone에서 앱을 가로로 돌리면 검은 바탕에 고리와 큰 퍼센트가 뜨는 화면으로 바뀝니다. 퍼센트 숫자가 바뀌는 바로 그 순간에 다시 그리므로 정오에는 하루가 정확히 50퍼센트입니다.</p><ul class="pts"><li>잠금 화면 원형, 직사각형, 한 줄</li><li>홈 화면 소형, 중형, 대형</li><li>퍼센트가 바뀌는 순간에 맞춘 갱신</li></ul></div><div class="card"><p class="kick">04</p><h2>읽는 방법을 고릅니다</h2><p class="body">같은 구간을 여러 방법으로 읽습니다. 전체 화면에서 아래 숫자를 누르면 선택한 표현 방식이 차례로 바뀝니다. 가운데 큰 글자는 누를 때마다 진행률, 남은 시간, 지난 시간으로 바뀝니다. 남은 시간은 구간이 진행되는 동안에만 나옵니다. 진행률 소수 자릿수는 0부터 6까지 늘어선 칸을 한 번 눌러 정합니다. 한 자리까지는 그대로 쓰고 둘째 자리부터는 Pro입니다.</p><ul class="chips"><li>년 개월 일 시:분:초</li><li>소수 하나로</li><li>진행률 퍼센트</li><li>보름달, 주말, 봄, 생일 횟수 (Pro)</li></ul></div></section>
 <section class="feat"><div class="feat-vis kit" role="img" aria-label="말한 한 줄이 시작과 목표로 바뀌는 세 가지 예와 지금부터 휠의 길이"><ul class="kit-b kit-b--plain"><li><b>2시까지</b><small>지금 이후 가장 가까운 2시까지</small></li><li><b>3시간</b><small>지금부터 3시간 뒤까지</small></li><li class="on"><b>회의 1시간 30분</b><small>이름은 회의, 길이는 1시간 30분</small></li></ul><div class="kit-r"><p>지금부터 휠<b>1분~23시간 59분</b></p></div></div><div><p class="kick">05</p><h2>말하면 시작과 목표가 채워집니다</h2><p class="body">새 타이머 화면 오른쪽 위의 세 가닥 아이콘을 누르면 바로 듣습니다. &#x27;2시까지&#x27;, &#x27;3시간&#x27;, &#x27;회의 1시간 30분&#x27;처럼 말하고 나면 인식한 내용으로 시작, 목표, 이름 칸이 채워집니다. 저장 버튼은 직접 눌러 주세요. 이 아이콘은 Apple 음성 인식이 없는 11개 언어를 뺀 모든 앱 언어에서 나옵니다.</p><p class="body">손으로 정할 때는 &#x27;지금부터&#x27;와 &#x27;시작과 목표&#x27; 가운데 고릅니다. &#x27;지금부터&#x27;는 시간과 분 휠만 돌리고 저장하는 순간부터 셉니다. 이름을 비워 두면 &#x27;타이머 1&#x27;, &#x27;타이머 2&#x27;처럼 번호가 붙습니다.</p><p class="body">제어 센터나 잠금 화면 아래 단추 자리, 동작 버튼에 &#x27;말로 타이머 만들기&#x27; 단추를 두면 누르는 즉시 앱이 새 타이머 화면으로 열리며 바로 듣습니다. 단축어 앱의 &#x27;타이머 만들기&#x27; 동작에 &#x27;금요일 오후 6시까지&#x27;처럼 적어 넣으면 앱을 열지 않고 타이머가 만들어집니다.</p><ul class="pts"><li>말 한 줄로 채우는 시작, 목표, 이름</li><li>시간과 분만 돌리는 지금부터 휠</li><li>비워 둔 이름에 붙는 타이머 번호</li></ul></div></section>
-<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:0px;--cw:420px"><img src="/assets/percentime/shots/ko/06.webp" alt="iPad 세로 화면의 첫 화면. &#x27;지금 어디까지&#x27; 아래로 오늘, 이번 달, 올해, 2020년대가, 그 아래로 &#x27;근무시간&#x27;, &#x27;50살이 되는 해&#x27; 같은 타이머가 한 줄씩 나옵니다. 줄마다 오른쪽에 퍼센트가, 아래에 각진 칸 줄이 있습니다." loading="lazy"><figcaption>iPad 화면 확대</figcaption></figure><div><p class="kick">06</p><h2>iPad에서는 넓은 화면에 맞춰 더 자세히 봅니다</h2><p class="body">iPad 화면이나 접는 iPhone을 펼친 넓은 화면에서는 첫 화면의 타이머가 카드 대신 한 줄씩 나오고 줄마다 큰 퍼센트와 각진 칸 줄이 함께 보입니다. 전체 화면에서는 고리 옆이나 아래에 칸을 한 단계 더 잘게 나눈 줄이 쌓입니다. 올해라면 달마다 그달의 날이 한 줄을 이룹니다. 더 보기 메뉴에서 StandBy를 고르면 검은 바탕의 큰 화면으로 바뀝니다. iPad에서는 새 타이머의 시작과 목표를 나란히 놓고 정할 수 있습니다.</p><ul class="pts"><li>iPad 세로와 가로 지원</li><li>한 줄씩 나오는 타이머와 각진 칸</li><li>고리 옆에 쌓이는 잘게 나눈 칸</li></ul></div></section>
+<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:0;--cw:420"><img src="/assets/percentime/shots/ko/06.webp" alt="iPad 세로 화면의 첫 화면. &#x27;지금 어디까지&#x27; 아래로 오늘, 이번 달, 올해, 2020년대가, 그 아래로 &#x27;근무시간&#x27;, &#x27;50살이 되는 해&#x27; 같은 타이머가 한 줄씩 나옵니다. 줄마다 오른쪽에 퍼센트가, 아래에 각진 칸 줄이 있습니다." loading="lazy"><figcaption>iPad 화면 확대</figcaption></figure><div><p class="kick">06</p><h2>iPad에서는 넓은 화면에 맞춰 더 자세히 봅니다</h2><p class="body">iPad 화면이나 접는 iPhone을 펼친 넓은 화면에서는 첫 화면의 타이머가 카드 대신 한 줄씩 나오고 줄마다 큰 퍼센트와 각진 칸 줄이 함께 보입니다. 전체 화면에서는 고리 옆이나 아래에 칸을 한 단계 더 잘게 나눈 줄이 쌓입니다. 올해라면 달마다 그달의 날이 한 줄을 이룹니다. 더 보기 메뉴에서 StandBy를 고르면 검은 바탕의 큰 화면으로 바뀝니다. iPad에서는 새 타이머의 시작과 목표를 나란히 놓고 정할 수 있습니다.</p><ul class="pts"><li>iPad 세로와 가로 지원</li><li>한 줄씩 나오는 타이머와 각진 칸</li><li>고리 옆에 쌓이는 잘게 나눈 칸</li></ul></div></section>
 <section class="pro">
 <p class="kick">Percentime Pro</p><h2>개수 제한 없는 타이머, 반복, 삶의 단위,<br>그리고 구간 알림이 열립니다</h2>
 <ul class="chk chk-pro"><li>요일마다 다른 시각 (월~목 9시~18시, 금 9시~15시), 이런 타이머 1개는 무료</li><li>개수 제한 없는 타이머 (직접 만드는 타이머는 3개까지)</li><li>매일, 매주, 매달, 매년 다시 시작되는 반복 타이머</li><li>삶의 단위: 보름달, 주말, 봄, 생일</li><li>소수점 둘째 자리부터 여섯째 자리까지</li><li>25, 50, 75, 100 퍼센트 달성 시 구간 알림</li></ul>

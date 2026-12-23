@@ -184,11 +184,11 @@ class AppPageTest(unittest.TestCase):
         crop = self.site.copy[("demo", "ko")]["sections"][0]["visual"]
         self.assertNotIn("style=", render.render_app(self.site, "ko", "demo").split("feat-vis crop")[1][:40])
         crop["focus"] = "-10px"
-        self.assertIn('<figure class="feat-vis crop" style="--cy:-10px">', render.render_app(self.site, "ko", "demo"))
+        self.assertIn('<figure class="feat-vis crop" style="--cy:-10">', render.render_app(self.site, "ko", "demo"))
         crop["focusX"] = "26px"
-        self.assertIn('style="--cy:-10px;--cx:26px"', render.render_app(self.site, "ko", "demo"))
+        self.assertIn('style="--cy:-10;--cx:26"', render.render_app(self.site, "ko", "demo"))
         del crop["focus"]
-        self.assertIn('style="--cx:26px"', render.render_app(self.site, "ko", "demo"))
+        self.assertIn('style="--cx:26"', render.render_app(self.site, "ko", "demo"))
 
     def test_glyph_svg_is_inlined_when_present(self):
         folder = self.site.root / "assets" / "demo" / "glyphs"

@@ -148,8 +148,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pts{margin-top:28px;border-top:1px solid var(--ln)}
 .pts li{position:relative;padding:13px 0 13px 24px;border-bottom:1px solid var(--ln);font-size:15.5px}
 .pts li::before{content:"";position:absolute;left:3px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--k)}
-.crop{position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
-.crop img{position:absolute;left:50%;top:var(--cy,-200px);width:var(--cw,560px);margin-left:calc(var(--cw,560px) / -2 + var(--cx,0px));border-radius:6px}
+.crop{--u:1px;position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
+.crop img{position:absolute;left:50%;top:calc(var(--cy,-200) * var(--u));width:calc(var(--cw,560) * var(--u));margin-left:calc((var(--cw,560) / -2 + var(--cx,0)) * var(--u));border-radius:6px}
 .crop figcaption{position:absolute;left:0;bottom:0;padding:6px 10px 0 0;background:var(--pl);font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--t2)}
 @media (prefers-color-scheme:dark){.crop{box-shadow:0 0 0 1px var(--ln)}}
 .kit{padding:22px;border:1px solid var(--ln);background:var(--pl)}
@@ -319,8 +319,7 @@ html{scroll-padding-top:72px}
 .body,.card .body{margin-top:12px;font-size:16px}
 .pts{margin-top:20px}
 .pts li{font-size:15px}
-.crop{height:330px;border-width:10px}
-.crop img{top:calc(var(--cy,-200px) * .75);width:calc(var(--cw,560px) * .75);margin-left:calc(var(--cw,560px) * -.375 + var(--cx,0px) * .75)}
+.crop{--u:.75px;height:330px;border-width:10px}
 .kit{padding:12px}
 .kit-b{grid-template-columns:1fr;gap:8px}
 .kit-b li{display:grid;grid-template-columns:40px 1fr;gap:0 14px;align-items:center;padding:14px}
@@ -438,6 +437,15 @@ html{scroll-padding-top:72px}
 .doc .toc a{text-decoration:none}
 /* 8: 폰에서 바닥의 '문의 메일 / 처리방침' 은 '/' 없이 두 줄 */
 @media (max-width:720px){.foot-s p span[aria-hidden]{display:none}.foot-s p a:last-child{display:flex}}
+/* 2026-12-23: 절 그림(.crop). 그림 폭과 자르는 자리는 --u 의 배수(render.py 가 단위 없이 적는다). PC(1192px 부터)는 칸 안쪽이 400px 이라 --u 가 1px,
+   칸이 그보다 좁아지는 721~1191px 과 374px 이하에서는 --u 가 칸 안쪽 폭의 1/400 이라 PC 와 같은 범위가 보인다(전에는 좌우가 잘렸다).
+   높이는 PC 의 472px 에 해당하는 118cqw 에 설명 줄 몫 22px 을 더한 값. 그림은 PC 와 같은 범위까지 보이고,
+   글 크기가 그대로인 설명 줄은 그 아래에 칸 폭 전체를 쓰는 한 줄로 놓여 그림의 글자를 가리지 않는다 */
+@supports (width:1cqw){@media (min-width:721px) and (max-width:1191px),(max-width:374px){
+.crop{--u:.25cqw;container-type:inline-size;height:auto}
+.crop::before{content:"";display:block;height:calc(118cqw + 22px)}
+.crop figcaption{right:0;padding-right:0}
+}}
 </style>
 
 </head>
@@ -466,11 +474,11 @@ html{scroll-padding-top:72px}
 </div>
 </section>
 <section class="pano"><figure class="print"><img src="/assets/set-and-burn/shots/ko/01.webp" alt="Set &amp; Burn 운동 화면. 구간 이름과 남은 시간이 큰 숫자로 뜨고 아래에 라운드 번호와 전체 남은 시간이 있습니다. 검은 먹 면은 남은 시간만큼 아래로 내려가 있습니다. 라운드 점 줄의 지금 자리에는 작은 불씨 캐릭터가 있습니다."><span class="lab" aria-hidden="true">Pl. 01</span></figure><figure class="print"><img src="/assets/set-and-burn/shots/ko/02.webp" alt="" loading="lazy"><span class="lab" aria-hidden="true">Pl. 02</span></figure><figure class="print"><img src="/assets/set-and-burn/shots/ko/03.webp" alt="" loading="lazy"><span class="lab" aria-hidden="true">Pl. 03</span></figure></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-280px;--cx:70px"><img src="/assets/set-and-burn/shots/ko/03.webp" alt="운동 편집 화면. 맨 위에 전체 시간과 구간 줄이 있고 아래에 운동 시간, 라운드, 휴식, 세트 줄이 차례로 있습니다." loading="lazy"><figcaption>앱 화면 확대</figcaption></figure><div><p class="kick">01</p><h2>운동 구성을 원하는 대로 정합니다</h2><p class="body">운동 시간과 라운드를 정하고 휴식, 세트, 뛴 수 집계 스위치로 구성을 고릅니다. 준비와 쿨다운도 넣을 수 있습니다. 전체 시간과 구간 순서는 편집 화면 위에 보입니다. 바꾼 값은 위 막대의 &#x27;저장&#x27;을 눌러야 운동에 들어가고, &#x27;취소&#x27;를 누르면 바꾸기 전 그대로 남습니다. Pro가 있으면 운동과 휴식 길이를 라운드마다 늘리거나 줄일 수도 있습니다.</p><ul class="pts"><li>운동 시간과 라운드</li><li>라운드 사이 휴식과 세트</li><li>준비와 쿨다운</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-280;--cx:70"><img src="/assets/set-and-burn/shots/ko/03.webp" alt="운동 편집 화면. 맨 위에 전체 시간과 구간 줄이 있고 아래에 운동 시간, 라운드, 휴식, 세트 줄이 차례로 있습니다." loading="lazy"><figcaption>앱 화면 확대</figcaption></figure><div><p class="kick">01</p><h2>운동 구성을 원하는 대로 정합니다</h2><p class="body">운동 시간과 라운드를 정하고 휴식, 세트, 뛴 수 집계 스위치로 구성을 고릅니다. 준비와 쿨다운도 넣을 수 있습니다. 전체 시간과 구간 순서는 편집 화면 위에 보입니다. 바꾼 값은 위 막대의 &#x27;저장&#x27;을 눌러야 운동에 들어가고, &#x27;취소&#x27;를 누르면 바꾸기 전 그대로 남습니다. Pro가 있으면 운동과 휴식 길이를 라운드마다 늘리거나 줄일 수도 있습니다.</p><ul class="pts"><li>운동 시간과 라운드</li><li>라운드 사이 휴식과 세트</li><li>준비와 쿨다운</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">02</p><h2>화면을 보지 않아도 소리로 알려 줍니다</h2><p class="body">운동과 휴식이 바뀔 때마다 신호 소리와 음성으로 알리고 두 번째 라운드부터는 몇 라운드인지도 읽어 줍니다. 뛴 수를 집계하는 운동에서는 100회마다 지금까지 뛴 수를 음성으로 안내합니다. 신호 소리 14개는 앱에 들어 있고, 음성 안내는 기기에 있는 iOS 음성이 읽습니다. 화면이 꺼져도 시계는 멈추지 않습니다. 듣던 음악도 멈추지 않고 함께 재생됩니다. 타이머가 도는 동안에는 다이나믹 아일랜드와 잠금 화면에 지금 구간과 남은 시간이 나옵니다.</p><ul class="pts"><li>구간 신호와 음성 안내</li><li>화면이 꺼져도 멈추지 않는 시계</li><li>듣던 음악과 함께 재생</li></ul></div><div class="card"><p class="kick">03</p><h2>멀리서도 구간이 보입니다</h2><p class="body">운동하는 동안은 화면이 반전되고 쉬는 동안은 원래대로 돌아옵니다. 먹 수위가 켜져 있으면 운동과 휴식 동안 먹 면이 남은 시간만큼 위에서 내려갑니다. 밝은 화면과 어두운 화면, 세로와 가로를 지원합니다. 운동 구간의 시간은 누적 운동 시간 하나에 계속 더해집니다. 라운드 점 줄에서는 작은 불씨 캐릭터가 지금 라운드를 가리키고, 끝 화면에도 나옵니다.</p><ul class="chips"><li>계정 없음</li><li>세로와 가로</li><li>밝은 화면과 어두운 화면</li></ul></div></section>
-<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-230px;--cw:620px"><img src="/assets/set-and-burn/shots/ko/04.webp" alt="iPad 세로 화면의 운동 구간. 남은 시간 00:08이 큰 숫자로 뜨고 그 아래에 다음 구간이 적혀 있습니다. 화면 아래쪽은 검은 먹 면이고, 그 안에 라운드 2 / 8과 라운드 점 줄이 있습니다." loading="lazy"><figcaption>iPad 화면 확대</figcaption></figure><div><p class="kick">04</p><h2>iPad에서는 남은 시간을 크게 봅니다</h2><p class="body">iPad에서는 남은 시간과 먹 수위, 라운드 점 줄이 화면 가운데에 크게 놓여 멀리서도 잘 보입니다. 세로와 가로를 모두 지원하고, 운동 목록과 설정은 화면 가운데 카드로 열립니다. 접는 iPhone은 겉 화면과 펼친 화면 모두에서 쓸 수 있습니다.</p><ul class="pts"><li>iPad 세로와 가로 지원</li><li>접는 iPhone 겉 화면과 펼친 화면</li><li>좁은 창에서는 iPhone 배치</li></ul></div></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:12px;--cw:400px"><img src="/assets/set-and-burn/shots/ko/05.webp" alt="Apple Watch 운동 화면. 위에 운동과 라운드 1 / 8이 있고, 가운데에 남은 시간 00:13이 크게 뜹니다. 그 아래에 지금 구간 막대, 다음 구간 휴식 00:10, 이전, 일시정지, 다음 버튼이 있습니다." loading="lazy"><figcaption>Apple Watch 화면</figcaption></figure><div><p class="kick">05</p><h2>Apple Watch로도 운동합니다</h2><p class="body">Apple Watch 앱에서 저장해 둔 운동이나 묶음을 골라 iPhone 없이 시작합니다. iPhone에서 시작하면 워치도 같은 운동을 함께 진행하고, 어느 기기에서 멈추거나 넘겨도 두 기기가 같이 맞춰집니다. 운동과 휴식이 바뀔 때는 진동으로 알려 줍니다. 워치에서 운동한 시간은 iPhone의 누적 운동 시간에 더해지고, 건강 앱 접근을 허용하면 끝난 운동이 건강 앱에 저장됩니다.</p><ul class="pts"><li>iPhone 없이 시작과 조작</li><li>iPhone과 함께 진행</li><li>진동 알림과 건강 앱 저장</li></ul></div></section>
-<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-60px;--cx:0px;--cw:390px"><img src="/assets/set-and-burn/shots/ko/02.webp" alt="뛴 수 집계 화면. 남은 횟수가 큰 숫자로 뜨고 그 아래에 어느 기기로 집계하는지와 다음 구간이 적혀 있습니다." loading="lazy"><figcaption>앱 화면 확대</figcaption></figure><div><p class="kick">06</p><h2>뛴 수를 집계합니다</h2><p class="body">&#x27;뛴 수 집계&#x27;를 켜면 에어팟이나 iPhone의 움직임으로 줄넘기 뛴 수와 달리기 걸음 수를 집계합니다. 에어팟과 iPhone 가운데 어느 쪽으로 집계할지는 앱이 고릅니다. 줄 한 바퀴에 두 번 뛴다면 운동 편집에서 &#x27;줄 한 바퀴에 두 번 뛰기&#x27;를 켜면 됩니다. 종료 기준을 횟수로 정하면 그 횟수만큼 뛰었을 때 라운드가 끝납니다.</p><ul class="pts"><li>줄넘기 뛴 수와 달리기 걸음 수</li><li>시간이나 횟수로 끝내기</li><li>움직임 센서가 있는 에어팟이나 iPhone</li></ul></div></section>
+<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-230;--cw:620"><img src="/assets/set-and-burn/shots/ko/04.webp" alt="iPad 세로 화면의 운동 구간. 남은 시간 00:08이 큰 숫자로 뜨고 그 아래에 다음 구간이 적혀 있습니다. 화면 아래쪽은 검은 먹 면이고, 그 안에 라운드 2 / 8과 라운드 점 줄이 있습니다." loading="lazy"><figcaption>iPad 화면 확대</figcaption></figure><div><p class="kick">04</p><h2>iPad에서는 남은 시간을 크게 봅니다</h2><p class="body">iPad에서는 남은 시간과 먹 수위, 라운드 점 줄이 화면 가운데에 크게 놓여 멀리서도 잘 보입니다. 세로와 가로를 모두 지원하고, 운동 목록과 설정은 화면 가운데 카드로 열립니다. 접는 iPhone은 겉 화면과 펼친 화면 모두에서 쓸 수 있습니다.</p><ul class="pts"><li>iPad 세로와 가로 지원</li><li>접는 iPhone 겉 화면과 펼친 화면</li><li>좁은 창에서는 iPhone 배치</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:12;--cw:400"><img src="/assets/set-and-burn/shots/ko/05.webp" alt="Apple Watch 운동 화면. 위에 운동과 라운드 1 / 8이 있고, 가운데에 남은 시간 00:13이 크게 뜹니다. 그 아래에 지금 구간 막대, 다음 구간 휴식 00:10, 이전, 일시정지, 다음 버튼이 있습니다." loading="lazy"><figcaption>Apple Watch 화면</figcaption></figure><div><p class="kick">05</p><h2>Apple Watch로도 운동합니다</h2><p class="body">Apple Watch 앱에서 저장해 둔 운동이나 묶음을 골라 iPhone 없이 시작합니다. iPhone에서 시작하면 워치도 같은 운동을 함께 진행하고, 어느 기기에서 멈추거나 넘겨도 두 기기가 같이 맞춰집니다. 운동과 휴식이 바뀔 때는 진동으로 알려 줍니다. 워치에서 운동한 시간은 iPhone의 누적 운동 시간에 더해지고, 건강 앱 접근을 허용하면 끝난 운동이 건강 앱에 저장됩니다.</p><ul class="pts"><li>iPhone 없이 시작과 조작</li><li>iPhone과 함께 진행</li><li>진동 알림과 건강 앱 저장</li></ul></div></section>
+<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-60;--cx:0;--cw:390"><img src="/assets/set-and-burn/shots/ko/02.webp" alt="뛴 수 집계 화면. 남은 횟수가 큰 숫자로 뜨고 그 아래에 어느 기기로 집계하는지와 다음 구간이 적혀 있습니다." loading="lazy"><figcaption>앱 화면 확대</figcaption></figure><div><p class="kick">06</p><h2>뛴 수를 집계합니다</h2><p class="body">&#x27;뛴 수 집계&#x27;를 켜면 에어팟이나 iPhone의 움직임으로 줄넘기 뛴 수와 달리기 걸음 수를 집계합니다. 에어팟과 iPhone 가운데 어느 쪽으로 집계할지는 앱이 고릅니다. 줄 한 바퀴에 두 번 뛴다면 운동 편집에서 &#x27;줄 한 바퀴에 두 번 뛰기&#x27;를 켜면 됩니다. 종료 기준을 횟수로 정하면 그 횟수만큼 뛰었을 때 라운드가 끝납니다.</p><ul class="pts"><li>줄넘기 뛴 수와 달리기 걸음 수</li><li>시간이나 횟수로 끝내기</li><li>움직임 센서가 있는 에어팟이나 iPhone</li></ul></div></section>
 <section class="pro">
 <p class="kick">Set &amp; Burn Pro</p><h2>운동을 여러 개 만들어 잇고,<br>광고를 끕니다</h2>
 <ul class="chk chk-pro"><li>운동 개수 제한 해제 (처음에는 1개까지)</li><li>여러 운동을 차례로 잇는 운동 묶음</li><li>라운드마다 시간 조절</li><li>끝 화면과 운동 목록의 배너 광고 끄기</li><li>가족 공유 지원</li></ul>

@@ -148,8 +148,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pts{margin-top:28px;border-top:1px solid var(--ln)}
 .pts li{position:relative;padding:13px 0 13px 24px;border-bottom:1px solid var(--ln);font-size:15.5px}
 .pts li::before{content:"";position:absolute;left:3px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--k)}
-.crop{position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
-.crop img{position:absolute;left:50%;top:var(--cy,-200px);width:var(--cw,560px);margin-left:calc(var(--cw,560px) / -2 + var(--cx,0px));border-radius:6px}
+.crop{--u:1px;position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
+.crop img{position:absolute;left:50%;top:calc(var(--cy,-200) * var(--u));width:calc(var(--cw,560) * var(--u));margin-left:calc((var(--cw,560) / -2 + var(--cx,0)) * var(--u));border-radius:6px}
 .crop figcaption{position:absolute;left:0;bottom:0;padding:6px 10px 0 0;background:var(--pl);font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--t2)}
 @media (prefers-color-scheme:dark){.crop{box-shadow:0 0 0 1px var(--ln)}}
 .kit{padding:22px;border:1px solid var(--ln);background:var(--pl)}
@@ -319,8 +319,7 @@ html{scroll-padding-top:72px}
 .body,.card .body{margin-top:12px;font-size:16px}
 .pts{margin-top:20px}
 .pts li{font-size:15px}
-.crop{height:330px;border-width:10px}
-.crop img{top:calc(var(--cy,-200px) * .75);width:calc(var(--cw,560px) * .75);margin-left:calc(var(--cw,560px) * -.375 + var(--cx,0px) * .75)}
+.crop{--u:.75px;height:330px;border-width:10px}
 .kit{padding:12px}
 .kit-b{grid-template-columns:1fr;gap:8px}
 .kit-b li{display:grid;grid-template-columns:40px 1fr;gap:0 14px;align-items:center;padding:14px}
@@ -438,6 +437,15 @@ html{scroll-padding-top:72px}
 .doc .toc a{text-decoration:none}
 /* 8: 폰에서 바닥의 '문의 메일 / 처리방침' 은 '/' 없이 두 줄 */
 @media (max-width:720px){.foot-s p span[aria-hidden]{display:none}.foot-s p a:last-child{display:flex}}
+/* 2026-12-23: 절 그림(.crop). 그림 폭과 자르는 자리는 --u 의 배수(render.py 가 단위 없이 적는다). PC(1192px 부터)는 칸 안쪽이 400px 이라 --u 가 1px,
+   칸이 그보다 좁아지는 721~1191px 과 374px 이하에서는 --u 가 칸 안쪽 폭의 1/400 이라 PC 와 같은 범위가 보인다(전에는 좌우가 잘렸다).
+   높이는 PC 의 472px 에 해당하는 118cqw 에 설명 줄 몫 22px 을 더한 값. 그림은 PC 와 같은 범위까지 보이고,
+   글 크기가 그대로인 설명 줄은 그 아래에 칸 폭 전체를 쓰는 한 줄로 놓여 그림의 글자를 가리지 않는다 */
+@supports (width:1cqw){@media (min-width:721px) and (max-width:1191px),(max-width:374px){
+.crop{--u:.25cqw;container-type:inline-size;height:auto}
+.crop::before{content:"";display:block;height:calc(118cqw + 22px)}
+.crop figcaption{right:0;padding-right:0}
+}}
 </style>
 
 </head>
@@ -466,8 +474,8 @@ html{scroll-padding-top:72px}
 </div>
 </section>
 <section class="pano"><figure class="print"><img src="/assets/life-tyde/store/zh-hans/01.webp" alt="只留下重要时刻 连成一条线"><span class="lab" aria-hidden="true">Pl. 01</span></figure><figure class="print"><img src="/assets/life-tyde/store/zh-hans/02.webp" alt="选一个标签 串起一部编年史" loading="lazy"><span class="lab" aria-hidden="true">Pl. 02</span></figure><figure class="print"><img src="/assets/life-tyde/store/zh-hans/03.webp" alt="过往的记录 一页一页回顾" loading="lazy"><span class="lab" aria-hidden="true">Pl. 03</span></figure></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-370px;--cx:28px"><img src="/assets/life-tyde/shots/zh-hans/01.webp" alt="时间轴放大后的样子，每一行依次是年份、月和日、年龄、标题和备注，标记过的结婚和搬进新婚的家是红色。" loading="lazy"><figcaption>App 画面放大</figcaption></figure><div><p class="kick">01</p><h2>只留下要紧的时刻</h2><p class="body">人生里的事情按年份排在一条线上。有年份和标题就成了一条记录，月、日和备注等想起来再补。挑出重要的时刻加上标记，它们会留着红点和红色标题。点一下记录里的备注，就能直接编辑这条备注。给记录加上照片后，标记过的记录会在备注下方显示一张大图，其他记录则在右端显示小图。点时间轴右下角的 + 按钮，就能马上写一条新记录。</p><ul class="pts"><li>每条记录旁的年龄或经过年数</li><li>每个有记录的年份一行“那时的世界”</li><li>未来日程的提醒和重复</li></ul></div></section>
-<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-150px;--cx:30px"><img src="/assets/life-tyde/shots/zh-hans/02.webp" alt="#人生 的标签编年史，最上面是记录数和年份跨度，记录从出生排到搬进新婚的家。" loading="lazy"><figcaption>标签编年史</figcaption></figure><div><p class="kick">02</p><h2>一个话题标签，一部编年史</h2><p class="body">给记录加上 #学校、#工作这样的话题标签。在标签筛选里只选一个标签，再点编年史，标签编年史就打开了，只有带这个标签的记录从最早排到最近。最上面写着记录条数和跨过的年数。在设置的标签里可以添加、重命名、合并和删除标签。点画面上方的放大镜打开搜索，就能在标题、备注和标签名里找词，点一下结果就跳到那条记录。按标签筛选时，标签按钮会填成红色。</p><ul class="pts"><li>标签筛选和仅标记的视图</li><li>根据已有标签给出的建议</li><li>聚焦搜索</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-370;--cx:28"><img src="/assets/life-tyde/shots/zh-hans/01.webp" alt="时间轴放大后的样子，每一行依次是年份、月和日、年龄、标题和备注，标记过的结婚和搬进新婚的家是红色。" loading="lazy"><figcaption>App 画面放大</figcaption></figure><div><p class="kick">01</p><h2>只留下要紧的时刻</h2><p class="body">人生里的事情按年份排在一条线上。有年份和标题就成了一条记录，月、日和备注等想起来再补。挑出重要的时刻加上标记，它们会留着红点和红色标题。点一下记录里的备注，就能直接编辑这条备注。给记录加上照片后，标记过的记录会在备注下方显示一张大图，其他记录则在右端显示小图。点时间轴右下角的 + 按钮，就能马上写一条新记录。</p><ul class="pts"><li>每条记录旁的年龄或经过年数</li><li>每个有记录的年份一行“那时的世界”</li><li>未来日程的提醒和重复</li></ul></div></section>
+<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-150;--cx:30"><img src="/assets/life-tyde/shots/zh-hans/02.webp" alt="#人生 的标签编年史，最上面是记录数和年份跨度，记录从出生排到搬进新婚的家。" loading="lazy"><figcaption>标签编年史</figcaption></figure><div><p class="kick">02</p><h2>一个话题标签，一部编年史</h2><p class="body">给记录加上 #学校、#工作这样的话题标签。在标签筛选里只选一个标签，再点编年史，标签编年史就打开了，只有带这个标签的记录从最早排到最近。最上面写着记录条数和跨过的年数。在设置的标签里可以添加、重命名、合并和删除标签。点画面上方的放大镜打开搜索，就能在标题、备注和标签名里找词，点一下结果就跳到那条记录。按标签筛选时，标签按钮会填成红色。</p><ul class="pts"><li>标签筛选和仅标记的视图</li><li>根据已有标签给出的建议</li><li>聚焦搜索</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">03</p><h2>把走过的日子再看一遍</h2><p class="body">回顾从最早的记录开始，一条一条往下翻。人生地图把所有记录摊在年和月的格子上，并排对照把两条时间轴按同样的年龄或同一年对齐。在 iPhone 和 iPad 上，并排对照还能用同一个标签筛选两条时间轴，并导出为 PDF。有 2 条以上时间轴时，点画面上方的标题就能直接切换。</p><div class="play" aria-hidden="true"><b></b><i></i><span>回顾</span></div><ul class="pts"><li>自动翻到下一条记录</li><li>那年今日卡片和小组件</li><li>与附近设备交换编年史</li></ul></div><div class="card"><p class="kick">04</p><h2>打开就能写</h2><p class="body">不用建账户。记录存在 App 里，打开 iCloud 同步，同一个账户的 iPhone、iPad 和 Mac 就都接得上。长按记录可以打开编辑和标记菜单，在 iPad 和 Mac 上右键点按也能打开，还可以用键盘快捷键跳到上一年或下一年。在 iPadOS 26 以上的 iPad 和 Mac 上，正在编辑的记录的标记、日期、标签命令也放在菜单栏的编辑菜单里。在折叠 iPhone 展开后的宽屏上，文字会像在 iPad 上一样放大，时间轴正文放在中间。合上或展开时，正在看的记录会留在原处。</p><ul class="chips"><li>没有账户</li><li>iCloud 同步</li><li>CSV 备份</li></ul></div></section>
 <section class="pro">
 <p class="kick">Life Tyde Pro</p><h2>把记录的地方放宽，<br>再装订成一本书</h2>

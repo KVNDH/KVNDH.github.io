@@ -148,8 +148,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pts{margin-top:28px;border-top:1px solid var(--ln)}
 .pts li{position:relative;padding:13px 0 13px 24px;border-bottom:1px solid var(--ln);font-size:15.5px}
 .pts li::before{content:"";position:absolute;left:3px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--k)}
-.crop{position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
-.crop img{position:absolute;left:50%;top:var(--cy,-200px);width:var(--cw,560px);margin-left:calc(var(--cw,560px) / -2 + var(--cx,0px));border-radius:6px}
+.crop{--u:1px;position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
+.crop img{position:absolute;left:50%;top:calc(var(--cy,-200) * var(--u));width:calc(var(--cw,560) * var(--u));margin-left:calc((var(--cw,560) / -2 + var(--cx,0)) * var(--u));border-radius:6px}
 .crop figcaption{position:absolute;left:0;bottom:0;padding:6px 10px 0 0;background:var(--pl);font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--t2)}
 @media (prefers-color-scheme:dark){.crop{box-shadow:0 0 0 1px var(--ln)}}
 .kit{padding:22px;border:1px solid var(--ln);background:var(--pl)}
@@ -319,8 +319,7 @@ html{scroll-padding-top:72px}
 .body,.card .body{margin-top:12px;font-size:16px}
 .pts{margin-top:20px}
 .pts li{font-size:15px}
-.crop{height:330px;border-width:10px}
-.crop img{top:calc(var(--cy,-200px) * .75);width:calc(var(--cw,560px) * .75);margin-left:calc(var(--cw,560px) * -.375 + var(--cx,0px) * .75)}
+.crop{--u:.75px;height:330px;border-width:10px}
 .kit{padding:12px}
 .kit-b{grid-template-columns:1fr;gap:8px}
 .kit-b li{display:grid;grid-template-columns:40px 1fr;gap:0 14px;align-items:center;padding:14px}
@@ -438,6 +437,15 @@ html{scroll-padding-top:72px}
 .doc .toc a{text-decoration:none}
 /* 8: 폰에서 바닥의 '문의 메일 / 처리방침' 은 '/' 없이 두 줄 */
 @media (max-width:720px){.foot-s p span[aria-hidden]{display:none}.foot-s p a:last-child{display:flex}}
+/* 2026-12-23: 절 그림(.crop). 그림 폭과 자르는 자리는 --u 의 배수(render.py 가 단위 없이 적는다). PC(1192px 부터)는 칸 안쪽이 400px 이라 --u 가 1px,
+   칸이 그보다 좁아지는 721~1191px 과 374px 이하에서는 --u 가 칸 안쪽 폭의 1/400 이라 PC 와 같은 범위가 보인다(전에는 좌우가 잘렸다).
+   높이는 PC 의 472px 에 해당하는 118cqw 에 설명 줄 몫 22px 을 더한 값. 그림은 PC 와 같은 범위까지 보이고,
+   글 크기가 그대로인 설명 줄은 그 아래에 칸 폭 전체를 쓰는 한 줄로 놓여 그림의 글자를 가리지 않는다 */
+@supports (width:1cqw){@media (min-width:721px) and (max-width:1191px),(max-width:374px){
+.crop{--u:.25cqw;container-type:inline-size;height:auto}
+.crop::before{content:"";display:block;height:calc(118cqw + 22px)}
+.crop figcaption{right:0;padding-right:0}
+}}
 </style>
 
 </head>
@@ -466,8 +474,8 @@ html{scroll-padding-top:72px}
 </div>
 </section>
 <section class="pano"><figure class="print"><img src="/assets/codematic/store/de/01.webp" alt="Die Karte nach dem Weitergeben eines Codes, mit Code, QR-Code, Zeitpunkt und Empfänger."><span class="lab" aria-hidden="true">Pl. 01</span></figure><figure class="print"><img src="/assets/codematic/store/de/02.webp" alt="Der Bildschirm eines Stapels, während ein Code ausgegeben wird." loading="lazy"><span class="lab" aria-hidden="true">Pl. 02</span></figure><figure class="print"><img src="/assets/codematic/store/de/03.webp" alt="Der Bildschirm eines Stapels, unten die Liste der Stapel mit den jeweils verbleibenden Codes." loading="lazy"><span class="lab" aria-hidden="true">Pl. 03</span></figure></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-122px;--cx:-14px;--cw:480px"><img src="/assets/codematic/shots/en/01.webp" alt="Der Bildschirm „New codes“ zum Hinzufügen von Codes, untereinander „Import CSV file“, „Paste directly“ und „Issue from App Store Connect“." loading="lazy"><figcaption>Nahansicht der App</figcaption></figure><div><p class="kick">01</p><h2>Drei Wege, Codes hinzuzufügen</h2><p class="body">Importieren Sie die CSV-Datei mit Angebotscodes, die Sie in App Store Connect laden, so wie sie ist. Codematic liest aus der Datei, um welche Art von Codes es geht und zu welcher App sie gehören. Ohne Datei fügen Sie die Codes als Text ein, dabei werden schon vorhandene Codes übersprungen. Mit einem API-Schlüssel erstellen Sie Codes in der App und übernehmen sie direkt.</p><ul class="pts"><li>„CSV-Datei importieren“</li><li>„Direkt einsetzen“</li><li>Vorhandene Codes übersprungen</li></ul></div></section>
-<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-245px"><img src="/assets/codematic/shots/en/02.webp" alt="Die Karte nach dem Weitergeben eines Codes mit App-Name, Name des Stapels, Code, QR-Code, Zeitpunkt und Empfänger." loading="lazy"><figcaption>Nahansicht der App</figcaption></figure><div><p class="kick">02</p><h2>Auf „Ausstellen“ tippen, und der nächste Code ist kopiert</h2><p class="body">Der kopierte Code wird als verteilt markiert. Für jeden Stapel, in der App „Code-Set“ genannt, legen Sie fest, ob der Einlöse-Link, der Code oder beides kopiert wird. Bei einem Treffen zeigen Sie die Karte mit dem QR-Code oder sichern sie als Bild und senden sie. Auf dem breiten Bildschirm eines aufgeklappten faltbaren iPhone teilt sich die Ansicht in zwei Spalten, links die Karte, rechts Hinweise und Tasten.</p><ul class="pts"><li>Code oder Einlöse-Link kopiert</li><li>QR-Karte, als Bild zu sichern</li><li>Verbleibende Codes je Stapel</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-122;--cx:-14;--cw:480"><img src="/assets/codematic/shots/en/01.webp" alt="Der Bildschirm „New codes“ zum Hinzufügen von Codes, untereinander „Import CSV file“, „Paste directly“ und „Issue from App Store Connect“." loading="lazy"><figcaption>Nahansicht der App</figcaption></figure><div><p class="kick">01</p><h2>Drei Wege, Codes hinzuzufügen</h2><p class="body">Importieren Sie die CSV-Datei mit Angebotscodes, die Sie in App Store Connect laden, so wie sie ist. Codematic liest aus der Datei, um welche Art von Codes es geht und zu welcher App sie gehören. Ohne Datei fügen Sie die Codes als Text ein, dabei werden schon vorhandene Codes übersprungen. Mit einem API-Schlüssel erstellen Sie Codes in der App und übernehmen sie direkt.</p><ul class="pts"><li>„CSV-Datei importieren“</li><li>„Direkt einsetzen“</li><li>Vorhandene Codes übersprungen</li></ul></div></section>
+<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-245"><img src="/assets/codematic/shots/en/02.webp" alt="Die Karte nach dem Weitergeben eines Codes mit App-Name, Name des Stapels, Code, QR-Code, Zeitpunkt und Empfänger." loading="lazy"><figcaption>Nahansicht der App</figcaption></figure><div><p class="kick">02</p><h2>Auf „Ausstellen“ tippen, und der nächste Code ist kopiert</h2><p class="body">Der kopierte Code wird als verteilt markiert. Für jeden Stapel, in der App „Code-Set“ genannt, legen Sie fest, ob der Einlöse-Link, der Code oder beides kopiert wird. Bei einem Treffen zeigen Sie die Karte mit dem QR-Code oder sichern sie als Bild und senden sie. Auf dem breiten Bildschirm eines aufgeklappten faltbaren iPhone teilt sich die Ansicht in zwei Spalten, links die Karte, rechts Hinweise und Tasten.</p><ul class="pts"><li>Code oder Einlöse-Link kopiert</li><li>QR-Karte, als Bild zu sichern</li><li>Verbleibende Codes je Stapel</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">03</p><h2>Wer welchen Code bekommen hat</h2><p class="body">Tragen Sie beim Weitergeben den Namen des Empfängers ein, dann hält jeder Code fest, wer ihn wann bekommen hat. Einen versehentlich verteilten Code widerrufen Sie, und den Verlauf exportieren Sie als CSV. Stapel und Codes liegen in iCloud und erscheinen auf anderen iPhones und iPads, die mit demselben Apple Account angemeldet sind.</p><ul class="pts"><li>Verlauf und Widerrufen</li><li>CSV-Export</li><li>iCloud-Synchronisierung</li></ul></div><div class="card"><p class="kick">04</p><h2>Auf dem iPad sehen Sie Stapel und Verlauf zusammen</h2><p class="body">Auf dem iPad steht links die Liste der Stapel, in der Mitte geben Sie Codes aus dem gewählten Stapel aus. Auf einem breiten Bildschirm haben die übrigen Codes und der Verlauf der weitergegebenen Codes rechts eine eigene Spalte, auf einem schmaleren rückt der Verlauf unter die Stapelliste. Beim Ausgeben aus App Store Connect stehen Apps, Produkte und Angebote nebeneinander zur Auswahl.</p><ul class="chips"><li>iPad hoch und quer</li><li>Stapel und Verlauf zusammen</li><li>Apps, Produkte und Angebote nebeneinander</li></ul></div><div class="card"><p class="kick">05</p><h2>Codes über App Store Connect erstellen</h2><p class="body">Mit Ihrem API-Schlüssel für App Store Connect erstellen Sie Angebote und Einmalcodes direkt in der App. Erstellte Codes werden sofort zu einem Stapel. Ohne Schlüssel funktionieren CSV-Import und Einfügen genauso.</p><ul class="pts"><li>Einmalcodes in der App erstellt</li><li>Bereits erstellte Codes importiert</li><li>Neue Angebote</li></ul></div></section>
 <section class="pro">
 <p class="kick">Codematic Pro</p><h2>Direkt mit<br>App Store Connect verbinden</h2>

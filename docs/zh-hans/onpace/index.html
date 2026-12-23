@@ -148,8 +148,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pts{margin-top:28px;border-top:1px solid var(--ln)}
 .pts li{position:relative;padding:13px 0 13px 24px;border-bottom:1px solid var(--ln);font-size:15.5px}
 .pts li::before{content:"";position:absolute;left:3px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--k)}
-.crop{position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
-.crop img{position:absolute;left:50%;top:var(--cy,-200px);width:var(--cw,560px);margin-left:calc(var(--cw,560px) / -2 + var(--cx,0px));border-radius:6px}
+.crop{--u:1px;position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
+.crop img{position:absolute;left:50%;top:calc(var(--cy,-200) * var(--u));width:calc(var(--cw,560) * var(--u));margin-left:calc((var(--cw,560) / -2 + var(--cx,0)) * var(--u));border-radius:6px}
 .crop figcaption{position:absolute;left:0;bottom:0;padding:6px 10px 0 0;background:var(--pl);font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--t2)}
 @media (prefers-color-scheme:dark){.crop{box-shadow:0 0 0 1px var(--ln)}}
 .kit{padding:22px;border:1px solid var(--ln);background:var(--pl)}
@@ -319,8 +319,7 @@ html{scroll-padding-top:72px}
 .body,.card .body{margin-top:12px;font-size:16px}
 .pts{margin-top:20px}
 .pts li{font-size:15px}
-.crop{height:330px;border-width:10px}
-.crop img{top:calc(var(--cy,-200px) * .75);width:calc(var(--cw,560px) * .75);margin-left:calc(var(--cw,560px) * -.375 + var(--cx,0px) * .75)}
+.crop{--u:.75px;height:330px;border-width:10px}
 .kit{padding:12px}
 .kit-b{grid-template-columns:1fr;gap:8px}
 .kit-b li{display:grid;grid-template-columns:40px 1fr;gap:0 14px;align-items:center;padding:14px}
@@ -438,6 +437,15 @@ html{scroll-padding-top:72px}
 .doc .toc a{text-decoration:none}
 /* 8: 폰에서 바닥의 '문의 메일 / 처리방침' 은 '/' 없이 두 줄 */
 @media (max-width:720px){.foot-s p span[aria-hidden]{display:none}.foot-s p a:last-child{display:flex}}
+/* 2026-12-23: 절 그림(.crop). 그림 폭과 자르는 자리는 --u 의 배수(render.py 가 단위 없이 적는다). PC(1192px 부터)는 칸 안쪽이 400px 이라 --u 가 1px,
+   칸이 그보다 좁아지는 721~1191px 과 374px 이하에서는 --u 가 칸 안쪽 폭의 1/400 이라 PC 와 같은 범위가 보인다(전에는 좌우가 잘렸다).
+   높이는 PC 의 472px 에 해당하는 118cqw 에 설명 줄 몫 22px 을 더한 값. 그림은 PC 와 같은 범위까지 보이고,
+   글 크기가 그대로인 설명 줄은 그 아래에 칸 폭 전체를 쓰는 한 줄로 놓여 그림의 글자를 가리지 않는다 */
+@supports (width:1cqw){@media (min-width:721px) and (max-width:1191px),(max-width:374px){
+.crop{--u:.25cqw;container-type:inline-size;height:auto}
+.crop::before{content:"";display:block;height:calc(118cqw + 22px)}
+.crop figcaption{right:0;padding-right:0}
+}}
 </style>
 
 </head>
@@ -466,8 +474,8 @@ html{scroll-padding-top:72px}
 </div>
 </section>
 <section class="pano"><figure class="print"><img src="/assets/onpace/store/en/01.webp" alt="See how late you are at every checkpoint"><span class="lab" aria-hidden="true">Pl. 01</span></figure><figure class="print"><img src="/assets/onpace/store/en/02.webp" alt="Set a time and a window for each checkpoint" loading="lazy"><span class="lab" aria-hidden="true">Pl. 02</span></figure><figure class="print"><img src="/assets/onpace/store/en/03.webp" alt="Find the route and drop checkpoints" loading="lazy"><span class="lab" aria-hidden="true">Pl. 03</span></figure></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-250px"><img src="/assets/onpace/shots/zh-hans/01.webp" alt="出行画面。与计划的差距用大号数字显示，旁边是下一个检查点、时间窗口和预计到达时间。" loading="lazy"><figcaption>应用界面放大</figcaption></figure><div><p class="kick">01</p><h2>每个检查点慢了几分钟</h2><p class="body">把路上几个地点平时经过的时间设好：出门、街角、公交站、公司。出发后，OnPace 会把你现在的位置与计划中应到的位置对比，用大号数字显示快了或慢了几分几秒。它不负责导航，只告诉你要不要加快脚步。朝设为“提前无妨”的检查点或车辆发车的站点步行时，会用“时间充裕”、“时间较紧”这样的一行告诉你按现在的步速能否按时到达。记录多了以后，下一个检查点的预计到达时间会参考星期和出发时间相近的日子里各路段的用时。</p><ul class="pts"><li>以分和秒显示的领先与落后</li><li>下一个检查点及通过时间</li><li>预计到达时间</li></ul></div></section>
-<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-250px"><img src="/assets/onpace/shots/zh-hans/02.webp" alt="路线画面。路线名称下方的地图上，显示路线和按顺序编号的检查点。" loading="lazy"><figcaption>应用界面放大</figcaption></figure><div><p class="kick">02</p><h2>路线从地图来，或者走一趟来</h2><p class="body">选好出发地和目的地，Apple 地图就会找出步行或驾车路线，较长的路段会自动放上检查点。像公司班车这样地图上找不到的路线，走一趟就能生成。停留过的地方和上下车的地方会留作检查点的候选。没有自己命名的检查点会以附近的车站或道路命名。乘坐公交或地铁的路段可以单独设定。</p><ul class="pts"><li>步行和驾车路线</li><li>根据实际出行生成的路线</li><li>每个检查点独立的时间窗口</li><li>公交和地铁路段</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-250"><img src="/assets/onpace/shots/zh-hans/01.webp" alt="出行画面。与计划的差距用大号数字显示，旁边是下一个检查点、时间窗口和预计到达时间。" loading="lazy"><figcaption>应用界面放大</figcaption></figure><div><p class="kick">01</p><h2>每个检查点慢了几分钟</h2><p class="body">把路上几个地点平时经过的时间设好：出门、街角、公交站、公司。出发后，OnPace 会把你现在的位置与计划中应到的位置对比，用大号数字显示快了或慢了几分几秒。它不负责导航，只告诉你要不要加快脚步。朝设为“提前无妨”的检查点或车辆发车的站点步行时，会用“时间充裕”、“时间较紧”这样的一行告诉你按现在的步速能否按时到达。记录多了以后，下一个检查点的预计到达时间会参考星期和出发时间相近的日子里各路段的用时。</p><ul class="pts"><li>以分和秒显示的领先与落后</li><li>下一个检查点及通过时间</li><li>预计到达时间</li></ul></div></section>
+<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-250"><img src="/assets/onpace/shots/zh-hans/02.webp" alt="路线画面。路线名称下方的地图上，显示路线和按顺序编号的检查点。" loading="lazy"><figcaption>应用界面放大</figcaption></figure><div><p class="kick">02</p><h2>路线从地图来，或者走一趟来</h2><p class="body">选好出发地和目的地，Apple 地图就会找出步行或驾车路线，较长的路段会自动放上检查点。像公司班车这样地图上找不到的路线，走一趟就能生成。停留过的地方和上下车的地方会留作检查点的候选。没有自己命名的检查点会以附近的车站或道路命名。乘坐公交或地铁的路段可以单独设定。</p><ul class="pts"><li>步行和驾车路线</li><li>根据实际出行生成的路线</li><li>每个检查点独立的时间窗口</li><li>公交和地铁路段</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">03</p><h2>不用掏出手机</h2><p class="body">到了出门的时间，为路线打开的出发提醒就会响起，点一下即可用这条路线启动。出行途中，锁定屏幕卡片和灵动岛会显示差距和下一个检查点。Apple Watch 的智能叠放和 CarPlay 上也会以小卡片显示。晚了会在 5 分钟内每晚 1 分钟响一次提示音，晚几分钟就响几个音，只听声音就知道晚了多久。提前时不会出声。打开 App，或不指定路线从控制中心、Siri 启动时，会自动选出符合当前时段的路线。到达 2 分钟后自动停止。</p><ul class="pts"><li>每条路线各自的出发提醒</li><li>锁定屏幕卡片和灵动岛</li><li>每晚 1 分钟响一次的提示音</li><li>从控制中心和 Siri 启动</li></ul></div><div class="card"><p class="kick">04</p><h2>在 iPad 上，地图和检查点显示得更大</h2><p class="body">在 iPad 和可折叠 iPhone 展开后的宽屏上，行程画面中间是大号数字，两侧是下一个节点和预计到达时间。下方的轨迹标出节点名称，地图占满屏幕宽度。路线画面分成列表和地图两页，可以一边看地图一边修改检查点。</p><ul class="chips"><li>iPad 竖屏和横屏</li><li>标有节点名称的轨迹</li><li>列表和地图并排的路线画面</li></ul></div><div class="card"><p class="kick">05</p><h2>用出行记录来调整</h2><p class="body">每走一趟，实际用时就多一条记录。路段用时从实际出发的那一刻算起，出发晚了会单独计算。因为出发晚而迟到的日子，不会建议你提前出发，而是直接说明原因。OnPace 根据最近记录的中位数，用图钉编号指出总是迟到的检查点或太紧的路段并建议调整，也会告诉你哪些路段在特定星期或出发时间更费时。主屏幕的“你的上一次行程”会显示出发晚了多少和路上用了多久。准时出发却仍比计划多花了时间时，用这一次的记录把出发时间提前，所有人都能使用。</p><ul class="chips"><li>最近记录的中位数</li><li>总是迟到的检查点</li><li>太紧的路段</li><li>星期与出发时间</li></ul></div></section>
 <section class="pro">
 <p class="kick">OnPace Pro</p><h2>路线数量不限，<br>用出行记录调整时间，按星期设定</h2>

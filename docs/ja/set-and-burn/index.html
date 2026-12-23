@@ -148,8 +148,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pts{margin-top:28px;border-top:1px solid var(--ln)}
 .pts li{position:relative;padding:13px 0 13px 24px;border-bottom:1px solid var(--ln);font-size:15.5px}
 .pts li::before{content:"";position:absolute;left:3px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--k)}
-.crop{position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
-.crop img{position:absolute;left:50%;top:var(--cy,-200px);width:var(--cw,560px);margin-left:calc(var(--cw,560px) / -2 + var(--cx,0px));border-radius:6px}
+.crop{--u:1px;position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
+.crop img{position:absolute;left:50%;top:calc(var(--cy,-200) * var(--u));width:calc(var(--cw,560) * var(--u));margin-left:calc((var(--cw,560) / -2 + var(--cx,0)) * var(--u));border-radius:6px}
 .crop figcaption{position:absolute;left:0;bottom:0;padding:6px 10px 0 0;background:var(--pl);font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--t2)}
 @media (prefers-color-scheme:dark){.crop{box-shadow:0 0 0 1px var(--ln)}}
 .kit{padding:22px;border:1px solid var(--ln);background:var(--pl)}
@@ -319,8 +319,7 @@ html{scroll-padding-top:72px}
 .body,.card .body{margin-top:12px;font-size:16px}
 .pts{margin-top:20px}
 .pts li{font-size:15px}
-.crop{height:330px;border-width:10px}
-.crop img{top:calc(var(--cy,-200px) * .75);width:calc(var(--cw,560px) * .75);margin-left:calc(var(--cw,560px) * -.375 + var(--cx,0px) * .75)}
+.crop{--u:.75px;height:330px;border-width:10px}
 .kit{padding:12px}
 .kit-b{grid-template-columns:1fr;gap:8px}
 .kit-b li{display:grid;grid-template-columns:40px 1fr;gap:0 14px;align-items:center;padding:14px}
@@ -438,6 +437,15 @@ html{scroll-padding-top:72px}
 .doc .toc a{text-decoration:none}
 /* 8: 폰에서 바닥의 '문의 메일 / 처리방침' 은 '/' 없이 두 줄 */
 @media (max-width:720px){.foot-s p span[aria-hidden]{display:none}.foot-s p a:last-child{display:flex}}
+/* 2026-12-23: 절 그림(.crop). 그림 폭과 자르는 자리는 --u 의 배수(render.py 가 단위 없이 적는다). PC(1192px 부터)는 칸 안쪽이 400px 이라 --u 가 1px,
+   칸이 그보다 좁아지는 721~1191px 과 374px 이하에서는 --u 가 칸 안쪽 폭의 1/400 이라 PC 와 같은 범위가 보인다(전에는 좌우가 잘렸다).
+   높이는 PC 의 472px 에 해당하는 118cqw 에 설명 줄 몫 22px 을 더한 값. 그림은 PC 와 같은 범위까지 보이고,
+   글 크기가 그대로인 설명 줄은 그 아래에 칸 폭 전체를 쓰는 한 줄로 놓여 그림의 글자를 가리지 않는다 */
+@supports (width:1cqw){@media (min-width:721px) and (max-width:1191px),(max-width:374px){
+.crop{--u:.25cqw;container-type:inline-size;height:auto}
+.crop::before{content:"";display:block;height:calc(118cqw + 22px)}
+.crop figcaption{right:0;padding-right:0}
+}}
 </style>
 
 </head>
@@ -466,11 +474,11 @@ html{scroll-padding-top:72px}
 </div>
 </section>
 <section class="pano"><figure class="print"><img src="/assets/set-and-burn/shots/en/01.webp" alt="Set &amp; Burn のワークアウト画面。区間の名前と残り時間が大きな数字で表示され、その下にラウンド番号と全体の残り時間があります。黒いインクの面は、残り時間に合わせて下がっています。今のラウンドの点には、小さな火の粉のキャラクターがいます。"><span class="lab" aria-hidden="true">Pl. 01</span></figure><figure class="print"><img src="/assets/set-and-burn/shots/en/02.webp" alt="" loading="lazy"><span class="lab" aria-hidden="true">Pl. 02</span></figure><figure class="print"><img src="/assets/set-and-burn/shots/en/03.webp" alt="" loading="lazy"><span class="lab" aria-hidden="true">Pl. 03</span></figure></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-280px;--cx:70px"><img src="/assets/set-and-burn/shots/en/03.webp" alt="ワークアウト編集画面。上に全体の時間と区間の帯があり、その下に運動時間、ラウンド、休憩、セットの行が並んでいます。" loading="lazy"><figcaption>アプリ画面の拡大</figcaption></figure><div><p class="kick">01</p><h2>ひとつのワークアウトを、自分の形に</h2><p class="body">運動時間とラウンドを決めて、「休憩」、「セット」、「ジャンプカウント」の三つのスイッチでワークアウトの形を選びます。ウォームアップとクールダウンも入れられます。全体の時間と区間の順番は編集画面の上に表示されます。変えた値は上のバーの「保存」を押すとワークアウトに入り、「キャンセル」を押すと元のままです。Pro があれば、運動と休憩の長さをラウンドごとに延ばしたり縮めたりもできます。</p><ul class="pts"><li>運動時間とラウンド</li><li>ラウンド間の休憩とセット</li><li>ウォームアップとクールダウン</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-280;--cx:70"><img src="/assets/set-and-burn/shots/en/03.webp" alt="ワークアウト編集画面。上に全体の時間と区間の帯があり、その下に運動時間、ラウンド、休憩、セットの行が並んでいます。" loading="lazy"><figcaption>アプリ画面の拡大</figcaption></figure><div><p class="kick">01</p><h2>ひとつのワークアウトを、自分の形に</h2><p class="body">運動時間とラウンドを決めて、「休憩」、「セット」、「ジャンプカウント」の三つのスイッチでワークアウトの形を選びます。ウォームアップとクールダウンも入れられます。全体の時間と区間の順番は編集画面の上に表示されます。変えた値は上のバーの「保存」を押すとワークアウトに入り、「キャンセル」を押すと元のままです。Pro があれば、運動と休憩の長さをラウンドごとに延ばしたり縮めたりもできます。</p><ul class="pts"><li>運動時間とラウンド</li><li>ラウンド間の休憩とセット</li><li>ウォームアップとクールダウン</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">02</p><h2>画面を見なくても</h2><p class="body">運動と休憩が切り替わるたびに合図の音と音声で知らせ、2ラウンド目からは何ラウンド目かも読み上げます。回数を数えるワークアウトでは、100回ごとにそれまでの回数を音声で読み上げます。14種類の合図の音はアプリに入っていて、音声案内は端末にある iOS の音声が読み上げます。画面が消えても時計は進み続けます。聴いている音楽は止まらず、一緒に流れます。タイマーが動いているあいだは、Dynamic Island とロック画面に今の区間と残り時間が表示されます。</p><ul class="pts"><li>区間の合図と音声案内</li><li>画面が消えても動く時計</li><li>聴いている音楽と同時に再生</li></ul></div><div class="card"><p class="kick">03</p><h2>離れていても区間がわかります</h2><p class="body">運動中は画面が反転し、休憩中は元に戻ります。「インクの水位」がオンなら、運動と休憩のあいだ、インクの面が残り時間に合わせて上から下がります。ライトとダークの外観、縦向きと横向きに対応しています。運動区間の時間は「累計運動時間」に足されていきます。ラウンドの点の列では小さな火の粉のキャラクターが今のラウンドを示し、終了画面にも出てきます。</p><ul class="chips"><li>アカウントなし</li><li>縦向きと横向き</li><li>ライトとダーク</li></ul></div></section>
-<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-230px;--cw:620px"><img src="/assets/set-and-burn/shots/en/04.webp" alt="iPad 縦向きの運動区間。残り時間 00:08 が大きな数字で表示され、その下に次の区間があります。画面の下側は黒いインクで、そこにラウンド 2 / 8 とラウンドの点の列があります。" loading="lazy"><figcaption>iPad 画面の拡大</figcaption></figure><div><p class="kick">04</p><h2>iPad では残り時間を大きく表示します</h2><p class="body">iPad では残り時間、インクの水位、ラウンドの点の列が画面の中央に大きく並び、離れていても読めます。縦向きと横向きの両方に対応し、ワークアウトの一覧と設定は画面中央のカードで開きます。折りたたみ式 iPhone では外側の画面でも開いた画面でも使えます。</p><ul class="pts"><li>iPad の縦向きと横向き</li><li>折りたたみ式 iPhone の外側と開いた画面</li><li>狭いウインドウでは iPhone と同じ画面</li></ul></div></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:12px;--cw:400px"><img src="/assets/set-and-burn/shots/en/05.webp" alt="Apple Watch のワークアウト画面。上に運動とラウンド 1 / 8、中央に残り時間 00:13 が大きく表示されます。その下に今の区間のバー、次の区間「休憩 00:10」、「前へ」「一時停止」「次へ」のボタンがあります。" loading="lazy"><figcaption>Apple Watch 画面</figcaption></figure><div><p class="kick">05</p><h2>Apple Watch でも運動できます</h2><p class="body">Apple Watch アプリで保存したワークアウトやチェーンを選び、iPhone なしで始められます。iPhone で始めるとウォッチも同じワークアウトを一緒に進め、どちらで一時停止したり飛ばしたりしても二つの端末がそろいます。運動と休憩が切り替わるときは振動で知らせます。ウォッチで運動した時間は iPhone の累計運動時間に足され、ヘルスケアへのアクセスを許可すると、終わったワークアウトがヘルスケアに保存されます。</p><ul class="pts"><li>iPhone なしで開始と操作</li><li>iPhone と一緒に進行</li><li>振動の合図とヘルスケアへの保存</li></ul></div></section>
-<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-60px;--cx:0px;--cw:390px"><img src="/assets/set-and-burn/shots/en/02.webp" alt="「ジャンプカウント」画面。残りの回数が大きな数字で表示され、その下に何で数えているかと次の区間があります。" loading="lazy"><figcaption>アプリ画面の拡大</figcaption></figure><div><p class="kick">06</p><h2>ジャンプを数えます</h2><p class="body">「ジャンプカウント」をオンにすると、AirPods か iPhone の動きから縄跳びのジャンプとランニングの歩数を数え、どちらも「回」として表示します。AirPods と iPhone のどちらで数えるかはアプリが選びます。縄1回転で2回跳ぶ場合は、ワークアウトの編集で「縄1回転で2回跳ぶ」をオンにします。終了条件を回数にすると、ラウンドはその回数に達したときにだけ終わります。</p><ul class="pts"><li>縄跳びの回数とランニングの歩数</li><li>時間か回数で終わるラウンド</li><li>モーションセンサー付きの AirPods か iPhone</li></ul></div></section>
+<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-230;--cw:620"><img src="/assets/set-and-burn/shots/en/04.webp" alt="iPad 縦向きの運動区間。残り時間 00:08 が大きな数字で表示され、その下に次の区間があります。画面の下側は黒いインクで、そこにラウンド 2 / 8 とラウンドの点の列があります。" loading="lazy"><figcaption>iPad 画面の拡大</figcaption></figure><div><p class="kick">04</p><h2>iPad では残り時間を大きく表示します</h2><p class="body">iPad では残り時間、インクの水位、ラウンドの点の列が画面の中央に大きく並び、離れていても読めます。縦向きと横向きの両方に対応し、ワークアウトの一覧と設定は画面中央のカードで開きます。折りたたみ式 iPhone では外側の画面でも開いた画面でも使えます。</p><ul class="pts"><li>iPad の縦向きと横向き</li><li>折りたたみ式 iPhone の外側と開いた画面</li><li>狭いウインドウでは iPhone と同じ画面</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:12;--cw:400"><img src="/assets/set-and-burn/shots/en/05.webp" alt="Apple Watch のワークアウト画面。上に運動とラウンド 1 / 8、中央に残り時間 00:13 が大きく表示されます。その下に今の区間のバー、次の区間「休憩 00:10」、「前へ」「一時停止」「次へ」のボタンがあります。" loading="lazy"><figcaption>Apple Watch 画面</figcaption></figure><div><p class="kick">05</p><h2>Apple Watch でも運動できます</h2><p class="body">Apple Watch アプリで保存したワークアウトやチェーンを選び、iPhone なしで始められます。iPhone で始めるとウォッチも同じワークアウトを一緒に進め、どちらで一時停止したり飛ばしたりしても二つの端末がそろいます。運動と休憩が切り替わるときは振動で知らせます。ウォッチで運動した時間は iPhone の累計運動時間に足され、ヘルスケアへのアクセスを許可すると、終わったワークアウトがヘルスケアに保存されます。</p><ul class="pts"><li>iPhone なしで開始と操作</li><li>iPhone と一緒に進行</li><li>振動の合図とヘルスケアへの保存</li></ul></div></section>
+<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-60;--cx:0;--cw:390"><img src="/assets/set-and-burn/shots/en/02.webp" alt="「ジャンプカウント」画面。残りの回数が大きな数字で表示され、その下に何で数えているかと次の区間があります。" loading="lazy"><figcaption>アプリ画面の拡大</figcaption></figure><div><p class="kick">06</p><h2>ジャンプを数えます</h2><p class="body">「ジャンプカウント」をオンにすると、AirPods か iPhone の動きから縄跳びのジャンプとランニングの歩数を数え、どちらも「回」として表示します。AirPods と iPhone のどちらで数えるかはアプリが選びます。縄1回転で2回跳ぶ場合は、ワークアウトの編集で「縄1回転で2回跳ぶ」をオンにします。終了条件を回数にすると、ラウンドはその回数に達したときにだけ終わります。</p><ul class="pts"><li>縄跳びの回数とランニングの歩数</li><li>時間か回数で終わるラウンド</li><li>モーションセンサー付きの AirPods か iPhone</li></ul></div></section>
 <section class="pro">
 <p class="kick">Set &amp; Burn Pro</p><h2>ワークアウトを増やしてつなぎ、<br>広告をオフにします</h2>
 <ul class="chk chk-pro"><li>ワークアウト数の制限を解除（最初は1個まで）</li><li>複数のワークアウトを続けて行うチェーン</li><li>ラウンドごとに時間を延ばしたり縮めたり</li><li>終了画面とワークアウト一覧のバナー広告をオフ</li><li>ファミリー共有</li></ul>

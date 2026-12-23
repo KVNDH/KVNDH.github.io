@@ -148,8 +148,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pts{margin-top:28px;border-top:1px solid var(--ln)}
 .pts li{position:relative;padding:13px 0 13px 24px;border-bottom:1px solid var(--ln);font-size:15.5px}
 .pts li::before{content:"";position:absolute;left:3px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--k)}
-.crop{position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
-.crop img{position:absolute;left:50%;top:var(--cy,-200px);width:var(--cw,560px);margin-left:calc(var(--cw,560px) / -2 + var(--cx,0px));border-radius:6px}
+.crop{--u:1px;position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
+.crop img{position:absolute;left:50%;top:calc(var(--cy,-200) * var(--u));width:calc(var(--cw,560) * var(--u));margin-left:calc((var(--cw,560) / -2 + var(--cx,0)) * var(--u));border-radius:6px}
 .crop figcaption{position:absolute;left:0;bottom:0;padding:6px 10px 0 0;background:var(--pl);font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--t2)}
 @media (prefers-color-scheme:dark){.crop{box-shadow:0 0 0 1px var(--ln)}}
 .kit{padding:22px;border:1px solid var(--ln);background:var(--pl)}
@@ -319,8 +319,7 @@ html{scroll-padding-top:72px}
 .body,.card .body{margin-top:12px;font-size:16px}
 .pts{margin-top:20px}
 .pts li{font-size:15px}
-.crop{height:330px;border-width:10px}
-.crop img{top:calc(var(--cy,-200px) * .75);width:calc(var(--cw,560px) * .75);margin-left:calc(var(--cw,560px) * -.375 + var(--cx,0px) * .75)}
+.crop{--u:.75px;height:330px;border-width:10px}
 .kit{padding:12px}
 .kit-b{grid-template-columns:1fr;gap:8px}
 .kit-b li{display:grid;grid-template-columns:40px 1fr;gap:0 14px;align-items:center;padding:14px}
@@ -438,6 +437,15 @@ html{scroll-padding-top:72px}
 .doc .toc a{text-decoration:none}
 /* 8: 폰에서 바닥의 '문의 메일 / 처리방침' 은 '/' 없이 두 줄 */
 @media (max-width:720px){.foot-s p span[aria-hidden]{display:none}.foot-s p a:last-child{display:flex}}
+/* 2026-12-23: 절 그림(.crop). 그림 폭과 자르는 자리는 --u 의 배수(render.py 가 단위 없이 적는다). PC(1192px 부터)는 칸 안쪽이 400px 이라 --u 가 1px,
+   칸이 그보다 좁아지는 721~1191px 과 374px 이하에서는 --u 가 칸 안쪽 폭의 1/400 이라 PC 와 같은 범위가 보인다(전에는 좌우가 잘렸다).
+   높이는 PC 의 472px 에 해당하는 118cqw 에 설명 줄 몫 22px 을 더한 값. 그림은 PC 와 같은 범위까지 보이고,
+   글 크기가 그대로인 설명 줄은 그 아래에 칸 폭 전체를 쓰는 한 줄로 놓여 그림의 글자를 가리지 않는다 */
+@supports (width:1cqw){@media (min-width:721px) and (max-width:1191px),(max-width:374px){
+.crop{--u:.25cqw;container-type:inline-size;height:auto}
+.crop::before{content:"";display:block;height:calc(118cqw + 22px)}
+.crop figcaption{right:0;padding-right:0}
+}}
 </style>
 
 </head>
@@ -466,9 +474,9 @@ html{scroll-padding-top:72px}
 </div>
 </section>
 <section class="pano"><figure class="print"><img src="/assets/spectable/store/en/01.webp" alt="Official specs, side by side"><span class="lab" aria-hidden="true">Pl. 01</span></figure><figure class="print"><img src="/assets/spectable/store/en/02.webp" alt="A dot marks every value that differs" loading="lazy"><span class="lab" aria-hidden="true">Pl. 02</span></figure><figure class="print"><img src="/assets/spectable/store/en/03.webp" alt="Sizes overlaid at one scale" loading="lazy"><span class="lab" aria-hidden="true">Pl. 03</span></figure></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-360px;--cx:80px"><img src="/assets/spectable/shots/en/01.webp" alt="The comparison screen. Below the Differences only switch are a count of better numbers and a row of the biggest gaps, with the spec table below in one column per product." loading="lazy"><figcaption>App screen, zoomed in</figcaption></figure><div><p class="kick">01</p><h2>Only what differs</h2><p class="body">Pick two products and their official specs sit side by side, one column per product, with matching values folded away. A dot marks each row that differs, the better number is set in bold, and under the row name you see how far apart the values are, as a multiple or a percentage. Under Differences only, a line counts how many specs each product leads on, and you can jump straight to the biggest gaps. You can compare up to 5 products; from four on, swipe the table sideways or turn your iPhone to landscape.</p><ul class="pts"><li>One column per product</li><li>Better numbers in bold</li><li>A jump to the biggest gaps</li></ul></div></section>
-<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-270px;--cx:60px"><img src="/assets/spectable/shots/en/02.webp" alt="The size figure. The outlines of two products overlap at one scale, with height and width beside them. Height, width, thickness and weight rows follow below." loading="lazy"><figcaption>App screen, zoomed in</figcaption></figure><div><p class="kick">02</p><h2>Sizes at one scale</h2><p class="body">Height and width from the maker overlay at one scale, so sizes compare at a glance. Shapes are for reference. Products of different kinds can share a table, and rows they have in common, such as size and weight, compare row by row. Values in the top 10% of their kind are marked.</p><ul class="pts"><li>Sizes overlaid at one scale</li><li>Comparison across kinds</li><li>A mark for the top 10% of a kind</li></ul></div></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-290px;--cx:80px"><img src="/assets/spectable/shots/en/03.webp" alt="The product picker. Filters for memory of 16 GB or more and weight of 200 g or less are set, with the matching products listed below." loading="lazy"><figcaption>App screen, zoomed in</figcaption></figure><div><p class="kick">03</p><h2>Find by numbers</h2><p class="body">Choose a kind and set limits on number rows, such as memory of 16 GB or more and weight of 200 g or less, and only matching products stay. Search also takes short names and nicknames. Each product in the list shows its launch price.</p><ul class="pts"><li>Several number filters</li><li>Search by short name or nickname</li><li>Products by kind</li><li>Recently picked list</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-360;--cx:80"><img src="/assets/spectable/shots/en/01.webp" alt="The comparison screen. Below the Differences only switch are a count of better numbers and a row of the biggest gaps, with the spec table below in one column per product." loading="lazy"><figcaption>App screen, zoomed in</figcaption></figure><div><p class="kick">01</p><h2>Only what differs</h2><p class="body">Pick two products and their official specs sit side by side, one column per product, with matching values folded away. A dot marks each row that differs, the better number is set in bold, and under the row name you see how far apart the values are, as a multiple or a percentage. Under Differences only, a line counts how many specs each product leads on, and you can jump straight to the biggest gaps. You can compare up to 5 products; from four on, swipe the table sideways or turn your iPhone to landscape.</p><ul class="pts"><li>One column per product</li><li>Better numbers in bold</li><li>A jump to the biggest gaps</li></ul></div></section>
+<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-270;--cx:60"><img src="/assets/spectable/shots/en/02.webp" alt="The size figure. The outlines of two products overlap at one scale, with height and width beside them. Height, width, thickness and weight rows follow below." loading="lazy"><figcaption>App screen, zoomed in</figcaption></figure><div><p class="kick">02</p><h2>Sizes at one scale</h2><p class="body">Height and width from the maker overlay at one scale, so sizes compare at a glance. Shapes are for reference. Products of different kinds can share a table, and rows they have in common, such as size and weight, compare row by row. Values in the top 10% of their kind are marked.</p><ul class="pts"><li>Sizes overlaid at one scale</li><li>Comparison across kinds</li><li>A mark for the top 10% of a kind</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-290;--cx:80"><img src="/assets/spectable/shots/en/03.webp" alt="The product picker. Filters for memory of 16 GB or more and weight of 200 g or less are set, with the matching products listed below." loading="lazy"><figcaption>App screen, zoomed in</figcaption></figure><div><p class="kick">03</p><h2>Find by numbers</h2><p class="body">Choose a kind and set limits on number rows, such as memory of 16 GB or more and weight of 200 g or less, and only matching products stay. Search also takes short names and nicknames. Each product in the list shows its launch price.</p><ul class="pts"><li>Several number filters</li><li>Search by short name or nickname</li><li>Products by kind</li><li>Recently picked list</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">04</p><h2>Save and share</h2><p class="body">Save the comparisons you return to as combos. Turn a comparison into an image to share.</p><ul class="pts"><li>Saved combos</li><li>Table image sharing</li></ul></div><div class="card"><p class="kick">05</p><h2>Values and sources</h2><p class="body">Over 4,000 products in 18 kinds, including phones, watches, laptops, earbuds and monitors. Each product shows its sources, and anything unconfirmed stays marked as no info. An independent app, not affiliated with any manufacturer. Data comes from each manufacturer&#x27;s official pages.</p><ul class="chips"><li>No account</li><li>18 kinds</li><li>A source for each product</li></ul></div></section>
 
 <section class="help">

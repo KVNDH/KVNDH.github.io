@@ -148,8 +148,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pts{margin-top:28px;border-top:1px solid var(--ln)}
 .pts li{position:relative;padding:13px 0 13px 24px;border-bottom:1px solid var(--ln);font-size:15.5px}
 .pts li::before{content:"";position:absolute;left:3px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--k)}
-.crop{position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
-.crop img{position:absolute;left:50%;top:var(--cy,-200px);width:var(--cw,560px);margin-left:calc(var(--cw,560px) / -2 + var(--cx,0px));border-radius:6px}
+.crop{--u:1px;position:relative;height:500px;overflow:hidden;border:14px solid var(--pl);background:var(--pl);box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(40,36,28,.35)}
+.crop img{position:absolute;left:50%;top:calc(var(--cy,-200) * var(--u));width:calc(var(--cw,560) * var(--u));margin-left:calc((var(--cw,560) / -2 + var(--cx,0)) * var(--u));border-radius:6px}
 .crop figcaption{position:absolute;left:0;bottom:0;padding:6px 10px 0 0;background:var(--pl);font:500 11.5px var(--mono);letter-spacing:.06em;color:var(--t2)}
 @media (prefers-color-scheme:dark){.crop{box-shadow:0 0 0 1px var(--ln)}}
 .kit{padding:22px;border:1px solid var(--ln);background:var(--pl)}
@@ -319,8 +319,7 @@ html{scroll-padding-top:72px}
 .body,.card .body{margin-top:12px;font-size:16px}
 .pts{margin-top:20px}
 .pts li{font-size:15px}
-.crop{height:330px;border-width:10px}
-.crop img{top:calc(var(--cy,-200px) * .75);width:calc(var(--cw,560px) * .75);margin-left:calc(var(--cw,560px) * -.375 + var(--cx,0px) * .75)}
+.crop{--u:.75px;height:330px;border-width:10px}
 .kit{padding:12px}
 .kit-b{grid-template-columns:1fr;gap:8px}
 .kit-b li{display:grid;grid-template-columns:40px 1fr;gap:0 14px;align-items:center;padding:14px}
@@ -438,6 +437,15 @@ html{scroll-padding-top:72px}
 .doc .toc a{text-decoration:none}
 /* 8: 폰에서 바닥의 '문의 메일 / 처리방침' 은 '/' 없이 두 줄 */
 @media (max-width:720px){.foot-s p span[aria-hidden]{display:none}.foot-s p a:last-child{display:flex}}
+/* 2026-12-23: 절 그림(.crop). 그림 폭과 자르는 자리는 --u 의 배수(render.py 가 단위 없이 적는다). PC(1192px 부터)는 칸 안쪽이 400px 이라 --u 가 1px,
+   칸이 그보다 좁아지는 721~1191px 과 374px 이하에서는 --u 가 칸 안쪽 폭의 1/400 이라 PC 와 같은 범위가 보인다(전에는 좌우가 잘렸다).
+   높이는 PC 의 472px 에 해당하는 118cqw 에 설명 줄 몫 22px 을 더한 값. 그림은 PC 와 같은 범위까지 보이고,
+   글 크기가 그대로인 설명 줄은 그 아래에 칸 폭 전체를 쓰는 한 줄로 놓여 그림의 글자를 가리지 않는다 */
+@supports (width:1cqw){@media (min-width:721px) and (max-width:1191px),(max-width:374px){
+.crop{--u:.25cqw;container-type:inline-size;height:auto}
+.crop::before{content:"";display:block;height:calc(118cqw + 22px)}
+.crop figcaption{right:0;padding-right:0}
+}}
 </style>
 
 </head>
@@ -466,8 +474,8 @@ html{scroll-padding-top:72px}
 </div>
 </section>
 <section class="pano"><figure class="print"><img src="/assets/codematic/store/zh-hant/01.webp" alt="送出代碼後的卡片，上面有代碼、QR Code、時間和領取人。"><span class="lab" aria-hidden="true">Pl. 01</span></figure><figure class="print"><img src="/assets/codematic/store/zh-hant/02.webp" alt="在批次畫面發放一個代碼的過程。" loading="lazy"><span class="lab" aria-hidden="true">Pl. 02</span></figure><figure class="print"><img src="/assets/codematic/store/zh-hant/03.webp" alt="批次畫面，下方是批次列表和每個批次的剩餘數量。" loading="lazy"><span class="lab" aria-hidden="true">Pl. 03</span></figure></section>
-<section class="feat"><figure class="feat-vis crop" style="--cy:-122px;--cx:-14px;--cw:480px"><img src="/assets/codematic/shots/en/01.webp" alt="加入代碼的「New codes」畫面。依序是「Import CSV file」、「Paste directly」和「Issue from App Store Connect」。" loading="lazy"><figcaption>應用畫面放大</figcaption></figure><div><p class="kick">01</p><h2>加入代碼的三種方式</h2><p class="body">直接匯入從 App Store Connect 下載的優惠代碼 CSV。App 會從檔案中辨識對應的 App 和代碼類型。沒有檔案時，也可以直接貼上代碼，其中已經加入過的會被略過。加入 API 金鑰後，可以在 App 內產生代碼並直接加入。</p><ul class="pts"><li>「匯入 CSV 檔案」</li><li>「直接貼上」</li><li>略過已加入的代碼</li></ul></div></section>
-<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-245px"><img src="/assets/codematic/shots/en/02.webp" alt="送出代碼後的卡片。卡片上有 App 名稱、批次名稱、代碼、QR Code、時間和領取人。" loading="lazy"><figcaption>應用畫面放大</figcaption></figure><div><p class="kick">02</p><h2>按下「發碼」，就會拷貝下一個代碼</h2><p class="body">拷貝的代碼會標示為已送出。每個批次（App 中稱為「代碼組」）可以分別設定拷貝兌換連結、代碼，或者兩者都拷貝。當面送出時，可以出示帶 QR Code 的卡片，或者儲存成圖片再傳送。在摺疊 iPhone 展開後的寬螢幕上，畫面分成左右兩欄，卡片在左，說明和按鈕在右。</p><ul class="pts"><li>拷貝代碼或兌換連結</li><li>QR Code 卡片和圖片儲存</li><li>每個批次的剩餘數量</li></ul></div></section>
+<section class="feat"><figure class="feat-vis crop" style="--cy:-122;--cx:-14;--cw:480"><img src="/assets/codematic/shots/en/01.webp" alt="加入代碼的「New codes」畫面。依序是「Import CSV file」、「Paste directly」和「Issue from App Store Connect」。" loading="lazy"><figcaption>應用畫面放大</figcaption></figure><div><p class="kick">01</p><h2>加入代碼的三種方式</h2><p class="body">直接匯入從 App Store Connect 下載的優惠代碼 CSV。App 會從檔案中辨識對應的 App 和代碼類型。沒有檔案時，也可以直接貼上代碼，其中已經加入過的會被略過。加入 API 金鑰後，可以在 App 內產生代碼並直接加入。</p><ul class="pts"><li>「匯入 CSV 檔案」</li><li>「直接貼上」</li><li>略過已加入的代碼</li></ul></div></section>
+<section class="feat feat-rev"><figure class="feat-vis crop" style="--cy:-245"><img src="/assets/codematic/shots/en/02.webp" alt="送出代碼後的卡片。卡片上有 App 名稱、批次名稱、代碼、QR Code、時間和領取人。" loading="lazy"><figcaption>應用畫面放大</figcaption></figure><div><p class="kick">02</p><h2>按下「發碼」，就會拷貝下一個代碼</h2><p class="body">拷貝的代碼會標示為已送出。每個批次（App 中稱為「代碼組」）可以分別設定拷貝兌換連結、代碼，或者兩者都拷貝。當面送出時，可以出示帶 QR Code 的卡片，或者儲存成圖片再傳送。在摺疊 iPhone 展開後的寬螢幕上，畫面分成左右兩欄，卡片在左，說明和按鈕在右。</p><ul class="pts"><li>拷貝代碼或兌換連結</li><li>QR Code 卡片和圖片儲存</li><li>每個批次的剩餘數量</li></ul></div></section>
 <section class="duo"><div class="card"><p class="kick">03</p><h2>記下送給了誰</h2><p class="body">送出時寫上領取人的名字，每個代碼就會留下領取人和時間。送錯的代碼可以還原，記錄可以輸出為 CSV。批次和代碼儲存在 iCloud 中，登入同一 Apple 帳號的其他 iPhone 和 iPad 上也能看到。</p><ul class="pts"><li>送出記錄和還原</li><li>輸出 CSV</li><li>iCloud 同步</li></ul></div><div class="card"><p class="kick">04</p><h2>在 iPad 上同時查看批次和發放紀錄</h2><p class="body">在 iPad 上，左側是批次清單，在中間發放所選批次的代碼。螢幕較寬時，剩餘代碼和發放紀錄在右側自成一欄；較窄時，發放紀錄移到批次清單下方。從 App Store Connect 發放時，App、產品和優惠並排列出供你選擇。</p><ul class="chips"><li>支援 iPad 直向和橫向</li><li>批次和發放紀錄同畫面查看</li><li>App、產品和優惠並排選擇</li></ul></div><div class="card"><p class="kick">05</p><h2>從 App Store Connect 直接產生</h2><p class="body">加入 App Store Connect API 金鑰後，可以在 App 內建立優惠並產生一次性代碼。產生的代碼會直接成為一個批次。沒有金鑰時，匯入 CSV 和貼上代碼等其他功能照常使用。</p><ul class="pts"><li>產生一次性代碼</li><li>匯入已建立的代碼</li><li>建立新優惠</li></ul></div></section>
 <section class="pro">
 <p class="kick">Codematic Pro</p><h2>與 App Store Connect<br>直接連接</h2>
