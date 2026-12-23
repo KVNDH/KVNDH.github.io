@@ -107,6 +107,36 @@
     "See today's budget at a glance",
     "Check the budget left on the calendar",
     "Check it fast from a widget"
+   ],
+   "ja": [
+    "今日の予算が すぐわかる",
+    "カレンダーで 残りの予算を確認",
+    "ウィジェットでも すばやく確認"
+   ],
+   "zh-hans": [
+    "今日预算 一眼看清",
+    "在日历上 查看剩余预算",
+    "小组件上 也能快速查看"
+   ],
+   "zh-hant": [
+    "今日預算 一眼看清",
+    "在行事曆上 查看剩餘預算",
+    "小工具上 也能快速查看"
+   ],
+   "de": [
+    "Das Tagesbudget auf einen Blick",
+    "Restbudget im Kalender sehen",
+    "Schnell im Blick per Widget"
+   ],
+   "es": [
+    "El presupuesto de hoy de un vistazo",
+    "Lo que te queda en el calendario",
+    "Consulta rápida desde un widget"
+   ],
+   "pt-br": [
+    "O orçamento de hoje de relance",
+    "Quanto sobra no calendário",
+    "Consulta rápida pelo widget"
    ]
   }
  },

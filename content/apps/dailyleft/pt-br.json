@@ -34,14 +34,14 @@
     "Por padrão, todos os dias contam. Ligue “Contar Só Dias de Semana” para deixar de fora os fins de semana e, se a região do seu iPhone for Coreia do Sul, também os feriados coreanos. Para tirar um dia em que você não vai gastar, toque nele no calendário. Com um orçamento mensal, o valor diário é então dividido de novo pelos dias restantes. Os dias passados no calendário mostram quanto você gastou. Toque em um dia com estabelecimento registrado para ver onde você gastou, ou toque e segure um dia passado ou o de hoje para adicionar um pagamento nessa data."
    ],
    "bullets": [
-    "Contar só dias úteis",
+    "Contar só dias de semana",
     "Dias retirados no calendário",
     "Quanto e onde você gastou em cada dia"
    ],
    "visual": {
     "type": "crop",
     "shot": 2,
-    "focus": "-282px",
+    "focus": "-289px",
     "alt": "O calendário do período. As células das datas ficam abaixo dos dias da semana.",
     "caption": "Tela do app, ampliada",
     "focusW": "400px"
@@ -54,7 +54,7 @@
     "Por padrão, o app ajuda você a não passar do orçamento. Com um orçamento mensal, o dinheiro restante no fim do período é somado ao orçamento do período seguinte. Se o dinheiro some quando o período termina, como pontos de benefício ou um auxílio, escolha “Expira” em “Destino da Sobra”. Assim nada passa para o período seguinte, e o app avisa para você usar tudo a tempo. Escolha o dia em que o orçamento começa, do dia 1 ao dia 28. O dinheiro restante também aparece nos widgets da Tela de Início e da Tela Bloqueada."
    ],
    "bullets": [
-    "Transferência ou expiração",
+    "Sobra que acumula ou expira",
     "Início do período do dia 1 ao dia 28",
     "Widgets da Tela de Início e da Tela Bloqueada"
    ],
@@ -71,7 +71,7 @@
    "layout": "card",
    "title": "Registrar pagamentos",
    "body": [
-    "Você pode adicionar qualquer pagamento manualmente. Se a região do seu iPhone for Coreia do Sul, também pode registrar pagamentos com cartão por mensagem. Se os pagamentos com cartão chegam para você por mensagem de texto, você pode criar uma automação de Atalhos para registrá-los sem abrir o app. Se chegam por um app de cartão ou pelo KakaoTalk, cole o aviso ou informe o valor você mesmo. Informe os 4 últimos dígitos de um cartão para registrar só as mensagens dele, ou deixe em branco para registrar as mensagens de pagamento de todos os cartões."
+    "Você pode adicionar pagamentos manualmente em qualquer região. Se a região do seu iPhone for Coreia do Sul, também pode registrar pagamentos com cartão por mensagem. Se os avisos de pagamento com cartão chegam para você por mensagem de texto, você pode criar uma automação de Atalhos para registrar os pagamentos sem abrir o app. Se chegam por um app de cartão ou pelo KakaoTalk, cole o aviso ou informe o valor você mesmo. Informe os 4 últimos dígitos de um cartão para registrar só as mensagens dele, ou deixe em branco para registrar as mensagens de pagamento de todos os cartões."
    ],
    "bullets": [
     "Automação de Atalhos",
@@ -83,18 +83,18 @@
    "layout": "feat",
    "title": "Edite as transações que você registrou",
    "body": [
-    "Toque em uma transação na tela principal e uma pequena barra de entrada abre acima do teclado. Mude o nome e o valor na linha de cima e a nota na de baixo, e toque em “Salvar”. Ao mudar o valor, o saldo, o valor diário, o calendário e os widgets são recalculados com o novo valor."
+    "Toque em uma transação na tela principal e uma pequena barra de entrada abre acima do teclado. Mude o nome e o valor na linha de cima e a nota na de baixo, e toque em “Salvar”. Depois que você muda o valor, o app recalcula o saldo, o valor diário, o calendário e os widgets com o novo valor. Ao tocar na lixeira da mesma barra, a transação é apagada, e você pode restaurá-la com “Desfazer”, que aparece logo em seguida."
    ],
    "bullets": [
     "Edição do nome e do valor",
     "Uma nota em cada transação",
-    "Recalculado com o novo valor"
+    "Apagar uma transação e desfazer"
    ],
    "visual": {
     "type": "crop",
     "shot": 5,
     "focus": "-242px",
-    "alt": "A barra de entrada que abre ao tocar em uma transação. Em cima ficam o nome e o valor, embaixo um campo de nota e “Salvar”, e abaixo o teclado.",
+    "alt": "A barra de entrada que abre ao tocar em uma transação. Em cima ficam o nome e o valor, embaixo um campo de nota, o botão da lixeira e o botão “Salvar”, e abaixo o teclado.",
     "caption": "Tela do app, ampliada",
     "focusW": "400px"
    }
@@ -103,7 +103,7 @@
    "layout": "feat",
    "title": "No iPad, você vê o dinheiro restante e o calendário em tamanho grande",
    "body": [
-    "No iPad, o número grande, a barra do período e o calendário da tela principal ficam um embaixo do outro no centro da tela. Na horizontal, no lugar do calendário, os dias do período aparecem em uma linha, e tocar em um dia mostra na hora quanto você gastou e as transações daquele dia. A tela larga de um iPhone dobrável aberto usa o mesmo layout, e a Tela de Início do iPad pode ter widgets grandes."
+    "No iPad, o número grande, a barra do período e o calendário da tela principal ficam um embaixo do outro no centro da tela. Na horizontal, no lugar do calendário, os dias do período aparecem em uma linha. Tocar em um dia passado mostra na hora quanto você gastou e as transações daquele dia. A tela larga de um iPhone dobrável aberto usa o mesmo layout, e a Tela de Início do iPad pode ter widgets grandes."
    ],
    "bullets": [
     "iPad na vertical e na horizontal",
@@ -115,8 +115,8 @@
     "shot": 4,
     "alt": "A tela principal do DailyLeft no iPad na vertical. Abaixo da barra fica o calendário do período e, embaixo dele, o gasto e a transação do dia escolhido.",
     "caption": "Tela do iPad, ampliada",
-    "focus": "-262px",
-    "focusW": "620px"
+    "focus": "-216px",
+    "focusW": "550px"
    }
   },
   {
@@ -154,40 +154,40 @@
    "q": "Como começar",
    "a": [
     "Escolha um orçamento mensal ou diário, informe um valor e toque em “Começar”. Não há conta nem login.",
-    "Se você começar um orçamento mensal no meio de um período, informe o saldo real no campo “Saldo Atual do Mês” (ou “Saldo Atual do Período” se o período não começa no dia 1). Se deixar em branco, conta o orçamento inteiro. Se a região do seu iPhone for a Coreia do Sul, informe os 4 últimos dígitos do cartão em “Avisos de Pagamento”. O dia de início do período, Contar só dias úteis e O que fazer com o que sobra ficam em “Mais Opções”, e você pode mudá-los depois em Ajustes."
+    "Se você começar um orçamento mensal no meio de um período, informe o saldo real no campo “Saldo Atual do Mês” (ou “Saldo Atual do Período” se o período não começa no dia 1). Se deixar em branco, o app calcula como se restasse o orçamento inteiro. Se a região do seu aparelho for a Coreia do Sul, aparece também o campo “4 Últimos Dígitos do Cartão”. O dia de início do período, “Contar Só Dias de Semana” e “Destino da Sobra” ficam em “Mais Opções”, e você pode mudá-los depois em Ajustes."
    ]
   },
   {
    "q": "Dias contados e feriados",
    "a": [
-    "Por padrão, todos os dias contam. Se o dinheiro não é para os fins de semana, ligue “Contar Só Dias de Semana” em Ajustes. Fins de semana ficam de fora e, se a região do seu iPhone for Coreia do Sul, feriados também. Para tirar um dia específico, toque nele no calendário da tela principal. Com o calendário recolhido só aparece esta semana, então toque em “Expandir Calendário” para chegar às outras semanas. Dias passados não podem ser retirados. Quando um dia retirado já passou, a marca “Fora” some e ele conta como qualquer outro dia.",
+    "Por padrão, todos os dias contam. Se o dinheiro não é para os fins de semana, ligue “Contar Só Dias de Semana” em Ajustes. Fins de semana ficam de fora e, se a região do seu iPhone era Coreia do Sul na primeira configuração do app, feriados também. Nesse caso, no calendário do app no iPhone, os feriados mostram “Feriado” no lugar do valor, mesmo que haja gasto nesses dias. Para tirar um dia específico, toque nele no calendário da tela principal. Com o calendário recolhido só aparece esta semana, então toque em “Expandir Calendário” para chegar às outras semanas. Dias passados não podem ser retirados. Quando um dia retirado já passou, a marca “Fora” some e ele conta como qualquer outro dia.",
     "Para a região Coreia do Sul, os feriados de 2026 a 2028 já vêm no app, e os anos seguintes são acrescentados em atualizações. O ano de 2028 foi calculado com os dados de calendário do Instituto Coreano de Astronomia e Ciências Espaciais e será conferido de novo quando as datas oficiais forem publicadas. Nos anos fora da lista, só os fins de semana ficam de fora. Se houver um feriado temporário fora da lista, toque nele no calendário para tirá-lo."
    ]
   },
   {
    "q": "Dinheiro restante no fim do período",
    "a": [
-    "Com um orçamento mensal, o dinheiro restante no fim de um período é somado ao orçamento do período seguinte. Só passa o dinheiro que sobrou, e o que você gastar acima do orçamento não é descontado do período seguinte. Quando há dinheiro transferido, a linha abaixo da barra na tela principal também mostra quanto veio do período anterior. Na primeira vez que você abre o app em um período novo, um aviso curto mostra uma vez quanto passou. A transferência começa no período em que você configura o app, muda “Destino da Sobra” para “Acumula” ou muda para “Orçamento Mensal”. Se depois você mudar o valor ou o dia de início, o dinheiro que já passou não é recalculado. O orçamento diário não passa para o período seguinte.",
+    "Com um orçamento mensal, o dinheiro restante no fim de um período é somado ao orçamento do período seguinte. Só passa o dinheiro que sobrou, e o que você gastar acima do orçamento não é descontado do período seguinte. Quando há dinheiro acumulado, a linha abaixo da barra na tela principal também mostra quanto veio do período anterior. Na primeira vez que você abre o app em um período novo, um aviso curto mostra uma vez quanto passou. A sobra começa a acumular no período em que você configura o app, muda “Destino da Sobra” para “Acumula” ou muda para “Orçamento Mensal”. Se depois você mudar o valor ou o dia de início, o dinheiro que já passou não é recalculado. Com um orçamento diário, a sobra não acumula.",
     "Se o dinheiro some quando não é usado, como pontos de benefício ou um auxílio, escolha “Expira” em “Destino da Sobra”, dentro de “Mais Regras” nos Ajustes. Assim nada passa para o período seguinte, e o app avisa para você usar tudo dentro do período."
    ]
   },
   {
    "q": "Orçamento diário e período de cálculo",
    "a": [
-    "Para fazer o orçamento por dia, mude o tipo de orçamento em Ajustes para “Orçamento Diário”. Uma nova parte surge a cada dia contado, e os dias que não contam não têm parte.",
-    "Se o seu orçamento não começa no dia 1, abra “Período de Cálculo” em Ajustes e escolha um dia de início do 1 ao 28 em “Mensal”. Com o DailyLeft Pro você também pode escolher o dia 29, o dia 30, “Último Dia”, “Antecipar em Fins de Semana e Feriados”, “Semanal”, “A Cada 2 Semanas” e “Escolher Datas” (uma duração de 2 a 92 dias que se repete). Ao mudar o período de cálculo, os registros passados também são divididos nos novos períodos, e os períodos de antes da mudança mostram só o que você gastou. Se o tipo de período mudar, você informa o valor de novo, e o dinheiro transferido volta a contar do 0 naquele dia."
+    "Para fazer o orçamento por dia, mude o tipo de orçamento em Ajustes para “Orçamento Diário”. Cada dia que conta começa com um novo orçamento diário, e os dias que não contam não têm nenhum.",
+    "Se o seu orçamento não começa no dia 1, abra “Período de Cálculo” em Ajustes e escolha um dia de início do 1 ao 28 em “Mensal”. Com o DailyLeft Pro você também pode escolher o dia 29, o dia 30, “Último Dia”, “Antecipar em Fins de Semana e Feriados”, “Semanal”, “A Cada 2 Semanas” e “Escolher Datas” (uma duração de 2 a 92 dias que se repete). Ao mudar o período de cálculo, os registros passados também são divididos nos novos períodos, e os períodos de antes da mudança mostram só o que você gastou. Com um orçamento mensal, se o tipo de período mudar, você informa o valor de novo, e o dinheiro acumulado volta a contar do 0 naquele dia."
    ]
   },
   {
    "q": "O valor diário no dia de um pagamento",
    "a": [
-    "Com um orçamento mensal, se hoje é um dia contado e há um pagamento hoje, a conta de hoje termina e o dinheiro restante é dividido de novo a partir de amanhã. A tela mostra “Hoje encerrado”. Se você cancelar todos os pagamentos desse dia, hoje volta a contar. Ajustes de saldo não contam como pagamentos."
+    "Com um orçamento mensal, se hoje é um dia contado e há um pagamento hoje, a conta de hoje termina. O dinheiro restante é dividido de novo a partir do próximo dia contado. Com “Contar Só Dias de Semana” ligado, depois de um pagamento na sexta-feira a divisão é feita a partir de segunda-feira. A tela mostra “Hoje encerrado”. Se era o último dia contado do período, ela mostra “Não faltam dias” ou “Não faltam dias de semana”. Se você cancelar todos os pagamentos desse dia, hoje volta a contar. Ajustes de saldo não contam como pagamentos."
    ]
   },
   {
    "q": "Arredondamento do valor diário",
    "a": [
-    "Em wons, o valor diário do número grande, da linha de status e dos widgets é arredondado por padrão para baixo até os 100 wons, então 18.383 wons aparecem como 18.300 wons. Com um orçamento mensal, escolha 1.000, 100, 10 ou 1 won em “Unidade do Valor Diário”, dentro de “Mais Regras” nos Ajustes. Valores abaixo da unidade escolhida ficam como estão, e quando resta um só dia aparece todo o dinheiro restante. O saldo total e os valores das transações não são arredondados. As outras moedas não são arredondadas por padrão, e você pode escolher uma unidade para elas no mesmo lugar."
+    "Com um orçamento mensal em wons, o valor diário mostrado no número grande da tela principal e nos widgets é arredondado por padrão para baixo até os 100 wons, então 18.383 wons aparecem como 18.300 wons. Escolha 1.000, 100, 10 ou 1 won em “Unidade do Valor Diário”, dentro de “Mais Regras” nos Ajustes. Quando resta um só dia, aparece todo o dinheiro restante. Se o valor diário for menor que a unidade escolhida, ele aparece como está, e se for menor que 100 wons, é considerado 0 won. O saldo total, os valores das transações e o valor de um orçamento diário não são arredondados. As outras moedas não são arredondadas por padrão, e você pode escolher uma unidade para elas no mesmo lugar."
    ]
   },
   {
@@ -200,50 +200,54 @@
   {
    "q": "Registrar mensagens de texto com uma automação de Atalhos (Coreia do Sul)",
    "a": [
-    "Isso só funciona se a região do seu iPhone era Coreia do Sul na primeira configuração do app. Em outros lugares, use “Adicionar Manualmente”. Se os avisos de pagamento chegam por mensagem de texto, você pode criar uma automação de Atalhos. “Configurar Automação”, que você abre em “Automação de Atalhos” nos Ajustes, tem “Obter Atalho”, que traz por link um atalho com uma única ação do app, “Registrar Mensagem de Pagamento”. Você adiciona o atalho no app Atalhos e ativa a automação. Os passos para a sua versão do iOS aparecem em ordem na mesma tela. Se o link não abrir, siga os passos de “Criar Manualmente”, que fica recolhido. Depois que a automação roda uma vez, a linha “Automação de Atalhos” nos Ajustes mostra “Funcionando”. Quando a automação registra um pagamento, chega uma notificação silenciosa de uma linha em vez de uma janela de resultado. Mensagens de outros cartões e mensagens que não são pagamentos não geram notificação. Se você ainda não permitiu as notificações, toque em “Permitir Notificações” em “Configurar Automação”; se estiverem desativadas, ative-as com “Abrir Ajustes”.",
-    "Se você usa um só cartão e ainda não informou os 4 últimos dígitos dele, “Configurar Automação” começa pedindo esses dígitos. Digite os 4 dígitos e toque em “Próximo”: eles ficam salvos nos Ajustes e os passos seguintes usam esses dígitos como condição da automação. Assim, só as mensagens desse cartão são registradas, e as mensagens de cancelamento também são reconhecidas.",
-    "O app não consegue ler diretamente o seu app Mensagens. Ele lê só o texto passado pela automação ou o texto que você cola. O campo “Mensagem Contém” da automação decide quais mensagens são passadas. Só com 승인 (aprovado) ali, as mensagens de cancelamento podem não ser registradas. Para pegar essas também, coloque nesse campo os 4 últimos dígitos do seu cartão."
+    "Isso só funciona se a região do seu iPhone era Coreia do Sul na primeira configuração do app. Em outros lugares, use “Adicionar Manualmente”. Se os avisos de pagamento chegam por mensagem de texto, você pode criar uma automação de Atalhos. Abra “Configurar Automação” em “Automação de Atalhos”, nos Ajustes, e uma animação mostra os passos para a sua versão do iOS.",
+    "Se você usa um só orçamento e ainda não informou os 4 últimos dígitos do cartão, a configuração começa pedindo o número. Digite os 4 últimos dígitos como aparecem na mensagem de pagamento e toque em “Próximo”: eles ficam salvos nos Ajustes, e os passos seguintes usam esse número como condição da automação. A automação só roda quando chega uma mensagem que contém esse número, então as mensagens de outros cartões ficam de fora, e as mensagens de cancelamento que trazem o número também podem ser registradas. Se o número não aparece nas mensagens ou vem oculto, toque em “O número não aparece na mensagem ou está oculto” e coloque na condição o nome da operadora do cartão que aparece na mensagem. Nesse caso, mensagens de outros cartões da mesma operadora também podem ser registradas.",
+    "No iOS 27, tocar em “Obter Atalho” abre o app Atalhos. Na tela de adicionar o atalho, digite os 4 últimos dígitos do cartão, ative “Automação” e termine de adicionar. Depois volte ao DailyLeft, toque em “Permitir Execução” e, no app Atalhos, toque em “Permitir”. No iOS 26, adicione o atalho que você recebe com “Obter Atalho”, execute-o uma vez e toque em “Permitir”. Depois crie uma nova automação de mensagem na aba “Automação” do app Atalhos, coloque na condição os 4 últimos dígitos do cartão, mude para “Executar Imediatamente” e escolha esse atalho nela. Se não for possível adicionar com “Obter Atalho”, expanda “Criar Manualmente” e siga os passos.",
+    "O app não consegue ler diretamente as mensagens do app Mensagens. Ele lê só o texto passado pela automação ou o texto que você cola, e a condição da automação decide quais mensagens são passadas. Se você usa um só orçamento e tem uma automação criada antes com a condição 원 (won) ou 승인 (aprovado), apague esse texto no app Atalhos e coloque os 4 últimos dígitos do cartão. Se o número não aparece nas mensagens ou vem oculto, coloque o nome da operadora do cartão. O campo da condição se chama “contém” no iOS 27 e “A Mensagem Contém” no iOS 26.",
+    "Depois que a automação roda uma vez com uma mensagem de pagamento, a linha “Automação de Atalhos” nos Ajustes mostra “Funcionando”. Quando um pagamento é registrado, chega uma notificação silenciosa de uma linha em vez de uma janela de resultado. Você também é avisado do motivo quando algo não é registrado, como uma mensagem que já tinha sido registrada ou uma mensagem de cartão que o app não conseguiu ler. Mensagens de outros cartões e mensagens que não são pagamentos não geram notificação. Se você ainda não permitiu as notificações, toque em “Permitir Notificações” em “Configurar Automação”; se estiverem desativadas, ative-as com “Abrir Ajustes”."
    ]
   },
   {
    "q": "Avisos de apps de cartão e do KakaoTalk",
    "a": [
-    "Por limitações do iOS, o app não consegue ler automaticamente os avisos de apps de cartão nem os avisos do KakaoTalk. Copie o aviso e cole em “Adicionar da Mensagem”, ou use “Adicionar Manualmente”. Em “Adicionar da Mensagem”, tocar em “Colar” registra na hora um aviso que o app consiga ler. “Adicionar da Mensagem” só aparece para a região Coreia do Sul."
+    "Por limitações do iOS, o app não consegue ler automaticamente os avisos de apps de cartão nem os avisos do KakaoTalk. Copie o aviso e cole em “Adicionar da Mensagem”, ou use “Adicionar Manualmente”. Em “Adicionar da Mensagem”, tocar em “Colar” registra na hora um aviso que o app consiga ler. No iPad e na tela larga de um iPhone dobrável aberto, ele só é registrado depois que você confere o “Resultado lido” e toca em “Registrar”. “Adicionar da Mensagem” só aparece se a região era Coreia do Sul na primeira configuração do app."
    ]
   },
   {
    "q": "Os 4 últimos dígitos do cartão (Coreia do Sul)",
    "a": [
-    "Se você informar, só as mensagens do cartão com esses 4 últimos dígitos são registradas. Se deixar em branco, as mensagens de pagamento de todos os cartões são registradas. Nesse caso, são registradas as mensagens com data, hora e valor legíveis, e não são registradas as mensagens que têm as palavras coreanas para depósito, saque, transferência, empréstimo, cobrança ou fatura. As mensagens que têm as palavras coreanas para recusado, falhou, não permitido, saldo insuficiente ou limite excedido contam como recusa e nunca são registradas, com ou sem os dígitos do cartão."
+    "Se você informar, só as mensagens do cartão com esses 4 últimos dígitos são registradas. Se uma parte do número vier oculta na mensagem, como em “9*1*”, só os dígitos visíveis são comparados. Se deixar em branco, as mensagens de pagamento de todos os cartões são registradas.",
+    "Quando o campo do cartão está em branco ou o número vem oculto na mensagem, não são registradas as mensagens que têm as palavras coreanas para depósito, saque, transferência, empréstimo, cobrança ou fatura, nem as mensagens marcadas com (광고) (publicidade). Se 자동이체 (débito automático) fizer parte do nome do estabelecimento em uma mensagem de aprovação, isso não conta como transferência, e o pagamento é registrado. As mensagens que têm as palavras coreanas para recusado, falhou, saldo insuficiente ou limite excedido, ou que dizem que o pagamento não foi feito, como 승인불가 (aprovação não permitida) ou 결제 불가 (pagamento não permitido), não são registradas, com ou sem os dígitos do cartão."
    ]
   },
   {
    "q": "Se uma mensagem não for registrada (Coreia do Sul)",
    "a": [
-    "Confira se o campo “Texto da Mensagem” da automação contém a “Mensagem” do gatilho. Se você informou os 4 últimos dígitos do cartão, a mensagem precisa mostrar esses 4 dígitos por inteiro para ser lida. Para outras mensagens, esvazie o campo do cartão ou use “Adicionar Manualmente”.",
-    "As mensagens são lidas com o formato do Hana Card como base, e as de outras administradoras de cartão são lidas procurando o valor, a data e os 4 últimos dígitos. Mensagens sem data ou hora não podem ser lidas, e pagamentos que não sejam em won não são registrados."
+    "Confira se a automação está ativada e se o número da condição é igual ao número que aparece na mensagem. Uma automação que tem o número como condição não roda com mensagens em que o número não aparece ou vem oculto. Se você usa um só orçamento, toque em “O número não aparece na mensagem ou está oculto” em “Configurar Automação” e coloque na condição o nome da operadora do cartão. Se tem vários orçamentos, deixe em branco os 4 últimos dígitos no orçamento desse cartão e coloque na condição o nome da operadora. Se você criou a automação com “Criar Manualmente” no iOS 27, confira também se o campo “Texto da Mensagem” contém “Mensagem”. Se mesmo assim um pagamento não for registrado, use “Adicionar Manualmente”.",
+    "As mensagens são lidas com o formato do Hana Card como base, e as de outras operadoras de cartão são lidas procurando o valor, a data e os 4 últimos dígitos. Mensagens sem data ou hora não podem ser lidas, e pagamentos que não sejam em won não são registrados."
    ]
   },
   {
-   "q": "Reportar uma mensagem (Coreia do Sul)",
+   "q": "Relatar uma mensagem (Coreia do Sul)",
    "a": [
-    "Se “Adicionar da Mensagem” não conseguir ler uma mensagem, “Relatar Mensagem” aparece embaixo do resultado. Toque para abrir um rascunho de e-mail com o texto original. Você pode apagar ou mudar o nome, o estabelecimento ou o número do cartão antes de enviar. Quem envia é você, pelo seu próprio app de e-mail.",
-    "As mensagens reportadas são usadas só para ensinar esse formato ao app e para responder a você."
+    "Se “Adicionar da Mensagem” não conseguir ler uma mensagem, “Adicionar Manualmente” e “Relatar Mensagem” aparecem embaixo do resultado. Toque em “Relatar Mensagem” para abrir um rascunho de e-mail com o texto original. Você pode apagar ou mudar o nome, o estabelecimento ou o número do cartão antes de enviar. Quem envia é você, pelo seu próprio app de e-mail.",
+    "As mensagens que você envia são usadas só para atualizar o app, de modo que ele leia esse formato, e para responder a você."
    ]
   },
   {
    "q": "Se o saldo não bater",
    "a": [
-    "Toque no número grande ou em “Ajustar Saldo” e informe o valor real. Uma linha de “Ajuste de saldo” registra a diferença, e as transações originais ficam como estão. Deslize na lista para apagar linhas de ajuste e transações.",
-    "Para informar um cancelamento ou reembolso manualmente, ligue “Cancelamento ou Estorno” em “Adicionar Manualmente”."
+    "Toque no número grande ou em “Ajustar Saldo” e informe o valor real. Com um orçamento mensal, informe o saldo total deste período; com um orçamento diário, o saldo de hoje. Uma linha de “Ajuste de saldo” registra a diferença, e as transações originais ficam como estão. Para apagar linhas de ajuste e transações, deslize na lista ou toque na linha e use a lixeira da barra que abre. No iPad, as transações que já aparecem na tela principal são apagadas com a lixeira.",
+    "Para informar um cancelamento ou reembolso, ligue “Cancelamento ou Estorno” em “Adicionar Manualmente”."
    ]
   },
   {
    "q": "Editar uma transação e adicionar uma nota",
    "a": [
-    "Toque em uma transação na tela principal e uma barra de entrada abre acima do teclado. Mude o nome e o valor na linha de cima e a nota na de baixo, e toque em “Salvar”. “Salvar” fica desativado se nada mudou ou se o valor está vazio. Deslize a barra para baixo ou toque fora dela para fechar sem salvar.",
-    "Ao mudar o valor, o saldo, o valor diário, o calendário, os resumos do período e os widgets são recalculados com o novo valor. Um cancelamento ou reembolso continua sendo um cancelamento, e só o valor muda. A data e a forma de registro ficam iguais, e uma transação registrada a partir de uma mensagem não é registrada de novo se a mesma mensagem chegar depois da edição.",
-    "Uma nota pode ter até 60 caracteres e aparece abaixo da data na lista de transações. Apague a nota e salve para removê-la. Em uma linha de “Ajuste de saldo” não dá para mudar o nome nem o valor, mas dá para deixar uma nota."
+    "Toque em uma transação na tela principal e uma barra de entrada abre acima do teclado. Mude o nome e o valor na linha de cima e a nota na de baixo, e toque em “Salvar”. No iPad, a barra abre como uma pequena janela no centro da tela. “Salvar” fica desativado se nada mudou ou se o valor está vazio. Deslize a barra para baixo ou toque fora dela para fechar sem salvar.",
+    "Ao tocar na lixeira da linha de baixo, a transação é apagada na hora, sem pedir confirmação, e “Desfazer” aparece na parte de baixo da tela por 6 segundos (30 segundos com o VoiceOver ativado). Toque em “Desfazer” e a transação volta como estava antes de ser apagada. Só dá para restaurar a última transação apagada.",
+    "Depois que você muda o valor, o app recalcula o saldo, o valor diário, o calendário, os resumos do período e os widgets com o novo valor. Um cancelamento ou reembolso continua sendo um cancelamento, e só o valor muda. Se você mudar o nome ou o valor, a transação passa a mostrar “Editado” na lista. A data e a forma de registro ficam iguais, e uma transação registrada a partir de uma mensagem não é registrada de novo se a mesma mensagem chegar depois da edição.",
+    "Uma nota pode ter até 60 caracteres e aparece na mesma linha da data na lista de transações, com o final cortado se for longa. Apague a nota e salve para removê-la. Em uma linha de “Ajuste de saldo” não dá para mudar o nome nem o valor, mas dá para deixar uma nota."
    ]
   },
   {
@@ -251,7 +255,7 @@
    "a": [
     "Os widgets da Tela de Início vêm nos tamanhos pequeno e médio. Eles mostram o dinheiro restante e o que você pode gastar hoje, e o tamanho médio também lista as suas 3 transações mais recentes, com data, dia da semana e hora.",
     "Há três widgets da Tela Bloqueada. O retangular mostra o dinheiro restante e o que você pode gastar hoje, o circular mostra a proporção restante, e o de uma linha mostra o dinheiro restante. Até você informar um orçamento no app, eles mostram “Não configurado” ou um ponto de interrogação.",
-    "Com o DailyLeft Pro e dois ou mais orçamentos, o widget “Orçamentos” mostra num relance quanto resta em cada orçamento. Ele vem nos tamanhos pequeno, médio e grande na Tela de Início e nos três formatos da Tela Bloqueada, e você escolhe “Orçamentos a Mostrar” ao editar o widget. Nos tamanhos médio e grande, tocar em um orçamento abre o app nesse orçamento. O widget original sempre mostra o primeiro orçamento.",
+    "Com o DailyLeft Pro e dois ou mais orçamentos, o widget “Orçamentos” mostra num relance quanto resta em cada orçamento. Ele vem nos tamanhos pequeno, médio e grande na Tela de Início e nos três formatos da Tela Bloqueada, e você escolhe “Orçamentos a Mostrar” ao editar o widget. O tamanho pequeno e o widget retangular da Tela Bloqueada mostram até três orçamentos, e os widgets circular e de uma linha da Tela Bloqueada mostram só o primeiro. Nos tamanhos médio e grande, tocar em um orçamento abre o app nesse orçamento. O widget original sempre mostra o primeiro orçamento.",
     "A Tela de Início do iPad também tem os tamanhos grande e extragrande. No extragrande, os dias do período atual aparecem em uma linha, com uma barra para o que você gastou em cada dia. No iPad, o widget “Orçamentos” também pode ser escolhido no tamanho extragrande e mostra os orçamentos em duas linhas de dois."
    ]
   },
@@ -266,24 +270,24 @@
    "a": [
     "Toque em DailyLeft Pro no topo dos Ajustes para ver o que o Pro inclui e o preço, e compre com “Comprar Pro”. A mesma tela abre quando você toca em um ponto do Pro, como “Novo Orçamento”, uma opção do Pro em “Período de Cálculo”, “Resumo do Período” em um período passado ou um botão de “Alertas de Saldo” ou de “Lembrete Diário”. Depois da compra, o banner da tela principal some, e o formulário de consentimento de anúncios e o pedido de rastreamento deixam de aparecer.",
     "Se você comprou “Remover Anúncios” antes, o DailyLeft Pro já está ativado depois da atualização. Se trocar de aparelho ou reinstalar o app, toque em “Restaurar Compras” em “Informações”, nos Ajustes. Com a mesma Conta Apple, você não paga de novo.",
-    "Se o Pro for desativado por um reembolso ou pelo fim do Compartilhamento Familiar, os orçamentos que você criou, o período de cálculo escolhido e os seus registros continuam e seguem contando. Só deixam de funcionar adicionar orçamentos, escolher outro tipo de período do Pro, o resumo do período, os alertas de saldo e o lembrete diário."
+    "Se o Pro for desativado por um reembolso ou pelo fim do Compartilhamento Familiar, os orçamentos que você criou, o período de cálculo escolhido e os seus registros não são excluídos, e o cálculo continua como antes. Adicionar orçamentos, escolher outro tipo de período do Pro, o resumo do período, os alertas de saldo e o lembrete diário deixam de funcionar, e o banner de anúncios volta a aparecer na parte de baixo da tela principal."
    ]
   },
   {
    "q": "Vários orçamentos (Pro)",
    "a": [
-    "Com o DailyLeft Pro você pode ter até 4 orçamentos, cada um com valor, período de cálculo e tratamento do que sobra próprios. Adicione um com “Novo Orçamento” nos Ajustes. Na primeira vez, você também dá um nome ao orçamento que já usava. Com dois ou mais orçamentos, troque entre eles na linha no topo da tela principal. Não há um total somando todos os orçamentos.",
-    "Se a região do seu iPhone for a Coreia do Sul, uma mensagem de pagamento vai para o orçamento cujos 4 últimos dígitos do cartão coincidem, e se nenhum coincidir, para o orçamento com os 4 últimos dígitos em branco. Só um orçamento pode tê-los em branco, e os mesmos 4 últimos dígitos não podem estar em dois orçamentos. Crie uma automação por número de cartão. “Obter Atalho” só é preciso uma vez. Se um orçamento não tiver os 4 últimos dígitos, ou no iOS 27, uma só automação com 승인 recebe as mensagens de todos os orçamentos. Nos dois casos o app escolhe o orçamento certo para cada mensagem, e os passos ficam em “Automação de Atalhos”, nos Ajustes.",
+    "Com o DailyLeft Pro você pode ter até 4 orçamentos, cada um com valor, período de cálculo e tratamento do que sobra próprios. Adicione um com “Novo Orçamento” nos Ajustes. Na primeira vez, você também dá um nome ao orçamento que já usava. Com dois ou mais orçamentos, troque entre eles na linha no topo da tela principal. Nesse caso, “Contar Só Dias de Semana”, “Período de Cálculo” e “Mais Regras” ficam na tela que se abre quando você toca em um orçamento nos Ajustes. Se a região do seu iPhone era Coreia do Sul na primeira configuração do app, “4 Últimos Dígitos do Cartão” também fica nessa tela. Não há um total somando todos os orçamentos.",
+    "Se a região do seu iPhone era Coreia do Sul na primeira configuração do app, uma mensagem de pagamento vai para o orçamento cujos 4 últimos dígitos do cartão coincidem, e se nenhum coincidir, para o orçamento com os 4 últimos dígitos em branco. Só um orçamento pode tê-los em branco, e os mesmos 4 últimos dígitos não podem estar em dois orçamentos. Crie uma automação de Atalhos para cada orçamento. Na condição, coloque os 4 últimos dígitos do cartão desse orçamento ou, se eles estiverem em branco, o nome da operadora do cartão. No iOS 27, comece por “Obter Atalho” em cada orçamento; no iOS 26, “Obter Atalho” só é preciso uma vez. Uma única automação criada antes com a condição 승인 (aprovado) também pode continuar em uso, mas as mensagens sem a palavra 승인 não são registradas.",
     "A partir do segundo orçamento, exclua um orçamento com “Apagar Orçamento” na tela dele. Todos os registros dele também são excluídos e não podem ser recuperados. O primeiro orçamento não pode ser excluído."
    ]
   },
   {
    "q": "Resumos do período, alertas de saldo e lembrete diário (Pro)",
    "a": [
-    "Com o DailyLeft Pro, um período passado mostra um “Resumo do Período” abaixo do número grande: o que você gastou e o número de pagamentos, a média diária, o dia de maior gasto, o lugar de maior gasto, o dinheiro transferido, que sobrou ou que passou do orçamento, e a diferença em relação ao período anterior. Ele não aparece em um período sem pagamentos.",
-    "Ative “Saldo abaixo de 10%” e “Acima do valor de hoje” em “Alertas de Saldo”, nos Ajustes. Na primeira vez, o iOS pergunta se você permite notificações. Você recebe um alerta quando um pagamento registrado cruza o limite, e um orçamento diário só recebe “Acima do valor de hoje”. Se você não permitiu notificações, ative as notificações do DailyLeft no app Ajustes do iOS.",
+    "Com o DailyLeft Pro, um período passado mostra um “Resumo do Período” abaixo do número grande. No topo dele, o gráfico “Gasto Diário” mostra em barras o que você gastou em cada dia. A linha tracejada é o valor diário de referência, e os dias que passaram dela têm a barra em um tom mais forte. Abaixo aparecem o que você gastou e o número de pagamentos, o gasto médio diário, o dia de maior gasto, o lugar de maior gasto e a diferença em relação ao período anterior, e com um orçamento mensal, também o dinheiro acumulado para o período seguinte, o dinheiro que sobrou ou o quanto você passou do orçamento. O resumo não aparece em um período sem pagamentos. Em um período passado, a linha tracejada e o dinheiro restante são calculados com o orçamento definido agora. Com um orçamento mensal, se você mudou o valor do orçamento ou o período de cálculo, ou mudou “Destino da Sobra” para “Acumula”, a linha tracejada pode não aparecer nos períodos anteriores a isso.",
+    "Ative “Saldo abaixo de 10%” e “Acima do valor de hoje” em “Alertas de Saldo”, nos Ajustes. Na primeira vez, o iOS pergunta se você permite notificações. Você recebe um alerta, uma vez, quando um pagamento registrado cruza o limite, e com “Saldo abaixo de 10%” ativado também recebe um alerta ao passar do orçamento. Um orçamento diário só recebe “Acima do valor de hoje”. Se você não permitiu as notificações ou as desativou depois, ative as notificações do DailyLeft no app Ajustes do iOS e ligue de novo também os botões de “Alertas de Saldo” e de “Lembrete Diário” nos Ajustes do DailyLeft.",
     "Ative “Lembrete Diário” nos Ajustes para receber uma vez por dia, no horário que você definir, o valor de hoje ou o saldo. O horário fica em “Horário do Lembrete”, e o valor é escolhido em “Valor a Mostrar”. Um orçamento diário mostra o valor de hoje mesmo que você escolha “Saldo”. Com vários orçamentos, chega um lembrete para cada um. Nenhum lembrete chega nos dias que você tirou no calendário nem nos fins de semana e feriados que “Contar Só Dias de Semana” deixa de fora.",
-    "Sempre que você abre o app ou registra um pagamento, os lembretes dos próximos 14 dias são programados de novo no seu aparelho. Se você passar mais de 14 dias sem abrir o app e nenhum pagamento for registrado pelos Atalhos, os lembretes param de chegar depois disso."
+    "Sempre que você abre o app ou registra um pagamento, os próximos 14 lembretes são programados de novo no seu aparelho. Se você não abrir o app e nenhum pagamento for registrado pelos Atalhos, os lembretes param de chegar depois desses 14."
    ]
   },
   {
@@ -302,21 +306,21 @@
   {
    "q": "Conexão com a internet",
    "a": [
-    "Os cálculos de orçamento, os registros, os widgets, os alertas de saldo e o lembrete diário funcionam sem conexão. Os anúncios, a compra do DailyLeft Pro, a restauração de compras, o backup no iCloud, o envio de um e-mail de reporte, a abertura da política de privacidade e a avaliação do app precisam de conexão."
+    "Os cálculos de orçamento, os registros, os widgets, os alertas de saldo e o lembrete diário funcionam sem conexão. Os anúncios, a compra do DailyLeft Pro, a restauração de compras, o backup no iCloud, o envio de um e-mail de relato de mensagem, a abertura da política de privacidade, a avaliação do app e, no iOS 26, “Obter Atalho” precisam de conexão."
    ]
   },
   {
    "q": "Trocar de aparelho",
    "a": [
-    "Se você estiver conectado ao iCloud e o “Backup do iCloud” estiver ativado nos Ajustes, um backup dos seus registros fica no seu próprio iCloud. Se você excluir e reinstalar o app, ou instalá-lo em outro iPhone ou iPad com a mesma Conta Apple, os registros voltam desse backup antes de você configurar o app. Não é uma sincronização que mantém dois aparelhos iguais, e um aparelho que já tem registros nunca é sobrescrito."
+    "Se você estiver conectado ao iCloud e o “Backup do iCloud” estiver ativado nos Ajustes, um backup dos seus registros fica no seu próprio iCloud. Se você excluir e reinstalar o app, ou instalá-lo em outro iPhone ou iPad com a mesma Conta Apple, os registros voltam desse backup antes de você configurar o app. O backup pode demorar a chegar e, se você concluir a configuração antes, os registros não são restaurados, então espere um momento quando aparecer a tela da primeira configuração. Não é uma sincronização que mantém dois aparelhos iguais, e um aparelho que já tem registros não é sobrescrito. Se você usar dois aparelhos com a mesma Conta Apple, o backup do primeiro orçamento fica com os registros do último aparelho que o enviou."
    ]
   },
   {
    "q": "A tela no iPad e no iPhone dobrável",
    "a": [
-    "No iPad, o número grande, a barra do período e o calendário da tela principal ficam um embaixo do outro no centro da tela. Na horizontal, no lugar do calendário, os dias do período aparecem em uma linha, com as transações recentes embaixo. Ao tocar em um dia passado ou em hoje, o número grande continua igual, e o que você gastou e as transações daquele dia aparecem embaixo.",
+    "No iPad, o número grande, a barra do período e o calendário da tela principal ficam um embaixo do outro no centro da tela. Na horizontal, no lugar do calendário, os dias do período aparecem em uma linha, com as transações recentes embaixo. Ao tocar em um dia passado, o número grande continua igual, e o que você gastou e as transações daquele dia aparecem embaixo. O mesmo acontece com hoje se já houver gasto. Tocar em hoje quando ainda não há gasto, ou em um dia que ainda vai chegar, tira esse dia do cálculo, e tocar de novo o coloca de volta. Os fins de semana e feriados que “Contar Só Dias de Semana” já deixa de fora não mudam quando você toca neles.",
     "No iPad, a seção “Avisos de Pagamento” e “Configurar Automação” não aparecem nos Ajustes. Se a região for Coreia do Sul, você pode registrar um pagamento colando o texto do aviso em “Adicionar da Mensagem”. Os registros ficam salvos em cada aparelho separadamente, e os registros do iPhone e do iPad não são sincronizados entre si.",
-    "A tela larga de um iPhone dobrável aberto usa o mesmo layout. Quando a tela tem uma faixa do sistema na lateral, os botões de Ajustes e de adicionar passam para essa faixa. Com o iPhone fechado, ou com uma janela estreita no iPad, o app usa o layout do iPhone."
+    "A tela larga de um iPhone dobrável aberto usa o mesmo layout. Quando há uma faixa do sistema no lado direito da tela, os botões de Ajustes e de adicionar passam para essa faixa. Com o iPhone fechado, ou com uma janela estreita no iPad, o app usa o layout do iPhone."
    ]
   },
   {
@@ -334,8 +338,8 @@
  ],
  "privacy": {
   "title": "Política de Privacidade do DailyLeft",
-  "effectiveDate": "2026-12-21",
-  "summary": "Os registros do app ficam salvos em um arquivo no seu aparelho, e o desenvolvedor não recebe esse arquivo. Se você estiver conectado ao iCloud e o “Backup do iCloud” estiver ativado nos Ajustes, um backup desses registros também fica no seu próprio iCloud para que eles voltem se você reinstalar o app, e o desenvolvedor também não recebe esse backup. Se você decidir enviar um e-mail de reporte de mensagem, o desenvolvedor o recebe. Ele é usado só para ensinar esse formato de mensagem ao app e para responder. Ele é excluído sem demora depois que o desenvolvedor decide se acrescenta ou não esse formato ao app, e no máximo 1 ano depois de recebido. Os anúncios em banner vêm do Google AdMob, que trata informações do aparelho como o identificador de publicidade. A Apple processa o pagamento e a restauração do DailyLeft Pro. Os alertas de saldo, os lembretes diários e as notificações de registro de uma automação de Atalhos são notificações que o seu aparelho cria e mostra, e o desenvolvedor não recebe o conteúdo delas.",
+  "effectiveDate": "2026-12-23",
+  "summary": "Os registros do app ficam salvos em um arquivo no seu aparelho, e o desenvolvedor não recebe esse arquivo. Se você estiver conectado ao iCloud e o “Backup do iCloud” estiver ativado nos Ajustes, um backup desses registros também fica no seu próprio iCloud para que eles voltem se você reinstalar o app, e o desenvolvedor também não recebe esse backup. Se você decidir enviar um e-mail de relato de mensagem, o desenvolvedor o recebe. Esse e-mail é usado só para atualizar o app, de modo que ele leia esse formato de mensagem, e para responder a você. Ele é excluído sem demora depois que o desenvolvedor decide se acrescenta ou não esse formato ao app, e no máximo 1 ano depois de recebido. Os anúncios em banner vêm do Google AdMob, que trata informações do aparelho como o identificador de publicidade. A Apple processa o pagamento e a restauração do DailyLeft Pro. Os alertas de saldo, os lembretes diários e as notificações de registro de uma automação de Atalhos são notificações que o seu aparelho cria e mostra, e o desenvolvedor não recebe o conteúdo delas.",
   "intro": [
    "kvndh (a seguir, o desenvolvedor) trata as informações pessoais de quem usa o app DailyLeft (a seguir, o app) conforme a Lei de Proteção de Informações Pessoais da Coreia, como exposto abaixo."
   ],
@@ -345,39 +349,40 @@
     "paragraphs": [
      "O app não tem cadastro nem login. Ele usa o orçamento e os registros de pagamento que você informa para calcular o dinheiro restante e o que você pode gastar hoje. Esses registros ficam em um arquivo salvo no seu aparelho, e o desenvolvedor não recebe esse arquivo. Se você estiver conectado ao iCloud e o “Backup do iCloud” estiver ativado nos Ajustes, um backup desses registros também fica no seu próprio iCloud (seção 8), e o desenvolvedor também não recebe esse backup.",
      "O app mostra um anúncio em banner na parte de baixo da tela principal. O serviço de publicidade do Google, o AdMob, escolhe e exibe esse anúncio e usa informações do aparelho para exibir anúncios e medir o desempenho deles.",
-     "Se você enviar um e-mail de reporte de mensagem, o desenvolvedor o recebe. O desenvolvedor o usa para ensinar ao app o formato de mensagem daquela administradora de cartão e para responder a você, e para nenhuma outra finalidade."
+     "Se você enviar um e-mail de relato de mensagem, o desenvolvedor o recebe. O desenvolvedor o usa para atualizar o app, de modo que ele leia o formato de mensagem daquela operadora de cartão, e para responder a você. Esse e-mail não é usado para nenhuma outra finalidade."
     ],
     "bullets": []
    },
    {
     "title": "Informações tratadas",
     "paragraphs": [
-     "Os dados que o app salva no seu aparelho estão listados no fim desta seção. Desses, os ajustes do orçamento, os 4 últimos dígitos do cartão, as transações, o texto original das mensagens de pagamento e a lista de orçamentos também vão para o backup no iCloud (seção 8). O desenvolvedor não os recebe. O app não recebe contatos, localização nem fotos.",
-     "O app não consegue ler diretamente o seu app Mensagens. Ele lê só o texto passado por uma automação de Atalhos que você criou ou o texto que você cola. Você decide no app Atalhos quais mensagens são passadas. O texto lido mas não registrado não é salvo. Esses recursos de mensagem só aparecem para a região Coreia do Sul.",
-     "Se você enviar um e-mail de reporte de mensagem, o desenvolvedor recebe o seu endereço de e-mail, o texto original da mensagem que você escolheu enviar (que pode incluir parte do nome de quem aprovou o pagamento, o estabelecimento, os 4 últimos dígitos do cartão, o valor e a hora), o motivo de não ter sido lida, as versões do app e do iOS e as informações que o seu app de e-mail acrescenta (como o nome do remetente, conforme as configurações da sua conta de e-mail). Não é o app que envia esse e-mail. Você mesmo o envia pelo seu próprio app de e-mail e pode apagá-lo ou alterá-lo antes de enviar.",
+     "Os dados que o app salva no seu aparelho estão listados no fim desta seção. Desses, os ajustes do orçamento, os 4 últimos dígitos do cartão, as transações, o texto original das mensagens de pagamento e a lista de orçamentos também vão para o backup no iCloud (seção 8). Se você usar dois ou mais orçamentos, um valor aleatório que distingue esta instalação também entra no backup. O desenvolvedor não recebe esses dados. O app não recebe contatos, localização nem fotos.",
+     "O app não consegue ler diretamente as mensagens do app Mensagens. Ele lê só o texto passado por atalhos e automações que você adicionou ou criou no app Atalhos e o texto que você cola ou digita no app. Você decide no app Atalhos quais mensagens são passadas. O texto lido mas não registrado não é salvo. Esses recursos de mensagem só podem ser usados se a região do seu iPhone ou iPad era Coreia do Sul na primeira configuração do app. Mesmo que você o tenha configurado em outra região, a ação “Registrar Mensagem de Pagamento” aparece no app Atalhos, mas executá-la não registra nenhum pagamento.",
+     "Se você enviar um e-mail de relato de mensagem, o desenvolvedor recebe o seu endereço de e-mail, o texto original da mensagem que você escolheu enviar (que pode incluir parte do nome de quem aprovou o pagamento, o estabelecimento, os 4 últimos dígitos do cartão, o valor e a hora), o motivo de não ter sido lida, as versões do app e do iOS e as informações que o seu app de e-mail acrescenta (como o nome do remetente, conforme as configurações da sua conta de e-mail). Não é o app que envia esse e-mail. Você mesmo o envia pelo seu próprio app de e-mail e pode apagá-lo ou alterá-lo antes de enviar.",
      "As informações que o AdMob pode coletar ao exibir anúncios estão na seção 9."
     ],
     "bullets": [
-     "Ajustes do orçamento (tipo, moeda e valor do orçamento, dia de início do período, a regra do período de cálculo e o dia em que ela mudou pela última vez, Contar só dias úteis, O que fazer com o que sobra, a unidade do valor diário, o dia a partir do qual a transferência é contada e o dinheiro transferido para esse período, se os pagamentos passam acima do orçamento, como chegam os avisos de pagamento, dias retirados no calendário, o valor do Efeito febre (Pega fogo a partir de) se estiver ativado): usados para calcular o dinheiro restante e o valor diário, guardados separadamente para cada orçamento se você usar vários",
-     "4 últimos dígitos do cartão (se informados, por orçamento): usados para registrar uma mensagem de pagamento no orçamento certo e deixar de fora as mensagens de outros cartões",
-     "Transações (data, valor, estabelecimento ou nota, uma nota deixada ao tocar na transação, hora em que entraram no app, como foram registradas): usadas para calcular o dinheiro restante e para a lista de transações",
+     "Ajustes do orçamento (tipo, moeda e valor do orçamento, dia de início do período, a regra do período de cálculo e o dia em que ela mudou pela última vez, “Contar Só Dias de Semana”, “Destino da Sobra”, a unidade do valor diário, o dia em que o app começou a contar o dinheiro acumulado e quanto veio acumulado para esse período, se os pagamentos são aprovados mesmo acima do orçamento, como chegam os avisos de pagamento, dias retirados no calendário, o valor de “Pega fogo a partir de” se o “Efeito febre” estiver ativado, uma marca de que a primeira configuração foi concluída): usados para calcular o dinheiro restante e o valor diário, guardados separadamente para cada orçamento se você usar vários",
+     "4 últimos dígitos do cartão (se informados, por orçamento): usados para registrar uma mensagem de pagamento no orçamento certo e deixar de fora as mensagens de outros cartões. Se você usa vários orçamentos, também servem para mostrar um orçamento sem nome como, por exemplo, “Orçamento 2580” nas telas do app, nos widgets e nas notificações. Também entram no nome do atalho que você adiciona com “Obter Atalho” no iOS 27, e esse nome fica no seu app Atalhos",
+     "Transações (um identificador de cada transação, data, valor, estabelecimento ou nota, uma nota deixada ao tocar na transação, uma marca de que o nome ou o valor foi editado, hora em que entraram no app, como foram registradas): usadas para calcular o dinheiro restante e para a lista de transações",
      "O texto original das mensagens de pagamento registradas: guardado como está no arquivo salvo e usado para que a mesma mensagem não seja registrada duas vezes. Pode incluir parte do nome de quem aprovou o pagamento (por exemplo, H*D), o estabelecimento, os 4 últimos dígitos do cartão, o valor e a hora",
      "A lista de orçamentos (se você adicionou orçamentos com o DailyLeft Pro: nomes dos orçamentos e um identificador interno que o app atribui): usada para distinguir os orçamentos e mostrar os nomes",
-     "O último saldo visto e quando (por orçamento), o último orçamento visto, quando foi mostrado pela última vez um aviso de registro em outro orçamento, uma marca de primeira abertura, o dia em que uma comemoração foi mostrada e se o calendário está expandido: usados para desenhar a tela",
-     "Quando a automação de Atalhos rodou pela última vez e se o texto da mensagem que ela passou estava vazio: usados para mostrar nos Ajustes, em “Automação de Atalhos”, se a automação está funcionando",
+     "O último saldo visto, quando foi visto e a que período ou dia ele se refere (por orçamento), o último orçamento visto, quando foi mostrado pela última vez um aviso de registro em outro orçamento, uma marca de primeira abertura, o dia em que uma comemoração foi mostrada e se o calendário está expandido: usados para desenhar a tela",
+     "Quando a automação de Atalhos rodou pela última vez e se o texto da mensagem que ela passou estava vazio, quando ela rodou pela última vez sem mensagem e quando você tocou em “Permitir Execução”: usados para mostrar nos Ajustes, em “Automação de Atalhos”, se a automação está funcionando, para decidir se aparecem orientações em “Configurar Automação” e na tela principal, para decidir se o app pede a permissão de notificações ao abrir e para não notificar uma execução feita com “Permitir Execução”",
+     "Uma cópia do arquivo do atalho (se você tocou em “Obter Atalho” no iOS 27; se informou os 4 últimos dígitos do cartão, esse número entra no nome do arquivo): usada para adicionar o atalho no app Atalhos",
      "Se você tem o DailyLeft Pro (incluindo uma compra anterior de “Remover Anúncios”) e se deve aparecer uma vez o aviso de que uma compra anterior agora conta como Pro: usado para liberar os recursos do Pro, esconder o banner e pular a verificação do consentimento de anúncios, o pedido de rastreamento e o início do SDK de anúncios",
      "Se os alertas de saldo estão ativados (“Saldo abaixo de 10%”, “Acima do valor de hoje”): usado para decidir se um alerta é enviado depois que um pagamento é registrado",
      "Ajustes do lembrete diário (se está ativado, o horário e se mostra “Valor de Hoje” ou “Saldo”): usados para programar os lembretes diários",
-     "Estado do backup no iCloud (um valor aleatório que o app cria para distinguir esta instalação, se ela está ligada ao backup, quando restaurou do backup pela última vez): usado para não sobrescrever nem apagar um backup que outro aparelho enviou",
-     "Registro de pedidos de avaliação (quando o app foi aberto pela primeira vez, quantos pagamentos foram registrados dentro do orçamento e quantas vezes pagamentos registrados automaticamente pelos Atalhos foram vistos no app, e quando e em qual versão do app uma avaliação foi pedida pela última vez): usado para decidir quando pedir uma avaliação"
+     "Estado do backup no iCloud (um valor aleatório que o app cria para distinguir esta instalação, se ela está ligada ao backup, quando os registros foram restaurados do backup): usado para que os registros vazios de um app recém-instalado não sobrescrevam um backup que já existe e para que o backup dos orçamentos a partir do segundo não se confunda com o de outro aparelho",
+     "Registro de pedidos de avaliação (quando a pasta de documentos do app foi criada ou quando o app foi aberto pela primeira vez, quantos pagamentos foram registrados dentro do orçamento e quantas vezes pagamentos registrados automaticamente pelos Atalhos foram vistos no app, e quando e em qual versão do app uma avaliação foi pedida pela última vez): usado para decidir quando pedir uma avaliação"
     ]
    },
    {
     "title": "Tratamento e período de retenção",
     "paragraphs": [
-     "Os registros no seu aparelho ficam até você excluí-los ou excluir o app. Para excluir uma transação, deslize-a na lista. Se não houver no aparelho outro app do desenvolvedor que use o mesmo App Group, excluir o app remove junto os registros e os ajustes. Um orçamento adicionado com o DailyLeft Pro leva os registros dele junto quando você o exclui.",
+     "Os registros no seu aparelho ficam até você excluí-los ou excluir o app. Para excluir uma transação, deslize-a na lista ou toque nela e use a lixeira da barra que abre. A transação excluída sai na hora do arquivo salvo e, se você tocar em “Desfazer” em até 6 segundos (30 segundos com o VoiceOver ativado), é salva de novo. A cópia do arquivo do atalho criada por “Obter Atalho” é excluída e criada de novo na próxima vez que você toca em “Obter Atalho”. Se não houver no aparelho outro app do desenvolvedor que use o mesmo App Group, excluir o app remove junto os registros e os ajustes. Um orçamento adicionado com o DailyLeft Pro leva os registros dele junto quando você o exclui.",
      "O backup no iCloud continua no seu iCloud mesmo depois que você exclui o app e é usado quando você o instala de novo.",
-     "Um e-mail de reporte de mensagem é excluído sem demora depois que o desenvolvedor decide se acrescenta ou não esse formato de mensagem ao app, e no máximo 1 ano depois de recebido.",
+     "Um e-mail de relato de mensagem é excluído sem demora depois que o desenvolvedor decide se acrescenta ou não esse formato de mensagem ao app, e no máximo 1 ano depois de recebido.",
      "As informações coletadas pelo AdMob são mantidas conforme a Política de Privacidade do Google (policies.google.com/privacy)."
     ],
     "bullets": []
@@ -385,7 +390,7 @@
    {
     "title": "Divulgação a terceiros",
     "paragraphs": [
-     "O desenvolvedor não fornece a terceiros as informações pessoais de quem usa o app nem os e-mails de reporte de mensagem. Porém, o SDK do Google Mobile Ads e o SDK do Google User Messaging Platform embutidos no app enviam diretamente ao Google as informações da seção 9, do seguinte modo."
+     "O desenvolvedor não fornece a terceiros as informações pessoais de quem usa o app nem os e-mails de relato de mensagem. Porém, o SDK do Google Mobile Ads e o SDK do Google User Messaging Platform embutidos no app enviam diretamente ao Google as informações da seção 9, do seguinte modo."
     ],
     "bullets": [
      "Destinatário: Google LLC (Estados Unidos), AdMob",
@@ -400,23 +405,23 @@
     "title": "Tratamento por prestadores de serviço",
     "paragraphs": [
      "O desenvolvedor não terceiriza o tratamento de informações pessoais. A Apple processa o pagamento do DailyLeft Pro e a restauração dele pela App Store, e os dados de pagamento seguem a política de privacidade da Apple. O desenvolvedor não recebe a sua forma de pagamento nem os dados da Conta Apple.",
-     "Um e-mail de reporte de mensagem passa pelo seu serviço de e-mail até a caixa de correio do desenvolvedor no Naver (kvndh36@naver.com)."
+     "Um e-mail de relato de mensagem passa pelo seu serviço de e-mail até a caixa de correio do desenvolvedor no Naver (kvndh36@naver.com)."
     ],
     "bullets": []
    },
    {
     "title": "Exclusão das informações",
     "paragraphs": [
-     "Os registros no seu aparelho são removidos quando você os exclui da lista de transações ou exclui o app. A partir do segundo orçamento, “Apagar Orçamento” apaga o arquivo de registros desse orçamento.",
-     "O backup no iCloud continua no seu próprio iCloud mesmo depois que você exclui o app, e ao instalar o app de novo com a mesma Conta Apple os registros voltam. Se você desativar “Backup do iCloud” nos Ajustes do app e salvar, o app apaga o backup no iCloud e para de enviá-lo. Se ativar de novo, ele envia os registros daquele momento.",
-     "Um e-mail de reporte de mensagem é excluído da caixa de correio sem demora depois que o desenvolvedor decide se acrescenta ou não esse formato de mensagem ao app, e no máximo 1 ano depois de recebido."
+     "Os registros no seu aparelho são removidos quando você os exclui na lista de transações ou na barra que abre ao tocar em uma transação, ou quando exclui o app. A partir do segundo orçamento, “Apagar Orçamento” apaga o arquivo de registros desse orçamento.",
+     "O backup no iCloud continua no seu próprio iCloud mesmo depois que você exclui o app, e ao instalar o app de novo com a mesma Conta Apple os registros voltam. Se você desativar “Backup do iCloud” nos Ajustes do app e salvar, o app apaga o backup no iCloud e para de enviá-lo, e uma marca de que ele foi desativado fica no seu iCloud. Esse botão é um só para cada Conta Apple, por isso o backup também é desativado nos outros aparelhos com a mesma conta. Se ativar de novo, o app apaga essa marca e envia os registros daquele momento.",
+     "Um e-mail de relato de mensagem é excluído da caixa de correio sem demora depois que o desenvolvedor decide se acrescenta ou não esse formato de mensagem ao app, e no máximo 1 ano depois de recebido."
     ],
     "bullets": []
    },
    {
     "title": "Direitos dos usuários e de responsáveis legais, e como exercê-los",
     "paragraphs": [
-     "Se você enviou um e-mail de reporte de mensagem, pode pedir para ver ou excluir esse e-mail no endereço abaixo. Em caso de dúvida, escreva para o mesmo endereço.",
+     "Se você enviou um e-mail de relato de mensagem, pode pedir para ver ou excluir esse e-mail no endereço abaixo. Em caso de dúvida, escreva para o mesmo endereço.",
      "Você mesmo pode conferir e excluir no app os registros do seu aparelho.",
      "O backup no iCloud fica na sua própria Conta Apple, por isso o desenvolvedor não pode vê-lo nem excluí-lo.",
      "Você pode pedir ao Google acesso às informações coletadas pelo AdMob, ou a exclusão delas (policies.google.com/privacy). Para recusar o uso do identificador de publicidade, siga a seção 9."
@@ -426,9 +431,10 @@
    {
     "title": "Medidas de segurança",
     "paragraphs": [
-     "Os registros e os ajustes do primeiro orçamento ficam em um arquivo (ledger.json) no armazenamento que o app e os widgets dele compartilham no seu aparelho (um App Group). Se você adicionar orçamentos com o DailyLeft Pro, aparecem no mesmo lugar uma lista de orçamentos (cards.json) e um arquivo por orçamento. Os widgets só leem esses arquivos e não usam o SDK de anúncios. Os valores usados para desenhar a tela e o registro de pedidos de avaliação ficam no UserDefaults do app, e se você tem o DailyLeft Pro, se os alertas de saldo estão ativados e os ajustes do lembrete diário ficam nos ajustes do mesmo App Group (o estado da compra também tem uma cópia no UserDefaults do app). O desenvolvedor não mantém nenhum servidor. Se você estiver conectado ao iCloud e o “Backup do iCloud” estiver ativado nos Ajustes, o app compacta todos esses registros e faz backup deles no armazenamento de chave-valor do seu próprio iCloud. Com dois ou mais orçamentos, os registros a partir do segundo orçamento e a lista de orçamentos vão para uma entrada de backup separada, e se as duas entradas juntas passarem do limite do iCloud, essa entrada não é enviada e os Ajustes avisam. Não é uma sincronização entre aparelhos, e o app só restaura do backup quando a configuração não foi concluída no aparelho e não há transações. Esses arquivos também podem entrar nos backups do aparelho no iCloud ou do Mac que você ativar.",
+     "Os registros e os ajustes do primeiro orçamento ficam em um arquivo (ledger.json) no armazenamento que o app e os widgets dele compartilham no seu aparelho (um App Group). Se você adicionar orçamentos com o DailyLeft Pro, aparecem no mesmo lugar uma lista de orçamentos (cards.json) e um arquivo por orçamento. Os widgets só leem esses arquivos e não usam o SDK de anúncios. Os valores usados para desenhar a tela, valores como os horários em que a automação de Atalhos rodou, o estado do backup no iCloud, a marca de que uma compra anterior de “Remover Anúncios” passou para o Pro e o registro de pedidos de avaliação ficam no UserDefaults do app. A informação de que você tem ou não o DailyLeft Pro, se os alertas de saldo estão ativados e os ajustes do lembrete diário ficam nos ajustes do mesmo App Group (o estado da compra também tem uma cópia no UserDefaults do app). No iOS 27, tocar em “Obter Atalho” cria uma cópia do arquivo do atalho na pasta temporária do app. O desenvolvedor não mantém nenhum servidor. O “Backup do iCloud”, nos Ajustes, fica ativado até você desativá-lo. Se você estiver conectado ao iCloud e essa opção estiver ativada, o app compacta esses registros e faz backup deles no armazenamento de chave-valor do seu próprio iCloud. Se os registros compactados do primeiro orçamento passarem de 900.000 bytes, o app tira primeiro os textos originais das mensagens e, se ainda passarem, tira as transações a partir das mais antigas antes de enviar. Com dois ou mais orçamentos, os registros a partir do segundo orçamento e a lista de orçamentos vão para uma entrada de backup separada. Se as duas entradas juntas passarem do limite do iCloud, o app tira dessa entrada os textos originais das mensagens e, se ainda passarem, não a envia e avisa nos Ajustes. Não é uma sincronização entre aparelhos, e o app só restaura do backup quando a configuração não foi concluída no aparelho e não há transações. Os orçamentos a partir do segundo ainda são restaurados se o backup deles chegar atrasado, desde que não tenha passado mais de 1 hora da restauração do primeiro e não haja um segundo orçamento no aparelho. Esses arquivos também podem entrar nos backups do aparelho que você ativar, no iCloud ou em um Mac.",
      "O app não envia e-mail por conta própria. Tocar em “Relatar Mensagem” só preenche o destinatário, o assunto e o corpo de um rascunho de e-mail, e quem toca em enviar ou cancelar é você. Se não houver conta de e-mail configurada, ele abre um app de e-mail que você escolher com o mesmo conteúdo.",
-     "O app pede duas permissões: a de rastreamento (ATT) e a de notificações. Ele pede a de notificações quando você ativa “Alertas de Saldo” ou “Lembrete Diário” no DailyLeft Pro ou toca em “Permitir Notificações” em “Configurar Automação”, e uma vez ao abrir o app se você usava uma automação de Atalhos até a versão 1.1.0. Ele não pede fotos, localização, câmera nem contatos. Os alertas de saldo e as notificações de registro de uma automação de Atalhos são criados no seu aparelho logo depois que um pagamento é registrado, e os lembretes diários são programados no seu aparelho com até 14 dias de antecedência. Nenhum deles usa um servidor do desenvolvedor nem um serviço de push. Uma notificação inclui valores, o saldo e os dias restantes, e também o nome do orçamento se você usar vários, e aparecer ou não na Tela Bloqueada depende dos seus ajustes de notificações do iOS. O app só recebe o texto da área de transferência quando você cola. Além dos anúncios, os únicos endereços externos que o app abre são o e-mail de reporte de mensagem, esta página da política de privacidade, o link do iCloud para o atalho de “Obter Atalho” e a página de avaliações da App Store de “Avaliar o App”, e só quando você toca neles. A Apple processa as notas e avaliações que você deixa na App Store.",
+     "O app pede duas permissões: a de rastreamento (ATT) e a de notificações. Ele pede a de notificações quando você ativa “Alertas de Saldo” ou “Lembrete Diário” no DailyLeft Pro ou toca em “Permitir Notificações” em “Configurar Automação”. Se a ação “Registrar Mensagem de Pagamento” já rodou pelo menos uma vez e você ainda não decidiu sobre a permissão de notificações, ele também a pede ao abrir. Ele não pede fotos, localização, câmera nem contatos. Os alertas de saldo e as notificações de registro de uma automação de Atalhos são criados no seu aparelho logo depois que um pagamento é registrado. As notificações que informam o motivo quando algo não é registrado, como uma mensagem que já tinha sido registrada ou uma mensagem de cartão que o app não conseguiu ler, funcionam do mesmo modo. Os lembretes diários são programados com antecedência no seu aparelho, no máximo os próximos 14 de cada orçamento. Nenhuma dessas notificações usa um servidor do desenvolvedor nem um serviço de push. Uma notificação inclui valores, o saldo, os dias restantes e o motivo de algo não ter sido registrado, e se a transação não for do período atual, também o mês ou a data dela. Se você usar vários orçamentos, ela inclui também o nome do orçamento (um orçamento só com os 4 últimos dígitos e sem nome aparece, por exemplo, como “Orçamento 2580”). O texto original da mensagem não entra nela, e aparecer ou não na Tela Bloqueada depende dos seus ajustes de notificações do iOS. A ação “Registrar Mensagem de Pagamento” devolve ao atalho, como um valor, um texto com o resultado, mesmo quando nenhuma notificação é enviada. Se você usar vários orçamentos e uma mensagem não for registrada porque é de um cartão que não está no app, os 4 últimos dígitos do cartão dessa mensagem também entram nesse texto. O app só recebe o texto da área de transferência quando você cola.",
+     "Além dos anúncios, os endereços externos que o app abre são o e-mail de relato de mensagem, esta página da política de privacidade, o link do iCloud para o atalho de “Obter Atalho” e a página de avaliações da App Store de “Avaliar o App”. O link do iCloud para o atalho é aberto no iOS 26 e, no iOS 27, só quando o arquivo do atalho incluído no app não abre. No iOS 27, “Obter Atalho” abre no app Atalhos o arquivo do atalho incluído no app, e “Permitir Execução” e “Abrir Atalhos” também abrem o app Atalhos. “Permitir Execução” passa ao app Atalhos o nome do atalho e o endereço para voltar ao app. Tudo isso só é aberto quando você toca. A Apple processa as notas e avaliações que você deixa na App Store.",
      "O que o app passa ao SDK de anúncios é a solicitação de anúncio e o tamanho do banner. Ele não passa orçamentos, transações, mensagens nem números de cartão."
     ],
     "bullets": []
@@ -485,10 +491,11 @@
     "title": "Mudanças nesta política",
     "paragraphs": [
      "Se esta política mudar, esta página mostrará o que mudou e a nova data de vigência.",
+     "2026-12-23: Para a versão 1.2.2, foram acrescentados às informações tratadas a marca de que uma transação foi editada, quando o atalho rodou sem mensagem, quando você tocou em “Permitir Execução”, a cópia do arquivo do atalho que “Obter Atalho” cria no iOS 27 e os 4 últimos dígitos do cartão que entram no nome do atalho. Também foram acrescentados o modo de excluir uma transação e desfazer a exclusão e os casos em que o app abre o app Atalhos. Foram acrescentados valores que já eram salvos até a versão 1.2.1, mas faltavam aqui (o identificador de cada transação, a marca de que a primeira configuração foi concluída, a que período se refere o último saldo visto, o valor aleatório que entra no backup e a marca de que o backup no iCloud foi desativado). Foram corrigidos, de acordo com o funcionamento real, o lugar onde os valores são salvos e para que são usados, em que condições os recursos de mensagem podem ser usados e que texto o app lê, quando o app pede a permissão de notificações e quando as notificações chegam, o que as notificações incluem, quantos lembretes diários são programados, o texto de resultado devolvido ao atalho, o estado padrão do “Backup do iCloud” e quando os registros são restaurados dele, o que acontece quando o backup passa do limite e a primeira data do registro de pedidos de avaliação. A data de vigência anterior era 2026-12-21.",
      "2026-12-21: Como a versão 1.2.1 permite deixar uma nota ao tocar em uma transação, as notas das transações foram acrescentadas às informações tratadas, e ao registro de pedidos de avaliação foi acrescentado o número de vezes que pagamentos registrados automaticamente pelos Atalhos foram vistos no app. A data de vigência anterior era 2026-12-19.",
      "2026-12-19: Para o “Lembrete Diário” e o “Avaliar o App” na versão 1.2.0, os ajustes do lembrete diário e o registro de pedidos de avaliação foram acrescentados às informações tratadas, e os tipos de notificações, quando o app pede a permissão de notificações e a página da App Store que o app abre foram acrescentados ao resumo e às medidas de segurança. A data de vigência anterior era 2026-11-19.",
      "2026-11-19: A partir da versão 1.1.1, os pagamentos registrados por uma automação de Atalhos chegam como uma notificação de uma linha, por isso quando o app pede a permissão de notificações e como essas notificações são tratadas foram acrescentados ao resumo e às medidas de segurança. A data de vigência anterior era 2026-11-18.",
-     "2026-11-18: Para o DailyLeft Pro na versão 1.1.0, a lista de orçamentos e os arquivos de registros de cada orçamento, a regra do período de cálculo, os ajustes dos alertas de saldo e a permissão de notificações, e valores de estado do backup no iCloud foram acrescentados às seções sobre as informações tratadas, o período de retenção, a exclusão e as medidas de segurança, e o produto Remove Ads passou a se chamar DailyLeft Pro. A data de vigência anterior era 2026-11-12."
+     "2026-11-18: Para o DailyLeft Pro na versão 1.1.0, a lista de orçamentos e os arquivos de registros de cada orçamento, a regra do período de cálculo, os ajustes dos alertas de saldo e a permissão de notificações, e valores de estado do backup no iCloud foram acrescentados às seções sobre as informações tratadas, o período de retenção, a exclusão e as medidas de segurança, e o produto “Remover Anúncios” passou a se chamar DailyLeft Pro. A data de vigência anterior era 2026-11-12."
     ],
     "bullets": []
    }

@@ -41,7 +41,7 @@
    "visual": {
     "type": "crop",
     "shot": 2,
-    "focus": "-282px",
+    "focus": "-289px",
     "alt": "The period calendar. Date cells sit under the days of the week.",
     "caption": "App screen, zoomed in",
     "focusW": "400px"
@@ -71,7 +71,7 @@
    "layout": "card",
    "title": "Recording payments",
    "body": [
-    "You can add any payment by hand. If your iPhone's region is South Korea, you can also record card payments from messages. If card payments reach you by text message, you can set up a Shortcuts automation to record them without opening the app. If they come through a card app or KakaoTalk, paste the notice or enter the amount yourself. Enter a card's last 4 digits to record only that card's messages, or leave them empty to record payment messages from every card."
+    "You can add payments by hand in any region. If your iPhone's region is South Korea, you can also record card payments from messages. If card payment notices reach you by text message, you can set up a Shortcuts automation to record the payments without opening the app. If they come through a card app or KakaoTalk, paste the notice or enter the amount yourself. Enter a card's last 4 digits to record only that card's messages, or leave them empty to record payment messages from every card."
    ],
    "bullets": [
     "Shortcuts automation",
@@ -83,18 +83,18 @@
    "layout": "feat",
    "title": "Edit transactions you've recorded",
    "body": [
-    "Tap a transaction on the main screen and a small entry bar opens above the keyboard. Change the name and amount on the top line and the memo on the bottom line, then tap Save. When you change the amount, the balance, daily amount, calendar and widgets are worked out again with the new amount."
+    "Tap a transaction on the main screen and a small entry bar opens above the keyboard. Change the name and amount on the top line and the memo on the bottom line, then tap Save. When you change the amount, the balance, daily amount, calendar and widgets are worked out again with the new amount. Tap the trash can in the same bar to delete the transaction. You can bring it back with Undo, which appears right after."
    ],
    "bullets": [
     "Edit the name and amount",
     "A memo on each transaction",
-    "Recalculated with the new amount"
+    "Delete a transaction and undo it"
    ],
    "visual": {
     "type": "crop",
     "shot": 5,
     "focus": "-242px",
-    "alt": "The entry bar that opens when you tap a transaction. The name and amount are on the top line, a memo field and Save below, with the keyboard underneath.",
+    "alt": "The entry bar that opens when you tap a transaction. The name and amount are on the top line, a memo field, a trash button and Save below, with the keyboard underneath.",
     "caption": "App screen, zoomed in",
     "focusW": "400px"
    }
@@ -103,10 +103,10 @@
    "layout": "feat",
    "title": "On iPad, the money left and the calendar get more room",
    "body": [
-    "On iPad, the big number, the period bar and the calendar on the main screen sit one after another in the middle of the screen. Turned sideways, the period's dates run in one row instead of the calendar, and tapping a date shows what you spent and your transactions that day. The wide screen of a foldable iPhone opened out uses the same layout, and you can put a large widget on the iPad Home Screen."
+    "On iPad, the big number, the period bar and the calendar on the main screen sit one after another in the middle of the screen. In landscape, the period's dates run in one row instead of the calendar. Tap a past day to see what you spent and your transactions that day. The wide screen of a foldable iPhone uses the same layout when unfolded, and you can put a large widget on the iPad Home Screen."
    ],
    "bullets": [
-    "iPad upright and sideways",
+    "iPad in portrait and landscape",
     "Spending and transactions by date",
     "Large widgets on the iPad Home Screen"
    ],
@@ -115,8 +115,8 @@
     "shot": 4,
     "alt": "The DailyLeft main screen on iPad in portrait. The period calendar spreads out below the bar, and under it are the spending and transaction for the chosen day.",
     "caption": "iPad screen, close-up",
-    "focus": "-262px",
-    "focusW": "620px"
+    "focus": "-216px",
+    "focusW": "550px"
    }
   },
   {
@@ -154,40 +154,40 @@
    "q": "Getting started",
    "a": [
     "Choose a monthly or daily budget, enter one amount, and tap Start. There is no account or login.",
-    "If you start a monthly budget partway through a period, enter the real amount left in the Money Left This Month field (Money Left This Period if the period doesn't start on the 1st). If you leave it empty, the full budget is used. If your iPhone region is South Korea, enter your card's last 4 digits under Payment Notices. The period start day, Count weekdays only and Leftover Handling are under More Options, and you can change them later in Settings."
+    "If you start a monthly budget partway through a period, enter the real amount left in the Money Left This Month field (Money Left This Period if the period doesn't start on the 1st). If you leave it empty, the app counts the full budget as left. If your device's region is South Korea, a Card Last 4 Digits field also appears. The period start day, Count Weekdays Only and Leftover Handling are under More Options, and you can change them later in Settings."
    ]
   },
   {
    "q": "Counted days and public holidays",
    "a": [
-    "Every day counts by default. If the money isn't for weekends, turn on Count Weekdays Only in Settings. Weekends are left out, plus public holidays if your iPhone's region is South Korea. To leave out a specific day, tap it in the calendar on the main screen. When the calendar is collapsed it shows only this week, so tap Expand Calendar to reach other weeks. You can't leave out past days. Once a day you left out has passed, its Out mark goes away and it counts like any other day.",
+    "Every day counts by default. If the money isn't for weekends, turn on Count Weekdays Only in Settings. Weekends are left out, plus public holidays if your iPhone's region was South Korea when you first set up the app. On iPhone, public holidays in the app's calendar then show Holiday instead of an amount, even if you spent money that day. To leave out a specific day, tap it in the calendar on the main screen. When the calendar is collapsed it shows only this week, so tap Expand Calendar to reach days in other weeks. You can't leave out past days. Once a day you left out has passed, its Out mark goes away and it counts like any other day.",
     "For the South Korea region, public holidays for 2026 to 2028 are built into the app, and later years are added in app updates. 2028 was worked out from the Korea Astronomy and Space Science Institute calendar data and will be checked again once the official dates are published. In years not on the list, only weekends are left out. Tap any temporary holiday that isn't on the list to leave it out in the calendar."
    ]
   },
   {
    "q": "Money left at the end of a period",
    "a": [
-    "With a monthly budget, money left when a period ends is added to the next period's budget. Only money left over carries over, and spending over budget is not taken from the next period. When money has carried over, the line under the bar on the main screen also shows the amount carried over from last period. The first time you open the app in a new period, a short notice also shows how much carried over. Carry-over starts from the period you first set up, or the period where you set Leftover Handling to Carries Over or switched to Monthly Budget. Changing the budget amount or start day after that does not recalculate money that has already carried over. A daily budget does not carry over.",
+    "With a monthly budget, money left when a period ends is added to the next period's budget. Only money left over carries over, and spending over budget is not taken from the next period. When money has carried over, the line under the bar on the main screen also shows the amount carried over from last period. The first time you open the app in a new period, a short notice also shows how much carried over. Carry-over starts from the period you first set up, or the period where you set Leftover Handling to Carries Over or switched to Monthly Budget. Changing the budget amount or start day after that does not recalculate money that has already carried over. With a daily budget, money left over does not carry over.",
     "If the money disappears when unspent, as with welfare points or a grant, set Leftover Handling to Expires under More Rules in Settings. Nothing carries over then, and the app tells you to use it all within the period."
    ]
   },
   {
    "q": "Daily budgets and the calculation period",
    "a": [
-    "To budget by the day, change the budget type in Settings to Daily Budget. A new share appears on each counted day, and days that don't count have no share.",
-    "If your budget doesn't start on the 1st, open Calculation Period in Settings and pick a start day from the 1st to the 28th under Monthly. With DailyLeft Pro you can also pick the 29th, the 30th, Last Day, Move Earlier on Weekends and Holidays, Weekly, Every 2 Weeks and Pick Dates (a length of 2 to 92 days that repeats). When you change the calculation period, past records are split into the new periods too, and periods from before the change show only what you spent. If the type of period changes, you enter the amount again, and carried-over money counts again from 0 that day."
+    "To budget by the day, change the budget type in Settings to Daily Budget. A new daily budget starts on each counted day, and days that don't count don't get one.",
+    "If your budget doesn't start on the 1st, open Calculation Period in Settings and pick a start day from the 1st to the 28th under Monthly. With DailyLeft Pro you can also pick the 29th, the 30th, Last Day, Move Earlier on Weekends and Holidays, Weekly, Every 2 Weeks and Pick Dates (a length of 2 to 92 days that repeats). When you change the calculation period, past records are split into the new periods too, and periods from before the change show only what you spent. With a monthly budget, if the type of period changes, you enter the amount again, and carried-over money counts again from 0 that day."
    ]
   },
   {
    "q": "The daily amount on a day you pay",
    "a": [
-    "With a monthly budget, if today is a counted day and you have a payment today, today's count ends and the money left is divided again from tomorrow. The screen shows Done for today. If you cancel every payment that day, today counts again. Balance adjustments don't count as payments."
+    "With a monthly budget, if today is a counted day and you have a payment today, today's count ends. The money left is divided again from the next counted day. If Count Weekdays Only is on, that means from Monday after a payment on Friday. The screen shows Done for today. If it was the last counted day of the period, it shows No days left or No weekdays left. If you cancel every payment that day, today counts again. Balance adjustments don't count as payments."
    ]
   },
   {
    "q": "How the daily amount is rounded",
    "a": [
-    "In won, the daily amount in the big number, the status line and the widgets is rounded down to the hundred by default, so 18,383 won shows as 18,300 won. With a monthly budget, choose 1,000, 100, 10 or 1 won in Daily Amount Unit under More Rules in Settings. Amounts under the unit you chose stay as they are, and when one day is left the whole amount left shows. The total left and transaction amounts are not rounded. Other currencies are not rounded by default, and you can pick a unit for them in the same place."
+    "With a monthly budget in won, the daily amount in the big number on the main screen and in the widgets is rounded down to the nearest hundred by default, so 18,383 won shows as 18,300 won. Choose 1,000, 100, 10 or 1 won in Daily Amount Unit under More Rules in Settings. When one day is left, the whole amount left shows. If the daily amount is under the unit you chose, it shows as it is, and if it is under 100 won, it is treated as 0 won. The total left, transaction amounts and the amounts of a daily budget are not rounded. Other currencies are not rounded by default, and you can pick a unit for them in the same place."
    ]
   },
   {
@@ -200,50 +200,54 @@
   {
    "q": "Recording text messages with a Shortcuts automation (South Korea)",
    "a": [
-    "This works only if your iPhone's region was South Korea when you first set up the app. Elsewhere, use Add by Hand. If payment notices reach you by text message, you can set up a Shortcuts automation. Automation Setup, opened from Shortcuts Automation in Settings, has Get Shortcut, which gets you a shortcut with the single app action Record Payment Message through a link. You add the shortcut in the Shortcuts app and turn on the automation yourself. The steps for your iOS version are listed in order on the same screen. If the link doesn't open, follow the steps under Build It Yourself, which starts collapsed. Once the automation has run, the Shortcuts Automation row in Settings shows Working. When the automation records a payment, a silent one-line notification arrives instead of a result window. Messages from other cards and messages that aren't payments don't send one. If you haven't allowed notifications yet, tap Allow Notifications in Automation Setup; if they're turned off, turn them on with Open Settings.",
-    "If you use one card and haven't entered its last 4 digits, Automation Setup starts by asking for them. Enter the 4 digits and tap Next to save them to Settings; the steps that follow then use those digits as the automation's condition. That way only that card's messages are recorded and cancellation messages are caught too.",
-    "The app can't read your Messages directly. It reads only text passed by the automation or text you paste. The automation's Contains field decides which messages are passed. With only 승인 (approved) there, cancellation messages may not be recorded. To catch those too, put your card's last 4 digits in that field."
+    "This works only if your iPhone's region was South Korea when you first set up the app. Elsewhere, use Add by Hand. If payment notices reach you by text message, you can set up a Shortcuts automation. Open Automation Setup from Shortcuts Automation in Settings, and an animation walks you through the steps for your iOS version.",
+    "If you use only one budget and haven't entered its card's last 4 digits, setup starts by asking for the number. Enter the last 4 digits as they appear in the payment message and tap Next. They are saved to Settings, and the steps that follow use this number as the automation's condition. The automation runs only when a message with this number arrives, so messages from other cards are skipped, and cancellation messages that show the number can be recorded too. If the number is missing or hidden in your messages, tap \"The number is missing or hidden in the message\" and enter the card company's name from the message as the condition. In that case, messages from other cards of the same company may be recorded too.",
+    "On iOS 27, tapping Get Shortcut opens the Shortcuts app. On the screen for adding the shortcut, enter the card's last 4 digits, turn on Automation and finish adding it. Then come back to DailyLeft, tap Allow Running, and tap Allow in the Shortcuts app. On iOS 26, add the shortcut you get with Get Shortcut, run it once and tap Allow. Then make a new message automation in the Automation tab of the Shortcuts app, enter the card's last 4 digits as the condition, change it to Run Immediately and choose that shortcut. If you can't add it with Get Shortcut, expand Build It Yourself and follow the steps there.",
+    "The app can't read your Messages directly. It reads only text passed by the automation or text you paste, and the automation's condition decides which messages are passed. If you use only one budget and have an older automation with 원 (won) or 승인 (approved) as its condition, delete that word in the Shortcuts app and enter your card's last 4 digits. If the number is missing or hidden in your messages, enter the card company's name. The condition field is called \"contains\" on iOS 27 and \"Message Contains\" on iOS 26.",
+    "Once the automation has run on a payment message, the Shortcuts Automation row in Settings shows Working. When it records a payment, a silent one-line notification arrives instead of a result window. When something isn't recorded, such as a message that was already recorded or a card message the app couldn't read, a notification tells you why. Messages from other cards and messages that aren't payments don't send one. If you haven't allowed notifications yet, tap Allow Notifications in Automation Setup; if they're turned off, turn them on with Open Settings."
    ]
   },
   {
    "q": "Card app notices and KakaoTalk notices",
    "a": [
-    "iOS limits mean the app can't read card app notices or KakaoTalk notices automatically. Copy the notice and paste it into Add from Message, or use Add by Hand. In Add from Message, tapping Paste records a notice the app can read right away. Add from Message appears only for the South Korea region."
+    "iOS limits mean the app can't read card app notices or KakaoTalk notices automatically. Copy the notice and paste it into Add from Message, or use Add by Hand. In Add from Message, tapping Paste records a notice right away if the app can read it. On iPad and on the wide screen of a foldable iPhone when unfolded, it is recorded only after you check Read Result and tap Record. Add from Message appears only if the region was South Korea when you first set up the app."
    ]
   },
   {
    "q": "Card last 4 digits (South Korea)",
    "a": [
-    "If you enter them, only messages from the card with those last 4 digits are recorded. If you leave them empty, payment messages from every card are recorded. In that case, messages with a readable date, time and amount are recorded, and messages containing the Korean words for deposit, withdrawal, transfer, loan, billing or statement are not recorded. Messages containing the Korean words for declined, failed, not possible, insufficient balance or over the limit count as declined and are never recorded, with or without the card digits."
+    "If you enter them, only messages from the card with those last 4 digits are recorded. If part of the number is hidden in the message, as in 9*1*, only the digits that show are compared. If you leave them empty, payment messages from every card are recorded.",
+    "When the card field is empty or the number in the message is hidden, messages containing the Korean words for deposit, withdrawal, transfer, loan, billing or statement, and messages marked (광고), which means advertisement, are not recorded. If 자동이체 (automatic transfer) is part of the merchant name in an approval message, it isn't treated as a transfer and the payment is recorded. Messages containing the Korean words for declined, failed, insufficient balance or over the limit, and messages saying the payment didn't go through, such as 승인불가 (can't be approved) or 결제 불가 (can't be paid), are not recorded, with or without the card digits."
    ]
   },
   {
    "q": "If a message isn't recorded (South Korea)",
    "a": [
-    "Check that the automation's Message Text field holds the trigger's Message. If you entered your card's last 4 digits, a message must show those 4 digits in full to be read. For other messages, empty the card field or use Add by Hand.",
+    "Check that the automation is on and that the number in its condition is the same as the number shown in the message. An automation with a number as its condition doesn't run for messages where the number is missing or hidden. If you use only one budget, tap \"The number is missing or hidden in the message\" in Automation Setup and enter the card company's name as the condition. With several budgets, empty the last 4 digits field in the budget for that card and enter the card company's name as the condition. If you made the automation with Build It Yourself on iOS 27, also check that its Message Text field holds Message. If a payment still isn't recorded, enter it with Add by Hand.",
     "Messages are read using the Hana Card format as the base, and other card companies' messages are read by finding the amount, date and last 4 digits. Messages with no date or time can't be read, and payments not in won are not recorded."
    ]
   },
   {
    "q": "Reporting a message (South Korea)",
    "a": [
-    "If Add from Message can't read a message, Report Message appears under the result. Tap it to open a mail draft with the original text. You can delete or change the name, merchant or card number before sending. You send it yourself from your own mail app.",
-    "Reported messages are used only to teach the app that format and to reply to you."
+    "If Add from Message can't read a message, Add by Hand and Report Message appear under the result. Tap Report Message to open a mail draft with the original text. You can delete or change the name, merchant or card number before sending. You send it yourself from your own mail app.",
+    "Reported messages are used only to update the app so it can read their format and to reply to you."
    ]
   },
   {
    "q": "If the balance doesn't match",
    "a": [
-    "Tap the big number or Adjust Balance and enter the real amount. One Balance adjustment line records the difference, and your original transactions stay as they are. Swipe in the list to delete adjustment lines and transactions.",
+    "Tap the big number or Adjust Balance and enter the real amount. With a monthly budget, enter the total left for this period. With a daily budget, enter what is left today. One Balance adjustment line records the difference, and your original transactions stay as they are. To delete adjustment lines and transactions, swipe them in the list, or tap one and use the trash can in the bar that opens. On iPad, transactions shown directly on the main screen are deleted with the trash can.",
     "To enter a cancellation or refund by hand, turn on Cancellation or Refund in Add by Hand."
    ]
   },
   {
    "q": "Editing a transaction and adding a memo",
    "a": [
-    "Tap a transaction on the main screen and an entry bar opens above the keyboard. Change the name and amount on the top line and the memo on the bottom line, then tap Save. Save stays off when nothing has changed or the amount is empty. Swipe the bar down or tap outside it to close without saving.",
-    "When you change the amount, the balance, daily amount, calendar, period wrap-ups and widgets are worked out again with the new amount. A cancellation or refund stays a cancellation and only its amount changes. The date and how it was recorded stay the same, and a transaction recorded from a message isn't recorded again if the same message comes in after you edit it.",
-    "A memo can be up to 60 characters and appears under the date in the transaction list. Clear the memo and save to remove it. A Balance adjustment line can't have its name or amount changed, but you can leave a memo on it."
+    "Tap a transaction on the main screen and an entry bar opens above the keyboard. Change the name and amount on the top line and the memo on the bottom line, then tap Save. On iPad, the entry bar opens as a small window in the middle of the screen. You can't tap Save when nothing has changed or the amount is empty. Swipe the bar down or tap outside it to close without saving.",
+    "Tap the trash can on the bottom line and the transaction is deleted right away, with no confirmation. Undo then shows at the bottom of the screen for 6 seconds (30 seconds with VoiceOver on). Tap it and the transaction comes back as it was before you deleted it. Only the last transaction you deleted can be brought back.",
+    "When you change the amount, the balance, daily amount, calendar, period wrap-ups and widgets are worked out again with the new amount. A cancellation or refund stays a cancellation and only its amount changes. When you change the name or amount, that transaction shows Edited in the list. The date and how it was recorded stay the same, and a transaction recorded from a message isn't recorded again if the same message comes in after you edit it.",
+    "A memo can be up to 60 characters and appears on the same line as the date in the transaction list. If it is long, the end is cut off. Clear the memo and save to remove it. A Balance adjustment line can't have its name or amount changed, but you can leave a memo on it."
    ]
   },
   {
@@ -251,8 +255,8 @@
    "a": [
     "Home Screen widgets come in small and medium sizes. They show the money left and what you can spend today, and the medium size also lists your 3 latest transactions with their date, weekday and time.",
     "There are three Lock Screen widgets. The rectangular one shows the money left and what you can spend today, the circular one shows the share left, and the inline one shows the money left. Until you enter a budget in the app, they show Not set up or a question mark.",
-    "With DailyLeft Pro and two or more budgets, the Budgets widget shows what's left in each budget at a glance. It comes in small, medium and large on the Home Screen and in the three Lock Screen shapes, and you choose Budgets to Show when you edit the widget. In the medium and large sizes, tapping a budget opens the app on that budget. The original widget always shows the first budget.",
-    "The iPad Home Screen also has large and extra large sizes. In the extra large size, this period's dates run in one row and what you spent each day shows as a bar. On iPad, the Budgets widget also comes in extra large and shows budgets two at a time in two rows."
+    "With DailyLeft Pro and two or more budgets, the Budgets widget shows what's left in each budget at a glance. It comes in small, medium and large on the Home Screen and in the three Lock Screen shapes, and you choose Budgets to Show when you edit the widget. The small size and the rectangular Lock Screen widget show up to three budgets, and the circular and inline Lock Screen widgets show only the first one. In the medium and large sizes, tapping a budget opens the app on that budget. The original widget always shows the first budget.",
+    "The iPad Home Screen also has large and extra large sizes. In the extra large size, this period's dates run in one row and what you spent each day shows as a bar. On iPad, the Budgets widget also comes in extra large and shows budgets in two rows of two."
    ]
   },
   {
@@ -266,24 +270,24 @@
    "a": [
     "Tap DailyLeft Pro at the top of Settings to see what Pro includes and its price, then tap Buy Pro. The same screen opens when you tap a Pro spot such as Add Budget, a Pro option in Calculation Period, Period Wrap-up on a past period, or a Balance Alerts or Daily Reminder switch. After you buy, the ad banner on the main screen goes away, and the ad consent form and the tracking prompt stop appearing.",
     "If you bought Remove Ads before, DailyLeft Pro is already on after the update. If you switch devices or reinstall the app, tap Restore Purchases under Info in Settings. With the same Apple Account you won't pay again.",
-    "If Pro turns off after a refund or when Family Sharing ends, the budgets you made, the calculation period you chose and your records stay and keep counting. Only adding a budget, choosing another Pro period type, Period Wrap-up, Balance Alerts and Daily Reminder stop working."
+    "If Pro turns off after a refund or when Family Sharing ends, the budgets you made, the calculation period you chose and your records are not deleted and keep counting. Adding a budget, choosing another Pro period type, Period Wrap-up, Balance Alerts and Daily Reminder stop working, and the ad banner comes back at the bottom of the main screen."
    ]
   },
   {
    "q": "Multiple budgets (Pro)",
    "a": [
-    "With DailyLeft Pro you can keep up to 4 budgets, each with its own amount, calculation period and leftover handling. Add one with Add Budget in Settings. The first time, you also name the budget you've been using. With two or more budgets, switch between them in the row at the top of the main screen. There is no combined total across budgets.",
-    "If your iPhone region is South Korea, a payment message goes to the budget whose card last 4 digits match, and if none match, to the budget with the last 4 digits left empty. Only one budget can have them empty, and the same last 4 digits can't go in two budgets. Make one automation per card number. You only need Get Shortcut once. If a budget has no last 4 digits, or on iOS 27, one automation with 승인 takes messages for every budget. Either way the app picks the right budget for each message, and the steps are under Shortcuts Automation in Settings.",
+    "With DailyLeft Pro you can keep up to 4 budgets, each with its own amount, calculation period and leftover handling. Add one with Add Budget in Settings. The first time, you also name the budget you've been using. With two or more budgets, switch between them in the row at the top of the main screen. Count Weekdays Only, Calculation Period and More Rules are then on the screen that opens when you tap a budget in Settings. If your iPhone's region was South Korea when you first set up the app, Card Last 4 Digits is on that screen too. There is no combined total across budgets.",
+    "If your iPhone's region was South Korea when you first set up the app, a payment message goes to the budget whose card last 4 digits match, and if none match, to the budget with the last 4 digits left empty. Only one budget can have them empty, and the same last 4 digits can't go in two budgets. Make one Shortcuts automation for each budget. For the condition, enter that card's last 4 digits, or the card company's name if you left the last 4 digits empty. On iOS 27, start from Get Shortcut for each budget. On iOS 26, you only need Get Shortcut once. A single older automation made with 승인 (approved) as its condition can stay in use as it is, but messages without the word 승인 aren't recorded.",
     "From the second budget on, delete a budget with Delete Budget on its screen. All of its records are deleted too and can't be brought back. The first budget can't be deleted."
    ]
   },
   {
    "q": "Period wrap-ups, balance alerts and daily reminders (Pro)",
    "a": [
-    "With DailyLeft Pro, a past period shows a Period Wrap-up under the big number: what you spent and the number of payments, the daily average, the biggest day, the top place, the money carried over, left unspent or over budget, and the change from the period before. It doesn't appear for a period with no payments.",
-    "Turn on Balance under 10% and Over today's amount under Balance Alerts in Settings. The first time, iOS asks whether to allow notifications. You get one alert when a recorded payment crosses the line, and a daily budget only gets Over today's amount. If you didn't allow notifications, turn on DailyLeft notifications in the iOS Settings app.",
+    "With DailyLeft Pro, a past period shows a Period Wrap-up under the big number. The Daily Spending chart at the top shows what you spent each day as bars. The dashed line is the reference amount per day, and days that went over it have darker bars. Below the chart are what you spent and the number of payments, the average daily spending, the biggest day, the top place and the change from the period before, and with a monthly budget, also the money carried over, left unspent or over budget. The wrap-up doesn't appear for a period with no payments. For past periods, the dashed line and the money left are worked out with the budget you have set now. With a monthly budget, if you changed the budget amount or the calculation period or turned on carry-over, the dashed line may not appear for periods before that.",
+    "Turn on \"Balance under 10%\" and \"Over today's amount\" under Balance Alerts in Settings. The first time, iOS asks whether to allow notifications. You get one alert when a recorded payment crosses the line, and with \"Balance under 10%\" on, you also get one when you go over budget. A daily budget only gets \"Over today's amount\" alerts. If you didn't allow notifications or turned them off later, turn on DailyLeft notifications in the iOS Settings app, then turn the Balance Alerts and Daily Reminder switches on again in DailyLeft's Settings.",
     "Turn on Daily Reminder in Settings to get today's amount or your balance once a day at a time you set. Set the time in Reminder Time and choose which amount you get in Amount to Show. A daily budget shows today's amount even if you choose Balance. With several budgets, you get one reminder for each. No reminder comes on days you left out in the calendar or on the weekends and holidays left out by Count Weekdays Only.",
-    "Each time you open the app or record a payment, the next 14 days of reminders are scheduled again on your device. If you go more than 14 days without opening the app and no payment is recorded through Shortcuts, reminders stop after that."
+    "Each time you open the app or record a payment, the next 14 reminders are scheduled again on your device. If you don't open the app and no payment is recorded through Shortcuts, reminders stop once those 14 have passed."
    ]
   },
   {
@@ -302,21 +306,21 @@
   {
    "q": "Internet connection",
    "a": [
-    "Budget calculations, recording, widgets, balance alerts and daily reminders work without a connection. Ads, buying DailyLeft Pro, Restore Purchases, the iCloud backup, sending a report email, opening the privacy policy and rating the app need a connection."
+    "Budget calculations, recording, widgets, balance alerts and daily reminders work without a connection. Ads, buying DailyLeft Pro, Restore Purchases, the iCloud backup, sending a report email, opening the privacy policy, rating the app and Get Shortcut on iOS 26 need a connection."
    ]
   },
   {
    "q": "Changing devices",
    "a": [
-    "If you're signed in to iCloud and iCloud Backup is on in Settings, a backup of your records is kept in your own iCloud. If you delete and reinstall the app, or install it on another iPhone or iPad with the same Apple Account, the records come back from that backup before you set the app up. It is not a sync that keeps two devices matched, and a device that already has records is never overwritten."
+    "If you're signed in to iCloud and iCloud Backup is on in Settings, a backup of your records is kept in your own iCloud. If you delete and reinstall the app, or install it on another iPhone or iPad with the same Apple Account, the records come back from that backup before you set the app up. The backup can arrive late, and the records don't come back if you finish setup first, so wait a moment when the first setup screen appears. The backup does not keep two devices in sync, and a device that already has records is not overwritten. If you use two devices with the same Apple Account, the first budget's backup holds the records from the device that uploaded last."
    ]
   },
   {
    "q": "iPad and foldable iPhone",
    "a": [
-    "On iPad, the big number, the period bar and the calendar on the main screen sit one after another in the middle of the screen. Turned sideways, the period's dates run in one row instead of the calendar, with your latest transactions below. Tap a past day or today, and the big number stays as it is while what you spent and your transactions that day appear below.",
-    "On iPad, the Payment Notices section and Automation Setup don't appear in Settings. In the South Korea region, you can paste a notice into Add from Message to record it. Records are kept on each device separately, and records on iPhone and iPad are not matched to each other.",
-    "The wide screen of a foldable iPhone opened out uses the same layout. When the screen has a system strip along one side, the Settings and Add buttons move into that strip. Folded, or with the window made narrow on iPad, the app uses the same layout as on iPhone."
+    "On iPad, the big number, the period bar and the calendar on the main screen sit one after another in the middle of the screen. In landscape, the period's dates run in one row instead of the calendar, with your latest transactions below. Tap a past day, and the big number stays as it is while what you spent and your transactions that day appear below. Today does the same if you have spent money today. If you tap today when you haven't spent anything, or tap a day still to come, that day is left out of the count. Tap it again to count it. Weekends and public holidays already left out by Count Weekdays Only don't change when you tap them.",
+    "On iPad, the Payment Notices section and Automation Setup don't appear in Settings. In the South Korea region, you can paste a notice into Add from Message to record it. Records are kept on each device separately and do not sync between iPhone and iPad.",
+    "The wide screen of a foldable iPhone uses the same layout when unfolded. When the screen has a system strip along its right side, the Settings and Add buttons move into that strip. Folded, or with the window made narrow on iPad, the app uses the same layout as on iPhone."
    ]
   },
   {
@@ -334,8 +338,8 @@
  ],
  "privacy": {
   "title": "DailyLeft Privacy Policy",
-  "effectiveDate": "2026-12-21",
-  "summary": "The app's records are saved in a file on your device, and the developer does not receive that file. If you're signed in to iCloud and iCloud Backup is on in Settings, a backup of the same records is also kept in your own iCloud so they can come back when you reinstall the app, and the developer does not receive that backup either. If you choose to send a message report email, the developer receives it. It is used only to teach the app that message format and to reply. It is deleted without delay after the developer decides whether to add that format to the app, and at most 1 year after it was received. Banner ads come from Google AdMob, which processes device information such as the advertising identifier. Apple handles payment for DailyLeft Pro and restoring it. Balance alerts, daily reminders and the record notifications from a Shortcuts automation are notifications your device makes and shows, and the developer does not receive their contents.",
+  "effectiveDate": "2026-12-23",
+  "summary": "The app's records are saved in a file on your device, and the developer does not receive that file. If you're signed in to iCloud and iCloud Backup is on in Settings, a backup of the same records is also kept in your own iCloud so they can come back when you reinstall the app, and the developer does not receive that backup either. If you choose to send a message report email, the developer receives it. It is used only to update the app so it can read that message format and to reply. It is deleted without delay after the developer decides whether to add that format to the app, and at most 1 year after it was received. Banner ads come from Google AdMob, which processes device information such as the advertising identifier. Apple handles payment for DailyLeft Pro and restoring it. Balance alerts, daily reminders and the record notifications from a Shortcuts automation are notifications your device makes and shows, and the developer does not receive their contents.",
   "intro": [
    "kvndh (\"the developer\") handles the personal information of people who use the DailyLeft app (\"the app\") under Korea's Personal Information Protection Act, as set out below."
   ],
@@ -345,37 +349,38 @@
     "paragraphs": [
      "The app has no sign-up or login. It uses the budget and payment records you enter to work out the money left and what you can spend today. These records are in a saved file on your device, and the developer does not receive that file. If you're signed in to iCloud and iCloud Backup is on in Settings, a backup of these records is also kept in your own iCloud (section 8), and the developer does not receive that backup either.",
      "The app shows a banner ad at the bottom of the main screen. Google's ad service AdMob selects and displays that ad, and uses device information to show ads and measure how they perform.",
-     "If you send a message report email, the developer receives it. The developer uses it to teach the app that card company's message format and to reply to you, and for no other purpose."
+     "If you send a message report email, the developer receives it. The developer uses it to update the app so it can read that card company's message format and to reply to you, and for no other purpose."
     ],
     "bullets": []
    },
    {
     "title": "Information processed",
     "paragraphs": [
-     "The data the app saves on your device is listed at the end of this section. Of these, the budget settings, card last 4 digits, transactions, original message text and the budget list also go into the iCloud backup (section 8). The developer does not receive it. The app does not receive contacts, location or photos.",
-     "The app can't read your Messages directly. It reads only text passed by a Shortcuts automation you made or text you paste. You decide in the Shortcuts app which messages are passed. Text that is read but not recorded is not saved. These message features appear only for the South Korea region.",
-     "If you send a message report email, the developer receives your email address, the original message text you chose to send (which may include part of the approver's name, the merchant, the card's last 4 digits, the amount and the time), the reason it could not be read, the app and iOS versions, and information your mail app adds (such as your sender name, depending on your mail account settings). The app does not send this email. You send it yourself from your own mail app, and you can delete or change it before sending.",
+     "The data the app saves on your device is listed at the end of this section. Of these, the budget settings, card last 4 digits, transactions, original message text and the budget list also go into the iCloud backup (section 8). If you use two or more budgets, a random value that tells this installation apart goes into the backup with them. The developer does not receive this data. The app does not receive contacts, location or photos.",
+     "The app can't read your Messages directly. It reads only text passed by shortcuts and automations you added or made in the Shortcuts app, and text you paste or type into the app. You decide in the Shortcuts app which messages are passed. Text that is read but not recorded is not saved. You can use these message features only if your iPhone's or iPad's region was South Korea when you first set up the app. If you set it up in another region, the Record Payment Message action still appears in the Shortcuts app, but running it doesn't record a payment.",
+     "If you send a message report email, the developer receives your email address, the original message text you chose to send (which may include part of the cardholder's name, the merchant, the card's last 4 digits, the amount and the time), the reason it could not be read, the app and iOS versions, and information your mail app adds (such as your sender name, depending on your mail account settings). The app does not send this email. You send it yourself from your own mail app, and you can delete or change it before sending.",
      "Information that AdMob may collect when showing ads is listed in section 9."
     ],
     "bullets": [
-     "Budget settings (budget type, currency and amount, period start day, the calculation period rule and the day it was last changed, Count weekdays only, Leftover Handling, Daily Amount Unit, the day carry-over started counting and the money carried into that period, whether payments go through over budget, how payment notices arrive, days left out in the calendar, the Fever Effect amount (Burns From) if it is on): used to work out the money left and the daily amount, kept separately for each budget if you use several",
-     "Card last 4 digits (if entered, for each budget): used to record a payment message to the right budget and skip messages from other cards",
-     "Transactions (date, amount, merchant or memo, a memo left by tapping the transaction, time added to the app, how it was recorded): used to work out the money left and for the transaction list",
-     "The original text of recorded payment messages: saved as is in the saved file and used so the same message isn't recorded twice. It may include part of the approver's name (for example H*D), the merchant, the card's last 4 digits, the amount and the time",
+     "Budget settings (budget type, currency and amount, period start day, the calculation period rule and the day it was last changed, Count Weekdays Only, Leftover Handling, Daily Amount Unit, the day carry-over started counting and the money carried into that period, whether payments go through over budget, how payment notices arrive, days left out in the calendar, the Fever Effect amount (Burns From) if it is on, a mark that first setup is finished): used to work out the money left and the daily amount, kept separately for each budget if you use several",
+     "Card last 4 digits (if entered, for each budget): used to record a payment message to the right budget and skip messages from other cards. If you use several budgets, they are also used to show a budget you haven't named as, for example, Budget 2580 on the app's screens and in widgets and notifications. They also go into the name of the shortcut you add with Get Shortcut on iOS 27, and that name stays in your Shortcuts app",
+     "Transactions (a value that tells each transaction apart, date, amount, merchant or memo, a memo left by tapping the transaction, a mark that the name or amount was edited, time added to the app, how it was recorded): used to work out the money left and for the transaction list",
+     "The original text of recorded payment messages: saved as is in the saved file and used so the same message isn't recorded twice. It may include part of the cardholder's name (for example H*D), the merchant, the card's last 4 digits, the amount and the time",
      "The budget list (if you added budgets with DailyLeft Pro: budget names and an internal ID the app assigns): used to tell budgets apart and show their names",
-     "The last balance seen and when (for each budget), the budget last viewed, when a notice about a record in another budget was last shown, a first-run mark, the day a celebration was shown, and whether the calendar is expanded: used to draw the screen",
-     "When the Shortcuts automation last ran and whether the message text it passed was empty: used to show under Shortcuts Automation in Settings whether the automation is working",
+     "The last balance seen, when, and which period or day it belongs to (for each budget), the budget last viewed, when a notice about a record in another budget was last shown, a first-run mark, the day a celebration was shown, and whether the calendar is expanded: used to draw the screen",
+     "When the Shortcuts automation last ran and whether the message text it passed was empty, when it last ran without a message, and when you tapped Allow Running: used to show under Shortcuts Automation in Settings whether the automation is working, to decide whether to show guidance in Automation Setup and on the main screen, to decide whether to ask for notification permission when the app opens, and to not send a notification for a run started by Allow Running",
+     "A copy of the shortcut file (if you tapped Get Shortcut on iOS 27; if you entered the card's last 4 digits, the file name includes them): used to add the shortcut in the Shortcuts app",
      "Whether you have DailyLeft Pro (including an earlier Remove Ads purchase) and whether to show a one-time note that an earlier purchase now counts as Pro: used to open Pro features, hide the banner and skip the ad consent check, the tracking prompt and the ad SDK start",
      "Whether balance alerts are on (Balance under 10%, Over today's amount): used to decide whether to send an alert after a payment is recorded",
      "Daily reminder settings (whether it's on, the time, and whether it shows Today's Amount or Balance): used to schedule daily reminders",
-     "iCloud backup state (a random value the app creates to tell this installation apart, whether it is linked to the backup, when it last restored from the backup): used so the app doesn't overwrite or delete a backup another device uploaded",
-     "Review request record (when the app was first opened, how many payments were recorded within budget and how many times payments recorded automatically by Shortcuts were seen in the app, and when and on which app version a review was last requested): used to decide when to ask for a review"
+     "iCloud backup state (a random value the app creates to tell this installation apart, whether it is linked to the backup, when it last restored from the backup): used so the empty records of a newly installed app don't overwrite a backup that already exists, and to distinguish the backup of the second and later budgets from another device's",
+     "Review request record (when the app's documents folder was created or when the app was first opened, how many payments were recorded within budget and how many times payments recorded automatically by Shortcuts were seen in the app, and when and on which app version a review was last requested): used to decide when to ask for a review"
     ]
    },
    {
     "title": "Processing and retention period",
     "paragraphs": [
-     "Records on your device stay until you delete them or delete the app. Delete a transaction by swiping it in the list. If no other app from the developer that uses the same App Group is on the device, deleting the app removes the records and settings with it. A budget added with DailyLeft Pro takes its records with it when you delete the budget.",
+     "Records on your device stay until you delete them or delete the app. Delete a transaction by swiping it in the list, or with the trash can in the window that opens when you tap it. A deleted transaction is removed from the saved file right away, and if you tap Undo within 6 seconds (30 seconds with VoiceOver on), it is saved again. The copy of the shortcut file made by Get Shortcut is deleted and made again the next time you tap Get Shortcut. If no other app from the developer that uses the same App Group is on the device, deleting the app removes the records and settings with it. A budget added with DailyLeft Pro takes its records with it when you delete the budget.",
      "The iCloud backup stays in your iCloud even after you delete the app, so it can be used when you install the app again.",
      "A message report email is deleted without delay after the developer decides whether to add that message format to the app, and at most 1 year after it was received.",
      "Information collected by AdMob is kept as set out in Google's Privacy Policy (policies.google.com/privacy)."
@@ -407,8 +412,8 @@
    {
     "title": "Destruction of information",
     "paragraphs": [
-     "Records on your device are removed when you delete them from the transaction list or delete the app. From the second budget on, Delete Budget deletes that budget's record file.",
-     "The iCloud backup stays in your own iCloud even after you delete the app, and installing the app again with the same Apple Account brings the records back. If you turn off iCloud Backup in the app's Settings and save, the app deletes the backup in iCloud and stops uploading. If you turn it on again, it uploads the records at that time.",
+     "Records on your device are removed when you delete them from the transaction list or from the window that opens when you tap a transaction, or when you delete the app. From the second budget on, Delete Budget deletes that budget's record file.",
+     "The iCloud backup stays in your own iCloud even after you delete the app, and installing the app again with the same Apple Account brings the records back. If you turn off iCloud Backup in the app's Settings and save, the app deletes the backup in iCloud and stops uploading, and one mark that it was turned off stays in your iCloud. There is one switch per Apple Account, so the backup also turns off on other devices with the same account. If you turn it on again, the app deletes this mark and uploads the records at that time.",
      "A message report email is deleted from the mailbox without delay after the developer decides whether to add that message format to the app, and at most 1 year after it was received."
     ],
     "bullets": []
@@ -426,9 +431,10 @@
    {
     "title": "Security measures",
     "paragraphs": [
-     "The first budget's records and settings sit in a file (ledger.json) in storage the app and its widgets share on your device (an App Group). If you add budgets with DailyLeft Pro, a budget list (cards.json) and one file per budget appear in the same place. The widgets only read these files and do not use the ad SDK. Values used to draw the screen and the review request record are in the app's UserDefaults, and whether you have DailyLeft Pro, whether balance alerts are on and the daily reminder settings are in the settings of the same App Group (the purchase state also has a copy in the app's UserDefaults). The developer runs no server. If you're signed in to iCloud and iCloud Backup is on in Settings, the app compresses all of these records and backs them up to the key-value storage of your own iCloud. With two or more budgets, records from the second budget on and the budget list go into a separate backup entry, and if the two entries together would go over the iCloud limit, that entry isn't uploaded and Settings says so. It is not a sync between devices, and the app restores from the backup only when setup isn't finished on the device and it has no transactions. These files can also be included in iCloud device backups or Mac backups you turn on.",
+     "The first budget's records and settings sit in a file (ledger.json) in storage the app and its widgets share on your device (an App Group). If you add budgets with DailyLeft Pro, a budget list (cards.json) and one file per budget appear in the same place. The widgets only read these files and do not use the ad SDK. Values used to draw the screen, values such as when the Shortcuts automation ran, the iCloud backup state, a mark that an earlier Remove Ads purchase was moved to Pro, and the review request record are in the app's UserDefaults. Whether you have DailyLeft Pro, whether balance alerts are on and the daily reminder settings are in the settings of the same App Group (the purchase state also has a copy in the app's UserDefaults). On iOS 27, tapping Get Shortcut makes a copy of the shortcut file in the app's temporary folder. The developer runs no server. iCloud Backup in Settings stays on until you turn it off. If you're signed in to iCloud and this switch is on, the app compresses these records and backs them up to the key-value storage of your own iCloud. If the compressed records of the first budget are over 900,000 bytes, the app leaves out the original message text first, and if they are still over, it leaves out transactions starting from the oldest and then uploads. With two or more budgets, records from the second budget on and the budget list go into a separate backup entry. If the two entries together go over the iCloud limit, the original message text is left out of that entry, and if it is still over, the entry isn't uploaded and Settings says so. It is not a sync between devices, and the app restores from the backup only when setup isn't finished on the device and it has no transactions. Budgets from the second one on are still restored if their backup arrives late, as long as it is within 1 hour of the first budget being restored and there is no second budget on the device. These files can also be included in iCloud device backups or Mac backups you turn on.",
      "The app does not send email itself. Tapping Report Message only fills in the recipient, subject and body of a mail draft, and you tap send or cancel. If no mail account is set up, it opens a mail app you choose with the same content.",
-     "The app asks for two permissions: tracking (ATT) and notifications. It asks for notifications when you turn on Balance Alerts or Daily Reminder in DailyLeft Pro or tap Allow Notifications in Automation Setup, and once when you open the app if you used a Shortcuts automation up to version 1.1.0. It does not ask for photos, location, camera or contacts. Balance alerts and the record notifications from a Shortcuts automation are made on your device right after a payment is recorded, and daily reminders are scheduled on your device up to 14 days ahead. None of them use a developer server or a push service. A notification includes amounts, the balance and the days left, plus the budget name if you use several budgets, and whether it shows on the Lock Screen follows your iOS notification settings. The app takes clipboard text only when you paste it. Apart from ads, the only outside addresses the app opens are the message report email, this privacy policy page, the iCloud shortcut link behind Get Shortcut and the App Store review page behind Rate the App, and only when you tap them. Apple handles the ratings and reviews you leave on the App Store.",
+     "The app asks for two permissions: tracking (ATT) and notifications. It asks for notifications when you turn on Balance Alerts or Daily Reminder in DailyLeft Pro or tap Allow Notifications in Automation Setup. If the Record Payment Message action has run at least once and you haven't decided on notifications yet, it also asks when the app opens. It does not ask for photos, location, camera or contacts. Balance alerts and the record notifications from a Shortcuts automation are made on your device right after a payment is recorded. Notifications that tell you why something was not recorded, such as a message that was already recorded or a card message the app couldn't read, work the same way. Daily reminders are scheduled on your device in advance, up to the next 14 for each budget. None of these notifications use a developer server or a push service. A notification includes amounts, the balance, the days left and the reason something was not recorded, plus the month or date of the transaction if it isn't from the current period. If you use several budgets, it also includes the budget name (a budget with only the last 4 digits entered and no name appears as, for example, Budget 2580). It does not include the original message text, and whether it shows on the Lock Screen follows your iOS notification settings. The Record Payment Message action returns text with the result to the shortcut as a value, even when no notification is sent. If you use several budgets and a message isn't recorded because its card isn't in the app, the card's last 4 digits from that message also go into this text. The app takes clipboard text only when you paste it.",
+     "Apart from ads, the only outside addresses the app opens are the message report email, this privacy policy page, the iCloud shortcut link behind Get Shortcut and the App Store review page behind Rate the App. The iCloud shortcut link opens on iOS 26, and on iOS 27 only when the shortcut file included in the app doesn't open. On iOS 27, Get Shortcut opens the shortcut file included in the app in the Shortcuts app, and Allow Running and Open Shortcuts also open the Shortcuts app. Allow Running passes the shortcut's name and an address for coming back to the app to the Shortcuts app. All of these open only when you tap them. Apple handles the ratings and reviews you leave on the App Store.",
      "What the app passes to the ad SDK is the ad request and the banner size. It does not pass budgets, transactions, messages or card numbers."
     ],
     "bullets": []
@@ -485,6 +491,7 @@
     "title": "Changes to this policy",
     "paragraphs": [
      "If this policy changes, this page will show what changed and the new effective date.",
+     "2026-12-23: For version 1.2.2, the mark that a transaction was edited, when the shortcut ran without a message, when you tapped Allow Running, the copy of the shortcut file made by Get Shortcut on iOS 27, and the card last 4 digits that go into the shortcut's name were added to the information processed. How to delete a transaction and bring it back and when the app opens the Shortcuts app were also added. Values that were already saved up to version 1.2.1 but were missing from this policy were added (the value that tells each transaction apart, the mark that first setup is finished, which period the last balance seen belongs to, the random value that goes into the backup, and the mark that iCloud Backup was turned off). Where values are saved and what they are used for, the conditions for using the message features and what text the app reads, when the app asks for notification permission and when notifications arrive, what notifications include, how many daily reminders are scheduled, the result text returned to the shortcut, the default state of iCloud Backup and when it restores records, what happens when the backup goes over the limit, and the starting time in the review request record were corrected to match what the app does. The previous effective date was 2026-12-21.",
      "2026-12-21: With version 1.2.1 letting you leave a memo by tapping a transaction, transaction memos were added to the information processed, and the number of times payments recorded automatically by Shortcuts were seen in the app was added to the review request record. The previous effective date was 2026-12-19.",
      "2026-12-19: For Daily Reminder and Rate the App in version 1.2.0, the daily reminder settings and the review request record were added to the information processed, and the kinds of notifications, when the app asks for notification permission and the App Store page the app opens were added to the summary and the security measures. The previous effective date was 2026-11-19.",
      "2026-11-19: In version 1.1.1, payments recorded by a Shortcuts automation arrive as a one-line notification, so when the app asks for notification permission and how record notifications are handled were added to the summary and the security measures. The previous effective date was 2026-11-18.",
