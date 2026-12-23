@@ -1,33 +1,12 @@
 {
  "name": "Set & Burn",
- "subtitle": "Contador de pulos de corda e timer de intervalos",
- "summary": "Use AirPods ou deixe o iPhone no bolso, e seus pulos são contados enquanto você pula corda",
+ "subtitle": "Timer de intervalos para rodadas e séries",
+ "summary": "Defina exercício e descanso e siga os sinais e a voz por rodadas e séries",
  "hero": {
-  "hook": "Use AirPods ou deixe o iPhone no bolso, e seus pulos são contados enquanto você pula corda",
-  "shotAlt": "A tela do Set & Burn ao pular corda. O tempo restante, 00:33, aparece em números grandes, com a contagem de 62 pulos, uma linha que diz que a contagem é pelos AirPods e a fase seguinte, Descanso 00:30, embaixo. A parte de baixo da tela é tinta preta, e nela estão Rodada 3 / 5 e a fileira de pontos das rodadas. Um pequeno personagem de brasa fica no ponto da rodada atual."
+  "hook": "Defina exercício e descanso e siga os sinais e a voz por rodadas e séries",
+  "shotAlt": "A tela de treino do Set & Burn. O nome da fase e o tempo restante aparecem em números grandes, com o número da rodada e o tempo total restante embaixo. A tinta preta desce conforme o tempo restante. Um pequeno personagem de brasa fica no ponto da rodada atual."
  },
  "sections": [
-  {
-   "layout": "feat",
-   "title": "Ele conta seus pulos",
-   "body": [
-    "Com “Contagem de pulos” ligado, o movimento dos seus AirPods ou do iPhone conta pulos de corda e passos de corrida, e mostra os dois como “pulos”. O app escolhe com qual dos dois contar. Se você dá dois pulinhos por volta da corda, ligue “Dois pulinhos por volta da corda” no editor de treino. Se você definir o critério de término como contagem, a rodada só termina quando você chegar ao número dela."
-   ],
-   "bullets": [
-    "Pulos de corda e passos de corrida",
-    "Rodadas que terminam por tempo ou por contagem",
-    "AirPods com sensores de movimento ou iPhone"
-   ],
-   "visual": {
-    "type": "crop",
-    "shot": 2,
-    "focus": "-96px",
-    "alt": "A tela de “Contagem de pulos”. A contagem restante aparece em números grandes, com o que está contando e a fase seguinte embaixo.",
-    "caption": "Tela do app, ampliada",
-    "focusX": "0px",
-    "focusW": "390px"
-   }
-  },
   {
    "layout": "feat",
    "title": "Um treino, do seu jeito",
@@ -59,6 +38,22 @@
     "Um relógio que continua com a tela apagada",
     "Toca junto com a sua música"
    ]
+  },
+  {
+   "layout": "card",
+   "title": "Fases que dá para ler de longe",
+   "body": [
+    "A tela inverte durante o exercício e volta ao normal durante o descanso. Com “Nível da tinta” ligado, durante o exercício e o descanso a tinta desce do topo conforme o tempo restante. Funciona com aparência clara e escura, em retrato e paisagem. O tempo nas fases de exercício se soma em “Tempo acumulado”. Um pequeno personagem de brasa marca a rodada atual na fileira de pontos e aparece também na tela final."
+   ],
+   "bullets": [],
+   "visual": {
+    "type": "chips",
+    "items": [
+     "Sem conta",
+     "Retrato e paisagem",
+     "Claro e escuro"
+    ]
+   }
   },
   {
    "layout": "feat",
@@ -101,19 +96,24 @@
    }
   },
   {
-   "layout": "card",
-   "title": "Fases que dá para ler de longe",
+   "layout": "feat",
+   "title": "Ele conta seus pulos",
    "body": [
-    "A tela inverte durante o exercício e volta ao normal durante o descanso. Com “Nível da tinta” ligado, durante o exercício e o descanso a tinta desce do topo conforme o tempo restante. Funciona com aparência clara e escura, em retrato e paisagem. O tempo nas fases de exercício se soma em “Tempo acumulado”. Um pequeno personagem de brasa marca a rodada atual na fileira de pontos e aparece também na tela final."
+    "Com “Contagem de pulos” ligado, o movimento dos seus AirPods ou do iPhone conta pulos de corda e passos de corrida, e mostra os dois como “pulos”. O app escolhe com qual dos dois contar. Se você dá dois pulinhos por volta da corda, ligue “Dois pulinhos por volta da corda” no editor de treino. Se você definir o critério de término como contagem, a rodada só termina quando você chegar ao número dela."
    ],
-   "bullets": [],
+   "bullets": [
+    "Pulos de corda e passos de corrida",
+    "Rodadas que terminam por tempo ou por contagem",
+    "AirPods com sensores de movimento ou iPhone"
+   ],
    "visual": {
-    "type": "chips",
-    "items": [
-     "Sem conta",
-     "Retrato e paisagem",
-     "Claro e escuro"
-    ]
+    "type": "crop",
+    "shot": 2,
+    "focus": "-96px",
+    "alt": "A tela de “Contagem de pulos”. A contagem restante aparece em números grandes, com o que está contando e a fase seguinte embaixo.",
+    "caption": "Tela do app, ampliada",
+    "focusX": "0px",
+    "focusW": "390px"
    }
   }
  ],

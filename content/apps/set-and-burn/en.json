@@ -1,33 +1,12 @@
 {
  "name": "Set & Burn",
- "subtitle": "Jump rope counter and interval timer",
- "summary": "Wear AirPods or keep your iPhone in your pocket, and your jumps are counted while you jump rope",
+ "subtitle": "Interval timer for rounds and sets",
+ "summary": "Set your work and rest, then follow the signals and voice through rounds and sets",
  "hero": {
-  "hook": "Wear AirPods or keep your iPhone in your pocket, and your jumps are counted while you jump rope",
-  "shotAlt": "The Set & Burn jump rope screen. The time left, 00:33, is in large numbers. Below it are the count, 62 jumps, a line saying it is counting with AirPods, and the next segment, Rest 00:30. The lower part of the screen is black ink, with Round 3 / 5 and the row of round dots in it. A small ember character sits on the current round's dot."
+  "hook": "Set your work and rest, then follow the signals and voice through rounds and sets",
+  "shotAlt": "The Set & Burn workout screen. The segment name and time left show in large numbers, with the round number and total time left below. The black ink has fallen in step with the time left. A small ember character sits on the current round's dot."
  },
  "sections": [
-  {
-   "layout": "feat",
-   "title": "It counts your jumps",
-   "body": [
-    "With Count jumps on, the motion of your AirPods or iPhone counts jump rope jumps and running steps, and shows both as jumps. The app chooses which one to count with. If you bounce twice per rope turn, turn on Two bounces per rope turn in the workout editor. Set the end rule to a count, and a round ends only when you reach its number."
-   ],
-   "bullets": [
-    "Jump rope jumps and running steps",
-    "Rounds that end by time or by count",
-    "AirPods with motion sensors, or iPhone"
-   ],
-   "visual": {
-    "type": "crop",
-    "shot": 2,
-    "focus": "-96px",
-    "alt": "The Count jumps screen. The count left shows in large numbers, with what is counting and the next segment below it.",
-    "caption": "App screen, zoomed in",
-    "focusX": "0px",
-    "focusW": "390px"
-   }
-  },
   {
    "layout": "feat",
    "title": "One workout, your shape",
@@ -59,6 +38,22 @@
     "A clock that runs with the screen off",
     "Plays alongside your music"
    ]
+  },
+  {
+   "layout": "card",
+   "title": "Segments you can read from afar",
+   "body": [
+    "The screen inverts during work and returns to normal during rest. With Ink level on, the ink falls from the top with the time left during work and rest. Light and dark appearance, portrait and landscape are supported. Time in work segments adds up in Lifetime work time. A small ember character marks the current round in the row of dots and shows up again on the finish screen."
+   ],
+   "bullets": [],
+   "visual": {
+    "type": "chips",
+    "items": [
+     "No account",
+     "Portrait and landscape",
+     "Light and dark"
+    ]
+   }
   },
   {
    "layout": "feat",
@@ -101,19 +96,24 @@
    }
   },
   {
-   "layout": "card",
-   "title": "Segments you can read from afar",
+   "layout": "feat",
+   "title": "It counts your jumps",
    "body": [
-    "The screen inverts during work and returns to normal during rest. With Ink level on, the ink falls from the top with the time left during work and rest. Light and dark appearance, portrait and landscape are supported. Time in work segments adds up in Lifetime work time. A small ember character marks the current round in the row of dots and shows up again on the finish screen."
+    "With Count jumps on, the motion of your AirPods or iPhone counts jump rope jumps and running steps, and shows both as jumps. The app chooses which one to count with. If you bounce twice per rope turn, turn on Two bounces per rope turn in the workout editor. Set the end rule to a count, and a round ends only when you reach its number."
    ],
-   "bullets": [],
+   "bullets": [
+    "Jump rope jumps and running steps",
+    "Rounds that end by time or by count",
+    "AirPods with motion sensors, or iPhone"
+   ],
    "visual": {
-    "type": "chips",
-    "items": [
-     "No account",
-     "Portrait and landscape",
-     "Light and dark"
-    ]
+    "type": "crop",
+    "shot": 2,
+    "focus": "-96px",
+    "alt": "The Count jumps screen. The count left shows in large numbers, with what is counting and the next segment below it.",
+    "caption": "App screen, zoomed in",
+    "focusX": "0px",
+    "focusW": "390px"
    }
   }
  ],

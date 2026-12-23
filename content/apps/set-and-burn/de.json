@@ -1,33 +1,12 @@
 {
  "name": "Set & Burn",
- "subtitle": "Zähler fürs Seilspringen und Intervall-Timer",
- "summary": "AirPods einsetzen oder iPhone in die Tasche stecken: Ihre Sprünge werden beim Seilspringen gezählt",
+ "subtitle": "Intervall-Timer für Runden und Sätze",
+ "summary": "Legen Sie Training und Pause fest und folgen Sie Signalen und Stimme durch Runden und Sätze",
  "hero": {
-  "hook": "AirPods einsetzen oder iPhone in die Tasche stecken: Ihre Sprünge werden beim Seilspringen gezählt",
-  "shotAlt": "Der Bildschirm von Set & Burn beim Seilspringen. Die verbleibende Zeit, 00:33, steht in großen Zahlen da, darunter die Zahl von 62 Sprüngen, der Hinweis, dass mit AirPods gezählt wird, und die nächste Phase, Erholung 00:30. Der untere Teil des Bildschirms ist schwarz mit Tinte gefüllt, darin stehen Runde 3 / 5 und die Rundenpunkte. Auf dem Punkt der aktuellen Runde sitzt eine kleine Glut-Figur."
+  "hook": "Legen Sie Training und Pause fest und folgen Sie Signalen und Stimme durch Runden und Sätze",
+  "shotAlt": "Der Workout-Bildschirm von Set & Burn. Der Name der Phase und die verbleibende Zeit stehen in großen Zahlen da, darunter die Rundennummer und die gesamte Restzeit. Die schwarze Tinte sinkt mit der verbleibenden Zeit nach unten. Auf dem Punkt der aktuellen Runde sitzt eine kleine Glut-Figur."
  },
  "sections": [
-  {
-   "layout": "feat",
-   "title": "Die App zählt Ihre Sprünge",
-   "body": [
-    "Ist „Sprünge zählen“ eingeschaltet, zählt die Bewegung Ihrer AirPods oder Ihres iPhone Seilsprünge und Laufschritte und zeigt beides als „Sprünge“. Welches der beiden Geräte zählt, wählt die App. Wenn Sie pro Seilumdrehung zweimal hüpfen, schalten Sie im Workout-Editor „Zwei Hüpfer pro Seilumdrehung“ ein. Legen Sie als Endbedingung eine Anzahl fest, endet eine Runde erst, wenn Sie ihre Zahl erreichen."
-   ],
-   "bullets": [
-    "Seilsprünge und Laufschritte",
-    "Runden, die nach Zeit oder Anzahl enden",
-    "AirPods mit Bewegungssensoren oder iPhone"
-   ],
-   "visual": {
-    "type": "crop",
-    "shot": 2,
-    "focus": "-96px",
-    "alt": "Der Bildschirm von „Sprünge zählen“. Die verbleibende Anzahl steht in großen Zahlen da, darunter, was gerade zählt, und die nächste Phase.",
-    "caption": "App-Ansicht, vergrößert",
-    "focusX": "0px",
-    "focusW": "390px"
-   }
-  },
   {
    "layout": "feat",
    "title": "Ein Workout, Ihre Form",
@@ -59,6 +38,22 @@
     "Eine Uhr, die bei ausgeschaltetem Bildschirm läuft",
     "Läuft parallel zu Ihrer Musik"
    ]
+  },
+  {
+   "layout": "card",
+   "title": "Phasen, die Sie von Weitem erkennen",
+   "body": [
+    "Im Training invertiert sich der Bildschirm, in der Pause wird er wieder normal. Ist „Tintenpegel“ eingeschaltet, sinkt die Tinte in Training und Pause mit der verbleibenden Zeit von oben nach unten. Helles und dunkles Erscheinungsbild sowie Hoch- und Querformat werden unterstützt. Die Zeit in Trainingsphasen summiert sich in „Belastung gesamt“. Eine kleine Glut-Figur markiert in der Punktreihe die aktuelle Runde und taucht auch auf dem Abschlussbildschirm auf."
+   ],
+   "bullets": [],
+   "visual": {
+    "type": "chips",
+    "items": [
+     "Kein Konto",
+     "Hoch- und Querformat",
+     "Hell und dunkel"
+    ]
+   }
   },
   {
    "layout": "feat",
@@ -101,19 +96,24 @@
    }
   },
   {
-   "layout": "card",
-   "title": "Phasen, die Sie von Weitem erkennen",
+   "layout": "feat",
+   "title": "Die App zählt Ihre Sprünge",
    "body": [
-    "Im Training invertiert sich der Bildschirm, in der Pause wird er wieder normal. Ist „Tintenpegel“ eingeschaltet, sinkt die Tinte in Training und Pause mit der verbleibenden Zeit von oben nach unten. Helles und dunkles Erscheinungsbild sowie Hoch- und Querformat werden unterstützt. Die Zeit in Trainingsphasen summiert sich in „Belastung gesamt“. Eine kleine Glut-Figur markiert in der Punktreihe die aktuelle Runde und taucht auch auf dem Abschlussbildschirm auf."
+    "Ist „Sprünge zählen“ eingeschaltet, zählt die Bewegung Ihrer AirPods oder Ihres iPhone Seilsprünge und Laufschritte und zeigt beides als „Sprünge“. Welches der beiden Geräte zählt, wählt die App. Wenn Sie pro Seilumdrehung zweimal hüpfen, schalten Sie im Workout-Editor „Zwei Hüpfer pro Seilumdrehung“ ein. Legen Sie als Endbedingung eine Anzahl fest, endet eine Runde erst, wenn Sie ihre Zahl erreichen."
    ],
-   "bullets": [],
+   "bullets": [
+    "Seilsprünge und Laufschritte",
+    "Runden, die nach Zeit oder Anzahl enden",
+    "AirPods mit Bewegungssensoren oder iPhone"
+   ],
    "visual": {
-    "type": "chips",
-    "items": [
-     "Kein Konto",
-     "Hoch- und Querformat",
-     "Hell und dunkel"
-    ]
+    "type": "crop",
+    "shot": 2,
+    "focus": "-96px",
+    "alt": "Der Bildschirm von „Sprünge zählen“. Die verbleibende Anzahl steht in großen Zahlen da, darunter, was gerade zählt, und die nächste Phase.",
+    "caption": "App-Ansicht, vergrößert",
+    "focusX": "0px",
+    "focusW": "390px"
    }
   }
  ],

@@ -1,33 +1,12 @@
 {
  "name": "Set & Burn",
- "subtitle": "Contador de saltos de comba y temporizador de intervalos",
- "summary": "Ponte unos AirPods o lleva el iPhone en el bolsillo y tus saltos se cuentan mientras saltas a la comba",
+ "subtitle": "Temporizador de intervalos por rondas y series",
+ "summary": "Define el trabajo y el descanso, y sigue las señales y la voz por rondas y series",
  "hero": {
-  "hook": "Ponte unos AirPods o lleva el iPhone en el bolsillo y tus saltos se cuentan mientras saltas a la comba",
-  "shotAlt": "La pantalla de Set & Burn al saltar a la comba. El tiempo restante, 00:33, aparece en números grandes, y debajo están la cuenta de 62 saltos, una línea que indica que se cuenta con los AirPods y la fase siguiente, Descanso 00:30. La parte inferior de la pantalla es tinta negra, y en ella están Ronda 3 / 5 y la fila de puntos de las rondas. Un pequeño personaje de brasa está sobre el punto de la ronda actual."
+  "hook": "Define el trabajo y el descanso, y sigue las señales y la voz por rondas y series",
+  "shotAlt": "La pantalla de entrenamiento de Set & Burn. El nombre de la fase y el tiempo restante aparecen en números grandes, y debajo están el número de ronda y el tiempo total restante. La tinta negra baja con el tiempo restante. Un pequeño personaje de brasa está sobre el punto de la ronda actual."
  },
  "sections": [
-  {
-   "layout": "feat",
-   "title": "Cuenta tus saltos",
-   "body": [
-    "Con «Contar saltos» activado, el movimiento de tus AirPods o tu iPhone cuenta los saltos de comba y los pasos de carrera, y muestra ambos como «saltos». La app elige con cuál de los dos contar. Si das dos botes por vuelta de comba, activa «Dos botes por vuelta de comba» en el editor del entrenamiento. Si la condición de fin es un conteo, la ronda solo termina al llegar a su número."
-   ],
-   "bullets": [
-    "Saltos de comba y pasos de carrera",
-    "Rondas que terminan por tiempo o por conteo",
-    "AirPods con sensores de movimiento, o iPhone"
-   ],
-   "visual": {
-    "type": "crop",
-    "shot": 2,
-    "focus": "-96px",
-    "alt": "La pantalla de «Contar saltos». Lo que queda por contar aparece en números grandes, y debajo se indica qué está contando y la fase siguiente.",
-    "caption": "Pantalla de la app, ampliada",
-    "focusX": "0px",
-    "focusW": "390px"
-   }
-  },
   {
    "layout": "feat",
    "title": "Un entrenamiento, a tu manera",
@@ -59,6 +38,22 @@
     "Un reloj que sigue con la pantalla apagada",
     "Suena junto con tu música"
    ]
+  },
+  {
+   "layout": "card",
+   "title": "Fases que se leen de lejos",
+   "body": [
+    "La pantalla se invierte durante el trabajo y vuelve a la normalidad durante el descanso. Con «Nivel de tinta» activado, durante el trabajo y el descanso la tinta baja desde arriba con el tiempo restante. Admite aspecto claro y oscuro, y orientación vertical y horizontal. El tiempo de las fases de trabajo se suma en «Trabajo acumulado». Un pequeño personaje de brasa marca la ronda actual en la fila de puntos y aparece también en la pantalla final."
+   ],
+   "bullets": [],
+   "visual": {
+    "type": "chips",
+    "items": [
+     "Sin cuenta",
+     "Vertical y horizontal",
+     "Claro y oscuro"
+    ]
+   }
   },
   {
    "layout": "feat",
@@ -101,19 +96,24 @@
    }
   },
   {
-   "layout": "card",
-   "title": "Fases que se leen de lejos",
+   "layout": "feat",
+   "title": "Cuenta tus saltos",
    "body": [
-    "La pantalla se invierte durante el trabajo y vuelve a la normalidad durante el descanso. Con «Nivel de tinta» activado, durante el trabajo y el descanso la tinta baja desde arriba con el tiempo restante. Admite aspecto claro y oscuro, y orientación vertical y horizontal. El tiempo de las fases de trabajo se suma en «Trabajo acumulado». Un pequeño personaje de brasa marca la ronda actual en la fila de puntos y aparece también en la pantalla final."
+    "Con «Contar saltos» activado, el movimiento de tus AirPods o tu iPhone cuenta los saltos de comba y los pasos de carrera, y muestra ambos como «saltos». La app elige con cuál de los dos contar. Si das dos botes por vuelta de comba, activa «Dos botes por vuelta de comba» en el editor del entrenamiento. Si la condición de fin es un conteo, la ronda solo termina al llegar a su número."
    ],
-   "bullets": [],
+   "bullets": [
+    "Saltos de comba y pasos de carrera",
+    "Rondas que terminan por tiempo o por conteo",
+    "AirPods con sensores de movimiento, o iPhone"
+   ],
    "visual": {
-    "type": "chips",
-    "items": [
-     "Sin cuenta",
-     "Vertical y horizontal",
-     "Claro y oscuro"
-    ]
+    "type": "crop",
+    "shot": 2,
+    "focus": "-96px",
+    "alt": "La pantalla de «Contar saltos». Lo que queda por contar aparece en números grandes, y debajo se indica qué está contando y la fase siguiente.",
+    "caption": "Pantalla de la app, ampliada",
+    "focusX": "0px",
+    "focusW": "390px"
    }
   }
  ],
