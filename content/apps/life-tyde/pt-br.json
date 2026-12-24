@@ -11,7 +11,7 @@
    "layout": "feat",
    "title": "Só os momentos que pesaram",
    "body": [
-    "Os acontecimentos de uma vida ficam numa linha só, em ordem de ano. Um ano e um título já viram um registro; o mês, o dia e uma nota podem esperar até você lembrar. Você escolhe quais momentos recebem destaque, e esses ficam com ponto vermelho e título vermelho. Toque na nota de um registro para ir direto à edição dela. Ao adicionar fotos a um registro, um registro em destaque mostra uma foto larga abaixo da nota, e os demais mostram uma pequena na ponta direita. O botão + no canto inferior direito da linha do tempo abre um registro novo na hora."
+    "Os acontecimentos de uma vida ficam numa linha só, em ordem de ano. Um ano e um título já viram um registro; o mês, o dia e uma nota podem esperar até você lembrar. Você escolhe quais momentos recebem destaque, e esses ficam com ponto vermelho e título vermelho. Toque na nota de um registro para ir direto à edição dela. Ao adicionar fotos a um registro, um registro em destaque mostra uma foto larga abaixo da nota, e os demais mostram uma pequena na ponta direita. O botão + abre um registro novo na hora."
    ],
    "bullets": [
     "Idade ou anos decorridos ao lado de cada registro",
@@ -51,7 +51,7 @@
    "layout": "card",
    "title": "Voltar pelos anos",
    "body": [
-    "O Rever passa seus registros um a um, começando pelos mais antigos. O Mapa da vida espalha cada registro numa grade de anos e meses, e o Lado a lado alinha duas linhas do tempo por idade ou por ano. No iPhone e no iPad, o Lado a lado também filtra as duas linhas do tempo pela mesma tag e exporta tudo em PDF. Com 2 ou mais linhas do tempo, toque no título no alto da tela para trocar de uma para outra."
+    "O Rever passa seus registros um a um, começando pelos mais antigos. O Mapa da vida espalha cada registro numa grade de anos e meses, e o Lado a lado alinha duas linhas do tempo por idade ou por ano. Ele também filtra as duas pela mesma tag e exporta tudo em PDF. Com 2 ou mais linhas do tempo, toque no título no alto da tela para trocar de uma para outra."
    ],
    "bullets": [
     "Avanço automático para o registro seguinte",
@@ -102,8 +102,8 @@
   {
    "q": "Adicionar fotos a um registro",
    "a": [
-    "Ao editar um registro, toque no botão de foto da barra acima do teclado e escolha na sua fototeca. Se o registro já tem fotos, o quadro + da fileira de fotos abaixo da nota também adiciona mais. Cada registro aceita até 30 fotos, igual na versão grátis e no Pro.",
-    "Toque numa foto para vê-la grande, com a data, o título e a nota do registro, e deslize para os lados para ver as outras. Deslize para baixo para fechar e use o botão de lixeira para excluir uma foto. As fotos não entram em arquivos CSV nem imagens da linha do tempo. No iPhone e no iPad, com Incluir fotos ligado em Criar um livro, o livro em PDF leva a primeira foto de cada registro."
+    "Ao editar um registro, toque no botão de foto da barra acima do teclado e escolha na sua fototeca. No Mac, o botão de foto fica na barra inferior da janela, e você também pode arrastar fotos para um registro. Se o registro já tem fotos, o quadro + da fileira de fotos abaixo da nota também adiciona mais. Cada registro aceita até 30 fotos, igual na versão grátis e no Pro.",
+    "Toque numa foto para vê-la grande, com a data, o título e a nota do registro, e deslize para os lados para ver as outras. Deslize para baixo para fechar e use o botão de lixeira para excluir uma foto. As fotos não entram em arquivos CSV nem imagens da linha do tempo. Com Incluir fotos ligado em Criar um livro, o livro em PDF leva a primeira foto de cada registro."
    ]
   },
   {
@@ -117,7 +117,7 @@
    "q": "O que a versão grátis inclui",
    "a": [
     "Dá para manter até 100 eventos, 1 linha do tempo e 10 tags de graça. Chegar a um limite nunca tranca o que já foi escrito: você continua lendo e editando.",
-    "Com o Pro, eventos e tags não têm limite, e você cria até 3 linhas do tempo. Busca, fotos e O mundo naquela época funcionam igual na versão grátis e no Pro. No iPhone e no iPad, a pré-visualização de Criar um livro também é grátis nas primeiras 6 páginas."
+    "Com o Pro, eventos e tags não têm limite, e você cria até 3 linhas do tempo. Busca, fotos e O mundo naquela época funcionam igual na versão grátis e no Pro. A pré-visualização de Criar um livro também é grátis nas primeiras 6 páginas."
    ]
   },
   {
@@ -137,28 +137,28 @@
   {
    "q": "Trocar de linha do tempo e base da idade",
    "a": [
-    "Com 2 ou mais linhas do tempo, toque no título no alto da tela, ao centro, para passar a outra. No mesmo menu, Gerenciar linhas do tempo é onde você adiciona ou edita uma linha do tempo. Num iPad com iPadOS 26 ou posterior e no Mac também dá para trocar pelo menu Linha do tempo da barra de menus e, pelo teclado, com Control-1, Control-2 e Control-3.",
+    "Com 2 ou mais linhas do tempo, toque no título no alto da tela para passar a outra. No mesmo menu, Gerenciar linhas do tempo é onde você adiciona ou edita uma linha do tempo. Num iPad com iPadOS 26 ou posterior e no Mac também dá para trocar pelo menu Linha do tempo da barra de menus e, pelo teclado, com Control-1, Control-2 e Control-3.",
     "Numa linha do tempo que não seja a principal, Editar linha do tempo, em Gerenciar linhas do tempo, tem Base da idade, com duas opções: Igual à linha do tempo principal e Personalizada. Escolha Personalizada e defina uma data de nascimento, e as idades dessa linha do tempo passam a ser contadas a partir dessa data."
    ]
   },
   {
    "q": "Tags e PDF no Lado a lado",
    "a": [
-    "No iPhone e no iPad, toque no botão de tags no canto superior direito do Lado a lado para abrir a barra do filtro de tags e ver as tags de cada registro. Ao escolher uma tag na barra, as duas linhas do tempo mostram só os registros com uma tag desse nome. No começo valem as tags escolhidas na tela da linha do tempo.",
-    "No botão de exportar, no canto superior direito, escolha Pré-visualização ou Exportar PDF. O PDF é A4 na vertical, e as tags só entram enquanto o botão de tags está ligado. A Pré-visualização mostra as primeiras 6 páginas de graça, e Exportar PDF faz parte do Life Tyde Pro. Ao ver uma crônica recebida por Trocar por perto, não há botão de exportar."
+    "O botão de tags do Lado a lado abre a barra do filtro de tags e mostra as tags de cada registro. No iPhone e no iPad, ele fica no canto superior direito; no Mac, na parte de baixo. Ao escolher uma tag na barra, as duas linhas do tempo mostram só os registros com uma tag desse nome. No começo valem as tags escolhidas na tela da linha do tempo.",
+    "No iPhone e no iPad, escolha Pré-visualização ou Exportar PDF no botão de exportar, no canto superior direito. No Mac, Pré-visualização e Exportar PDF são dois botões separados na parte de baixo, e Exportar PDF pergunta onde salvar o arquivo. O PDF é A4 na vertical, e as tags só entram enquanto o botão de tags está ligado. A Pré-visualização mostra as primeiras 6 páginas de graça, e Exportar PDF faz parte do Life Tyde Pro. Ao ver uma crônica recebida por Trocar por perto, não há botão de exportar."
    ]
   },
   {
    "q": "Guardar uma crônica recebida",
    "a": [
-    "Uma crônica recebida por Trocar por perto é só para visualização. No iPhone e no iPad, toque em Manter como linha do tempo para escolher entre juntá-la a uma das suas linhas do tempo ou salvá-la como nova linha do tempo.",
+    "Uma crônica recebida por Trocar por perto é só para visualização. No iPhone e no iPad, toque em Manter como linha do tempo para escolher entre juntá-la a uma das suas linhas do tempo e salvá-la como nova linha do tempo.",
     "Juntar funciona também na versão grátis. Você escolhe se adiciona uma tag com o nome de quem enviou, e os registros com o mesmo ano e título de um registro que já existe são pulados. Na versão grátis, a tela de compra aparece se a junção passar de 100 eventos ou 10 tags. Salvar como nova linha do tempo faz parte do Life Tyde Pro."
    ]
   },
   {
    "q": "Restaurar o Pro",
    "a": [
-    "Depois de trocar de aparelho ou reinstalar o app, abra os Ajustes, toque em Obter o Pro e depois em Restaurar, no canto superior direito. Com a mesma Conta Apple não há nova cobrança."
+    "Depois de trocar de aparelho ou reinstalar o app, abra os Ajustes, toque em Obter o Pro e depois em Restaurar. Com a mesma Conta Apple não há nova cobrança."
    ]
   },
   {
@@ -184,7 +184,7 @@
   {
    "q": "Imagens da linha do tempo",
    "a": [
-    "No iPhone e no iPad, toque em Exportar imagem da linha do tempo nos Ajustes para transformar sua linha do tempo numa imagem salva no app Fotos. Essa imagem, e a que você compartilha a partir do último cartão do Rever, levam embaixo um pequeno texto Life Tyde."
+    "No iPhone e no iPad, toque em Exportar imagem da linha do tempo nos Ajustes para transformar sua linha do tempo numa imagem salva no app Fotos. As imagens da linha do tempo, e a que você compartilha a partir do último cartão do Rever, levam embaixo um pequeno texto Life Tyde."
    ]
   },
   {
@@ -192,7 +192,7 @@
    "a": [
     "Abra Criar um livro pelo menu Mais acima da linha do tempo ou pelos Ajustes e defina o título, os anos e as tags. O tamanho da página é A5 por padrão, e você pode trocar para A4. Quando o livro abrange duas ou mais décadas, ele ganha um sumário e uma folha de rosto para cada década. No alto de cada página de texto aparecem sempre o título do livro e o nome do capítulo, e uma página final mostra o título, o período e a data em que foi compilado.",
     "Com Incluir fotos ligado, a primeira foto de cada registro entra abaixo da nota dele. A Pré-visualização mostra as primeiras 6 páginas de graça, e salvar ou enviar o livro inteiro com Exportar PDF faz parte do Life Tyde Pro. Prefácios e ensaios por IA também fazem parte do Pro.",
-    "No Mac, todo o Criar um livro, incluindo a pré-visualização, faz parte do Pro, e o livro usa páginas A4 sem sumário, folhas de rosto nem fotos."
+    "No Mac, você também pode abrir Criar um livro pelo menu Arquivo, e Exportar PDF pergunta onde salvar o arquivo."
    ]
   },
   {
@@ -205,7 +205,7 @@
   {
    "q": "Aparelhos compatíveis com os recursos de IA",
    "a": [
-    "Resumir esta crônica, Adicionar prefácio por IA e os rascunhos de ensaio aparecem em aparelhos compatíveis com a Apple Intelligence, com iOS 26 ou posterior, ou macOS 26 ou posterior, e Apple Intelligence ativada. Se o modelo do aparelho não der conta do idioma do app, eles ficam ocultos. No iPhone e no iPad, eles não aparecem quando o país ou região da App Store é a China continental.",
+    "Resumir esta crônica, Adicionar prefácio por IA e os rascunhos de ensaio aparecem em aparelhos compatíveis com a Apple Intelligence, com iOS 26 ou posterior, ou macOS 26 ou posterior, e Apple Intelligence ativada. Se o modelo do aparelho não der conta do idioma do app, eles ficam ocultos. Eles também não aparecem quando o país ou região da App Store é a China continental.",
     "Um texto de IA precisa de pelo menos 5 registros como base. Tudo o que ele escrever pode ser editado antes de exportar."
    ]
   },
@@ -220,7 +220,7 @@
  ],
  "privacy": {
   "title": "Política de Privacidade do Life Tyde",
-  "effectiveDate": "2026-12-23",
+  "effectiveDate": "2026-12-24",
   "intro": [
    "kvndh (a seguir, o desenvolvedor) trata as informações pessoais de quem usa o app Life Tyde (a seguir, o app) conforme a Lei de Proteção de Informações Pessoais da Coreia. Esta política explica como."
   ],
@@ -246,13 +246,13 @@
      "Títulos e rascunhos de livro: usados para retomar o trabalho num livro (PDF)",
      "Registro de pedidos de avaliação (se uma avaliação já foi pedida): usado para pedir só uma vez",
      "Títulos, datas, tags e notas dos eventos: usados nos índices de busca do aparelho enquanto a Busca do Spotlight está ligada (os resultados mostram só títulos e anos)",
-     "Itens de Neste dia: usados para exibir os widgets da Tela de Início e da Tela Bloqueada"
+     "Itens de Neste dia: usados para exibir os widgets da Tela de Início, da Tela Bloqueada e do Mac"
     ]
    },
    {
     "title": "Período de retenção",
     "paragraphs": [
-     "O desenvolvedor não guarda informações pessoais. Os dados no armazenamento do app somem quando você exclui o app. Os registros sincronizados com o iCloud continuam na sua conta do iCloud, e apagar um registro no app o remove também das cópias sincronizadas. Cabe a você excluir as imagens da linha do tempo salvas em Fotos e os arquivos exportados."
+     "O desenvolvedor não guarda informações pessoais. No iPhone e no iPad, os dados no armazenamento do app somem quando você exclui o app. No Mac, eles podem permanecer depois que você exclui o app. Os registros sincronizados com o iCloud continuam na sua conta do iCloud, e apagar um registro no app o remove também das cópias sincronizadas. Cabe a você excluir as imagens da linha do tempo salvas em Fotos e os arquivos exportados."
     ],
     "bullets": []
    },
@@ -274,7 +274,7 @@
    {
     "title": "Exclusão das informações",
     "paragraphs": [
-     "O desenvolvedor não guarda informações pessoais, então não há o que excluir. Os registros apagados ficam 7 dias na Lixeira e depois somem, ou você os remove na hora com Excluir permanentemente. Excluir o app leva junto todos os dados dele do aparelho.",
+     "O desenvolvedor não guarda informações pessoais, então não há o que excluir. Os registros apagados ficam 7 dias na Lixeira e depois somem, ou você os remove na hora com Excluir permanentemente. No iPhone e no iPad, excluir o app leva junto todos os dados dele do aparelho. No Mac, os dados podem permanecer depois que você exclui o app, nas pastas Containers e Group Containers da pasta Biblioteca da sua pasta pessoal.",
      "Você pode apagar as fotos de um registro uma a uma, e quando um registro é excluído permanentemente as fotos dele também são apagadas."
     ],
     "bullets": []
@@ -339,6 +339,7 @@
     "title": "Mudanças nesta política",
     "paragraphs": [
      "Se esta política mudar, esta página mostrará o que mudou e a nova data de vigência.",
+     "2026-12-24: Corrigimos “Período de retenção” e “Exclusão das informações”, que diziam que excluir o app remove todos os dados dele. Isso vale para o iPhone e o iPad, mas no Mac os dados podem permanecer. Em “Informações tratadas”, incluímos os widgets do Mac, que faltavam. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-12-23.",
      "2026-12-23: Em “Informações tratadas”, incluímos uma cópia do texto que você ainda não salvou, a situação da compra do Pro, o país ou região da App Store e o registro de pedidos de avaliação. A cópia do texto não salvo já era guardada no Mac e, no iPhone e no iPad, é guardada a partir da versão 1.5.3; o país ou região da App Store é guardado a partir da versão 1.5.2; os outros dois dados já eram guardados, mas faltavam nesta política. Em “Fornecimento a terceiros”, incluímos que o nome da linha do tempo fica visível para os aparelhos próximos enquanto a tela Trocar por perto está aberta e que também é enviada a informação de que um registro é ou não um evento agendado. Em “Medidas de segurança”, incluímos que o app também recebe as fotos que você arrasta para um registro no Mac e corrigimos a descrição de quando a permissão de notificações é pedida. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-11-29."
     ],
     "bullets": []

@@ -11,7 +11,7 @@
    "layout": "feat",
    "title": "Nur die Momente, auf die es ankam",
    "body": [
-    "Die Ereignisse eines Lebens stehen nach Jahren geordnet auf einer Linie. Ein Jahr und ein Titel ergeben schon einen Eintrag; Monat, Tag und eine Notiz dürfen warten, bis Sie sich erinnern. Welche Momente ein Highlight bekommen, entscheiden Sie, und die behalten roten Punkt und roten Titel. Ein Tipp auf die Notiz eines Eintrags öffnet sie direkt zum Bearbeiten. Fügen Sie einem Eintrag Fotos hinzu, zeigt ein hervorgehobener Eintrag eines breit unter der Notiz, die übrigen Einträge ein kleines am rechten Rand. Mit der Taste + unten rechts auf der Timeline legen Sie sofort einen neuen Eintrag an."
+    "Die Ereignisse eines Lebens stehen nach Jahren geordnet auf einer Linie. Ein Jahr und ein Titel ergeben schon einen Eintrag; Monat, Tag und eine Notiz dürfen warten, bis Sie sich erinnern. Welche Momente ein Highlight bekommen, entscheiden Sie, und die behalten roten Punkt und roten Titel. Ein Tipp auf die Notiz eines Eintrags öffnet sie direkt zum Bearbeiten. Fügen Sie einem Eintrag Fotos hinzu, zeigt ein hervorgehobener Eintrag eines breit unter der Notiz, die übrigen Einträge ein kleines am rechten Rand. Mit der Taste + legen Sie sofort einen neuen Eintrag an."
    ],
    "bullets": [
     "Alter oder Jahre neben jedem Eintrag",
@@ -51,7 +51,7 @@
    "layout": "card",
    "title": "Zurück durch die Jahre",
    "body": [
-    "Die Rückschau blättert Ihre Einträge einzeln durch, die ältesten zuerst. Die Lebenskarte breitet jeden Eintrag über ein Raster aus Jahren und Monaten aus, und Nebeneinander stellt zwei Timelines nach Alter oder nach Jahr gegenüber. Auf iPhone und iPad filtert Nebeneinander beide Timelines auch nach demselben Tag und exportiert sie als PDF. Bei 2 oder mehr Timelines wechseln Sie mit einem Tipp auf den Titel oben auf dem Bildschirm zwischen ihnen."
+    "Die Rückschau blättert Ihre Einträge einzeln durch, die ältesten zuerst. Die Lebenskarte breitet jeden Eintrag über ein Raster aus Jahren und Monaten aus, und Nebeneinander stellt zwei Timelines nach Alter oder nach Jahr gegenüber. Beide lassen sich dort auch nach demselben Tag filtern und als PDF exportieren. Bei 2 oder mehr Timelines wechseln Sie mit einem Tipp auf den Titel oben auf dem Bildschirm zwischen ihnen."
    ],
    "bullets": [
     "Automatisch zum nächsten Eintrag",
@@ -102,8 +102,8 @@
   {
    "q": "Fotos zu einem Eintrag hinzufügen",
    "a": [
-    "Während Sie einen Eintrag bearbeiten, tippen Sie auf die Fototaste in der Leiste über der Tastatur und wählen aus Ihrer Mediathek. Hat ein Eintrag schon Fotos, fügt auch das Feld + in der Fotoreihe unter der Notiz weitere hinzu. Ein Eintrag nimmt bis zu 30 Fotos auf, kostenlos wie mit Pro.",
-    "Ein Tipp auf ein Foto zeigt es groß, zusammen mit Datum, Titel und Notiz des Eintrags; mit einem Wisch nach links oder rechts sehen Sie die anderen. Ein Wisch nach unten schließt die Ansicht, und mit der Papierkorbtaste löschen Sie ein Foto. Fotos kommen nicht in CSV-Dateien oder Timeline-Bilder. Auf iPhone und iPad kommt das erste Foto jedes Eintrags ins Buch-PDF, wenn in Buch erstellen die Option Fotos einbeziehen eingeschaltet ist."
+    "Während Sie einen Eintrag bearbeiten, tippen Sie auf die Fototaste in der Leiste über der Tastatur und wählen aus Ihrer Mediathek. Auf dem Mac sitzt die Fototaste in der Leiste unten im Fenster, und Sie können Fotos auch auf einen Eintrag ziehen. Hat ein Eintrag schon Fotos, fügt auch das Feld + in der Fotoreihe unter der Notiz weitere hinzu. Ein Eintrag nimmt bis zu 30 Fotos auf, kostenlos wie mit Pro.",
+    "Ein Tipp auf ein Foto zeigt es groß, zusammen mit Datum, Titel und Notiz des Eintrags; mit einem Wisch nach links oder rechts sehen Sie die anderen. Ein Wisch nach unten schließt die Ansicht, und mit der Papierkorbtaste löschen Sie ein Foto. Fotos kommen nicht in CSV-Dateien oder Timeline-Bilder. Das erste Foto jedes Eintrags kommt ins Buch-PDF, wenn in Buch erstellen die Option Fotos einbeziehen eingeschaltet ist."
    ]
   },
   {
@@ -117,7 +117,7 @@
    "q": "Umfang der kostenlosen Version",
    "a": [
     "Kostenlos halten Sie bis zu 100 Ereignisse, 1 Timeline und 10 Tags. Ein erreichtes Limit sperrt nie, was schon geschrieben ist, Sie können es weiter lesen und bearbeiten.",
-    "Mit Pro haben Ereignisse und Tags kein Limit, und Sie legen bis zu 3 Timelines an. Suche, Fotos und Die Welt damals funktionieren kostenlos genauso wie mit Pro. Auf iPhone und iPad ist auch die Vorschau in Buch erstellen für die ersten 6 Seiten kostenlos."
+    "Mit Pro haben Ereignisse und Tags kein Limit, und Sie legen bis zu 3 Timelines an. Suche, Fotos und Die Welt damals funktionieren kostenlos genauso wie mit Pro. Auch die Vorschau in Buch erstellen ist für die ersten 6 Seiten kostenlos."
    ]
   },
   {
@@ -137,15 +137,15 @@
   {
    "q": "Timeline wechseln und Altersbezug",
    "a": [
-    "Haben Sie 2 oder mehr Timelines, tippen Sie oben in der Mitte des Bildschirms auf den Titel und wechseln zu einer anderen. Im selben Menü legen Sie unter Timelines verwalten eine Timeline an oder bearbeiten sie. Auf einem iPad mit iPadOS 26 oder neuer und auf dem Mac wechseln Sie auch über das Menü Timeline in der Menüleiste und auf der Tastatur mit Control-1, Control-2 und Control-3.",
+    "Haben Sie 2 oder mehr Timelines, tippen Sie oben auf dem Bildschirm auf den Titel und wechseln zu einer anderen. Im selben Menü legen Sie unter Timelines verwalten eine Timeline an oder bearbeiten sie. Auf einem iPad mit iPadOS 26 oder neuer und auf dem Mac wechseln Sie auch über das Menü Timeline in der Menüleiste und auf der Tastatur mit Control-1, Control-2 und Control-3.",
     "Für jede Timeline außer der Haupt-Timeline finden Sie unter Timelines verwalten in Timeline bearbeiten den Punkt Altersbezug mit den Optionen Wie die Haupt-Timeline und Eigenes Datum. Wählen Sie Eigenes Datum und legen einen Geburtstag fest, zählt das Alter auf dieser Timeline ab diesem Datum."
    ]
   },
   {
    "q": "Tags und PDF in Nebeneinander",
    "a": [
-    "Tippen Sie auf iPhone und iPad in Nebeneinander oben rechts auf die Tag-Taste. Dann öffnet sich die Leiste des Tag-Filters, und an jedem Eintrag erscheinen seine Tags. Wählen Sie in der Leiste ein Tag, bleiben in beiden Timelines nur die Einträge mit einem Tag dieses Namens. Zu Beginn gelten die Tags, die auf dem Timeline-Bildschirm gewählt sind.",
-    "Über die Export-Taste oben rechts wählen Sie Vorschau oder PDF exportieren. Das PDF ist A4 im Hochformat, und Tags kommen nur hinein, solange die Tag-Taste eingeschaltet ist. Die Vorschau zeigt die ersten 6 Seiten kostenlos, PDF exportieren gehört zu Life Tyde Pro. Wenn Sie eine über In der Nähe austauschen empfangene Chronik ansehen, gibt es keine Export-Taste."
+    "Die Tag-Taste in Nebeneinander öffnet die Leiste des Tag-Filters und zeigt an jedem Eintrag seine Tags. Die Taste sitzt auf iPhone und iPad oben rechts, auf dem Mac unten. Wählen Sie in der Leiste einen Tag, bleiben in beiden Timelines nur die Einträge mit einem Tag dieses Namens. Zu Beginn gelten die Tags, die auf dem Timeline-Bildschirm gewählt sind.",
+    "Auf iPhone und iPad wählen Sie über die Export-Taste oben rechts Vorschau oder PDF exportieren. Auf dem Mac gibt es unten für Vorschau und PDF exportieren je eine eigene Taste, und bei PDF exportieren wählen Sie den Speicherort. Das PDF ist A4 im Hochformat, und Tags kommen nur hinein, solange die Tag-Taste eingeschaltet ist. Die Vorschau zeigt die ersten 6 Seiten kostenlos, PDF exportieren gehört zu Life Tyde Pro. Wenn Sie eine über In der Nähe austauschen empfangene Chronik ansehen, gibt es keine Export-Taste."
    ]
   },
   {
@@ -158,7 +158,7 @@
   {
    "q": "Pro wiederherstellen",
    "a": [
-    "Nach einem Gerätewechsel oder einer Neuinstallation öffnen Sie die Einstellungen, tippen auf Auf Pro upgraden und dann oben rechts auf Wiederherstellen. Mit demselben Apple-Account wird nichts erneut abgebucht."
+    "Nach einem Gerätewechsel oder einer Neuinstallation öffnen Sie die Einstellungen, tippen auf Auf Pro upgraden und dann auf Wiederherstellen. Mit demselben Apple-Account wird nichts erneut abgebucht."
    ]
   },
   {
@@ -184,7 +184,7 @@
   {
    "q": "Timeline-Bilder",
    "a": [
-    "Auf iPhone und iPad wird Ihre Timeline mit Timeline-Bild exportieren in den Einstellungen zu einem Bild, das in Fotos gesichert wird. Dieses Bild und das Bild, das Sie von der letzten Karte der Rückschau teilen, tragen unten einen kleinen Schriftzug Life Tyde."
+    "Auf iPhone und iPad wird Ihre Timeline mit Timeline-Bild exportieren in den Einstellungen zu einem Bild, das in Fotos gesichert wird. Timeline-Bilder und das Bild, das Sie von der letzten Karte der Rückschau teilen, tragen unten einen kleinen Schriftzug Life Tyde."
    ]
   },
   {
@@ -192,7 +192,7 @@
    "a": [
     "Öffnen Sie Buch erstellen im Menü Mehr über der Timeline oder in den Einstellungen, und legen Sie Buchtitel, Jahre und Tags fest. Das Seitenformat ist standardmäßig A5, Sie können auf A4 wechseln. Umfasst das Buch zwei oder mehr Jahrzehnte, bekommt es ein Inhaltsverzeichnis und für jedes Jahrzehnt eine eigene Titelseite. Oben auf jeder Textseite stehen immer Buchtitel und Kapitelname, und eine Schlussseite nennt Buchtitel, Zeitraum und das Datum der Zusammenstellung.",
     "Ist Fotos einbeziehen eingeschaltet, kommt das erste Foto jedes Eintrags unter dessen Notiz. Die Vorschau zeigt die ersten 6 Seiten kostenlos. Das ganze Buch mit PDF exportieren zu sichern oder zu senden gehört zu Life Tyde Pro, ebenso KI-Vorworte und Essays.",
-    "Auf dem Mac gehört Buch erstellen samt Vorschau zu Pro und verwendet A4-Seiten ohne Inhaltsverzeichnis, Titelseiten der Jahrzehnte und Fotos."
+    "Auf dem Mac öffnen Sie Buch erstellen auch über das Menü Ablage, und bei PDF exportieren wählen Sie den Speicherort."
    ]
   },
   {
@@ -205,7 +205,7 @@
   {
    "q": "Geräte für die KI-Funktionen",
    "a": [
-    "Diese Chronik zusammenfassen, KI-Vorwort hinzufügen und Essay-Entwürfe erscheinen auf Geräten, die Apple Intelligence unterstützen, ab iOS 26 oder macOS 26 und mit eingeschaltetem Apple Intelligence. Unterstützt das Modell auf dem Gerät die App-Sprache nicht, bleiben sie verborgen. Auf iPhone und iPad erscheinen sie nicht, wenn das Land oder die Region im App Store Festlandchina ist.",
+    "Diese Chronik zusammenfassen, KI-Vorwort hinzufügen und Essay-Entwürfe erscheinen auf Geräten, die Apple Intelligence unterstützen, ab iOS 26 oder macOS 26 und mit eingeschaltetem Apple Intelligence. Unterstützt das Modell auf dem Gerät die App-Sprache nicht, bleiben sie verborgen. Sie erscheinen auch nicht, wenn das Land oder die Region im App Store Festlandchina ist.",
     "Für einen KI-Text braucht es mindestens 5 Einträge als Grundlage. Alles, was dabei entsteht, können Sie vor dem Export bearbeiten."
    ]
   },
@@ -220,7 +220,7 @@
  ],
  "privacy": {
   "title": "Datenschutzerklärung für Life Tyde",
-  "effectiveDate": "2026-12-23",
+  "effectiveDate": "2026-12-24",
   "intro": [
    "kvndh (im Folgenden der Entwickler) behandelt die personenbezogenen Daten der Nutzerinnen und Nutzer der App Life Tyde (im Folgenden die App) nach dem Datenschutzgesetz der Republik Korea. Diese Erklärung legt dar, wie."
   ],
@@ -246,13 +246,13 @@
      "Buchtitel und Entwürfe: um die Arbeit an einem Buch (PDF) fortzusetzen",
      "Vermerk zu Bewertungsanfragen (ob schon um eine Bewertung gebeten wurde): damit die App nur einmal fragt",
      "Ereignistitel, Daten, Tags und Notizen: für die Suchindizes auf dem Gerät, solange die Spotlight-Suche eingeschaltet ist (in Suchergebnissen erscheinen nur Titel und Jahre)",
-     "Einträge für An diesem Tag: für die Anzeige der Widgets auf dem Home-Bildschirm und dem Sperrbildschirm"
+     "Einträge für An diesem Tag: für die Anzeige der Widgets auf dem Home-Bildschirm, dem Sperrbildschirm und dem Mac"
     ]
    },
    {
     "title": "Aufbewahrungsdauer",
     "paragraphs": [
-     "Der Entwickler bewahrt keine personenbezogenen Daten auf. Daten im Speicher der App werden mit dem Löschen der App entfernt. Mit iCloud abgeglichene Einträge bleiben in Ihrem iCloud-Account; löschen Sie einen Eintrag in der App, verschwindet er auch aus den abgeglichenen Kopien. Timeline-Bilder in Fotos und exportierte Dateien löschen Sie selbst."
+     "Der Entwickler bewahrt keine personenbezogenen Daten auf. Auf iPhone und iPad werden Daten im Speicher der App mit dem Löschen der App entfernt. Auf dem Mac können sie nach dem Löschen der App erhalten bleiben. Mit iCloud abgeglichene Einträge bleiben in Ihrem iCloud-Account; löschen Sie einen Eintrag in der App, verschwindet er auch aus den abgeglichenen Kopien. Timeline-Bilder in Fotos und exportierte Dateien löschen Sie selbst."
     ],
     "bullets": []
    },
@@ -274,7 +274,7 @@
    {
     "title": "Löschung der Daten",
     "paragraphs": [
-     "Der Entwickler bewahrt keine personenbezogenen Daten auf, es gibt also nichts zu löschen. Gelöschte Einträge bleiben 7 Tage im Papierkorb und werden dann entfernt, oder Sie entfernen sie sofort mit Endgültig löschen. Mit dem Löschen der App verschwinden alle ihre Daten vom Gerät.",
+     "Der Entwickler bewahrt keine personenbezogenen Daten auf, es gibt also nichts zu löschen. Gelöschte Einträge bleiben 7 Tage im Papierkorb und werden dann entfernt, oder Sie entfernen sie sofort mit Endgültig löschen. Auf iPhone und iPad verschwinden mit dem Löschen der App alle ihre Daten vom Gerät. Auf dem Mac können Daten nach dem Löschen der App erhalten bleiben, und zwar in den Ordnern Containers und Group Containers im Ordner „Library“ Ihres Benutzerordners.",
      "Fotos lassen sich einzeln aus einem Eintrag löschen, und wird ein Eintrag endgültig gelöscht, verschwinden auch seine Fotos."
     ],
     "bullets": []
@@ -339,6 +339,7 @@
     "title": "Änderungen dieser Erklärung",
     "paragraphs": [
      "Ändert sich diese Erklärung, zeigt diese Seite, was sich geändert hat, und das neue Datum des Inkrafttretens.",
+     "2026-12-24: Berichtigt wurden die Abschnitte „Aufbewahrungsdauer“ und „Löschung der Daten“. Dort hieß es, dass mit dem Löschen der App alle ihre Daten entfernt werden. Das gilt für iPhone und iPad; auf dem Mac können Daten erhalten bleiben. Unter „Verarbeitete Daten“ wurden die Widgets auf dem Mac ergänzt, die bisher fehlten. Was der Entwickler erhebt oder an Dritte weitergibt, hat sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-12-23.",
      "2026-12-23: Unter „Verarbeitete Daten“ wurden ergänzt: eine Kopie von noch nicht gesichertem Text, ob Pro gekauft wurde, das Land oder die Region im App Store und der Vermerk zu Bewertungsanfragen. Auf dem Mac gibt es die Kopie von nicht gesichertem Text schon länger, auf iPhone und iPad ab Version 1.5.3; das Land oder die Region im App Store wird seit Version 1.5.2 aufbewahrt; die beiden übrigen Angaben wurden schon vorher aufbewahrt, fehlten aber in dieser Erklärung. Unter „Weitergabe an Dritte“ steht nun, dass der Name der Timeline für Geräte in der Nähe sichtbar ist, solange In der Nähe austauschen geöffnet ist, und dass auch übertragen wird, ob ein Eintrag ein anstehendes Ereignis ist. Unter „Maßnahmen zur Sicherheit“ steht nun, dass die App auf dem Mac auch Fotos erhält, die Sie auf einen Eintrag ziehen; berichtigt wurde dort die Angabe, wann sie nach der Mitteilungsberechtigung fragt. Was der Entwickler erhebt oder an Dritte weitergibt, hat sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-11-29."
     ],
     "bullets": []

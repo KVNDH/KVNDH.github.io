@@ -11,7 +11,7 @@
    "layout": "feat",
    "title": "Solo los momentos que contaron",
    "body": [
-    "Los acontecimientos de una vida se ponen en una sola línea, por orden de año. Con un año y un título ya tienes una entrada; el mes, el día y una nota pueden esperar a que los recuerdes. Tú eliges qué momentos destacar, y esos se quedan con punto rojo y título rojo. Toca la nota de una entrada y pasas directamente a editarla. Si añades fotos a una entrada, una entrada destacada muestra una grande bajo su nota y las demás muestran una pequeña en el extremo derecho. El botón + de la esquina inferior derecha de la línea de tiempo abre una entrada nueva al instante."
+    "Los acontecimientos de una vida se ponen en una sola línea, por orden de año. Con un año y un título ya tienes una entrada; el mes, el día y una nota pueden esperar a que los recuerdes. Tú eliges qué momentos destacar, y esos se quedan con punto rojo y título rojo. Toca la nota de una entrada y pasas directamente a editarla. Si añades fotos a una entrada, una entrada destacada muestra una grande bajo su nota y las demás muestran una pequeña en el extremo derecho. El botón + abre una entrada nueva al instante."
    ],
    "bullets": [
     "Edad o años transcurridos junto a cada entrada",
@@ -51,7 +51,7 @@
    "layout": "card",
    "title": "Volver sobre los años",
    "body": [
-    "Repasar pasa tus entradas de una en una, empezando por las más antiguas. El Mapa de vida extiende cada entrada sobre una retícula de años y meses, y Lado a lado alinea dos líneas de tiempo por edad o por año. En el iPhone y el iPad, Lado a lado también filtra las dos líneas de tiempo por la misma etiqueta y las exporta en PDF. Con 2 o más líneas de tiempo, toca el título de la parte superior de la pantalla para pasar de una a otra."
+    "Repasar pasa tus entradas de una en una, empezando por las más antiguas. El Mapa de vida extiende cada entrada sobre una retícula de años y meses, y Lado a lado alinea dos líneas de tiempo por edad o por año. También las filtra por la misma etiqueta y las exporta en PDF. Con 2 o más líneas de tiempo, toca el título de la parte superior de la pantalla para pasar de una a otra."
    ],
    "bullets": [
     "Avance automático a la entrada siguiente",
@@ -102,8 +102,8 @@
   {
    "q": "Añadir fotos a una entrada",
    "a": [
-    "Mientras editas una entrada, toca el botón de foto de la barra sobre el teclado y elige en tu fototeca. Si la entrada ya tiene fotos, la casilla + de la fila de fotos bajo la nota también añade más. Cada entrada admite hasta 30 fotos, igual en la versión gratuita que con Pro.",
-    "Toca una foto para verla en grande con la fecha, el título y la nota de la entrada, y desliza a izquierda o derecha para ver las demás. Desliza hacia abajo para cerrar, y usa el botón de papelera para eliminar una foto. Las fotos no se incluyen en archivos CSV ni imágenes de la línea de tiempo. En el iPhone y el iPad, si Incluir fotos está activado en Crear un libro, el libro en PDF lleva la primera foto de cada entrada."
+    "Mientras editas una entrada, toca el botón de foto de la barra sobre el teclado y elige en tu fototeca. En el Mac, el botón de foto está en la barra de la parte inferior de la ventana, y también puedes arrastrar fotos a una entrada. Si la entrada ya tiene fotos, la casilla + de la fila de fotos bajo la nota también añade más. Cada entrada admite hasta 30 fotos, igual en la versión gratuita que con Pro.",
+    "Toca una foto para verla en grande con la fecha, el título y la nota de la entrada, y desliza a izquierda o derecha para ver las demás. Desliza hacia abajo para cerrar, y usa el botón de papelera para eliminar una foto. Las fotos no se incluyen en archivos CSV ni imágenes de la línea de tiempo. Si Incluir fotos está activado en Crear un libro, el libro en PDF lleva la primera foto de cada entrada."
    ]
   },
   {
@@ -117,7 +117,7 @@
    "q": "Qué incluye la versión gratuita",
    "a": [
     "Puedes tener hasta 100 eventos, 1 línea de tiempo y 10 etiquetas de forma gratuita. Llegar a un límite nunca bloquea lo que ya has escrito: sigues leyéndolo y editándolo.",
-    "Con Pro, los eventos y las etiquetas no tienen límite, y puedes crear hasta 3 líneas de tiempo. La búsqueda, las fotos y El mundo de entonces funcionan igual en la versión gratuita y con Pro. En el iPhone y el iPad, la vista previa de Crear un libro también es gratis en sus primeras 6 páginas."
+    "Con Pro, los eventos y las etiquetas no tienen límite, y puedes crear hasta 3 líneas de tiempo. La búsqueda, las fotos y El mundo de entonces funcionan igual en la versión gratuita y con Pro. La vista previa de Crear un libro también es gratis en sus primeras 6 páginas."
    ]
   },
   {
@@ -137,28 +137,28 @@
   {
    "q": "Cambiar de línea de tiempo y base de edad",
    "a": [
-    "Si tienes 2 o más líneas de tiempo, toca el título que está arriba, en el centro de la pantalla, para pasar a otra. En ese mismo menú, Gestionar líneas de tiempo sirve para añadir o editar líneas de tiempo. En un iPad con iPadOS 26 o posterior y en el Mac también puedes cambiar desde el menú Línea de tiempo de la barra de menús y, desde el teclado, con Control-1, Control-2 y Control-3.",
+    "Si tienes 2 o más líneas de tiempo, toca el título de la parte superior de la pantalla para pasar a otra. En ese mismo menú, Gestionar líneas de tiempo sirve para añadir o editar líneas de tiempo. En un iPad con iPadOS 26 o posterior y en el Mac también puedes cambiar desde el menú Línea de tiempo de la barra de menús y, desde el teclado, con Control-1, Control-2 y Control-3.",
     "En una línea de tiempo que no sea la principal, Editar línea de tiempo, dentro de Gestionar líneas de tiempo, tiene Base de edad, con dos opciones: Igual que la línea de tiempo principal y Propia. Si eliges Propia y pones una fecha de nacimiento, las edades de esa línea de tiempo se cuentan desde esa fecha."
    ]
   },
   {
    "q": "Etiquetas y PDF en Lado a lado",
    "a": [
-    "En el iPhone y el iPad, toca el botón de etiquetas arriba a la derecha de Lado a lado para abrir la barra del filtro de etiquetas y ver las etiquetas de cada entrada. Al elegir una etiqueta en la barra, las dos líneas de tiempo muestran solo las entradas con una etiqueta de ese nombre. Al principio se usan las etiquetas elegidas en la pantalla de la línea de tiempo.",
-    "Con el botón de exportar de arriba a la derecha eliges Vista previa o Exportar PDF. El PDF es A4 vertical, y las etiquetas solo se incluyen mientras el botón de etiquetas está activado. Vista previa muestra gratis las primeras 6 páginas, y Exportar PDF forma parte de Life Tyde Pro. Mientras ves una crónica recibida con Intercambiar cerca no hay botón de exportar."
+    "El botón de etiquetas de Lado a lado abre la barra del filtro de etiquetas y muestra las etiquetas de cada entrada. El botón está arriba a la derecha en el iPhone y el iPad, y abajo en el Mac. Al elegir una etiqueta en la barra, las dos líneas de tiempo muestran solo las entradas con una etiqueta de ese nombre. Al principio se usan las etiquetas elegidas en la pantalla de la línea de tiempo.",
+    "En el iPhone y el iPad, con el botón de exportar de arriba a la derecha eliges Vista previa o Exportar PDF. En el Mac, Vista previa y Exportar PDF son dos botones separados en la parte inferior, y Exportar PDF te pregunta dónde guardar el archivo. El PDF es A4 vertical, y las etiquetas solo se incluyen mientras el botón de etiquetas está activado. Vista previa muestra gratis las primeras 6 páginas, y Exportar PDF forma parte de Life Tyde Pro. Mientras ves una crónica recibida con Intercambiar cerca no hay botón de exportar."
    ]
   },
   {
    "q": "Guardar una crónica recibida",
    "a": [
-    "Una crónica recibida con Intercambiar cerca solo se puede ver. En el iPhone y el iPad, toca Guardar como línea de tiempo para elegir entre combinarla con una de tus líneas de tiempo o guardarla como una nueva.",
+    "Una crónica recibida con Intercambiar cerca solo se puede ver. En el iPhone y el iPad, toca Guardar como línea de tiempo para elegir entre combinarla con una de tus líneas de tiempo y guardarla como una nueva.",
     "Combinar también funciona en la versión gratuita. Eliges si añadir una etiqueta con el nombre de quien la envió, y las entradas con el mismo año y título que una entrada existente se omiten. En la versión gratuita aparece la pantalla de compra si al combinar superarías los 100 eventos o las 10 etiquetas. Guardarla como nueva línea de tiempo forma parte de Life Tyde Pro."
    ]
   },
   {
    "q": "Restaurar Pro",
    "a": [
-    "Después de cambiar de dispositivo o reinstalar la app, abre Ajustes, toca Pasar a Pro y luego Restaurar arriba a la derecha. Con la misma cuenta de Apple no se cobra de nuevo."
+    "Después de cambiar de dispositivo o reinstalar la app, abre Ajustes, toca Pasar a Pro y luego Restaurar. Con la misma cuenta de Apple no se cobra de nuevo."
    ]
   },
   {
@@ -184,7 +184,7 @@
   {
    "q": "Imágenes de la línea de tiempo",
    "a": [
-    "En el iPhone y el iPad, toca Exportar imagen de la línea de tiempo en Ajustes para convertir tu línea de tiempo en una imagen que se guarda en Fotos. Esta imagen, y la que compartes desde la última tarjeta de Repasar, llevan abajo un pequeño texto Life Tyde."
+    "En el iPhone y el iPad, toca Exportar imagen de la línea de tiempo en Ajustes para convertir tu línea de tiempo en una imagen que se guarda en Fotos. Las imágenes de la línea de tiempo, y la que compartes desde la última tarjeta de Repasar, llevan abajo un pequeño texto Life Tyde."
    ]
   },
   {
@@ -192,7 +192,7 @@
    "a": [
     "Abre Crear un libro desde el menú Más sobre la línea de tiempo o desde Ajustes, y elige el título, los años y las etiquetas. El tamaño de página es A5 de forma predeterminada y puedes cambiarlo a A4. Si el libro abarca dos o más décadas, lleva un índice y una portadilla para cada década. En lo alto de cada página de texto aparecen siempre el título del libro y el nombre del capítulo, y una página final recoge el título, el periodo y la fecha en que se compiló.",
     "Con Incluir fotos activado, la primera foto de cada entrada va debajo de su nota. Vista previa muestra gratis las primeras 6 páginas, y guardar o enviar el libro completo con Exportar PDF forma parte de Life Tyde Pro. Los prólogos y ensayos con IA también forman parte de Pro.",
-    "En el Mac, todo Crear un libro, incluida la vista previa, forma parte de Pro, y el libro usa páginas A4 sin índice, portadillas ni fotos."
+    "En el Mac también puedes abrir Crear un libro desde el menú Archivo, y Exportar PDF te pregunta dónde guardar el archivo."
    ]
   },
   {
@@ -205,7 +205,7 @@
   {
    "q": "Dispositivos compatibles con las funciones de IA",
    "a": [
-    "Resumir esta crónica, Añadir prólogo con IA y los borradores de ensayo aparecen en dispositivos compatibles con Apple Intelligence, con iOS 26 o posterior, o macOS 26 o posterior, y Apple Intelligence activado. Si el modelo del dispositivo no admite el idioma de la app, quedan ocultos. En el iPhone y el iPad no aparecen si el país o la región del App Store es China continental.",
+    "Resumir esta crónica, Añadir prólogo con IA y los borradores de ensayo aparecen en dispositivos compatibles con Apple Intelligence, con iOS 26 o posterior, o macOS 26 o posterior, y Apple Intelligence activado. Si el modelo del dispositivo no admite el idioma de la app, quedan ocultos. Tampoco aparecen si el país o la región del App Store es China continental.",
     "Un texto de IA necesita al menos 5 entradas de las que partir. Puedes editar cualquier cosa que escriba antes de exportar."
    ]
   },
@@ -220,7 +220,7 @@
  ],
  "privacy": {
   "title": "Política de privacidad de Life Tyde",
-  "effectiveDate": "2026-12-23",
+  "effectiveDate": "2026-12-24",
   "intro": [
    "kvndh (en adelante, el desarrollador) trata la información personal de quienes usan la app Life Tyde (en adelante, la app) conforme a la Ley de Protección de Información Personal de Corea. Esta política explica cómo lo hace."
   ],
@@ -246,13 +246,13 @@
      "Títulos y borradores de libro: para retomar el trabajo en un libro (PDF)",
      "Registro de solicitudes de reseña (si ya se pidió una reseña): para que la app la pida solo una vez",
      "Títulos, fechas, etiquetas y notas de los eventos: para los índices de búsqueda del dispositivo mientras la Búsqueda de Spotlight está activada (los resultados solo muestran títulos y años)",
-     "Elementos de En este día: para mostrar los widgets de la pantalla de inicio y de la pantalla de bloqueo"
+     "Elementos de En este día: para mostrar los widgets de la pantalla de inicio, de la pantalla de bloqueo y del Mac"
     ]
    },
    {
     "title": "Plazo de conservación",
     "paragraphs": [
-     "El desarrollador no conserva información personal. Los datos del almacenamiento de la app desaparecen al eliminar la app. Las entradas sincronizadas con iCloud siguen en tu cuenta de iCloud, y al borrar una entrada en la app también desaparece de las copias sincronizadas. Las imágenes de la línea de tiempo guardadas en Fotos y los archivos exportados los borras tú."
+     "El desarrollador no conserva información personal. En el iPhone y el iPad, los datos del almacenamiento de la app desaparecen al eliminar la app. En el Mac pueden permanecer después de eliminarla. Las entradas sincronizadas con iCloud siguen en tu cuenta de iCloud, y al borrar una entrada en la app también desaparece de las copias sincronizadas. Las imágenes de la línea de tiempo guardadas en Fotos y los archivos exportados los borras tú."
     ],
     "bullets": []
    },
@@ -274,7 +274,7 @@
    {
     "title": "Destrucción de la información",
     "paragraphs": [
-     "El desarrollador no conserva información personal, así que no hay nada que destruir. Las entradas eliminadas se quedan 7 días en la Papelera y luego desaparecen, o puedes quitarlas al momento con Eliminar de forma permanente. Al eliminar la app desaparecen del dispositivo todos sus datos.",
+     "El desarrollador no conserva información personal, así que no hay nada que destruir. Las entradas eliminadas se quedan 7 días en la Papelera y luego desaparecen, o puedes quitarlas al momento con Eliminar de forma permanente. En el iPhone y el iPad, al eliminar la app desaparecen del dispositivo todos sus datos. En el Mac pueden quedar datos después de eliminar la app, en las carpetas Containers y Group Containers de la carpeta Biblioteca de tu carpeta de inicio.",
      "Puedes eliminar las fotos de una entrada una a una, y al eliminar una entrada de forma permanente también se eliminan sus fotos."
     ],
     "bullets": []
@@ -339,6 +339,7 @@
     "title": "Cambios en esta política",
     "paragraphs": [
      "Si esta política cambia, en esta página aparecerá qué ha cambiado y la nueva fecha de entrada en vigor.",
+     "2026-12-24: Se corrigieron «Plazo de conservación» y «Destrucción de la información», donde se decía que al eliminar la app desaparecen todos sus datos. Es así en el iPhone y el iPad, pero en el Mac pueden quedar datos. En «Información que se trata» se añadieron los widgets del Mac, que faltaban. Lo que el desarrollador recoge o facilita a terceros no ha cambiado. La fecha de entrada en vigor anterior era el 2026-12-23.",
      "2026-12-23: Se añadieron a «Información que se trata» una copia del texto que aún no has guardado, el estado de compra de Pro, el país o la región del App Store y el registro de solicitudes de reseña. La copia del texto sin guardar ya se conservaba en el Mac, y en el iPhone y el iPad se conserva desde la versión 1.5.3; el país o la región del App Store se conserva desde la versión 1.5.2; los otros dos datos ya se conservaban, pero faltaban en esta política. En «Cesión a terceros» se añadió que el nombre de la línea de tiempo es visible para los dispositivos cercanos mientras la pantalla de Intercambiar cerca está abierta y que también se envía el dato de si una entrada es un evento próximo. En «Medidas de seguridad» se añadió que la app también recibe las fotos que arrastras a una entrada en el Mac, y se corrigió la explicación de cuándo se pide el permiso de notificaciones. Lo que el desarrollador recoge o facilita a terceros no ha cambiado. La fecha de entrada en vigor anterior era el 2026-11-29."
     ],
     "bullets": []
