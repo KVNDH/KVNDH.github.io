@@ -11,12 +11,12 @@
    "layout": "feat",
    "title": "Un entrenamiento, a tu manera",
    "body": [
-    "Define el tiempo de trabajo y las rondas, y dale forma al entrenamiento con tres interruptores: «Descanso», «Series» y «Contar saltos». También puedes añadir calentamiento y enfriamiento. El tiempo total y el orden de las fases se ven arriba en la pantalla de edición. Los cambios pasan al entrenamiento solo al tocar «Guardar» arriba, y «Cancelar» lo deja como estaba. Cada ronda puede llevar además el nombre de su ejercicio. Con Pro, el trabajo y el descanso también pueden alargarse o acortarse en cada ronda."
+    "Define el tiempo de trabajo y las rondas, y dale forma al entrenamiento con tres interruptores: «Descanso», «Series» y «Contar saltos». También puedes añadir preparación y enfriamiento. El tiempo total y el orden de las fases se ven arriba en la pantalla de edición. Los cambios pasan al entrenamiento solo al tocar «Guardar» arriba, y «Cancelar» lo deja como estaba. Cada ronda puede llevar además el nombre de su ejercicio. Con Pro, el trabajo y el descanso también pueden alargarse o acortarse en cada ronda."
    ],
    "bullets": [
     "Tiempo de trabajo y rondas",
     "Descanso entre rondas, y series",
-    "Calentamiento y enfriamiento"
+    "Preparación y enfriamiento"
    ],
    "visual": {
     "type": "crop",
@@ -99,7 +99,7 @@
    "layout": "feat",
    "title": "Cuenta tus saltos",
    "body": [
-    "Con «Contar saltos» activado, la app cuenta los saltos de comba y los pasos de carrera a partir del movimiento de tus AirPods o de tu iPhone, y muestra ambos como «saltos». La app elige cuál de los dos dispositivos usar para contar. Si das dos botes por vuelta de comba, activa «Dos botes por vuelta de comba» en el editor del entrenamiento. Si la condición de fin es «Cantidad», la ronda solo termina al llegar a su número."
+    "Con «Contar saltos» activado, la app cuenta los saltos de comba y los pasos de carrera a partir del movimiento de tus AirPods o de tu iPhone, y muestra ambos como «saltos». La app elige cuál de los dos dispositivos usar para contar. Si das dos botes por vuelta de comba, activa «Dos botes por vuelta de comba» en el editor del entrenamiento. Si la condición de fin es «Cantidad», la ronda termina al llegar a su número."
    ],
    "bullets": [
     "Saltos de comba y pasos de carrera",
@@ -142,14 +142,14 @@
    "q": "Nombres de ejercicios para cada ronda",
    "a": [
     "Si haces un ejercicio distinto en cada ronda, abre «Más» en la pantalla de edición, toca «Nombres de ejercicios» y escribe los nombres. Solo se conservan si tocas «Guardar» en la pantalla de edición. Cada nombre puede tener hasta 30 caracteres, puedes poner nombre como máximo a las 30 primeras rondas, y las rondas que dejes en blanco aparecen como «Trabajo». Si hay varias series, cada serie vuelve a empezar por el primer nombre. Esta opción no aparece en los entrenamientos con «Contar saltos» activado.",
-    "En las rondas con nombre, ese nombre aparece en lugar de «Trabajo» y, durante el descanso, la pantalla y la voz te indican el siguiente ejercicio, por ejemplo «Luego: Zancada 00:40». La voz dice el nombre en lugar del número de ronda. Los nombres también aparecen en la pantalla bloqueada, la Dynamic Island y el Apple Watch."
+    "En las rondas con nombre, ese nombre aparece en lugar de «Trabajo» y la voz lo dice en lugar del número de ronda. Durante el descanso, la pantalla muestra el siguiente ejercicio, por ejemplo «Luego: Zancada 00:40», y la voz también lo anuncia. Los nombres también aparecen en la pantalla bloqueada, la Dynamic Island y el Apple Watch."
    ]
   },
   {
    "q": "Cadenas de entrenamientos",
    "a": [
     "Con Pro puedes unir varios entrenamientos en una cadena y hacerlos uno tras otro. En la lista de entrenamientos, toca «Nueva cadena» en «Cadenas», añade entrenamientos, fija «Descanso entre entrenos» y toca «Guardar». Una cadena admite de 2 a 12 entrenamientos, y el mismo entrenamiento puede ir dos veces. El descanso entre entrenamientos empieza en 1 minuto, y en 0 el siguiente entrenamiento empieza enseguida.",
-    "Elige una cadena y empiézala, y los entrenamientos se suceden en el orden en que los añadiste. Desde el segundo entrenamiento no hay calentamiento. Una cadena apunta a tus entrenamientos en lugar de copiarlos, así que al editar un entrenamiento, todas las cadenas que lo incluyen se ejecutan con los nuevos valores. El descanso entre entrenamientos no se suma a «Trabajo acumulado»."
+    "Elige una cadena y empiézala, y los entrenamientos se suceden en el orden en que los añadiste. Desde el segundo entrenamiento no hay preparación. Una cadena apunta a tus entrenamientos en lugar de copiarlos, así que al editar un entrenamiento, todas las cadenas que lo incluyen se ejecutan con los nuevos valores. El descanso entre entrenamientos no se suma a «Trabajo acumulado»."
    ]
   },
   {
@@ -182,7 +182,7 @@
   {
    "q": "Sonidos de señal y voz",
    "a": [
-    "La app trae 14 sonidos de señal de marimba, creados con ElevenLabs. Suenan al empezar el calentamiento, el trabajo y el descanso, en los últimos 3 segundos (en las rondas que terminan por cantidad, en los 3 últimos saltos) y al final. Para apagarlos, desactiva «Señales sonoras» en Ajustes. «Tictac» en Ajustes añade un tictac suave cada segundo, y «Tictac doble», que aparece debajo mientras «Tictac» está activado, lo hace cada medio segundo. Con «Vibración» activada, los botones y los interruptores también vibran un poco al tocarlos.",
+    "La app trae 14 sonidos de señal de marimba, creados con ElevenLabs. Suenan al empezar la preparación, el trabajo y el descanso, en los últimos 3 segundos (en las rondas que terminan por cantidad, en los 3 últimos saltos) y al final. Para apagarlos, desactiva «Señales sonoras» en Ajustes. «Tictac» en Ajustes añade un tictac suave cada segundo, y «Tictac doble», que aparece debajo mientras «Tictac» está activado, lo hace cada medio segundo. Con «Vibración» activada, los botones y los interruptores también vibran un poco al tocarlos.",
     "Los avisos de voz se leen en el idioma de la pantalla de la app. Si el dispositivo no tiene una voz de iOS para ese idioma, se leen en inglés, y la (i) junto a «Indicaciones de voz» en Ajustes explica por qué. Los lee la voz de iOS de tu dispositivo, no una grabación, así que no necesitan conexión, y la voz y su calidad cambian según el dispositivo. La app usa la voz de mayor calidad descargada en el dispositivo. Si no hay ninguna voz mejorada instalada, aparece una (i) junto a «Indicaciones de voz» en Ajustes que indica dónde conseguirla. En los entrenamientos que cuentan saltos, la cuenta se lee cada 100 saltos, por ejemplo «Total: 100 saltos». Se omite justo antes de que termine una ronda y mientras suena otro aviso de voz. Para apagarla, desactiva «Decir la cuenta cada 100 saltos», debajo de «Indicaciones de voz» en Ajustes. Para apagar los avisos de voz, desactiva «Indicaciones de voz» en Ajustes."
    ]
   },
@@ -214,8 +214,8 @@
   {
    "q": "Rastreo y preferencias de anuncios",
    "a": [
-    "iOS pregunta si permites el rastreo después de que se cierre la guía inicial. Si has comprado Pro, no lo pregunta. Aun así, puede preguntarlo si la compra no se confirma a tiempo en la App Store. La app funciona igual si no lo permites, y puedes cambiar esta opción en Ajustes > Privacidad y seguridad > Rastreo.",
-    "Donde hace falta consentimiento de anuncios, como en el Espacio Económico Europeo, el Reino Unido y Suiza, el formulario de consentimiento aparece antes que el aviso de rastreo. Si la conexión a internet es lenta o se corta y la información de consentimiento no llega a tiempo, primero aparece el aviso de rastreo, y el formulario de consentimiento aparece la próxima vez que inicies la app. Donde hace falta consentimiento de anuncios, puedes cambiarlo en «Opciones de privacidad de anuncios», abajo del todo en Ajustes o en la pantalla de Pro."
+    "iOS pregunta si permites el rastreo después de que se cierre la guía inicial. Si has comprado Pro, no lo pregunta. Aun así, puede preguntarlo si la compra no se confirma a tiempo en el App Store. La app funciona igual si no lo permites, y puedes cambiar esta opción en Ajustes > Privacidad y seguridad > Rastreo.",
+    "Donde hace falta consentimiento de anuncios, como en el Espacio Económico Europeo, el Reino Unido y Suiza, el formulario de consentimiento aparece antes que el aviso de rastreo. Si la conexión a internet es lenta o se corta y la información de consentimiento no llega a tiempo, primero aparece el aviso de rastreo, y el formulario de consentimiento suele aparecer la próxima vez que inicies la app. Donde hace falta consentimiento de anuncios, puedes cambiarlo en «Opciones de privacidad de anuncios», abajo del todo en Ajustes o en la pantalla de Pro."
    ]
   },
   {
@@ -325,7 +325,7 @@
    {
     "title": "Destrucción de la información",
     "paragraphs": [
-     "El desarrollador no conserva información personal, así que no hay nada que destruir. Los entrenamientos y las cadenas se pueden eliminar en la app, y al eliminar la app desaparecen todos sus datos."
+     "El desarrollador no conserva información personal, así que no hay nada que destruir. Los entrenamientos y las cadenas se pueden eliminar en la app, y al eliminar la app desaparecen todos los datos de su almacenamiento. Los entrenamientos guardados en la app Salud siguen ahí después de eliminar la app, y puedes eliminarlos en la app Salud."
     ],
     "bullets": []
    },
@@ -341,7 +341,7 @@
     "title": "Medidas de seguridad",
     "paragraphs": [
      "Lo que usa la app está en forma de archivos en el almacenamiento de la app en tu dispositivo. El desarrollador no tiene ningún servidor, y la app no usa la sincronización de iCloud. Estos archivos pueden incluirse en las copias de seguridad de iCloud o del Mac que tengas activadas.",
-     "Los valores de movimiento solo se reciben mientras se ejecuta un entrenamiento con «Contar saltos» activado, incluidos el calentamiento y el descanso, y la recepción se detiene cuando se pausa o termina. El movimiento de los AirPods solo se recibe si permites Actividad física. El movimiento del propio iPhone o iPad es un valor para el que iOS no pide permiso. La app para iPhone y iPad pide dos permisos, Actividad física y rastreo (ATT). La app del Apple Watch pide un permiso de Salud, para escribir los entrenamientos terminados en la app Salud, y no pide leer datos de Salud. La app no pide ubicación, cámara, micrófono, fotos, contactos ni notificaciones.",
+     "Los valores de movimiento solo se reciben mientras se ejecuta un entrenamiento con «Contar saltos» activado, o una cadena que contenga uno, incluidos la preparación y el descanso, y la recepción se detiene al pausar o terminar. El movimiento de los AirPods solo se recibe si permites Actividad física. El movimiento del propio iPhone o iPad es un valor para el que iOS no pide permiso. La app para iPhone y iPad pide dos permisos, Actividad física y rastreo (ATT). La app del Apple Watch pide un permiso de Salud, para escribir los entrenamientos terminados en la app Salud, y no pide leer datos de Salud. La app no pide ubicación, cámara, micrófono, fotos, contactos ni notificaciones.",
      "Mientras un entrenamiento con «Contar saltos» está en marcha o en pausa, el sensor de proximidad se mantiene activado para evitar toques en la pantalla dentro del bolsillo, y sus valores no se guardan. Para elegir el mensaje que indica qué dispositivo cuenta, la app lee el tipo de salida de audio en uso. Al decidir si pide el permiso de Actividad física, también lee ese valor y comprueba si hay conectados unos auriculares con sensores de movimiento. Ninguno de los dos datos se guarda."
     ],
     "bullets": []
@@ -350,9 +350,9 @@
     "title": "Recogida automática y cómo rechazarla",
     "paragraphs": [
      "La app no usa cookies ni herramientas de analítica. Para la publicidad incluye el SDK de Google Mobile Ads (AdMob) y el SDK de Google User Messaging Platform, que pueden recoger la información de abajo cuando comprueban el consentimiento de anuncios y cuando cargan y muestran anuncios.",
-     "La app comprueba si tienes Pro. Si no, comprueba la información de consentimiento de anuncios. La primera vez que se inicia, puede hacerlo mientras la guía inicial está en pantalla. Después de que se cierre la guía inicial, o después de que aparezca la primera pantalla si ya la has visto, el formulario de consentimiento de Google aparece primero donde hace falta consentimiento de anuncios, como en el Espacio Económico Europeo, el Reino Unido y Suiza. Después, si aún no has respondido, iOS muestra el aviso de transparencia del rastreo (ATT). Si la información de consentimiento no llega a tiempo, primero aparece el aviso de rastreo, y el formulario de consentimiento aparece la próxima vez que inicies la app. No se solicitan anuncios hasta que quede decidido si se permite el rastreo. Estos avisos no aparecen mientras el temporizador está en marcha o en pausa. Si no permites el rastreo, AdMob no recibe el identificador de publicidad (IDFA), y los anuncios siguen apareciendo. Puedes cambiar esta opción en Ajustes > Privacidad y seguridad > Rastreo.",
-     "Si el resultado del consentimiento es que no se pueden solicitar anuncios, la app no los solicita. Donde hace falta consentimiento, cámbialo en «Opciones de privacidad de anuncios», abajo del todo en Ajustes o en la pantalla de Pro.",
-     "Si compras Pro, los anuncios dejan de aparecer, y a partir del siguiente arranque la app no inicia el SDK de anuncios, así que no aparecen ni el formulario de consentimiento ni el aviso de rastreo. Sin embargo, si la compra de Pro no se confirma a tiempo en la App Store, puede aparecer el aviso de rastreo."
+     "La app comprueba si tienes Pro. Si no, comprueba la información de consentimiento de anuncios. La primera vez que se inicia, puede hacerlo mientras la guía inicial está en pantalla. Después de que se cierre la guía inicial, o después de que aparezca la primera pantalla si ya has visto la guía, el formulario de consentimiento de Google aparece primero donde hace falta consentimiento de anuncios, como en el Espacio Económico Europeo, el Reino Unido y Suiza. Después, si aún no has decidido si permites el rastreo, iOS muestra el aviso de transparencia del rastreo (ATT). Donde hace falta consentimiento de anuncios, si la información de consentimiento no llega a tiempo, primero aparece el aviso de rastreo, y el formulario de consentimiento suele aparecer la próxima vez que inicies la app. No se solicitan anuncios hasta que quede decidido si se permite el rastreo. Estos avisos no aparecen mientras el temporizador está en marcha o en pausa. Si permites el rastreo, AdMob puede usar el identificador de publicidad (IDFA) para mostrar anuncios personalizados y medir su rendimiento. Si no lo permites, AdMob no recibe ese identificador, y los anuncios siguen apareciendo. Puedes cambiar esta opción en Ajustes > Privacidad y seguridad > Rastreo.",
+     "Si el resultado del consentimiento es que no se pueden solicitar anuncios, no aparece ninguno. Donde hace falta consentimiento, cámbialo en «Opciones de privacidad de anuncios», abajo del todo en Ajustes o en la pantalla de Pro.",
+     "Si compras Pro, los anuncios dejan de aparecer, y a partir del siguiente arranque la app no inicia el SDK de anuncios, así que no aparecen ni el formulario de consentimiento ni el aviso de rastreo. Sin embargo, si la compra de Pro no se confirma a tiempo en el App Store, puede aparecer el aviso de rastreo."
     ],
     "bullets": [
      "Identificadores del dispositivo, y el identificador de publicidad (IDFA) si permites el rastreo",
@@ -399,7 +399,7 @@
     "title": "Cambios en esta política",
     "paragraphs": [
      "Si esta política cambia, en esta página aparecerá qué ha cambiado y la nueva fecha de entrada en vigor.",
-     "2026-12-26: Actualizada para la versión 1.1.4. Se añadieron a «Información que se trata» los nombres de los ejercicios de cada ronda y se corrigieron el orden y las condiciones en que aparecen el formulario de consentimiento de anuncios y el aviso de rastreo. El movimiento del iPad, que faltaba, se añadió a «Finalidad del tratamiento» y «Medidas de seguridad». Lo que el desarrollador recoge o facilita a terceros no ha cambiado. La fecha de entrada en vigor anterior era el 2026-12-23.",
+     "2026-12-26: Actualizada para la versión 1.1.4. Se añadieron a «Información que se trata» los nombres de los ejercicios de cada ronda y se actualizaron el orden y las condiciones en que aparecen el formulario de consentimiento de anuncios y el aviso de rastreo. El movimiento del iPad, que faltaba, se añadió a «Finalidad del tratamiento» y «Medidas de seguridad». También se añadieron explicaciones sobre cuándo se reciben los valores de movimiento en una cadena, los anuncios personalizados si se permite el rastreo y los entrenamientos que siguen en la app Salud después de eliminar la app. Lo que el desarrollador recoge o facilita a terceros no ha cambiado. La fecha de entrada en vigor anterior era el 2026-12-23.",
      "2026-12-23: Actualizada para la versión 1.1.3. Se añadieron a «Información que se trata» el entrenamiento de ejemplo elegido y las veces que se mostró el botón de dos botes, además de dos datos que faltaban: las veces que se ha borrado «Trabajo acumulado» y los segundos sumados de cada entrenamiento iniciado en el Apple Watch. A «Medidas de seguridad» se añadió lo que la app comprueba al decidir si pide el permiso. Lo que el desarrollador recoge o facilita a terceros no ha cambiado. La fecha de entrada en vigor anterior era el 2026-12-18."
     ],
     "bullets": []

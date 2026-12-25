@@ -11,12 +11,12 @@
    "layout": "feat",
    "title": "Ein Workout, Ihre Form",
    "body": [
-    "Legen Sie Trainingszeit und Runden fest und formen Sie das Workout mit drei Schaltern: „Erholung“, „Sätze“ und „Sprünge zählen“. Aufwärmen und Cool-down lassen sich ebenfalls hinzufügen. Gesamtzeit und Reihenfolge der Phasen stehen oben im Bearbeitungsbildschirm. Änderungen gelten erst, wenn Sie oben auf „Sichern“ tippen. Mit „Abbrechen“ bleibt das Workout, wie es war. Für jede Runde können Sie auch einen Übungsnamen eintragen. Mit Pro können Training und Pause außerdem von Runde zu Runde länger oder kürzer werden."
+    "Legen Sie Trainingszeit und Runden fest und formen Sie das Workout mit drei Schaltern: „Erholung“, „Sätze“ und „Sprünge zählen“. Vorbereitung und Cool-down lassen sich ebenfalls hinzufügen. Gesamtzeit und Reihenfolge der Phasen stehen oben im Bearbeitungsbildschirm. Änderungen gelten erst, wenn Sie oben auf „Sichern“ tippen. Mit „Abbrechen“ bleibt das Workout, wie es war. Für jede Runde können Sie auch einen Übungsnamen eintragen. Mit Pro können Training und Pause außerdem von Runde zu Runde länger oder kürzer werden."
    ],
    "bullets": [
     "Trainingszeit und Runden",
     "Pause zwischen den Runden, dazu Sätze",
-    "Aufwärmen und Cool-down"
+    "Vorbereitung und Cool-down"
    ],
    "visual": {
     "type": "crop",
@@ -99,7 +99,7 @@
    "layout": "feat",
    "title": "Die App zählt Ihre Sprünge",
    "body": [
-    "Ist „Sprünge zählen“ eingeschaltet, zählt die App anhand der Bewegung Ihrer AirPods oder Ihres iPhone Seilsprünge und Laufschritte und zeigt beides als „Sprünge“ an. Welches der beiden Geräte zählt, wählt die App. Wenn Sie pro Seilumdrehung zweimal hüpfen, schalten Sie im Workout-Editor „Zwei Hüpfer pro Seilumdrehung“ ein. Legen Sie als Endbedingung eine Anzahl fest, endet eine Runde erst, wenn Sie ihre Zahl erreichen."
+    "Ist „Sprünge zählen“ eingeschaltet, zählt die App anhand der Bewegung Ihrer AirPods oder Ihres iPhone Seilsprünge und Laufschritte und zeigt beides als „Sprünge“ an. Welches der beiden Geräte zählt, wählt die App. Wenn Sie pro Seilumdrehung zweimal hüpfen, schalten Sie im Workout-Editor „Zwei Hüpfer pro Seilumdrehung“ ein. Legen Sie als Endbedingung eine Anzahl fest, endet eine Runde, sobald Sie ihre Zahl erreichen."
    ],
    "bullets": [
     "Seilsprünge und Laufschritte",
@@ -141,15 +141,15 @@
   {
    "q": "Übungsnamen für jede Runde",
    "a": [
-    "Wenn Sie in jeder Runde eine andere Übung machen, öffnen Sie im Bearbeitungsbildschirm „Mehr“, tippen Sie auf „Übungsnamen“ und tragen Sie die Namen ein. Sie bleiben nur erhalten, wenn Sie im Bearbeitungsbildschirm auf „Sichern“ tippen. Ein Name kann bis zu 30 Zeichen lang sein, Namen lassen sich für höchstens die ersten 30 Runden eintragen, und Runden ohne Namen erscheinen als „Belastung“. Hat das Workout mehrere Sätze, beginnt jeder Satz wieder mit dem ersten Namen. In Workouts mit eingeschaltetem „Sprünge zählen“ erscheint dieser Punkt nicht.",
-    "In Runden mit Namen steht der Name anstelle von „Belastung“, und während der Pause nennen Bildschirm und Stimme die nächste Übung, etwa „Dann: Ausfallschritt 00:40“. Die Stimme sagt statt der Rundennummer den Namen. Auch auf dem Sperrbildschirm, in der Dynamic Island und auf der Apple Watch erscheinen die Namen."
+    "Wenn Sie in jeder Runde eine andere Übung machen, öffnen Sie im Bearbeitungsbildschirm „Mehr“, tippen Sie auf „Übungsnamen“ und tragen Sie die Namen ein. Die Namen bleiben nur erhalten, wenn Sie im Bearbeitungsbildschirm auf „Sichern“ tippen. Ein Name kann bis zu 30 Zeichen lang sein, Namen lassen sich für höchstens die ersten 30 Runden eintragen, und Runden ohne Namen erscheinen als „Belastung“. Hat das Workout mehrere Sätze, beginnt jeder Satz wieder mit dem ersten Namen. In Workouts mit eingeschaltetem „Sprünge zählen“ erscheint dieser Punkt nicht.",
+    "In Runden mit Namen steht der Name anstelle von „Belastung“, und auch die Stimme sagt den Namen statt der Rundennummer. Während der Pause zeigt der Bildschirm die nächste Übung, etwa „Dann: Ausfallschritt 00:40“, und die Stimme sagt sie an. Auch auf dem Sperrbildschirm, in der Dynamic Island und auf der Apple Watch erscheinen die Namen."
    ]
   },
   {
    "q": "Workout-Ketten",
    "a": [
     "Mit Pro können Sie mehrere Workouts zu einer Kette verbinden und nacheinander ablaufen lassen. Tippen Sie in der Workout-Liste unter „Ketten“ auf „Neue Kette“, fügen Sie Workouts hinzu, legen Sie „Erholung nach Workout“ fest und tippen Sie auf „Sichern“. Eine Kette fasst 2 bis 12 Workouts, dasselbe Workout darf zweimal vorkommen. Die Pause zwischen Workouts beträgt anfangs 1 Minute, bei 0 folgt das nächste Workout sofort.",
-    "Wenn Sie eine Kette wählen und starten, laufen die Workouts in der Reihenfolge, in der Sie sie hinzugefügt haben. Ab dem zweiten Workout entfällt das Aufwärmen. Eine Kette verweist auf Ihre Workouts, statt sie zu kopieren: Wenn Sie ein Workout bearbeiten, läuft jede Kette, die es enthält, mit den neuen Werten. Die Pause zwischen Workouts zählt nicht zu „Belastung gesamt“."
+    "Wenn Sie eine Kette wählen und starten, laufen die Workouts in der Reihenfolge, in der Sie sie hinzugefügt haben. Ab dem zweiten Workout entfällt die Vorbereitung. Eine Kette verweist auf Ihre Workouts, statt sie zu kopieren: Wenn Sie ein Workout bearbeiten, läuft jede Kette, die es enthält, mit den neuen Werten. Die Pause zwischen Workouts zählt nicht zu „Belastung gesamt“."
    ]
   },
   {
@@ -182,7 +182,7 @@
   {
    "q": "Signaltöne und Stimme",
    "a": [
-    "In der App sind 14 Marimba-Signaltöne enthalten, erstellt mit ElevenLabs. Sie erklingen, wenn Aufwärmen, Training oder Pause beginnt, in den letzten 3 Sekunden (in Runden mit einer Anzahl als Endbedingung ab 3 verbleibenden Sprüngen) und am Ende. Zum Ausschalten schalten Sie „Signaltöne“ in den Einstellungen aus. „Ticken“ in den Einstellungen gibt jede Sekunde ein leises Ticken, und „Doppeltes Ticken“, das darunter erscheint, solange „Ticken“ an ist, tickt jede halbe Sekunde. Ist Vibration an, vibrieren auch Tasten und Schalter beim Antippen leicht.",
+    "In der App sind 14 Marimba-Signaltöne enthalten, erstellt mit ElevenLabs. Sie erklingen, wenn Vorbereitung, Training oder Pause beginnt, in den letzten 3 Sekunden (in Runden mit einer Anzahl als Endbedingung ab 3 verbleibenden Sprüngen) und am Ende. Zum Ausschalten schalten Sie „Signaltöne“ in den Einstellungen aus. „Ticken“ in den Einstellungen gibt jede Sekunde ein leises Ticken, und „Doppeltes Ticken“, das darunter erscheint, solange „Ticken“ an ist, tickt jede halbe Sekunde. Ist Vibration an, vibrieren auch Tasten und Schalter beim Antippen leicht.",
     "Die Sprachansagen kommen in der Sprache des App-Bildschirms. Hat das Gerät keine iOS-Stimme für diese Sprache, kommen sie auf Englisch, und das (i) neben „Sprachansagen“ in den Einstellungen nennt den Grund. Es spricht die iOS-Stimme auf Ihrem Gerät, keine Aufnahme, daher ist keine Verbindung nötig, und Stimme und Qualität unterscheiden sich je nach Gerät. Die App nimmt die Stimme mit der höchsten Qualität, die auf dem Gerät geladen ist. Ist keine erweiterte Stimme installiert, erscheint in den Einstellungen neben „Sprachansagen“ ein (i), das zeigt, wo Sie eine bekommen. In Workouts, die Sprünge zählen, wird alle 100 Sprünge die bisherige Zahl angesagt, etwa „Gesamt: 100 Sprünge“. Kurz vor dem Ende einer Runde und während einer anderen Ansage entfällt das. Zum Ausschalten schalten Sie in den Einstellungen unter „Sprachansagen“ die Option „Zahl alle 100 Sprünge ansagen“ aus. Zum Ausschalten der Sprachansagen schalten Sie „Sprachansagen“ in den Einstellungen aus."
    ]
   },
@@ -215,7 +215,7 @@
    "q": "Tracking und Werbeeinstellungen",
    "a": [
     "Nachdem sich der Einstiegshinweis geschlossen hat, fragt iOS, ob Tracking erlaubt ist. Wenn Sie Pro gekauft haben, kommt diese Frage nicht. Lässt sich der Kauf im App Store nicht rechtzeitig prüfen, kann sie trotzdem kommen. Die App funktioniert auch dann gleich, wenn Sie es nicht erlauben, und Ihre Antwort ändern Sie unter Einstellungen > Datenschutz & Sicherheit > Tracking.",
-    "Wo eine Einwilligung in Werbung nötig ist, etwa im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz, erscheint das Einwilligungsformular vor der Tracking-Abfrage. Ist die Internetverbindung langsam oder unterbrochen und kommen die Angaben zur Einwilligung nicht rechtzeitig an, erscheint zuerst die Tracking-Abfrage, und das Einwilligungsformular erscheint, wenn Sie die App das nächste Mal neu starten. Wo eine Einwilligung in Werbung nötig ist, ändern Sie sie unter „Datenschutzoptionen für Werbung“ ganz unten in den Einstellungen oder auf dem Pro-Bildschirm."
+    "Wo eine Einwilligung in Werbung nötig ist, etwa im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz, erscheint das Einwilligungsformular vor der Tracking-Abfrage. Ist die Internetverbindung langsam oder unterbrochen und kommen die Angaben zur Einwilligung nicht rechtzeitig an, erscheint zuerst die Tracking-Abfrage, und das Einwilligungsformular erscheint in der Regel, wenn Sie die App das nächste Mal neu starten. Wo eine Einwilligung in Werbung nötig ist, ändern Sie sie unter „Datenschutzoptionen für Werbung“ ganz unten in den Einstellungen oder auf dem Pro-Bildschirm."
    ]
   },
   {
@@ -325,7 +325,7 @@
    {
     "title": "Löschung der Daten",
     "paragraphs": [
-     "Der Entwickler bewahrt keine personenbezogenen Daten auf, es gibt also nichts zu löschen. Workouts und Ketten lassen sich in der App entfernen, und mit dem Löschen der App verschwinden alle ihre Daten."
+     "Der Entwickler bewahrt keine personenbezogenen Daten auf, es gibt also nichts zu löschen. Workouts und Ketten lassen sich in der App entfernen, und mit dem Löschen der App verschwinden alle Daten in ihrem Speicher. In Health gespeicherte Workouts bleiben auch nach dem Löschen der App erhalten und lassen sich in Health löschen."
     ],
     "bullets": []
    },
@@ -341,7 +341,7 @@
     "title": "Maßnahmen zur Sicherheit",
     "paragraphs": [
      "Was die App nutzt, liegt als Dateien im Speicher der App auf Ihrem Gerät. Der Entwickler betreibt keinen Server, und die App nutzt keine iCloud-Synchronisierung. Diese Dateien können in iCloud- oder Mac-Backups enthalten sein, die Sie eingeschaltet haben.",
-     "Bewegungswerte werden nur empfangen, während ein Workout mit eingeschaltetem „Sprünge zählen“ läuft, einschließlich Aufwärmen und Pause, und der Empfang stoppt, wenn es pausiert oder endet. Die Bewegung der AirPods wird nur empfangen, wenn Sie Bewegung & Fitness erlauben. Die Bewegung des iPhone oder iPad selbst ist ein Wert, für den iOS nicht um Erlaubnis fragt. Die App für iPhone und iPad fragt nach zwei Berechtigungen: Bewegung & Fitness und Tracking (ATT). Die Apple Watch-App fragt nach einer Health-Berechtigung, um beendete Workouts in Health zu schreiben, und nicht nach dem Lesen von Health-Daten. Nach Standort, Kamera, Mikrofon, Fotos, Kontakten oder Mitteilungen fragt die App nicht.",
+     "Bewegungswerte werden nur empfangen, während ein Workout mit eingeschaltetem „Sprünge zählen“ oder eine Kette mit einem solchen Workout läuft, einschließlich Vorbereitung und Pause, und der Empfang stoppt beim Pausieren und am Ende. Die Bewegung der AirPods wird nur empfangen, wenn Sie Bewegung & Fitness erlauben. Die Bewegung des iPhone oder iPad selbst ist ein Wert, für den iOS nicht um Erlaubnis fragt. Die App für iPhone und iPad fragt nach zwei Berechtigungen: Bewegung & Fitness und Tracking (ATT). Die Apple Watch-App fragt nach einer Health-Berechtigung, um beendete Workouts in Health zu schreiben, und nicht nach dem Lesen von Health-Daten. Nach Standort, Kamera, Mikrofon, Fotos, Kontakten oder Mitteilungen fragt die App nicht.",
      "Während ein Workout mit „Sprünge zählen“ läuft oder pausiert ist, ist der Näherungssensor eingeschaltet, um Berührungen des Bildschirms in der Tasche zu verhindern, und seine Werte werden nicht gespeichert. Um den Hinweis auszuwählen, der angibt, welches Gerät gerade zählt, liest die App die Art der verwendeten Audioausgabe. Wenn sie entscheidet, ob sie nach der Berechtigung für Bewegung & Fitness fragt, liest sie diesen Wert ebenfalls und prüft auch, ob Kopfhörer mit Bewegungssensoren verbunden sind. Beides wird nicht gespeichert."
     ],
     "bullets": []
@@ -350,8 +350,8 @@
     "title": "Automatische Erfassung und wie Sie sie ablehnen",
     "paragraphs": [
      "Die App verwendet keine Cookies und keine Analysewerkzeuge. Für Werbung enthält sie das Google Mobile Ads SDK (AdMob) und das Google User Messaging Platform SDK, die beim Prüfen der Einwilligung in Werbung sowie beim Laden und Anzeigen von Werbung die unten genannten Informationen erfassen können.",
-     "Die App prüft, ob Sie Pro haben. Falls nicht, prüft sie die Angaben zur Einwilligung in Werbung. Beim ersten Start kann sie das schon tun, während der Einstiegshinweis zu sehen ist. Nachdem sich der Einstiegshinweis geschlossen hat, oder nachdem der erste Bildschirm erschienen ist, falls Sie den Hinweis schon gesehen haben, erscheint dort, wo eine Einwilligung in Werbung nötig ist, etwa im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz, zuerst das Einwilligungsformular von Google. Haben Sie noch nicht geantwortet, zeigt iOS danach die Abfrage zur App Tracking Transparency (ATT). Kommen die Angaben zur Einwilligung nicht rechtzeitig an, erscheint zuerst die Tracking-Abfrage, und das Einwilligungsformular erscheint, wenn Sie die App das nächste Mal neu starten. Solange nicht feststeht, ob Tracking erlaubt ist, wird keine Werbung angefragt. Diese Abfragen erscheinen nicht, während der Timer läuft oder pausiert ist. Erlauben Sie das Tracking nicht, erhält AdMob die Werbekennung (IDFA) nicht, und Werbung erscheint weiterhin. Ändern lässt sich das unter Einstellungen > Datenschutz & Sicherheit > Tracking.",
-     "Ergibt sich aus der Einwilligung, dass Werbung nicht angefragt werden kann, fragt die App keine Werbung an. Wo eine Einwilligung nötig ist, ändern Sie sie unter „Datenschutzoptionen für Werbung“ ganz unten in den Einstellungen oder auf dem Pro-Bildschirm.",
+     "Die App prüft, ob Sie Pro haben. Falls nicht, prüft sie die Angaben zur Einwilligung in Werbung. Beim ersten Start kann sie das schon tun, während der Einstiegshinweis zu sehen ist. Nachdem sich der Einstiegshinweis geschlossen hat, oder nachdem der erste Bildschirm erschienen ist, falls Sie den Hinweis schon gesehen haben, erscheint dort, wo eine Einwilligung in Werbung nötig ist, etwa im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz, zuerst das Einwilligungsformular von Google. Haben Sie über das Tracking noch nicht entschieden, zeigt iOS danach die Abfrage zur App Tracking Transparency (ATT). Wo eine Einwilligung in Werbung nötig ist und die Angaben dazu nicht rechtzeitig ankommen, erscheint zuerst die Tracking-Abfrage, und das Einwilligungsformular erscheint in der Regel, wenn Sie die App das nächste Mal neu starten. Solange nicht feststeht, ob Tracking erlaubt ist, wird keine Werbung angefragt. Diese Abfragen erscheinen nicht, während der Timer läuft oder pausiert ist. Erlauben Sie das Tracking, kann AdMob die Werbekennung (IDFA) für personalisierte Werbung und zur Messung der Werbewirkung nutzen. Erlauben Sie es nicht, erhält AdMob diese Kennung nicht, und Werbung erscheint weiterhin. Ändern lässt sich das unter Einstellungen > Datenschutz & Sicherheit > Tracking.",
+     "Ergibt sich aus der Einwilligung, dass Werbung nicht angefragt werden kann, erscheint keine Werbung. Wo eine Einwilligung nötig ist, ändern Sie sie unter „Datenschutzoptionen für Werbung“ ganz unten in den Einstellungen oder auf dem Pro-Bildschirm.",
      "Wenn Sie Pro kaufen, erscheint Werbung nicht mehr, und ab dem nächsten Öffnen startet die App das Werbe-SDK nicht mehr, sodass weder das Einwilligungsformular noch die Tracking-Abfrage erscheinen. Lässt sich der Kauf von Pro im App Store nicht rechtzeitig prüfen, kann die Tracking-Abfrage jedoch erscheinen."
     ],
     "bullets": [
@@ -399,7 +399,7 @@
     "title": "Änderungen dieser Erklärung",
     "paragraphs": [
      "Ändert sich diese Erklärung, zeigt diese Seite, was sich geändert hat, und das neue Datum des Inkrafttretens.",
-     "2026-12-26: Für Version 1.1.4 geändert. Unter „Verarbeitete Daten“ wurden die Übungsnamen für jede Runde ergänzt, und es wurde berichtigt, in welcher Reihenfolge und unter welchen Bedingungen das Einwilligungsformular für Werbung und die Tracking-Abfrage erscheinen. Die Bewegung des iPad, die bisher fehlte, steht jetzt auch unter „Zweck der Verarbeitung“ und „Maßnahmen zur Sicherheit“. Was der Entwickler erhebt oder an Dritte weitergibt, hat sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-12-23.",
+     "2026-12-26: Für Version 1.1.4 geändert. Unter „Verarbeitete Daten“ wurden die Übungsnamen für jede Runde ergänzt. Aktualisiert wurde auch, in welcher Reihenfolge und unter welchen Bedingungen das Einwilligungsformular für Werbung und die Tracking-Abfrage erscheinen. Die Bewegung des iPad, die bisher fehlte, steht jetzt auch unter „Zweck der Verarbeitung“ und „Maßnahmen zur Sicherheit“. Ergänzt wurden außerdem Angaben dazu, wann in einer Kette Bewegungswerte empfangen werden, zu personalisierter Werbung bei erlaubtem Tracking und zu Workouts, die nach dem Löschen der App in Health bleiben. Was der Entwickler erhebt oder an Dritte weitergibt, hat sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-12-23.",
      "2026-12-23: Für Version 1.1.3 geändert. Unter „Verarbeitete Daten“ wurden das gewählte Beispiel-Workout und die Angabe ergänzt, wie oft die Taste für zwei Hüpfer erschienen ist. Dort stehen jetzt auch zwei Angaben, die bisher fehlten: wie oft „Belastung gesamt“ gelöscht wurde und wie viele Sekunden aus jedem auf der Apple Watch gestarteten Workout addiert wurden. Unter „Maßnahmen zur Sicherheit“ steht nun, was die App prüft, wenn sie entscheidet, ob sie nach der Berechtigung fragt. Was der Entwickler erhebt oder an Dritte weitergibt, hat sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-12-18."
     ],
     "bullets": []

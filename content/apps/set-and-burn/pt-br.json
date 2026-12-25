@@ -11,12 +11,12 @@
    "layout": "feat",
    "title": "Um treino, do seu jeito",
    "body": [
-    "Defina o tempo de exercício e as rodadas e dê forma ao treino com três interruptores: “Descanso”, “Séries” e “Contagem de pulos”. Você também pode acrescentar aquecimento e desaquecimento. O tempo total e a ordem das fases aparecem no topo da tela de edição. As mudanças só entram no treino quando você toca em “Salvar” no topo, e “Cancelar” deixa tudo como estava. Cada rodada também pode ter o nome do seu exercício. Com o Pro, o exercício e o descanso também podem ficar mais longos ou mais curtos a cada rodada."
+    "Defina o tempo de exercício e as rodadas e dê forma ao treino com três interruptores: “Descanso”, “Séries” e “Contagem de pulos”. Você também pode acrescentar preparação e desaquecimento. O tempo total e a ordem das fases aparecem no topo da tela de edição. As mudanças só entram no treino quando você toca em “Salvar” no topo, e “Cancelar” deixa tudo como estava. Cada rodada também pode ter o nome do seu exercício. Com o Pro, o exercício e o descanso também podem ficar mais longos ou mais curtos a cada rodada."
    ],
    "bullets": [
     "Tempo de exercício e rodadas",
     "Descanso entre rodadas, e séries",
-    "Aquecimento e desaquecimento"
+    "Preparação e desaquecimento"
    ],
    "visual": {
     "type": "crop",
@@ -99,7 +99,7 @@
    "layout": "feat",
    "title": "Ele conta seus pulos",
    "body": [
-    "Com “Contagem de pulos” ligada, o app conta pulos de corda e passos de corrida a partir do movimento dos seus AirPods ou do iPhone, e mostra os dois como “pulos”. O app escolhe qual dos dois aparelhos usar para contar. Se você dá dois pulinhos por volta da corda, ligue “Dois pulinhos por volta da corda” no editor de treino. Se você definir o critério de término como contagem, a rodada só termina quando você chegar ao número dela."
+    "Com “Contagem de pulos” ligada, o app conta pulos de corda e passos de corrida a partir do movimento dos seus AirPods ou do iPhone, e mostra os dois como “pulos”. O app escolhe qual dos dois aparelhos usar para contar. Se você dá dois pulinhos por volta da corda, ligue “Dois pulinhos por volta da corda” no editor de treino. Se você definir o critério de término como contagem, a rodada termina quando você chegar ao número dela."
    ],
    "bullets": [
     "Pulos de corda e passos de corrida",
@@ -142,14 +142,14 @@
    "q": "Nomes dos exercícios de cada rodada",
    "a": [
     "Se você faz um exercício diferente em cada rodada, abra “Mais” na tela de edição, toque em “Nomes dos exercícios” e escreva os nomes. Eles só ficam guardados quando você toca em “Salvar” na tela de edição. Cada nome pode ter até 30 caracteres, você pode dar nome a até 30 rodadas, a partir da primeira, e as rodadas em branco aparecem como “Exercício”. Se houver mais de uma série, cada série recomeça do primeiro nome. Esse item não aparece nos treinos com “Contagem de pulos” ligada.",
-    "Nas rodadas com nome, esse nome aparece no lugar de “Exercício” e, durante o descanso, a tela e a voz avisam qual é o próximo exercício, por exemplo “Próximo: Afundo 00:40”. A voz diz o nome no lugar do número da rodada. Os nomes também aparecem na Tela Bloqueada, na Dynamic Island e no Apple Watch."
+    "Nas rodadas com nome, esse nome aparece no lugar de “Exercício”, e a voz diz o nome no lugar do número da rodada. Durante o descanso, a tela mostra o próximo exercício, por exemplo “Próximo: Afundo 00:40”, e a voz também avisa qual é. Os nomes também aparecem na Tela Bloqueada, na Dynamic Island e no Apple Watch."
    ]
   },
   {
    "q": "Sequências de treinos",
    "a": [
     "Com o Pro você junta vários treinos em uma sequência e faz um depois do outro. Na lista de treinos, toque em “Nova sequência” em “Sequências”, adicione treinos, defina “Descanso entre treinos” e toque em “Salvar”. Uma sequência aceita de 2 a 12 treinos, e o mesmo treino pode entrar duas vezes. O descanso entre treinos começa em 1 minuto, e em 0 o próximo treino começa logo em seguida.",
-    "Escolha uma sequência e comece, e os treinos seguem na ordem em que você os adicionou. A partir do segundo treino não há aquecimento. Uma sequência aponta para os seus treinos em vez de copiá-los, então, quando você edita um treino, todas as sequências que o incluem rodam com os novos valores. O descanso entre treinos não se soma ao “Tempo acumulado”."
+    "Escolha uma sequência e comece, e os treinos seguem na ordem em que você os adicionou. A partir do segundo treino não há preparação. Uma sequência aponta para os seus treinos em vez de copiá-los, então, quando você edita um treino, todas as sequências que o incluem rodam com os novos valores. O descanso entre treinos não se soma ao “Tempo acumulado”."
    ]
   },
   {
@@ -182,7 +182,7 @@
   {
    "q": "Sons de sinal e voz",
    "a": [
-    "O app traz 14 sons de sinal de marimba, feitos com o ElevenLabs. Eles tocam quando começam o aquecimento, o exercício e o descanso, nos últimos 3 segundos (nas rodadas que terminam por contagem, a partir de 3 pulos restantes) e no fim. Para desligá-los, desligue “Sinais sonoros” em Ajustes. “Tique” em Ajustes acrescenta um tique suave a cada segundo, e “Tique duplo”, que aparece logo abaixo enquanto “Tique” está ligado, faz o tique a cada meio segundo. Com “Vibração” ligada, os botões e os interruptores também vibram de leve ao toque.",
+    "O app traz 14 sons de sinal de marimba, feitos com o ElevenLabs. Eles tocam quando começam a preparação, o exercício e o descanso, nos últimos 3 segundos (nas rodadas que terminam por contagem, a partir de 3 pulos restantes) e no fim. Para desligá-los, desligue “Sinais sonoros” em Ajustes. “Tique” em Ajustes acrescenta um tique suave a cada segundo, e “Tique duplo”, que aparece logo abaixo enquanto “Tique” está ligado, faz o tique a cada meio segundo. Com “Vibração” ligada, os botões e os interruptores também vibram de leve ao toque.",
     "Os avisos de voz são lidos no idioma da tela do app. Se o aparelho não tiver uma voz do iOS para esse idioma, eles são lidos em inglês, e o (i) ao lado de “Avisos de voz” em Ajustes explica o motivo. Quem lê é a voz do iOS do seu aparelho, não uma gravação, então não é preciso conexão, e a voz e a qualidade mudam de aparelho para aparelho. O app usa a voz de maior qualidade baixada no aparelho. Se nenhuma voz aprimorada estiver instalada, aparece um (i) ao lado de “Avisos de voz” em Ajustes, mostrando onde baixar uma. Nos treinos que contam pulos, a contagem é lida a cada 100 pulos, por exemplo “Total: 100 pulos”. Ela não é lida logo antes do fim de uma rodada nem enquanto outro aviso de voz está tocando. Para desligá-la, desligue “Falar a contagem a cada 100 pulos”, abaixo de “Avisos de voz” em Ajustes. Para desligar os avisos de voz, desligue “Avisos de voz” em Ajustes."
    ]
   },
@@ -214,8 +214,8 @@
   {
    "q": "Rastreamento e preferências de anúncios",
    "a": [
-    "O iOS pergunta se você permite o rastreamento depois que o guia inicial fecha. Se você comprou o Pro, ele não pergunta. Ainda assim, ele pode perguntar se a compra não for confirmada a tempo na App Store. O app funciona igual se você não permitir, e você muda essa escolha em Ajustes > Privacidade e Segurança > Rastreamento.",
-    "Onde o consentimento de anúncios é exigido, como no Espaço Econômico Europeu, no Reino Unido e na Suíça, o formulário de consentimento aparece antes do aviso de rastreamento. Se a conexão com a internet estiver lenta ou cair e as informações de consentimento não chegarem a tempo, o aviso de rastreamento aparece primeiro, e o formulário de consentimento aparece na próxima vez que você iniciar o app. Onde o consentimento de anúncios é exigido, você muda seu consentimento em “Opções de privacidade dos anúncios”, no fim de Ajustes ou da tela do Pro."
+    "O iOS pergunta se você permite o rastreamento depois que o guia inicial fecha. Se você comprou o Pro, ele não pergunta. Ainda assim, se a compra não for confirmada a tempo na App Store, ele pode perguntar. O app funciona igual se você não permitir, e você muda essa escolha em Ajustes > Privacidade e Segurança > Rastreamento.",
+    "Onde o consentimento de anúncios é exigido, como no Espaço Econômico Europeu, no Reino Unido e na Suíça, o formulário de consentimento aparece antes do aviso de rastreamento. Se a conexão com a internet estiver lenta ou cair e as informações de consentimento não chegarem a tempo, o aviso de rastreamento aparece primeiro, e o formulário de consentimento costuma aparecer na próxima vez que você iniciar o app. Onde o consentimento de anúncios é exigido, você muda seu consentimento em “Opções de privacidade dos anúncios”, no fim de Ajustes ou da tela do Pro."
    ]
   },
   {
@@ -270,7 +270,7 @@
      "O app não tem cadastro nem login, e o desenvolvedor não coleta informações pessoais de quem o usa.",
      "O app mostra anúncios em banner na tela final e na lista de treinos. O serviço de publicidade do Google, o AdMob, escolhe e exibe esses anúncios e usa informações do aparelho para exibir anúncios e medir o desempenho deles.",
      "Enquanto um treino com “Contagem de pulos” ligada está rodando, o app conta pulos e passos a partir dos valores de movimento dos seus AirPods, do iPhone ou do iPad. Isso acontece no seu aparelho.",
-     "Durante um treino, o app do Apple Watch usa uma sessão de treino do HealthKit para que o timer e a vibração continuem com o pulso abaixado e, se você permitir, salva o treino terminado (tipo, hora de início e de fim) no app Saúde. O app não lê dados do Saúde. O iPhone e o Apple Watch trocam entre si a lista de treinos, os ajustes, o andamento e o tempo de trabalho acumulado. Isso acontece nos seus dispositivos, e o desenvolvedor não recebe esses dados."
+     "Durante um treino, o app do Apple Watch usa uma sessão de treino do HealthKit para que o timer e a vibração continuem com o pulso abaixado e, se você permitir, salva o treino terminado (tipo, hora de início e de fim) no app Saúde. O app não lê dados do Saúde. O iPhone e o Apple Watch trocam entre si a lista de treinos, os ajustes, o andamento e o tempo de exercício acumulado. Isso acontece nos seus dispositivos, e o desenvolvedor não recebe esses dados."
     ],
     "bullets": []
    },
@@ -325,7 +325,7 @@
    {
     "title": "Exclusão das informações",
     "paragraphs": [
-     "O desenvolvedor não guarda informações pessoais, então não há o que excluir. Os treinos e as sequências podem ser removidos no app, e excluir o app leva junto todos os dados dele."
+     "O desenvolvedor não guarda informações pessoais, então não há o que excluir. Os treinos e as sequências podem ser removidos no app, e excluir o app leva junto todos os dados do armazenamento dele. Os treinos salvos no app Saúde continuam lá depois que você exclui o app, e você pode excluí-los no app Saúde."
     ],
     "bullets": []
    },
@@ -341,7 +341,7 @@
     "title": "Medidas de segurança",
     "paragraphs": [
      "O que o app usa fica em arquivos no armazenamento do app no seu aparelho. O desenvolvedor não mantém nenhum servidor, e o app não usa a sincronização do iCloud. Esses arquivos podem entrar nos backups do iCloud ou do Mac que você ativar.",
-     "Os valores de movimento só são recebidos enquanto um treino com “Contagem de pulos” ligada está rodando, incluindo aquecimento e descanso, e o recebimento para quando ele é pausado ou termina. O movimento dos AirPods só é recebido se você permitir Movimento e Preparo Físico. O movimento do próprio iPhone ou iPad é um valor para o qual o iOS não pede permissão. O app para iPhone e iPad pede duas permissões, Movimento e Preparo Físico e rastreamento (ATT). O app do Apple Watch pede uma permissão do Saúde, para gravar os treinos terminados no app Saúde, e não pede para ler dados do Saúde. O app não pede localização, câmera, microfone, fotos, contatos nem notificações.",
+     "Os valores de movimento só são recebidos enquanto um treino com “Contagem de pulos” ligada, ou uma sequência que contenha um, está rodando, incluindo preparação e descanso, e o recebimento para na pausa e no fim. O movimento dos AirPods só é recebido se você permitir Movimento e Preparo Físico. O movimento do próprio iPhone ou iPad é um valor para o qual o iOS não pede permissão. O app para iPhone e iPad pede duas permissões, Movimento e Preparo Físico e rastreamento (ATT). O app do Apple Watch pede uma permissão do Saúde, para gravar os treinos terminados no app Saúde, e não pede para ler dados do Saúde. O app não pede localização, câmera, microfone, fotos, contatos nem notificações.",
      "Enquanto um treino com “Contagem de pulos” está rodando ou pausado, o sensor de proximidade fica ligado para evitar toques na tela dentro do bolso, e os valores dele não são armazenados. Para escolher a mensagem que diz qual aparelho está contando, o app lê o tipo de saída de áudio em uso. Ao decidir se pede a permissão de Movimento e Preparo Físico, ele também lê esse valor e verifica se há fones com sensores de movimento conectados. Nenhum dos dois é armazenado."
     ],
     "bullets": []
@@ -350,8 +350,8 @@
     "title": "Coleta automática e como recusá-la",
     "paragraphs": [
      "O app não usa cookies nem ferramentas de análise. Para a publicidade, ele inclui o SDK do Google Mobile Ads (AdMob) e o SDK do Google User Messaging Platform, que podem coletar as informações de baixo quando verificam o consentimento de anúncios e quando carregam e exibem anúncios.",
-     "O app verifica se você tem o Pro. Se não tiver, ele verifica as informações de consentimento de anúncios. Na primeira vez que é iniciado, ele pode fazer isso enquanto o guia inicial está na tela. Depois que o guia inicial fecha, ou depois que a primeira tela aparece se você já o viu, o formulário de consentimento do Google aparece primeiro onde o consentimento de anúncios é exigido, como no Espaço Econômico Europeu, no Reino Unido e na Suíça. Em seguida, se você ainda não tiver respondido, o iOS mostra o aviso de transparência de rastreamento (ATT). Se as informações de consentimento não chegarem a tempo, o aviso de rastreamento aparece primeiro, e o formulário de consentimento aparece na próxima vez que você iniciar o app. Os anúncios não são solicitados até que fique definido se o rastreamento é permitido. Esses avisos não aparecem enquanto o timer está rodando ou pausado. Se você não permitir o rastreamento, o AdMob não recebe o identificador de publicidade (IDFA), e os anúncios continuam aparecendo. Essa escolha pode ser alterada em Ajustes > Privacidade e Segurança > Rastreamento.",
-     "Se o resultado do consentimento for que os anúncios não podem ser solicitados, o app não os solicita. Onde o consentimento é exigido, mude-o em “Opções de privacidade dos anúncios”, no fim de Ajustes ou da tela do Pro.",
+     "O app verifica se você tem o Pro. Se não tiver, ele verifica as informações de consentimento de anúncios. Na primeira vez que é iniciado, ele pode fazer isso enquanto o guia inicial está na tela. Depois que o guia inicial fecha, ou depois que a primeira tela aparece se você já o viu, o formulário de consentimento do Google aparece primeiro onde o consentimento de anúncios é exigido, como no Espaço Econômico Europeu, no Reino Unido e na Suíça. Em seguida, se você ainda não tiver decidido se permite o rastreamento, o iOS mostra o aviso de transparência de rastreamento (ATT). Onde o consentimento de anúncios é exigido, se as informações de consentimento não chegarem a tempo, o aviso de rastreamento aparece primeiro, e o formulário de consentimento costuma aparecer na próxima vez que você iniciar o app. Os anúncios não são solicitados até que fique definido se o rastreamento é permitido. Esses avisos não aparecem enquanto o timer está rodando ou pausado. Se você permitir o rastreamento, o AdMob pode usar o identificador de publicidade (IDFA) para exibir anúncios personalizados e medir o desempenho deles. Se você não permitir, o AdMob não recebe esse identificador, e os anúncios continuam aparecendo. Essa escolha pode ser alterada em Ajustes > Privacidade e Segurança > Rastreamento.",
+     "Se o resultado do consentimento for que os anúncios não podem ser solicitados, nenhum anúncio aparece. Onde o consentimento é exigido, mude-o em “Opções de privacidade dos anúncios”, no fim de Ajustes ou da tela do Pro.",
      "Se você comprar o Pro, os anúncios param de aparecer, e a partir da abertura seguinte o app não inicia o SDK de anúncios, então nem o formulário de consentimento nem o aviso de rastreamento aparecem. No entanto, se a compra do Pro não for confirmada a tempo na App Store, o aviso de rastreamento pode aparecer."
     ],
     "bullets": [
@@ -399,7 +399,7 @@
     "title": "Mudanças nesta política",
     "paragraphs": [
      "Se esta política mudar, esta página mostrará o que mudou e a nova data de vigência.",
-     "2026-12-26: Atualizada para a versão 1.1.4. Os nomes dos exercícios de cada rodada foram incluídos em “Informações tratadas”, e foram corrigidas a ordem e as condições em que o formulário de consentimento de anúncios e o aviso de rastreamento aparecem. O movimento do iPad, que faltava, foi incluído em “Finalidade do tratamento” e “Medidas de segurança”. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-12-23.",
+     "2026-12-26: Atualizada para a versão 1.1.4. Os nomes dos exercícios de cada rodada foram incluídos em “Informações tratadas”, e foram atualizadas a ordem e as condições em que o formulário de consentimento de anúncios e o aviso de rastreamento aparecem. O movimento do iPad, que faltava, foi incluído em “Finalidade do tratamento” e “Medidas de segurança”. Também foram incluídas explicações sobre quando os valores de movimento são recebidos em uma sequência, os anúncios personalizados quando o rastreamento é permitido e os treinos que continuam no app Saúde depois que o app é excluído. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-12-23.",
      "2026-12-23: Atualizada para a versão 1.1.3. O treino de exemplo escolhido e o número de vezes que o botão de dois pulinhos foi mostrado foram incluídos em “Informações tratadas”, junto com dois dados que faltavam: quantas vezes o “Tempo acumulado” foi zerado e os segundos somados de cada treino iniciado no Apple Watch. O que o app verifica ao decidir se pede a permissão foi incluído em “Medidas de segurança”. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-12-18."
     ],
     "bullets": []

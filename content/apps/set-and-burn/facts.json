@@ -13,7 +13,7 @@
  ],
  "ads_detail": [
   "Google Mobile Ads 13.10.0, UMP 3.1.0. 배너 두 자리: 끝 화면, 운동 목록 시트(Packages/TimerCore/Sources/TimerCore/Revenue.swift AdGate)",
-  "순서(1.1.4, SetAndBurn/Ads/AdsModel.swift:63-158, SetAndBurn/App/AppModel.swift:213-284): Pro 확인은 앱을 켤 때 시작한다(Store/ProStore.swift:57). Pro 가 아니면 UMP 동의 정보를 창 없이 받고, 첫 실행에서는 첫 안내가 떠 있는 동안 미리 받을 수 있다. 첫 안내가 닫힌 뒤(안내를 이미 봤으면 첫 화면이 뜬 뒤) 필요한 지역이면 동의 창, 그다음 아직 정하지 않았으면 ATT. 추적은 광고를 요청할 수 있는지와 상관없이 묻는다(1.1.3 까지는 요청할 수 없으면 묻지 않음). Pro 확인과 동의 정보를 합쳐 첫 안내를 막 닫은 실행은 2초, 그 밖은 10초 기다리고, 동의 정보가 늦으면 ATT 가 먼저, 동의 창은 다음 새 실행에. Pro 확인이 늦으면 ATT 만 묻고(askTrackingOnly) 동의 창과 SDK 는 확인이 끝난 뒤. 추적이 정해지기 전에는 SDK 를 시작하지 않고 광고도 요청하지 않는다. 도는 중과 멈춤에는 창을 띄우지 않는다. Pro 면 SDK 를 시작하지 않는다. 답 없이 닫히면 1초 뒤 한 번 더, 그래도 정해지지 않으면 앱이 앞에 올 때 다시 묻는 것과 기다리는 초는 사이트에 쓰지 않는다",
+  "순서(1.1.4, SetAndBurn/Ads/AdsModel.swift:63-158, SetAndBurn/App/AppModel.swift:213-284): Pro 확인은 앱을 켤 때 시작한다(Store/ProStore.swift:57). Pro 가 아니면 UMP 동의 정보를 창 없이 받고, 첫 실행에서는 첫 안내가 떠 있는 동안 미리 받을 수 있다. 첫 안내가 닫힌 뒤(안내를 이미 봤으면 첫 화면이 뜬 뒤) 필요한 지역이면 동의 창, 그다음 아직 정하지 않았으면 ATT. 추적은 광고를 요청할 수 있는지와 상관없이 묻는다(1.1.3 까지는 요청할 수 없으면 묻지 않음). Pro 확인과 동의 정보를 합쳐 첫 안내를 막 닫은 실행은 2초, 그 밖은 10초 기다리고, 동의 정보가 늦으면 ATT 가 먼저, 동의 창은 보통 다음 새 실행에(추적에 답한 뒤 정보가 오기 전에 시작을 눌렀거나 Pro 확인이 늦었으면 같은 실행에). Pro 확인이 늦으면 ATT 만 묻고(askTrackingOnly) 동의 창과 SDK 는 확인이 끝난 뒤. 추적이 정해지기 전에는 SDK 를 시작하지 않고 광고도 요청하지 않는다. 도는 중과 멈춤에는 창을 띄우지 않는다. Pro 면 SDK 를 시작하지 않는다. 답 없이 닫히면 1초 뒤 한 번 더, 그래도 정해지지 않으면 앱이 앞에 올 때 다시 묻는 것과 기다리는 초는 사이트에 쓰지 않는다",
   "광고 개인정보 선택 줄은 설정 맨 아래와 Pro 화면 맨 아래, UMP 가 요구할 때만 (Views/SettingsView.swift privacyButton, Views/ProView.swift)"
  ],
  "uiNames": [
@@ -40,11 +40,11 @@
   "출처: ElevenLabs text_to_sound_effects(Starter 유료 구독 기간)로 뽑은 마림바 한 음(C5)을 높이와 빠르기를 바꿔 C 장조로 짠 13개 (SetAndBurn DESIGN.md 4-7, docs/design/sounds-marimba/README.md, 약관 docs/launch/elevenlabs-terms.md). 사이트 FAQ 는 'ElevenLabs 로 만든 마림바 신호 소리 13개'",
   "크레딧 줄: 사이트 FAQ '신호 소리와 목소리' 첫 문단에 'ElevenLabs 로 만든 마림바 신호 소리 13개'. 앱 저장소에 정해진 크레딧 문구는 없다. 유료 플랜은 출처 표시 의무가 없다(HQ 2026-11-05 Aside 확인, docs/launch/elevenlabs-terms.md 168줄, SetAndBurn b6b3a0a)",
   "v2 Beta 여부와 유료 출처 표시는 HQ 2026-11-05 Aside 확인으로 막히지 않음(SetAndBurn b6b3a0a). 남는 것은 낱개 공개 금지와 Community Sharing 화면 확인. 라이선스를 '문제없음' 으로 쓰지 않는다. 낱개 소리 파일 공개는 약관 금지라 사이트에 소리 파일을 올리지 않는다",
-  "1.0.2: 준비 시작 소리 prepStart.wav(C5 다음 G5 로 오르는 두 음, 같은 마림바 한 음에서 2026-11-11 만듦, 원판 docs/design/sounds-start/start_1.wav). 준비 구간이 열릴 때(시작을 누른 순간) 나고 신호 소리 스위치를 따른다(Tone.swift:21, :88, AudioService.swift:83). 사이트 FAQ 는 '마림바 신호 소리 14개', 나는 자리에 '준비 시작'(en when Get ready starts, 다른 언어는 워밍업 이름)을 더함. 똑딱 두 번(Double tick, Settings.swift:31, :38, SettingsView.swift:63): 똑딱이 켜져 실제로 날 때만 똑딱 아래에 보이는 스위치, 처음 끔, 0.5초마다 똑딱",
+  "1.0.2: 준비 시작 소리 prepStart.wav(C5 다음 G5 로 오르는 두 음, 같은 마림바 한 음에서 2026-11-11 만듦, 원판 docs/design/sounds-start/start_1.wav). 준비 구간이 열릴 때(시작을 누른 순간) 나고 신호 소리 스위치를 따른다(Tone.swift:21, :88, AudioService.swift:83). 사이트 FAQ 는 '마림바 신호 소리 14개', 나는 자리에 '준비 시작'(en when Get ready starts, 다른 언어는 앱 글자 : 準備, 准备, 準備, Vorbereitung, Preparación, Preparação)을 더함. 똑딱 두 번(Double tick, Settings.swift:31, :38, SettingsView.swift:63): 똑딱이 켜져 실제로 날 때만 똑딱 아래에 보이는 스위치, 처음 끔, 0.5초마다 똑딱",
   "횟수로 끝나는 라운드에는 마지막 3초 소리가 없고 남은 3, 2, 1회에 같은 소리가 난다(TimerCore/Cue.swift:63-75 열린 구간은 시작 신호만, JumpClick.swift:32-36, Tone.swift:89). FAQ 소리 항목의 '마지막 3초' 뒤 괄호에 적음(여덟 언어 같음). ko FAQ 이름은 2026-12-23 부터 '신호 소리와 음성 안내'(그 전 '신호 소리와 목소리')이고 크레딧 줄은 그대로 그 첫 문단"
  ],
  "motion": [
-  "받기: 뛴 수 집계를 켠 운동이 도는 동안만, 멈춤과 끝에서 끈다 (App/RunController.swift:518, :528)",
+  "받기: 뛴 수 집계를 켠 운동이나 그 운동이 든 묶음이 도는 동안만(TimerCore/Schedule.swift:84-85, App/RunController.swift:822), 멈춤과 끝에서 끈다 (App/RunController.swift:518, :528)",
   "기록 CSV: 출시판에서 끔, Debug 설치판에만 남음(IntervalTimer b6f4c71)",
   "1.1.3 줄 한 바퀴에 두 번 뛰기(TimerCore/Workout.swift:51-53, :225, :339, :391, EditorView.swift:161-164): 편집 더 보기 안 스위치, 뛴 수 집계를 켠 운동에만 보임, 처음 끔, 켜면 착지 두 번을 1회로. 화면의 수, 목표, 음성, 합계가 모두 따른다(Counting.swift:118-121). 끝 화면 합계 아래 버튼(BounceOffer, Counting.swift:572-616)은 뛴 수를 집계한 운동을 마친 처음 세 번까지만, 누르면 방금 합계와 그 운동에 저장되고 실행 취소로 되돌린다(Store.swift:370-398, AppModel.swift:454-468). 한 번 누르면 실행 취소를 해도 그 뒤 끝 화면에 다시 나오지 않는다(setDoubleBounce 가 on, off 모두 bounceOffers 를 한도로 올림, Store.swift:384-398)",
   "iPad 앱은 에어팟과 iPad 자신의 움직임만 받는다(처리방침 1절과 8절에는 1.1.4 반영 때 처음 적음). 주머니의 iPhone 은 iPad 의 뛴 수에 들어가지 않는다(Counting.swift:298-302, :326-340, Intro.swift:65). 워치 앱은 뛴 수를 집계하지 않는다(docs/store/metadata.json ko 설명)",
