@@ -11,7 +11,7 @@
    "layout": "feat",
    "title": "One workout, your shape",
    "body": [
-    "Set the work time and rounds, then shape the workout with three switches: Rest, Sets and Count jumps. You can add a warm-up and a cooldown too. The total time and the order of segments show at the top of the edit screen. Changes go into the workout only when you tap Save at the top, and Cancel leaves it as it was. With Pro, work and rest can also get longer or shorter each round."
+    "Set the work time and rounds, then shape the workout with three switches: Rest, Sets and Count jumps. You can add a warm-up and a cooldown too. The total time and the order of segments show at the top of the edit screen. Changes go into the workout only when you tap Save at the top, and Cancel leaves it as it was. You can also give each round its own exercise name. With Pro, work and rest can also get longer or shorter each round."
    ],
    "bullets": [
     "Work time and rounds",
@@ -31,7 +31,7 @@
    "layout": "card",
    "title": "Without watching the screen",
    "body": [
-    "Each change between work and rest comes with a signal sound and a voice cue, and from the second round on, the voice also says which round it is. In workouts that count jumps, you hear your count so far every 100 jumps. The 14 signal sounds are built into the app, and voice cues are read by the iOS voice on your device. The clock keeps going with the screen off. Music you are listening to keeps playing alongside. While the timer runs, the Dynamic Island and the Lock Screen show the current segment and the time left."
+    "Each change between work and rest comes with a signal sound and a voice cue, and from the second round on, the voice also says which round it is. If you name the exercise for each round, the voice says that name instead of the round number and tells you the next exercise during rest. In workouts that count jumps, you hear your count so far every 100 jumps. The 14 signal sounds are built into the app, and voice cues are read by the iOS voice on your device. The clock keeps going with the screen off. Music you are listening to keeps playing alongside. While the timer runs, the Dynamic Island and the Lock Screen show the current segment and the time left."
    ],
    "bullets": [
     "Segment signals and voice cues",
@@ -133,9 +133,16 @@
    "q": "Making a workout",
    "a": [
     "Tap the workout name at the top left of the main screen to open the workout list, then tap New workout to open the editor. Tap Save at the top to add it to the list, or Cancel to leave it out. To change the current workout's values, tap Edit on the main screen and keep the changes with Save. If you tap Cancel after changing something, the app asks once whether to discard the changes.",
-    "When you first install the app, the first-run guide asks you to pick Jump rope, Jump rope 500 or Tabata under Pick your first workout, and you start with that one. To begin with you can keep 1 workout, including the example. Making more takes Pro. Workouts you already have can still be used and edited.",
+    "When you first install the app, the first-run guide asks you to pick Tabata, Boxing, EMOM or Jump rope under Pick your first workout, and you start with that one. Tabata is already selected. To begin with you can keep 1 workout, including the example. Making more takes Pro. Workouts you already have can still be used and edited.",
     "Without Pro, you can still change your current workout to another example. Tap New workout in the workout list, and when the Pro screen opens, tap Switch your current workout instead. Choose an example and tap Switch, and it takes the place of your current workout. The workout it replaces is deleted, and this cannot be undone.",
     "With Pro, Work each round and Rest each round under More in the editor make work and rest longer or shorter by the same number of seconds every round. A workout that already uses them keeps running as set without Pro."
+   ]
+  },
+  {
+   "q": "Exercise names for each round",
+   "a": [
+    "If you do a different exercise each round, open More in the editor, tap Exercise names and type the names. They are kept only when you tap Save in the editor. Each name can be up to 30 characters, you can name up to the first 30 rounds, and rounds you leave blank show as Work. If the workout has more than one set, each set starts again from the first name. This item does not appear in workouts with Count jumps on.",
+    "In a round with a name, that name shows in place of Work, and during rest the screen and the voice tell you the next exercise, as in Next: Lunge 00:40. The voice says the name instead of the round number. The names also show on the Lock Screen, in the Dynamic Island and on Apple Watch. If your device has no iOS voice for the app's language and voice cues are read in English, names with no Latin letters show on screen but are not read aloud."
    ]
   },
   {
@@ -207,8 +214,8 @@
   {
    "q": "Tracking permission and ad settings",
    "a": [
-    "iOS asks whether to allow tracking after the first-run guide closes. It does not ask if you have bought Pro. You can use the app the same way if you don't allow it, and you can change this choice in iOS Settings > Privacy & Security > Tracking.",
-    "Where ad consent is required, such as the European Economic Area, the UK and Switzerland, the consent form appears before the tracking prompt. In those places you can change your consent from Ad privacy choices at the bottom of Settings or the Pro screen."
+    "iOS asks whether to allow tracking after the first-run guide closes. It does not ask if you have bought Pro. It may still ask if the App Store does not confirm your purchase in time. You can use the app the same way if you don't allow it, and you can change this choice in iOS Settings > Privacy & Security > Tracking.",
+    "Where ad consent is required, such as the European Economic Area, the UK and Switzerland, the consent form appears before the tracking prompt. If your internet connection is slow or drops and the consent information does not arrive in time, the tracking prompt appears first, and the consent form appears the next time you launch the app. Where ad consent is required, you can change your consent from Ad privacy choices at the bottom of Settings or the Pro screen."
    ]
   },
   {
@@ -251,7 +258,7 @@
  ],
  "privacy": {
   "title": "Set & Burn Privacy Policy",
-  "effectiveDate": "2026-12-23",
+  "effectiveDate": "2026-12-26",
   "summary": "The developer does not collect personal information. Banner ads come from Google AdMob, which processes device information such as the advertising identifier. Motion values are used to count jumps, and the developer does not receive them. Apple handles payment for Pro. If you allow it, the Apple Watch app saves finished workouts to the Health app, and the developer does not receive this data.",
   "intro": [
    "kvndh (\"the developer\") handles the personal information of people who use the Set & Burn app (\"the app\") under Korea's Personal Information Protection Act, as set out below."
@@ -262,7 +269,7 @@
     "paragraphs": [
      "The app has no sign-up or login, and the developer does not collect personal information from users.",
      "The app shows banner ads on the finish screen and in the workout list. Google's ad service AdMob selects and displays those ads, and uses device information to show ads and measure how they perform.",
-     "While a workout with Count jumps on is running, the app counts jumps and steps from the motion values of your AirPods or iPhone. This happens on your device.",
+     "While a workout with Count jumps on is running, the app counts jumps and steps from the motion values of your AirPods, iPhone or iPad. This happens on your device.",
      "While a workout runs, the Apple Watch app uses a HealthKit workout session so the timer and haptics continue with your wrist down, and, if you allow it, saves the finished workout (workout type, start and end time) to the Health app. The app does not read Health data. Your iPhone and Apple Watch exchange your workout list, settings, run progress and lifetime work time with each other. This happens on your devices, and the developer does not receive this data."
     ],
     "bullets": []
@@ -274,7 +281,7 @@
      "Information that AdMob may collect when showing ads is listed in section 9."
     ],
     "bullets": [
-     "The workout list (names, times, rounds, sets, switches, end rule, counts) and the chosen workout: used to run the timer and when the app reopens",
+     "The workout list (names, times, rounds, sets, switches, end rule, counts, exercise names for each round) and the chosen workout: used to run the timer and when the app reopens",
      "Workout chains (names, the workouts in them and their order, rest between workouts) and the chosen chain: used to run several workouts in a row",
      "Sound, voice cue, vibration and display settings: used for how the app behaves",
      "Lifetime work time (a single sum of seconds in work segments), how many times it has been cleared, and the seconds added from each workout started on Apple Watch (up to the 200 most recent workouts): used to show the total and to avoid adding time that was already added or cleared, with no records by date",
@@ -334,7 +341,7 @@
     "title": "Security measures",
     "paragraphs": [
      "What the app uses sits as files in the app's storage on your device. The developer runs no server, and the app does not use iCloud sync. These files can be included in iCloud or Mac backups you turn on.",
-     "Motion values are received only while a workout with Count jumps on is running, including warm-up and rest, and receiving stops when it is paused or ends. AirPods motion is received only if you allow Motion & Fitness. iPhone motion is a value iOS does not ask permission for. The iPhone app asks for two permissions, Motion & Fitness and tracking (ATT). The Apple Watch app asks for one Health permission, to write finished workouts to the Health app, and does not ask to read Health data. The app does not ask for location, camera, microphone, photos, contacts or notifications.",
+     "Motion values are received only while a workout with Count jumps on is running, including warm-up and rest, and receiving stops when it is paused or ends. AirPods motion is received only if you allow Motion & Fitness. The motion of the iPhone or iPad itself is a value iOS does not ask permission for. The iPhone and iPad app asks for two permissions, Motion & Fitness and tracking (ATT). The Apple Watch app asks for one Health permission, to write finished workouts to the Health app, and does not ask to read Health data. The app does not ask for location, camera, microphone, photos, contacts or notifications.",
      "While a Count jumps workout is running or paused, the proximity sensor is on to prevent screen touches in a pocket, and its values are not stored. To choose the message that says which device is counting, the app reads the kind of audio output in use. When it decides whether to ask for Motion & Fitness permission, it reads this value too and also checks whether earphones with motion sensors are connected. Neither is stored."
     ],
     "bullets": []
@@ -343,9 +350,9 @@
     "title": "Automatic collection and how to refuse it",
     "paragraphs": [
      "The app does not use cookies or analytics tools. It includes the Google Mobile Ads SDK (AdMob) and the Google User Messaging Platform SDK for advertising, which may collect the information below when they check ad consent and when they load and show ads.",
-     "After the first-run guide closes, or after the first screen appears if you have already seen it, the app checks whether you have Pro. If not, it checks ad consent information. Where ad consent is required, such as the European Economic Area, the UK and Switzerland, Google's consent form appears first. If ads can be requested and you haven't answered yet, iOS shows the App Tracking Transparency (ATT) prompt. These prompts are not shown while the timer is running or paused. If you don't allow tracking, AdMob does not get the advertising identifier (IDFA), and ads keep appearing. You can change this choice in iOS Settings > Privacy & Security > Tracking.",
-     "If the consent result means ads can't be requested, the tracking prompt is not shown and ads are not requested. Where consent is required, change it from Ad privacy choices at the bottom of Settings or the Pro screen.",
-     "If you buy Pro, ads stop appearing, and from the next launch the app does not start the ad SDK, so the consent form and tracking prompt do not appear."
+     "The app checks whether you have Pro and, if not, checks ad consent information. On first launch, it can do this while the first-run guide is on screen. After the first-run guide closes, or after the first screen appears if you have already seen it, Google's consent form appears first where ad consent is required, such as the European Economic Area, the UK and Switzerland. Then, if you haven't answered yet, iOS shows the App Tracking Transparency (ATT) prompt. If the consent information does not arrive in time, the tracking prompt appears first, and the consent form appears the next time you launch the app. Ads are not requested until the tracking permission has been decided. These prompts are not shown while the timer is running or paused. If you don't allow tracking, AdMob does not get the advertising identifier (IDFA), and ads keep appearing. You can change this choice in iOS Settings > Privacy & Security > Tracking.",
+     "If the consent result means ads can't be requested, the app does not request ads. Where consent is required, change it from Ad privacy choices at the bottom of Settings or the Pro screen.",
+     "If you buy Pro, ads stop appearing, and from the next launch the app does not start the ad SDK, so the consent form and tracking prompt do not appear. However, if the App Store does not confirm your Pro purchase in time, the tracking prompt may appear."
     ],
     "bullets": [
      "Device identifiers, and the advertising identifier (IDFA) if you allow tracking",
@@ -392,6 +399,7 @@
     "title": "Changes to this policy",
     "paragraphs": [
      "If this policy changes, this page will show what changed and the new effective date.",
+     "2026-12-26: Updated for version 1.1.4. Exercise names for each round were added to Information processed, and the order and conditions in which the ad consent form and the tracking prompt appear were corrected. iPad motion, which had been missing, was added to Purpose of processing and Security measures. What the developer collects or provides to third parties has not changed. The previous effective date was 2026-12-23.",
      "2026-12-23: Updated for version 1.1.3. The chosen example workout and the number of times the two-bounces button was shown were added to Information processed, along with two values that had been missing: how many times Lifetime work time has been cleared and the seconds added from each workout started on Apple Watch. What the app checks when deciding whether to ask for permission was added to Security measures. What the developer collects or provides to third parties has not changed. The previous effective date was 2026-12-18."
     ],
     "bullets": []

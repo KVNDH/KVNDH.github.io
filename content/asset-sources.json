@@ -299,14 +299,14 @@
   "icon": "SetAndBurn/SetAndBurn/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
   "shots": {
    "ko": [
-    "SetAndBurn/docs/store/shots-raw/iphone/ko/03.png",
+    "SetAndBurn/docs/store/shots-raw/iphone/ko/01.png",
     "SetAndBurn/docs/store/screenshots/iphone/ko/01.png",
     "SetAndBurn/docs/store/screenshots/iphone/ko/03.png",
     "SetAndBurn/docs/store/screenshots-1.1.0/ipad/ko/02.png",
     "SetAndBurn/docs/store/screenshots-1.1.0/watch/ko/01.png"
    ],
    "en": [
-    "SetAndBurn/docs/store/shots-raw/iphone/en-US/03.png",
+    "SetAndBurn/docs/store/shots-raw/iphone/en-US/01.png",
     "SetAndBurn/docs/store/screenshots/iphone/en-US/01.png",
     "SetAndBurn/docs/store/screenshots/iphone/en-US/03.png",
     "SetAndBurn/docs/store/screenshots-1.1.0/ipad/en-US/02.png",
