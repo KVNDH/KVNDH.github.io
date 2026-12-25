@@ -10,6 +10,10 @@ ul,ol{padding:0;list-style:none}
 html{-webkit-text-size-adjust:100%;background:var(--desk);scroll-padding-top:88px}
 body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Hiragino Sans","PingFang SC","PingFang TC","Malgun Gothic","Noto Sans KR","Noto Sans",system-ui,sans-serif;font-size:16px;line-height:1.6;color:var(--tx);background:var(--desk);word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
 html[lang="ja"] body,html[lang^="zh"] body{word-break:normal}
+/* 2026-12-25 일본어와 중국어는 그 언어의 글꼴만 쓴다. 위 순서로는 Mac 의 Chrome 이 한글 글꼴에 있는 한자와 문장 부호를 먼저 가져와 한 줄에 두 글꼴이 섞인다 */
+html[lang="ja"] body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo","Noto Sans JP",system-ui,sans-serif;line-break:strict}
+html[lang="zh-Hans"] body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif}
+html[lang="zh-Hant"] body{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:none}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
