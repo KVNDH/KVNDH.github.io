@@ -175,7 +175,7 @@
   {
    "q": "Live Activities",
    "a": [
-    "While the timer runs, the Lock Screen and the Dynamic Island show the current segment, the time left and the round. In rounds that end on a count, they show the jumps left. It goes away when you pause or finish. To turn it off, switch off Live Activities in Settings. If it is on and nothing appears, check that iOS Settings > Set & Burn > Live Activities is on.",
+    "While the timer runs, the Lock Screen and the Dynamic Island show the current segment, the time left and the round. In rounds that end on a count, they show the jumps left. It goes away when you pause or finish. To turn it off, switch off Live Activities in Settings. If it is on and nothing appears, check that iOS Settings > Apps > Set & Burn > Live Activities is on.",
     "On an iPhone paired with Apple Watch, it also shows small in the Smart Stack on the watch. If it does not, open the Watch app on iPhone and turn on Set & Burn under My Watch > Smart Stack > Live Activities. The (i) next to Live Activities in Settings shows the same path."
    ]
   },
@@ -270,7 +270,7 @@
      "The app has no sign-up or login, and the developer does not collect personal information from users.",
      "The app shows banner ads on the finish screen and in the workout list. Google's ad service AdMob selects and displays those ads, and uses device information to show ads and measure how they perform.",
      "While a workout with Count jumps on is running, the app counts jumps and steps from the motion values of your AirPods, iPhone or iPad. This happens on your device.",
-     "While a workout runs, the Apple Watch app uses a HealthKit workout session so the timer and haptics continue with your wrist down, and, if you allow it, saves the finished workout (workout type, start and end time) to the Health app. The app does not read Health data. Your iPhone and Apple Watch exchange your workout list, settings, run progress and lifetime work time with each other. This happens on your devices, and the developer does not receive this data."
+     "If you allow Health access, the Apple Watch app uses a HealthKit workout session to keep the timer and haptics going with your wrist down while a workout runs, and saves the finished workout (workout type, start and end time) to the Health app. The app does not read Health data. Your iPhone and Apple Watch exchange your workout list, settings, run progress and lifetime work time with each other. This happens on your devices, and the developer does not receive this data."
     ],
     "bullets": []
    },
@@ -399,7 +399,7 @@
     "title": "Changes to this policy",
     "paragraphs": [
      "If this policy changes, this page will show what changed and the new effective date.",
-     "2026-12-26: Updated for version 1.1.4. Exercise names for each round were added to Information processed, and the order and conditions in which the ad consent form and the tracking prompt appear were updated. iPad motion, which had been missing, was added to Purpose of processing and Security measures. Explanations of when motion values are received in a chain, personalized ads when tracking is allowed, and workouts that stay in the Health app after the app is deleted were also added. What the developer collects or provides to third parties has not changed. The previous effective date was 2026-12-23.",
+     "2026-12-26: Updated for version 1.1.4. Exercise names for each round were added to Information processed, and the order and conditions in which the ad consent form and the tracking prompt appear were updated. iPad motion, which had been missing, was added to Purpose of processing and Security measures. Explanations of when motion values are received in a chain, personalized ads when tracking is allowed, and workouts that stay in the Health app after the app is deleted were also added. Purpose of processing now also says that Health access must be allowed for the timer and haptics to continue with your wrist down. What the developer collects or provides to third parties has not changed. The previous effective date was 2026-12-23.",
      "2026-12-23: Updated for version 1.1.3. The chosen example workout and the number of times the two-bounces button was shown were added to Information processed, along with two values that had been missing: how many times Lifetime work time has been cleared and the seconds added from each workout started on Apple Watch. What the app checks when deciding whether to ask for permission was added to Security measures. What the developer collects or provides to third parties has not changed. The previous effective date was 2026-12-18."
     ],
     "bullets": []

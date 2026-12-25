@@ -175,7 +175,7 @@
   {
    "q": "Atividades ao Vivo",
    "a": [
-    "Enquanto o timer roda, a Tela Bloqueada e a Dynamic Island mostram a fase atual, o tempo restante e a rodada. Se o critério de término for contagem, mostram os pulos que faltam. A atividade some quando você pausa ou termina. Para desligar, desligue “Atividades ao Vivo” em Ajustes. Se estiver ligada e nada aparecer, confira Ajustes > Set & Burn > Atividades ao Vivo.",
+    "Enquanto o timer roda, a Tela Bloqueada e a Dynamic Island mostram a fase atual, o tempo restante e a rodada. Se o critério de término for contagem, mostram os pulos que faltam. A atividade some quando você pausa ou termina. Para desligar, desligue “Atividades ao Vivo” em Ajustes. Se estiver ligada e nada aparecer, confira Ajustes > Apps > Set & Burn > Atividades ao Vivo.",
     "Num iPhone emparelhado com um Apple Watch, ela também aparece pequena no Conjunto Inteligente do relógio. Se não aparecer, o (i) ao lado de “Atividades ao Vivo” em Ajustes mostra onde ativar."
    ]
   },
@@ -270,7 +270,7 @@
      "O app não tem cadastro nem login, e o desenvolvedor não coleta informações pessoais de quem o usa.",
      "O app mostra anúncios em banner na tela final e na lista de treinos. O serviço de publicidade do Google, o AdMob, escolhe e exibe esses anúncios e usa informações do aparelho para exibir anúncios e medir o desempenho deles.",
      "Enquanto um treino com “Contagem de pulos” ligada está rodando, o app conta pulos e passos a partir dos valores de movimento dos seus AirPods, do iPhone ou do iPad. Isso acontece no seu aparelho.",
-     "Durante um treino, o app do Apple Watch usa uma sessão de treino do HealthKit para que o timer e a vibração continuem com o pulso abaixado e, se você permitir, salva o treino terminado (tipo, hora de início e de fim) no app Saúde. O app não lê dados do Saúde. O iPhone e o Apple Watch trocam entre si a lista de treinos, os ajustes, o andamento e o tempo de exercício acumulado. Isso acontece nos seus dispositivos, e o desenvolvedor não recebe esses dados."
+     "Se você permitir o acesso ao Saúde, o app do Apple Watch usa uma sessão de treino do HealthKit durante o treino, para que o timer e a vibração continuem com o pulso abaixado, e salva o treino terminado (tipo, hora de início e de fim) no app Saúde. O app não lê dados do Saúde. O iPhone e o Apple Watch trocam entre si a lista de treinos, os ajustes, o andamento e o tempo de exercício acumulado. Isso acontece nos seus dispositivos, e o desenvolvedor não recebe esses dados."
     ],
     "bullets": []
    },
@@ -399,7 +399,7 @@
     "title": "Mudanças nesta política",
     "paragraphs": [
      "Se esta política mudar, esta página mostrará o que mudou e a nova data de vigência.",
-     "2026-12-26: Atualizada para a versão 1.1.4. Os nomes dos exercícios de cada rodada foram incluídos em “Informações tratadas”, e foram atualizadas a ordem e as condições em que o formulário de consentimento de anúncios e o aviso de rastreamento aparecem. O movimento do iPad, que faltava, foi incluído em “Finalidade do tratamento” e “Medidas de segurança”. Também foram incluídas explicações sobre quando os valores de movimento são recebidos em uma sequência, os anúncios personalizados quando o rastreamento é permitido e os treinos que continuam no app Saúde depois que o app é excluído. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-12-23.",
+     "2026-12-26: Atualizada para a versão 1.1.4. Os nomes dos exercícios de cada rodada foram incluídos em “Informações tratadas”, e foram atualizadas a ordem e as condições em que o formulário de consentimento de anúncios e o aviso de rastreamento aparecem. O movimento do iPad, que faltava, foi incluído em “Finalidade do tratamento” e “Medidas de segurança”. Também foram incluídas explicações sobre quando os valores de movimento são recebidos em uma sequência, os anúncios personalizados quando o rastreamento é permitido e os treinos que continuam no app Saúde depois que o app é excluído. Em “Finalidade do tratamento”, agora também consta que é preciso permitir o acesso ao Saúde para que o timer e a vibração continuem com o pulso abaixado. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-12-23.",
      "2026-12-23: Atualizada para a versão 1.1.3. O treino de exemplo escolhido e o número de vezes que o botão de dois pulinhos foi mostrado foram incluídos em “Informações tratadas”, junto com dois dados que faltavam: quantas vezes o “Tempo acumulado” foi zerado e os segundos somados de cada treino iniciado no Apple Watch. O que o app verifica ao decidir se pede a permissão foi incluído em “Medidas de segurança”. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-12-18."
     ],
     "bullets": []

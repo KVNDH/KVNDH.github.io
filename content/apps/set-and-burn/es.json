@@ -175,7 +175,7 @@
   {
    "q": "Actividades en directo",
    "a": [
-    "Mientras el temporizador corre, la pantalla bloqueada y la Dynamic Island muestran la fase actual, el tiempo restante y la ronda. Si la condición de fin es «Cantidad», muestran los saltos que faltan. La actividad desaparece al pausar o al terminar. Para apagarla, desactiva «Actividades en directo» en Ajustes. Si está activada y no aparece nada, revisa Ajustes > Set & Burn > Actividades en directo.",
+    "Mientras el temporizador corre, la pantalla bloqueada y la Dynamic Island muestran la fase actual, el tiempo restante y la ronda. Si la condición de fin es «Cantidad», muestran los saltos que faltan. La actividad desaparece al pausar o al terminar. Para apagarla, desactiva «Actividades en directo» en Ajustes. Si está activada y no aparece nada, revisa Ajustes > Apps > Set & Burn > Actividades en directo.",
     "En un iPhone enlazado con un Apple Watch, también aparece en pequeño en el grupo inteligente del reloj. Si no aparece, la (i) junto a «Actividades en directo» en Ajustes indica dónde activarla."
    ]
   },
@@ -270,7 +270,7 @@
      "La app no tiene registro ni inicio de sesión, y el desarrollador no recoge información personal de quienes la usan.",
      "La app muestra anuncios de banner en la pantalla final y en la lista de entrenamientos. El servicio publicitario de Google, AdMob, elige y muestra esos anuncios, y usa información del dispositivo para mostrar anuncios y medir su rendimiento.",
      "Mientras se ejecuta un entrenamiento con «Contar saltos» activado, la app cuenta saltos y pasos a partir de los valores de movimiento de tus AirPods, tu iPhone o tu iPad. Esto ocurre en tu dispositivo.",
-     "Mientras un entrenamiento está en curso, la app del Apple Watch usa una sesión de entrenamiento de HealthKit para que el temporizador y la vibración sigan con la muñeca bajada y, si lo permites, guarda el entrenamiento terminado (tipo, hora de inicio y de fin) en la app Salud. La app no lee datos de Salud. El iPhone y el Apple Watch intercambian la lista de entrenamientos, los ajustes, el progreso y el tiempo de trabajo acumulado. Esto ocurre en tus dispositivos y el desarrollador no recibe estos datos."
+     "Si permites el acceso a Salud, la app del Apple Watch usa una sesión de entrenamiento de HealthKit mientras un entrenamiento está en curso, para que el temporizador y la vibración sigan con la muñeca bajada, y guarda el entrenamiento terminado (tipo, hora de inicio y de fin) en la app Salud. La app no lee datos de Salud. El iPhone y el Apple Watch intercambian la lista de entrenamientos, los ajustes, el progreso y el tiempo de trabajo acumulado. Esto ocurre en tus dispositivos y el desarrollador no recibe estos datos."
     ],
     "bullets": []
    },
@@ -399,7 +399,7 @@
     "title": "Cambios en esta política",
     "paragraphs": [
      "Si esta política cambia, en esta página aparecerá qué ha cambiado y la nueva fecha de entrada en vigor.",
-     "2026-12-26: Actualizada para la versión 1.1.4. Se añadieron a «Información que se trata» los nombres de los ejercicios de cada ronda y se actualizaron el orden y las condiciones en que aparecen el formulario de consentimiento de anuncios y el aviso de rastreo. El movimiento del iPad, que faltaba, se añadió a «Finalidad del tratamiento» y «Medidas de seguridad». También se añadieron explicaciones sobre cuándo se reciben los valores de movimiento en una cadena, los anuncios personalizados si se permite el rastreo y los entrenamientos que siguen en la app Salud después de eliminar la app. Lo que el desarrollador recoge o facilita a terceros no ha cambiado. La fecha de entrada en vigor anterior era el 2026-12-23.",
+     "2026-12-26: Actualizada para la versión 1.1.4. Se añadieron a «Información que se trata» los nombres de los ejercicios de cada ronda y se actualizaron el orden y las condiciones en que aparecen el formulario de consentimiento de anuncios y el aviso de rastreo. El movimiento del iPad, que faltaba, se añadió a «Finalidad del tratamiento» y «Medidas de seguridad». También se añadieron explicaciones sobre cuándo se reciben los valores de movimiento en una cadena, los anuncios personalizados si se permite el rastreo y los entrenamientos que siguen en la app Salud después de eliminar la app. En «Finalidad del tratamiento» ahora también se indica que hay que permitir el acceso a Salud para que el temporizador y la vibración sigan con la muñeca bajada. Lo que el desarrollador recoge o facilita a terceros no ha cambiado. La fecha de entrada en vigor anterior era el 2026-12-23.",
      "2026-12-23: Actualizada para la versión 1.1.3. Se añadieron a «Información que se trata» el entrenamiento de ejemplo elegido y las veces que se mostró el botón de dos botes, además de dos datos que faltaban: las veces que se ha borrado «Trabajo acumulado» y los segundos sumados de cada entrenamiento iniciado en el Apple Watch. A «Medidas de seguridad» se añadió lo que la app comprueba al decidir si pide el permiso. Lo que el desarrollador recoge o facilita a terceros no ha cambiado. La fecha de entrada en vigor anterior era el 2026-12-18."
     ],
     "bullets": []
