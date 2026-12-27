@@ -182,7 +182,7 @@
     "title": "Information processed",
     "paragraphs": [
      "The data the app uses is listed below. All of it is kept in the app's storage on your device, and the developer does not receive it. The app does not handle names, contacts, location, photos or payment methods.",
-     "If you send a Request a product email, the developer receives the sender's email address, the subject, the body, and information your mail app adds (such as the sender's name, depending on your mail account settings). The app fills the body with one line containing what you typed in the search field, and adds nothing else such as your device, chosen products or saved combos. The app does not send this email. You send it yourself from your own mail app, and you can delete or edit it before sending. If you email the developer about something else, the developer receives your name, your email address and what you write in the email.",
+     "If you send a Request a product email, the developer receives the sender's email address, the subject, the body, and information your mail app adds (such as the sender's name, depending on your mail account settings). The app fills the body with one line containing what you typed in the search field, and adds nothing else such as your device, chosen products or saved combos. The app does not send this email. You send it yourself from your own mail app, and you can delete or edit it before sending. If you email the developer about something else, the developer receives your name, your email address and what you write in the email. The developer needs the information in both kinds of email to answer you, so the developer processes it without asking for your consent, as Article 15(1)4 of Korea's Personal Information Protection Act allows.",
      "Information that AdMob may collect when showing ads is listed in section 9."
     ],
     "bullets": [
@@ -208,7 +208,7 @@
    {
     "title": "Disclosure to third parties",
     "paragraphs": [
-     "The developer does not provide users' personal information or Request a product emails to third parties. However, the Google Mobile Ads SDK and Google User Messaging Platform SDK built into the app send the information in section 9 directly to Google, as follows."
+     "The developer does not provide third parties with users' personal information, Request a product emails or any other emails users send to the developer. However, the Google Mobile Ads SDK and Google User Messaging Platform SDK built into the app send the information in section 9 directly to Google, as follows."
     ],
     "bullets": [
      "Recipient: Google LLC (United States), AdMob",
@@ -222,7 +222,7 @@
    {
     "title": "Outsourcing of processing",
     "paragraphs": [
-     "The developer does not outsource the processing of personal information. Apple processes payment for Remove ads and restoring it through the App Store, and payment information is governed by Apple's privacy policy. The developer does not receive your payment method or Apple Account details.",
+     "The developer does not outsource the processing of personal information. Apple processes payment for Remove ads and restoring it through the App Store, and payment information is governed by Apple's privacy policy. The developer receives no information about your payment method or Apple Account.",
      "The price link on a product opens Coupang or the Amazon search of your country in your default browser, depending on your device's region. For some products the Coupang link is a Coupang Partners affiliate link, and a disclosure appears below those products. When you open an affiliate link, Coupang may record the click to count purchases, and Coupang's privacy policy applies to that record. The developer does not receive who bought what, only the click and purchase totals Coupang reports. In Taiwan and Hong Kong this link does not appear. An address under Sources opens the maker's page in your default browser. The privacy policy of the site you open applies there, and the developer does not receive what you view on that site.",
      "A Request a product email or any other email you send to the developer reaches the developer's Naver mailbox through the mail service you use."
     ],
@@ -238,7 +238,7 @@
    {
     "title": "Rights of users and legal guardians, and how to exercise them",
     "paragraphs": [
-     "If you have sent a Request a product email or any other email to the developer, you can ask for access to it or its deletion at the address below. Apart from that, the developer holds no personal information. If you have questions, email the same address.",
+     "If you have sent a Request a product email or any other email to the developer, you can ask to access, correct or delete the personal information in it, or ask the developer to stop processing it, by writing to the address below. Your legal guardian or someone you authorize can also ask at the same address. Apart from the emails you send, the developer holds no personal information. If you have questions, email the same address.",
      "You can ask Google to give you access to, or delete, information collected by AdMob (policies.google.com/privacy). To refuse use of the advertising identifier, follow section 9. Payment information is held by Apple and is covered by Apple's privacy policy (apple.com/legal/privacy)."
     ],
     "bullets": []
@@ -246,7 +246,8 @@
    {
     "title": "Security measures",
     "paragraphs": [
-     "What the app uses sits in the app's storage on your device. The developer runs no server, and the app does not use iCloud sync. This data can be included in device backups you turn on. The product spec list is built into the app, so the app does not download specs. The only permission the app asks for is tracking (ATT). It does not ask for photos, location, notifications, camera or contacts. A comparison image is made on your device and passed to the system share sheet only when you tap share, and you choose where it goes. Copying a source address only places it on the clipboard. The app does not send email itself. Request a product only fills in the recipient, subject and a one-line body in your mail app, and you decide whether to send it. What the app passes to the ad SDK is the ad request and the banner size. It does not pass the products you chose, the Recently picked list, your saved combos, the number of comparisons, the review request record or your search words. Rate the app at the bottom of the first screen opens the App Store review page when you tap it. Apple handles the ratings and reviews you leave on the App Store."
+     "What the app uses sits in the app's storage on your device. The developer runs no server, and the app does not use iCloud sync. This data can be included in device backups you turn on. The product spec list is built into the app, so the app does not download specs. The only permission the app asks for is tracking (ATT). It does not ask for photos, location, notifications, camera or contacts. A comparison image is made on your device and passed to the system share sheet only when you tap share, and you choose where it goes. Copying a source address only places it on the clipboard. The app does not send email itself. Request a product only fills in the recipient, subject and a one-line body in your mail app, and you decide whether to send it. What the app passes to the ad SDK is the ad request and the banner size. It does not pass the products you chose, the Recently picked list, your saved combos, the number of comparisons, the review request record or your search words. Rate the app at the bottom of the first screen opens the App Store review page when you tap it. Apple handles the ratings and reviews you leave on the App Store.",
+     "Request a product emails and any other emails you send to the developer are kept in the developer's Naver mailbox, which can only be opened by signing in."
     ],
     "bullets": []
    },
@@ -303,7 +304,7 @@
     "title": "Changes to this policy",
     "paragraphs": [
      "If this policy changes, this page will show what changed and the new effective date.",
-     "2026-12-28: Added how the developer handles emails other than Request a product emails. The developer had been receiving these emails, but they were missing from this policy. In Remedies for privacy concerns, the Supreme Prosecutors' Office, which no longer exists, was removed, and the UK authority now appears under its current name. The data the app uses has not changed. The previous effective date was 2026-12-22.",
+     "2026-12-28: Added how the developer handles emails other than Request a product emails. The developer had been receiving these emails, but they were missing from this policy. The policy now also says that you can ask to correct the personal information in the emails you send, or ask the developer to stop processing it, and that your legal guardian or someone you authorize can also ask. It also states the legal basis for processing that information. In Remedies for privacy concerns, Korea's Supreme Prosecutors' Office, which no longer exists, was removed, and the UK authority now appears under its current name. The data the app uses has not changed. The previous effective date was 2026-12-22.",
      "2026-12-22: For review requests and Rate the app in version 1.0.7, the review request record was added to Information processed, and the App Store review page was added to Security measures. What the developer collects or provides to third parties has not changed. The previous effective date was 2026-11-18.",
      "2026-11-18: For the full-screen ad and the Request a product email in version 1.0.3, both were added to the sections on purpose, information processed, retention, disclosure to third parties, outsourcing, destruction, users' rights, security measures and automatic collection, and the number of comparisons and the time a full-screen ad was last shown, stored on the device, were added to the information processed. The previous effective date was 2026-11-11."
     ],

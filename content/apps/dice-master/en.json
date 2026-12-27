@@ -177,7 +177,7 @@
    {
     "title": "Personal information processed",
     "paragraphs": [
-     "The developer collects no personal information through the app. If you email the developer, the developer receives your name, your email address and what you write in the email. The app uses the data listed below, all of it kept in the app's storage on your device. The developer does not receive this data."
+     "The developer collects no personal information through the app. If you email the developer, the developer receives your name, your email address and what you write in the email. The developer needs this information to answer you, so the developer processes it without asking for your consent, as Article 15(1)4 of Korea's Personal Information Protection Act allows. The app uses the data listed below, all of it kept in the app's storage on your device. The developer does not receive this data."
     ],
     "bullets": [
      "Dice settings and My Presets: used to pick up where you left off next time",
@@ -205,8 +205,8 @@
    {
     "title": "Outsourcing of processing",
     "paragraphs": [
-     "No processing of personal information is outsourced. Apple processes Dice Master Pro payments through the App Store, and payment details fall under Apple's privacy policy. The developer does not receive payment methods or Apple Account details.",
-     "An email you send reaches the developer's Naver mailbox through the mail service you use."
+     "No processing of personal information is outsourced. Apple processes Dice Master Pro payments through the App Store, and payment details fall under Apple's privacy policy. The developer receives no information about your payment method or Apple Account.",
+     "An email you send to the developer reaches the developer's Naver mailbox through the mail service you use."
     ],
     "bullets": []
    },
@@ -220,14 +220,15 @@
    {
     "title": "Your rights and how to exercise them",
     "paragraphs": [
-     "If you have emailed the developer, you can ask to access, correct or delete the personal information in that email by writing to the address below. Apart from that, the developer holds no personal information about you. If you have questions, email us at the same address."
+     "If you have emailed the developer, you can ask to access, correct or delete the personal information in that email, or ask the developer to stop processing it, by writing to the address below. Your legal representative or someone you authorize can also ask at the same address. Apart from the emails you send, the developer holds no personal information about you. If you have questions, email us at the same address."
     ],
     "bullets": []
    },
    {
     "title": "Security measures",
     "paragraphs": [
-     "The app does not ask for access to photos, location, contacts, the camera or the microphone. The Local Network permission is used only to find and connect to nearby devices for Roll together, and connections in a room are always encrypted. Shake to Roll reads the device's accelerometer only to detect shaking and does not store those readings. Rate the App in App Settings opens the App Store review page when you tap it. Apple handles the ratings and reviews you leave on the App Store."
+     "The app does not ask for access to photos, location, contacts, the camera or the microphone. The Local Network permission is used only to find and connect to nearby devices for Roll together, and connections in a room are always encrypted. Shake to Roll reads the device's accelerometer only to detect shaking and does not store those readings. Rate the App in App Settings opens the App Store review page when you tap it. Apple handles the ratings and reviews you leave on the App Store.",
+     "Emails you send to the developer are kept in the developer's Naver mailbox, which can only be opened by signing in."
     ],
     "bullets": []
    },
@@ -274,7 +275,7 @@
     "title": "Changes to this policy",
     "paragraphs": [
      "If this policy changes, this page will show the changes and the new effective date.",
-     "2026-12-28: Added how the developer handles the emails that users send. The developer had been receiving these emails, but they were missing from this policy. In Remedies, the Supreme Prosecutors' Office, which no longer exists, was removed, and the UK authority now appears under its current name. The data the app uses has not changed. The previous effective date was 2026-12-22.",
+     "2026-12-28: Added how the developer handles the emails that users send. The developer had been receiving these emails, but they were missing from this policy. In Remedies, Korea's Supreme Prosecutors' Office, which no longer exists, was removed, and the UK authority now appears under its current name. The data the app uses has not changed. The previous effective date was 2026-12-22.",
      "2026-12-22: The review request record was added to Personal information processed and Deletion. Of the values in it, the number of days the app was used, the last day it was used, the number of times dice were rolled and the time a review was last requested were already stored on the device by the app before version 1.2.7, and the app version at the last request is stored from version 1.2.7. The App Store review page that Rate the App opens in version 1.2.7 was added to Security measures. What the developer collects or provides to third parties has not changed. The previous effective date was 2026-10-29."
     ],
     "bullets": []

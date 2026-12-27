@@ -262,7 +262,7 @@
    {
     "title": "Verarbeitete Daten",
     "paragraphs": [
-     "Über die App erhebt der Entwickler keine personenbezogenen Daten. Wenn Sie dem Entwickler eine E-Mail schreiben, erhält er Ihren Namen, Ihre E-Mail-Adresse und das, was Sie in der E-Mail schreiben. Die App arbeitet mit den unten genannten Daten, und der Entwickler erhält nichts davon.",
+     "Über die App erhebt der Entwickler keine personenbezogenen Daten. Wenn Sie dem Entwickler eine E-Mail schreiben, erhält er Ihren Namen, Ihre E-Mail-Adresse und das, was Sie in der E-Mail schreiben. Diese Daten sind nötig, um Ihnen zu antworten; er verarbeitet sie deshalb nach Artikel 15 Absatz 1 Nummer 4 des Datenschutzgesetzes der Republik Korea ohne Einwilligung. Die App arbeitet mit den unten genannten Daten, und der Entwickler erhält nichts davon.",
      "Den vollen Zugriff auf Kalender und den Zugriff auf Erinnerungen fragt die App getrennt ab. iOS und watchOS haben keine eigene Berechtigung, mit der sich Kalender nur lesen lassen, deshalb fragt die App nach vollem Zugriff; sie liest Kalender und Erinnerungen aber nur und ändert sie nicht. Damit die verbleibende Zeit stimmt, lesen die Widgets, die Komplikation und die im Hintergrund laufende App Kalender und Erinnerungen auch dann, wenn die App nicht geöffnet ist. Schalten Sie den Zugriff sowohl auf Kalender als auch auf Erinnerungen aus, wird beides nicht mehr gelesen. Auf der Apple Watch kann die Komplikation jedoch die zuletzt gelesenen Termine und Aufgaben zeigen, bis Sie die App wieder öffnen oder die App im Hintergrund ausgeführt wird.",
      "Ist gesetzlich eine Altersprüfung vorgeschrieben, prüft die iPhone-App beim Öffnen mit einer von Apple bereitgestellten Funktion nur die Altersgruppe. Das Ergebnis wird weder gespeichert noch an andere weitergegeben."
     ],
@@ -316,7 +316,7 @@
    {
     "title": "Rechte der Betroffenen und der gesetzlichen Vertretung",
     "paragraphs": [
-     "Wenn Sie dem Entwickler eine E-Mail geschickt haben, können Sie unter der unten genannten Adresse Auskunft über die personenbezogenen Daten in dieser E-Mail sowie deren Berichtigung oder Löschung verlangen. Darüber hinaus bewahrt der Entwickler keine personenbezogenen Daten über Sie auf. Den Zugriff auf Kalender und Erinnerungen können Sie jederzeit in den Einstellungen des Geräts ausschalten. Bei Fragen schreiben Sie an dieselbe Adresse."
+     "Wenn Sie dem Entwickler eine E-Mail geschickt haben, können Sie unter der unten genannten Adresse Auskunft über die personenbezogenen Daten in dieser E-Mail sowie deren Berichtigung oder Löschung oder die Einstellung ihrer Verarbeitung verlangen. Auch Ihre gesetzliche Vertretung oder eine von Ihnen bevollmächtigte Person kann das unter derselben Adresse verlangen. Außer Ihren E-Mails bewahrt der Entwickler keine personenbezogenen Daten über Sie auf. Den Zugriff auf Kalender und Erinnerungen können Sie jederzeit in den Einstellungen des Geräts ausschalten. Bei Fragen schreiben Sie an dieselbe Adresse."
     ],
     "bullets": []
    },
@@ -324,7 +324,8 @@
     "title": "Maßnahmen zur Sicherheit",
     "paragraphs": [
      "Was die App speichert, liegt im Schlüsselbund des Geräts und wird von der App und den Widgets gelesen. Andere Apps können es nicht lesen. Was im Schlüsselbund liegt, wird nicht über den iCloud-Schlüsselbund synchronisiert und lässt sich auf keinem anderen Gerät verwenden, auch wenn es in einem Backup des Geräts enthalten ist. Auch iOS und watchOS bewahren zwei Dinge auf dem Gerät auf: die für einen Tag vorbereiteten Ansichten der Widgets und der Komplikation und die zuletzt zwischen den beiden Geräten ausgetauschten Einstellungen. Diese Ansichten enthalten Titel und Uhrzeiten von Terminen und werden bei der Aktualisierung ersetzt. Die ausgetauschten Einstellungen enthalten Namen von Kalendern und Listen sowie Accountnamen und können in Backups des Geräts enthalten sein, die Sie eingeschaltet haben. Der Entwickler betreibt keinen Server.",
-     "Zwischen iPhone und Apple Watch werden nur Einstellungen ausgetauscht. Das sind die Namen und Accountnamen von Kalendern und Erinnerungslisten, die Sie ein- oder ausgeschaltet haben, die Anzeige der Termintitel, das Zeitformat, die Werte, die übersprungene Termine und Aufgaben kennzeichnen, die Endzeiten dieser Termine und Aufgaben, der Zeitpunkt, zu dem jede Einstellung geändert wurde, und der Zeitpunkt des Sendens. Der Wert, der einen Termin oder eine Aufgabe kennzeichnet, besteht aus Titel und Uhrzeit in unkenntlicher Form (Hash). Termine und Aufgaben werden nicht gesendet; jedes Gerät liest die Kalender und Erinnerungen, die auf ihm liegen."
+     "Zwischen iPhone und Apple Watch werden nur Einstellungen ausgetauscht. Das sind die Namen und Accountnamen von Kalendern und Erinnerungslisten, die Sie ein- oder ausgeschaltet haben, die Anzeige der Termintitel, das Zeitformat, die Werte, die übersprungene Termine und Aufgaben kennzeichnen, die Endzeiten dieser Termine und Aufgaben, der Zeitpunkt, zu dem jede Einstellung geändert wurde, und der Zeitpunkt des Sendens. Der Wert, der einen Termin oder eine Aufgabe kennzeichnet, besteht aus Titel und Uhrzeit in unkenntlicher Form (Hash). Termine und Aufgaben werden nicht gesendet; jedes Gerät liest die Kalender und Erinnerungen, die auf ihm liegen.",
+     "E-Mails, die Sie dem Entwickler schicken, liegen im Naver-Postfach des Entwicklers, das sich nur nach einer Anmeldung öffnen lässt."
     ],
     "bullets": []
    },

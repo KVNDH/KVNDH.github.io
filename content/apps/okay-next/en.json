@@ -262,7 +262,7 @@
    {
     "title": "Personal information processed",
     "paragraphs": [
-     "The developer collects no personal information through the app. If you email the developer, the developer receives your name, your email address and what you write in the email. The app works with the data below, and the developer does not receive any of it.",
+     "The developer collects no personal information through the app. If you email the developer, the developer receives your name, your email address and what you write in the email. The developer needs this information to answer you, so the developer processes it without asking for your consent, as Article 15(1)4 of Korea's Personal Information Protection Act allows. The app works with the data below, and the developer does not receive any of it.",
      "The app asks for full access to Calendars and access to Reminders separately. iOS and watchOS have no separate permission for only reading calendars, so the app asks for full access, but it only reads your calendars and reminders and does not change them. To keep the time left correct, the widgets, the complication and the app running in the background read your calendars and reminders even while the app is not open. If you turn off access to both Calendars and Reminders, they are no longer read. On Apple Watch, however, the complication may keep showing the events and reminders read last until you open the app again or it runs in the background.",
      "Where the law requires an age check, the iPhone app checks only your age range when you open it, using a feature provided by Apple, and the result is not stored or shared with anyone."
     ],
@@ -295,7 +295,7 @@
     "paragraphs": [
      "No processing of personal information is outsourced. The app is a paid app that you buy once, with no in-app purchases, subscriptions or ads. Apple handles payment on the App Store, and payment information is subject to Apple's privacy policy. The developer receives no information about your payment method or Apple Account.",
      "When you tap \"Join\", \"Directions\", \"Calendar\" or a web address in an event, the app or website for it opens. Tapping \"Directions\" passes the event's location or its map coordinates to Apple Maps as the destination, and the app does not check your location. Information handled by the app or website that opens is subject to that service's privacy policy.",
-     "An email you send reaches the developer's Naver mailbox through the mail service you use."
+     "An email you send to the developer reaches the developer's Naver mailbox through the mail service you use."
     ],
     "bullets": []
    },
@@ -316,7 +316,7 @@
    {
     "title": "Rights of users and legal representatives",
     "paragraphs": [
-     "If you have emailed the developer, you can ask to access, correct or delete the personal information in that email by writing to the address below. Apart from that, the developer holds no personal information about you. You can turn off access to Calendars and Reminders at any time in your device's Settings. If you have questions, email us at the same address."
+     "If you have emailed the developer, you can ask to access, correct or delete the personal information in that email, or ask the developer to stop processing it, by writing to the address below. Your legal representative or someone you authorize can also ask at the same address. Apart from the emails you send, the developer holds no personal information about you. You can turn off access to Calendars and Reminders at any time in your device's Settings. If you have questions, email us at the same address."
     ],
     "bullets": []
    },
@@ -324,7 +324,8 @@
     "title": "Security measures",
     "paragraphs": [
      "What the app stores is in the device's keychain and is read by the app and its widgets. Other apps cannot read it. What is in the keychain is not synced through iCloud Keychain, and even if it is included in a device backup, it cannot be used on another device. iOS and watchOS also keep two things on the device: the widget and complication screens prepared for one day, and the settings last passed between the two devices. Those screens contain event titles and times and are replaced when they refresh. The settings passed between the two devices include the names of calendars and lists and account names, and they can be included in device backups you turn on. The developer runs no server.",
-     "Only settings pass between iPhone and Apple Watch. They are the names and account names of calendars and reminder lists you have turned on or off, whether event titles are shown, the time format, the values that identify skipped events and reminders, the end times of those events and reminders, and when each setting was changed and sent. The value that identifies an event or reminder is its title and time turned into an unreadable form (a hash). Events and reminders are not sent; each device reads the calendars and reminders on that device."
+     "Only settings pass between iPhone and Apple Watch. They are the names and account names of calendars and reminder lists you have turned on or off, whether event titles are shown, the time format, the values that identify skipped events and reminders, the end times of those events and reminders, and when each setting was changed and sent. The value that identifies an event or reminder is its title and time turned into an unreadable form (a hash). Events and reminders are not sent; each device reads the calendars and reminders on that device.",
+     "Emails you send to the developer are kept in the developer's Naver mailbox, which can only be opened by signing in."
     ],
     "bullets": []
    },

@@ -205,7 +205,7 @@
    {
     "title": "Informações tratadas",
     "paragraphs": [
-     "O desenvolvedor não coleta informações pessoais por meio do app. Se você enviar um e-mail ao desenvolvedor, ele recebe o seu nome, o seu endereço de e-mail e o que você escrever no e-mail. Os dados que o app usa são os de baixo. Todos ficam no armazenamento do app no seu aparelho. Se você atualizar de uma versão anterior à 2.0.0, o app lê uma única vez, na primeira abertura, o trabalho e os ajustes que a versão anterior guardou no aparelho e os leva para o novo local de armazenamento. Os dados anteriores ficam onde estavam. O desenvolvedor não recebe nenhum desses dados.",
+     "O desenvolvedor não coleta informações pessoais por meio do app. Se você enviar um e-mail ao desenvolvedor, ele recebe o seu nome, o seu endereço de e-mail e o que você escrever no e-mail. Essas informações são necessárias para responder a você, por isso ele as trata sem pedir o seu consentimento, conforme o artigo 15, parágrafo 1, item 4, da Lei de Proteção de Informações Pessoais da Coreia. Os dados que o app usa são os de baixo. Todos ficam no armazenamento do app no seu aparelho. Se você atualizar de uma versão anterior à 2.0.0, o app lê uma única vez, na primeira abertura, o trabalho e os ajustes que a versão anterior guardou no aparelho e os leva para o novo local de armazenamento. Os dados anteriores ficam onde estavam. O desenvolvedor não recebe nenhum desses dados.",
      "As informações que o AdMob pode coletar ao exibir anúncios estão na seção 9."
     ],
     "bullets": [
@@ -227,20 +227,20 @@
    {
     "title": "Divulgação a terceiros",
     "paragraphs": [
-     "O desenvolvedor não fornece a terceiros as informações pessoais de quem usa o app. Quando um anúncio é carregado e exibido, porém, o SDK do Google Mobile Ads embutido no app envia diretamente ao Google as informações da seção 9, do seguinte modo."
+     "O desenvolvedor não fornece a terceiros as informações pessoais de quem usa o app. Porém, o SDK do Google Mobile Ads e o SDK do Google User Messaging Platform embutidos no app enviam diretamente ao Google as informações da seção 9, do seguinte modo."
     ],
     "bullets": [
      "Destinatário: Google LLC (Estados Unidos), AdMob",
-     "Finalidade: exibir anúncios e medir o desempenho deles",
+     "Finalidade: verificar o consentimento de anúncios, exibir anúncios e medir o desempenho deles",
      "Informações: as informações do aparelho e os registros de interação com anúncios da seção 9",
-     "Quando e como: enviadas pela internet quando um anúncio é carregado e exibido. Um anúncio pode ser carregado com antecedência, antes de você tocar em salvar",
+     "Quando e como: enviadas pela internet quando o consentimento é verificado e quando um anúncio é carregado e exibido. Um anúncio pode ser carregado com antecedência, antes de você tocar em salvar",
      "Retenção: conforme a Política de Privacidade do Google"
     ]
    },
    {
     "title": "Tratamento por prestadores de serviço",
     "paragraphs": [
-     "O desenvolvedor não terceiriza o tratamento de informações pessoais. A Apple processa o pagamento do Tapey Pro pela App Store, e os dados de pagamento seguem a política de privacidade da Apple. O desenvolvedor não recebe a sua forma de pagamento nem os dados da Conta Apple.",
+     "O desenvolvedor não terceiriza o tratamento de informações pessoais. A Apple processa o pagamento do Tapey Pro pela App Store, e os dados de pagamento seguem a política de privacidade da Apple. O desenvolvedor não recebe dados do meio de pagamento nem da Conta Apple.",
      "Um e-mail que você envia ao desenvolvedor chega à caixa de entrada dele no Naver pelo serviço de e-mail que você usa."
     ],
     "bullets": []
@@ -255,7 +255,7 @@
    {
     "title": "Direitos dos usuários e de responsáveis legais, e como exercê-los",
     "paragraphs": [
-     "Se você enviou um e-mail ao desenvolvedor, pode pedir o acesso às informações pessoais desse e-mail, a correção ou a exclusão delas escrevendo para o endereço abaixo. Fora isso, o desenvolvedor não guarda informações pessoais suas. Em caso de dúvida, escreva para o mesmo endereço.",
+     "Se você enviou um e-mail ao desenvolvedor, pode pedir o acesso às informações pessoais desse e-mail, a correção ou a exclusão delas ou a suspensão do tratamento escrevendo para o endereço abaixo. Seu responsável legal ou alguém autorizado por você também pode fazer o pedido no mesmo endereço. Fora esse e-mail, o desenvolvedor não guarda informações pessoais suas. Em caso de dúvida, escreva para o mesmo endereço.",
      "Você pode pedir ao Google acesso às informações coletadas pelo AdMob, ou a exclusão delas (policies.google.com/privacy). Para recusar o uso do identificador de publicidade, siga a seção 9. Os dados de pagamento ficam com a Apple e seguem a política de privacidade da Apple (apple.com/legal/privacy)."
     ],
     "bullets": []
@@ -263,14 +263,15 @@
    {
     "title": "Medidas de segurança",
     "paragraphs": [
-     "Chegam ao app apenas as fotos que você escolhe no seletor de fotos ou de arquivos do iOS, arrasta para o app ou tira com Tirar Foto. O iOS pede acesso à câmera na primeira vez que você toca em Tirar Foto. Se não permitir, você ainda pode adicionar fotos das outras formas. A foto que você tira fica como cópia no armazenamento do app, como as fotos que você escolhe, e é usada só no trabalho do papel de parede. Ela só vai também para o app Fotos se você ativar Salvar também as fotos no app Fotos nos Ajustes do app. Esse ajuste começa desativado, e ao ativá-lo o iOS pede a permissão de adicionar fotos. O desenvolvedor não recebe as fotos que você tira. O app não pede permissão para ler a sua fototeca. Para colocar no app Fotos um papel de parede pronto ou uma foto que você tira, o app usa somente a permissão de adicionar fotos. Ao tocar em Data da foto numa nota, o app lê no aparelho a data de captura guardada na foto escolhida e a escreve como texto da nota. Ele não usa outras informações da foto, como a localização, e o desenvolvedor não recebe essa data. Salvar também para a Tela de Início usa a mesma permissão de adicionar fotos para colocar no app Fotos mais um papel de parede, sem as fotos."
+     "Chegam ao app apenas as fotos que você escolhe no seletor de fotos ou de arquivos do iOS, arrasta para o app ou tira com Tirar Foto. O iOS pede acesso à câmera na primeira vez que você toca em Tirar Foto. Se não permitir, você ainda pode adicionar fotos das outras formas. A foto que você tira fica como cópia no armazenamento do app, como as fotos que você escolhe, e é usada só no trabalho do papel de parede. Ela só vai também para o app Fotos se você ativar Salvar também as fotos no app Fotos nos Ajustes do app. Esse ajuste começa desativado, e ao ativá-lo o iOS pede a permissão de adicionar fotos. O desenvolvedor não recebe as fotos que você tira. O app não pede permissão para ler a sua fototeca. Para colocar no app Fotos um papel de parede pronto ou uma foto que você tira, o app usa somente a permissão de adicionar fotos. Ao tocar em Data da foto numa nota, o app lê no aparelho a data de captura guardada na foto escolhida e a escreve como texto da nota. Ele não usa outras informações da foto, como a localização, e o desenvolvedor não recebe essa data. Salvar também para a Tela de Início usa a mesma permissão de adicionar fotos para colocar no app Fotos mais um papel de parede, sem as fotos.",
+     "Os e-mails que você envia ao desenvolvedor ficam na caixa de entrada dele no Naver, que só pode ser aberta com login."
     ],
     "bullets": []
    },
    {
     "title": "Coleta automática e como recusá-la",
     "paragraphs": [
-     "O app não usa cookies nem ferramentas de análise. Para a publicidade, ele inclui o SDK do Google Mobile Ads (AdMob), que pode coletar as informações de baixo quando carrega e exibe anúncios.",
+     "O app não usa cookies nem ferramentas de análise. Para a publicidade, ele inclui o SDK do Google Mobile Ads (AdMob) e o SDK do Google User Messaging Platform, que podem coletar as informações de baixo quando verificam o consentimento e carregam e exibem anúncios.",
      "Num aparelho recém-instalado, o app só prepara os anúncios depois que você coloca a primeira foto na parede, e o que você salvar antes disso não tem anúncios. Depois que um aparelho preparou os anúncios uma vez, o app faz isso a cada abertura. Quando o app prepara os anúncios, o iOS mostra o aviso de transparência de rastreamento (ATT), caso você ainda não tenha respondido. Ele não aparece na hora de salvar. Se você não permitir o rastreamento, o AdMob não recebe o identificador de publicidade (IDFA), e os anúncios continuam aparecendo. Isso pode ser alterado em Ajustes > Privacidade e Segurança > Rastreamento.",
      "A partir da versão 2.2.1, quando os anúncios estão preparados e há alguma foto na parede, o app carrega com antecedência, antes de você tocar em salvar, o anúncio em tela cheia do próximo salvamento. Ele também carrega um quando você fecha a tela que aparece depois de salvar e volta a editar, e um anúncio carregado há mais de 50 minutos é descartado e carregado de novo. Por isso as informações de baixo podem ser enviadas ao Google com um pedido de anúncio mesmo que você não salve. Os anúncios continuam aparecendo só na hora de salvar.",
      "Nas regiões onde o consentimento de anúncios é exigido, como o Espaço Econômico Europeu, o formulário de consentimento do Google aparece primeiro. Se o resultado for que os anúncios não podem ser solicitados, o aviso de rastreamento também não aparece. Lá você muda suas escolhas em Preferências de anúncios, no rodapé da tela inicial.",
@@ -279,7 +280,7 @@
     "bullets": [
      "Identificadores do aparelho e, se você permitir o rastreamento, o identificador de publicidade (IDFA)",
      "Localização aproximada estimada a partir do seu endereço IP",
-     "Registros de interação com os anúncios, como exibições e toques",
+     "Registros de interação com os anúncios, como exibições e toques, e registros de uso do app",
      "Informações de desempenho, falhas e diagnóstico do app"
     ]
    },
@@ -319,7 +320,7 @@
     "title": "Mudanças nesta política",
     "paragraphs": [
      "Se esta política mudar, esta página mostrará o que mudou e a nova data de vigência.",
-     "2026-12-28: foi incluído como o desenvolvedor trata os e-mails que os usuários enviam. Ele já recebia esses e-mails, mas eles faltavam nesta política. Em “Vias de reclamação sobre privacidade”, foi retirada a Procuradoria-Geral, que não existe mais, e a autoridade do Reino Unido agora aparece com o nome atual. Os dados que o app usa não mudaram. A data de vigência anterior era 2026-11-24.",
+     "2026-12-28: foi incluído como o desenvolvedor trata os e-mails que os usuários enviam. Ele já recebia esses e-mails, mas eles faltavam nesta política. Em “Divulgação a terceiros” e “Coleta automática e como recusá-la”, foi incluído o SDK do Google User Messaging Platform, que faltava. Em “Coleta automática e como recusá-la”, também foram incluídos os registros de uso do app, que faltavam. Em “Vias de reclamação sobre privacidade”, foi retirada a Procuradoria-Geral da Coreia, que não existe mais, e a autoridade do Reino Unido agora aparece com o nome atual. Os dados que o app usa não mudaram. A data de vigência anterior era 2026-11-24.",
      "2026-11-24: foi incluído em “Divulgação a terceiros” e “Coleta automática e como recusá-la” que a versão 2.2.1 carrega com antecedência o anúncio do próximo salvamento, e em “Tratamento e período de retenção” e “Exclusão das informações” que os projetos recentes podem ser excluídos um a um. A data de vigência anterior era 2026-11-18.",
      "2026-11-18: foi incluído em “Tratamento e período de retenção” e “Medidas de segurança” que Data da foto, da versão 2.2.0, lê no aparelho a data de captura da foto escolhida, e que Salvar também para a Tela de Início salva mais uma imagem. A data de vigência anterior era 2026-10-20.",
      "2026-10-20: o ajuste da versão 2.1.0 que também salva no app Fotos as fotos que você tira, a cópia do último papel de parede salvo usada pelo atalho e a fita, a moldura e a parte visível escolhidas para cada foto foram incluídos em “Informações tratadas”, “Tratamento e período de retenção” e “Medidas de segurança”. O momento em que um aparelho recém-instalado prepara os anúncios foi corrigido. A data de vigência anterior era 2026-10-19.",

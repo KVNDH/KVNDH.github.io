@@ -276,7 +276,7 @@
    {
     "title": "Información que se trata",
     "paragraphs": [
-     "El desarrollador no recoge información personal a través de la app. Si le escribes un correo, recibe tu nombre, tu dirección de correo y lo que cuentes en él. Los datos que usa la app son los de abajo y se guardan en el almacenamiento de la app en tu dispositivo. Si tienes la sesión iniciada en iCloud, los registros de personas, sobres y próximos eventos también se guardan en tu propio iCloud. Los registros pueden incluir nombres y cumpleaños de otras personas y los importes intercambiados, tal como los escribes. El desarrollador no recibe estos datos.",
+     "El desarrollador no recoge información personal a través de la app. Si le escribes un correo, recibe tu nombre, tu dirección de correo y lo que cuentes en él. Necesita esta información para responderte, así que la trata sin pedirte el consentimiento, conforme al artículo 15, apartado 1, número 4, de la Ley de Protección de Información Personal de Corea. Los datos que usa la app son los de abajo y se guardan en el almacenamiento de la app en tu dispositivo. Si tienes la sesión iniciada en iCloud, los registros de personas, sobres y próximos eventos también se guardan en tu propio iCloud. Los registros pueden incluir nombres y cumpleaños de otras personas y los importes intercambiados, tal como los escribes. El desarrollador no recibe estos datos.",
      "La información que AdMob puede recoger al mostrar anuncios figura en el apartado 9."
     ],
     "bullets": [
@@ -312,7 +312,7 @@
    {
     "title": "Encargo del tratamiento",
     "paragraphs": [
-     "El desarrollador no encarga a terceros el tratamiento de información personal. La sincronización con iCloud funciona con iCloud de Apple (CloudKit), y los datos sincronizados se rigen por la política de privacidad de Apple. Apple procesa el pago de Life Tally Pro a través del App Store. El desarrollador no recibe tu forma de pago, los datos de tu cuenta de Apple ni el contenido de tu iCloud.",
+     "El desarrollador no encarga a terceros el tratamiento de información personal. La sincronización con iCloud funciona con iCloud de Apple (CloudKit), y los datos sincronizados se rigen por la política de privacidad de Apple. Apple procesa el pago de Life Tally Pro a través del App Store. El desarrollador no recibe datos del medio de pago ni de la cuenta de Apple, ni el contenido de tu iCloud.",
      "Un correo que envíes al desarrollador llega a su buzón de Naver a través del servicio de correo que uses."
     ],
     "bullets": []
@@ -327,7 +327,7 @@
    {
     "title": "Derechos de los usuarios y de sus representantes legales, y cómo ejercerlos",
     "paragraphs": [
-     "Si has enviado un correo al desarrollador, puedes pedir el acceso a la información personal de ese correo, su rectificación o su supresión escribiendo a la dirección de abajo. Aparte de eso, el desarrollador no conserva información personal sobre ti. Los registros sincronizados con iCloud están en tu propia cuenta de Apple, y el desarrollador no puede verlos ni borrarlos. Si tienes dudas, escribe a la misma dirección.",
+     "Si has enviado un correo al desarrollador, puedes pedir el acceso a la información personal de ese correo, su rectificación, su supresión o la suspensión de su tratamiento escribiendo a la dirección de abajo. También puede pedirlo en la misma dirección tu representante legal o una persona autorizada por ti. Aparte de ese correo, el desarrollador no conserva información personal sobre ti. Los registros sincronizados con iCloud están en tu propia cuenta de Apple, y el desarrollador no puede verlos ni borrarlos. Si tienes dudas, escribe a la misma dirección.",
      "Puedes pedir a Google acceso a la información recogida por AdMob o su supresión (policies.google.com/privacy). Para rechazar el uso del identificador de publicidad, sigue el apartado 9. Los datos de pago están en manos de Apple y se rigen por la política de privacidad de Apple (apple.com/legal/privacy)."
     ],
     "bullets": []
@@ -335,7 +335,8 @@
    {
     "title": "Medidas de seguridad",
     "paragraphs": [
-     "Los registros se guardan en el almacenamiento de la app en el dispositivo, y la sincronización con iCloud usa la base de datos privada (CloudKit) de tu propia cuenta de iCloud. El desarrollador no tiene servidor. Con el bloqueo activado en Ajustes, la app pide la autenticación del dispositivo de iOS (Face ID o el código del dispositivo) al abrirse, y los datos faciales no pasan a la app. La app pide permiso de notificaciones solo cuando activas los recordatorios en Ajustes, y los recordatorios de ocasiones y cumpleaños son notificaciones locales programadas en el dispositivo. El relleno desde una foto de Life Tally Pro recibe solo la foto que eliges en el selector de fotos de iOS y lee su texto en el dispositivo. La app no envía la foto a ningún sitio ni la guarda. La app no pide acceso a tu fototeca. El relleno desde un enlace abre la página de invitación o esquela que pegas en una vista web oculta que no guarda cookies ni historial, y lee su texto. El servidor de esa página recibe la solicitud como en cualquier visita web, y la app no envía a ningún otro sitio el texto que lee. Los archivos de copia y CSV solo se crean cuando tocas y se pasan a la hoja para compartir de iOS. Enviar al calendario abre la pantalla de iOS para añadir eventos, y un evento entra en el calendario solo cuando tocas Añadir. La app no pide acceso al calendario ni lee tu calendario. Los widgets solo leen el resumen para widgets que la app guarda en el dispositivo, y con el bloqueo activado ese resumen no incluye nombres, lugares ni horas. Los mensajes de agradecimiento solo se entregan cuando los copias, los envías por mensaje o los compartes, y tú eliges a quién."
+     "Los registros se guardan en el almacenamiento de la app en el dispositivo, y la sincronización con iCloud usa la base de datos privada (CloudKit) de tu propia cuenta de iCloud. El desarrollador no tiene servidor. Con el bloqueo activado en Ajustes, la app pide la autenticación del dispositivo de iOS (Face ID o el código del dispositivo) al abrirse, y los datos faciales no pasan a la app. La app pide permiso de notificaciones solo cuando activas los recordatorios en Ajustes, y los recordatorios de ocasiones y cumpleaños son notificaciones locales programadas en el dispositivo. El relleno desde una foto de Life Tally Pro recibe solo la foto que eliges en el selector de fotos de iOS y lee su texto en el dispositivo. La app no envía la foto a ningún sitio ni la guarda. La app no pide acceso a tu fototeca. El relleno desde un enlace abre la página de invitación o esquela que pegas en una vista web oculta que no guarda cookies ni historial, y lee su texto. El servidor de esa página recibe la solicitud como en cualquier visita web, y la app no envía a ningún otro sitio el texto que lee. Los archivos de copia y CSV solo se crean cuando tocas y se pasan a la hoja para compartir de iOS. Enviar al calendario abre la pantalla de iOS para añadir eventos, y un evento entra en el calendario solo cuando tocas Añadir. La app no pide acceso al calendario ni lee tu calendario. Los widgets solo leen el resumen para widgets que la app guarda en el dispositivo, y con el bloqueo activado ese resumen no incluye nombres, lugares ni horas. Los mensajes de agradecimiento solo se entregan cuando los copias, los envías por mensaje o los compartes, y tú eliges a quién.",
+     "Los correos que envías al desarrollador se guardan en su buzón de Naver, que solo se puede abrir iniciando sesión."
     ],
     "bullets": []
    },
@@ -350,7 +351,7 @@
     "bullets": [
      "Identificadores del dispositivo, y el identificador de publicidad (IDFA) si permites el rastreo",
      "Ubicación aproximada estimada a partir de tu dirección IP",
-     "Registros de interacción con los anuncios, como impresiones y toques",
+     "Registros de interacción con los anuncios, como impresiones y toques, y registros de uso de la app",
      "Información de rendimiento, fallos y diagnóstico de la app"
     ]
    },
@@ -390,7 +391,7 @@
     "title": "Cambios en esta política",
     "paragraphs": [
      "Si esta política cambia, en esta página aparecerá qué ha cambiado y la nueva fecha de entrada en vigor.",
-     "2026-12-28: Se añadió cómo trata el desarrollador los correos que le envían quienes usan la app. Ya recibía esos correos, pero faltaban en esta política. En «Vías de reclamación en materia de privacidad» se quitó la Fiscalía Suprema, que ya no existe, y la autoridad del Reino Unido figura ahora con su nombre actual. Los datos que usa la app no han cambiado. La fecha de entrada en vigor anterior era el 2026-12-19.",
+     "2026-12-28: Se añadió cómo trata el desarrollador los correos que le envían quienes usan la app. Ya recibía esos correos, pero faltaban en esta política. En «Recogida automática y cómo rechazarla» se añadieron los registros de uso de la app, que faltaban. En «Vías de reclamación en materia de privacidad» se quitó la Fiscalía Suprema de Corea, que ya no existe, y la autoridad del Reino Unido figura ahora con su nombre actual. Los datos que usa la app no han cambiado. La fecha de entrada en vigor anterior era el 2026-12-19.",
      "2026-12-19: Se añadieron a la información tratada los valores que sirven para decidir cuándo pedir una valoración (cuántas veces completaste un agradecimiento, y cuándo y en qué versión de la app se pidió por última vez). La fecha de entrada en vigor anterior era el 2026-12-17."
     ],
     "bullets": []

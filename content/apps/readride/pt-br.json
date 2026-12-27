@@ -194,7 +194,7 @@
    {
     "title": "Informações tratadas",
     "paragraphs": [
-     "O desenvolvedor não coleta informações pessoais por meio do app. Se você enviar um e-mail ao desenvolvedor, ele recebe o seu nome, o seu endereço de e-mail e o que você escrever no e-mail. O app trabalha com os dados abaixo, guardados no armazenamento do app no seu aparelho. Com a sincronização com o iCloud ativada, os dados do item Sincronização com o iCloud também ficam na sua própria conta do iCloud. O desenvolvedor não recebe nenhum deles."
+     "O desenvolvedor não coleta informações pessoais por meio do app. Se você enviar um e-mail ao desenvolvedor, ele recebe o seu nome, o seu endereço de e-mail e o que você escrever no e-mail. Essas informações são necessárias para responder a você, por isso ele as trata sem pedir o seu consentimento, conforme o artigo 15, parágrafo 1, item 4, da Lei de Proteção de Informações Pessoais da Coreia. O app trabalha com os dados abaixo, guardados no armazenamento do app no seu aparelho. Com a sincronização com o iCloud ativada, os dados do item Sincronização com o iCloud também ficam na sua própria conta do iCloud. O desenvolvedor não recebe nenhum deles."
     ],
     "bullets": [
      "Documentos adicionados (o texto organizado, o arquivo original, o idioma de leitura, onde você parou, o que já leu e as seções que você desativou): para mantê-los na estante e continuar de onde você parou",
@@ -237,14 +237,15 @@
    {
     "title": "Direitos dos usuários e de representantes legais",
     "paragraphs": [
-     "Se você enviou um e-mail ao desenvolvedor, pode pedir o acesso às informações pessoais desse e-mail, a correção ou a exclusão delas escrevendo para o endereço abaixo. Fora isso, o desenvolvedor não guarda informações pessoais suas. Em caso de dúvida, escreva para o mesmo endereço."
+     "Se você enviou um e-mail ao desenvolvedor, pode pedir o acesso às informações pessoais desse e-mail, a correção ou a exclusão delas ou a suspensão do tratamento escrevendo para o endereço abaixo. Seu representante legal ou alguém autorizado por você também pode fazer o pedido no mesmo endereço. Fora esse e-mail, o desenvolvedor não guarda informações pessoais suas. Em caso de dúvida, escreva para o mesmo endereço."
     ],
     "bullets": []
    },
    {
     "title": "Medidas de segurança",
     "paragraphs": [
-     "O que o app usa fica em arquivos no armazenamento dele no seu aparelho. O desenvolvedor não tem servidor. A sincronização com o iCloud usa o banco de dados privado (CloudKit) da sua própria conta do iCloud, e títulos, endereços de artigos da web e nomes de arquivo dentro de um ZIP ficam nos campos criptografados do CloudKit. Em PDFs com senha, o texto organizado é sincronizado e a senha não é guardada. Se você sair do iCloud ou trocar de conta, a sincronização para e a estante deste aparelho fica como está. Ela só é combinada com outra conta se você tocar em Combinar com Esta Conta nos ajustes do Readride. Se você faz backup do aparelho (por exemplo, com o Backup do iCloud), esses dados entram como os de qualquer outro app, e esse backup fica a cargo da Apple. O app só lê a área de transferência quando você toca no botão de colar. A busca de sobras com IA é feita pelo modelo de linguagem deste aparelho, e o seu texto não é enviado ao desenvolvedor nem a nenhum outro servidor. O recurso só roda quando você toca em Encontrar mais com IA. A nova leitura de páginas danificadas de um PDF a partir das imagens é feita pelo reconhecimento de texto deste aparelho, e nem as imagens das páginas nem o texto são enviados ao desenvolvedor ou a outro servidor. Páginas da web são baixadas só por https, e o app não acessa endereços da rede local (IP privado)."
+     "O que o app usa fica em arquivos no armazenamento dele no seu aparelho. O desenvolvedor não tem servidor. A sincronização com o iCloud usa o banco de dados privado (CloudKit) da sua própria conta do iCloud, e títulos, endereços de artigos da web e nomes de arquivo dentro de um ZIP ficam nos campos criptografados do CloudKit. Em PDFs com senha, o texto organizado é sincronizado e a senha não é guardada. Se você sair do iCloud ou trocar de conta, a sincronização para e a estante deste aparelho fica como está. Ela só é combinada com outra conta se você tocar em Combinar com Esta Conta nos ajustes do Readride. Se você faz backup do aparelho (por exemplo, com o Backup do iCloud), esses dados entram como os de qualquer outro app, e esse backup fica a cargo da Apple. O app só lê a área de transferência quando você toca no botão de colar. A busca de sobras com IA é feita pelo modelo de linguagem deste aparelho, e o seu texto não é enviado ao desenvolvedor nem a nenhum outro servidor. O recurso só roda quando você toca em Encontrar mais com IA. A nova leitura de páginas danificadas de um PDF a partir das imagens é feita pelo reconhecimento de texto deste aparelho, e nem as imagens das páginas nem o texto são enviados ao desenvolvedor ou a outro servidor. Páginas da web são baixadas só por https, e o app não acessa endereços da rede local (IP privado).",
+     "Os e-mails que você envia ao desenvolvedor ficam na caixa de entrada dele no Naver, que só pode ser aberta com login."
     ],
     "bullets": []
    },
@@ -291,7 +292,7 @@
     "title": "Mudanças nesta política",
     "paragraphs": [
      "Se esta política mudar, esta página mostrará o que mudou e a nova data de vigência.",
-     "2026-12-28: Foi incluído como o desenvolvedor trata os e-mails que os usuários enviam. Ele já recebia esses e-mails, mas eles faltavam nesta política. Em “Vias de reclamação”, foi retirada a Procuradoria-Geral, que não existe mais, e a autoridade do Reino Unido agora aparece com o nome atual. Os dados que o app usa não mudaram. A data de vigência anterior era 2026-12-19.",
+     "2026-12-28: Foi incluído como o desenvolvedor trata os e-mails que os usuários enviam. Ele já recebia esses e-mails, mas eles faltavam nesta política. Em “Vias de reclamação”, foi retirada a Procuradoria-Geral da Coreia, que não existe mais, e a autoridade do Reino Unido agora aparece com o nome atual. Os dados que o app usa não mudaram. A data de vigência anterior era 2026-12-19.",
      "2026-12-19: Em “Informações tratadas”, incluímos o registro de pedidos de avaliação. A data de vigência anterior era 2026-10-06.",
      "2026-10-06: Em “Finalidade do tratamento”, “Informações tratadas”, “Período de retenção”, “Tratamento por prestadores de serviço”, “Exclusão das informações” e “Medidas de segurança”, incluímos a sincronização da estante com o iCloud e como apagar a cópia no iCloud. A data de vigência anterior era 2026-10-03.",
      "2026-10-03: Em “Informações tratadas”, incluímos o idioma de leitura de cada documento e a velocidade de cada idioma, e em “Medidas de segurança”, a nova leitura de páginas danificadas de um PDF com o reconhecimento de texto deste iPhone. A data de vigência anterior era 2026-09-30.",

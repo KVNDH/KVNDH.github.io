@@ -277,7 +277,7 @@
    {
     "title": "Information processed",
     "paragraphs": [
-     "The developer collects no personal information through the app. If you email the developer, the developer receives your name, your email address and what you write in the email. The data the app uses is listed below. All of it is kept in the app's storage on your device, and the developer does not receive it. The app does not receive contacts, location, photos, heart rate or Health app data.",
+     "The developer collects no personal information through the app. If you email the developer, the developer receives your name, your email address and what you write in the email. The developer needs this information to answer you, so the developer processes it without asking for your consent, as Article 15(1)4 of Korea's Personal Information Protection Act allows. The data the app uses is listed below. All of it is kept in the app's storage on your device, and the developer does not receive it. The app does not receive contacts, location, photos, heart rate or Health app data.",
      "Information that AdMob may collect when showing ads is listed in section 9."
     ],
     "bullets": [
@@ -318,8 +318,8 @@
    {
     "title": "Outsourcing of processing",
     "paragraphs": [
-     "The developer does not outsource the processing of personal information. Apple processes payment for Pro and restoring it through the App Store, and payment information is governed by Apple's privacy policy. The developer does not receive your payment method or Apple Account details.",
-     "An email you send reaches the developer's Naver mailbox through the mail service you use."
+     "The developer does not outsource the processing of personal information. Apple processes payment for Pro and restoring it through the App Store, and payment information is governed by Apple's privacy policy. The developer receives no information about your payment method or Apple Account.",
+     "An email you send to the developer reaches the developer's Naver mailbox through the mail service you use."
     ],
     "bullets": []
    },
@@ -333,7 +333,7 @@
    {
     "title": "Rights of users and legal guardians, and how to exercise them",
     "paragraphs": [
-     "If you have emailed the developer, you can ask to access, correct or delete the personal information in that email by writing to the address below. Apart from that, the developer holds no personal information about you. If you have questions, email us at the same address.",
+     "If you have emailed the developer, you can ask to access, correct or delete the personal information in that email, or ask the developer to stop processing it, by writing to the address below. Your legal guardian or someone you authorize can also ask at the same address. Apart from the emails you send, the developer holds no personal information about you. If you have questions, email us at the same address.",
      "You can ask Google to give you access to, or delete, information collected by AdMob (policies.google.com/privacy). To refuse use of the advertising identifier, follow section 9. Payment information is held by Apple and is covered by Apple's privacy policy (apple.com/legal/privacy)."
     ],
     "bullets": []
@@ -343,7 +343,8 @@
     "paragraphs": [
      "What the app uses sits as files in the app's storage on your device. The developer runs no server, and the app does not use iCloud sync. These files can be included in iCloud or Mac backups you turn on.",
      "Motion values are received only while a workout with Count jumps on, or a chain that contains one, is running, including Get ready and rest, and receiving stops when it is paused or ends. AirPods motion is received only if you allow Motion & Fitness. The motion of the iPhone or iPad itself is a value iOS does not ask permission for. The iPhone and iPad app asks for two permissions, Motion & Fitness and tracking (ATT). The Apple Watch app asks for one Health permission, to write finished workouts to the Health app, and does not ask to read Health data. The app does not ask for location, camera, microphone, photos, contacts or notifications.",
-     "While a Count jumps workout is running or paused, the proximity sensor is on to prevent screen touches in a pocket, and its values are not stored. To choose the message that says which device is counting, the app reads the kind of audio output in use. When it decides whether to ask for Motion & Fitness permission, it reads this value too and also checks whether earphones with motion sensors are connected. Neither is stored."
+     "While a Count jumps workout is running or paused, the proximity sensor is on to prevent screen touches in a pocket, and its values are not stored. To choose the message that says which device is counting, the app reads the kind of audio output in use. When it decides whether to ask for Motion & Fitness permission, it reads this value too and also checks whether earphones with motion sensors are connected. Neither is stored.",
+     "Emails you send to the developer are kept in the developer's Naver mailbox, which can only be opened by signing in."
     ],
     "bullets": []
    },
@@ -399,7 +400,7 @@
     "title": "Changes to this policy",
     "paragraphs": [
      "If this policy changes, this page will show what changed and the new effective date.",
-     "2026-12-28: Added how the developer handles the emails that users send. The developer had been receiving these emails, but they were missing from this policy. In Remedies for privacy concerns, the Supreme Prosecutors' Office, which no longer exists, was removed, and the UK authority now appears under its current name. The data the app uses has not changed. The previous effective date was 2026-12-26.",
+     "2026-12-28: Added how the developer handles the emails that users send. The developer had been receiving these emails, but they were missing from this policy. In Remedies for privacy concerns, Korea's Supreme Prosecutors' Office, which no longer exists, was removed, and the UK authority now appears under its current name. The data the app uses has not changed. The previous effective date was 2026-12-26.",
      "2026-12-26: Updated for version 1.1.4. Exercise names for each round were added to Information processed, and the order and conditions in which the ad consent form and the tracking prompt appear were updated. iPad motion, which had been missing, was added to Purpose of processing and Security measures. Explanations of when motion values are received in a chain, personalized ads when tracking is allowed, and workouts that stay in the Health app after the app is deleted were also added. Purpose of processing now also says that Health access must be allowed for the timer and haptics to continue with your wrist down. What the developer collects or provides to third parties has not changed. The previous effective date was 2026-12-23.",
      "2026-12-23: Updated for version 1.1.3. The chosen example workout and the number of times the two-bounces button was shown were added to Information processed, along with two values that had been missing: how many times Lifetime work time has been cleared and the seconds added from each workout started on Apple Watch. What the app checks when deciding whether to ask for permission was added to Security measures. What the developer collects or provides to third parties has not changed. The previous effective date was 2026-12-18."
     ],

@@ -262,7 +262,7 @@
    {
     "title": "Informações tratadas",
     "paragraphs": [
-     "O desenvolvedor não coleta informações pessoais por meio do app. Se você enviar um e-mail ao desenvolvedor, ele recebe o seu nome, o seu endereço de e-mail e o que você escrever no e-mail. O app trabalha com os dados abaixo, e o desenvolvedor não recebe nenhum deles.",
+     "O desenvolvedor não coleta informações pessoais por meio do app. Se você enviar um e-mail ao desenvolvedor, ele recebe o seu nome, o seu endereço de e-mail e o que você escrever no e-mail. Essas informações são necessárias para responder a você, por isso ele as trata sem pedir o seu consentimento, conforme o artigo 15, parágrafo 1, item 4, da Lei de Proteção de Informações Pessoais da Coreia. O app trabalha com os dados abaixo, e o desenvolvedor não recebe nenhum deles.",
      "O app pede separadamente o acesso total aos calendários e o acesso aos lembretes. O iOS e o watchOS não têm uma permissão separada só para ler os calendários, por isso o app pede o acesso total, mas ele apenas lê os calendários e os lembretes e não os altera. Para que o tempo restante fique correto, os widgets, a complicação e o app em segundo plano leem os calendários e os lembretes também quando o app não está aberto. Se você desativar o acesso tanto aos calendários quanto aos lembretes, eles deixam de ser lidos. No Apple Watch, porém, a complicação pode continuar mostrando os últimos eventos e tarefas lidos até você abrir o app de novo ou ele ser executado em segundo plano.",
      "Quando a lei exige a verificação da idade, o app do iPhone verifica, ao ser aberto, apenas a faixa etária, com um recurso oferecido pela Apple, e o resultado não é guardado nem fornecido a ninguém."
     ],
@@ -316,7 +316,7 @@
    {
     "title": "Direitos dos usuários e de representantes legais",
     "paragraphs": [
-     "Se você enviou um e-mail ao desenvolvedor, pode pedir o acesso às informações pessoais desse e-mail, a correção ou a exclusão delas escrevendo para o endereço abaixo. Fora isso, o desenvolvedor não guarda informações pessoais suas. Você pode desativar o acesso aos calendários e aos lembretes quando quiser nos ajustes do aparelho. Em caso de dúvida, escreva para o mesmo endereço."
+     "Se você enviou um e-mail ao desenvolvedor, pode pedir o acesso às informações pessoais desse e-mail, a correção ou a exclusão delas ou a suspensão do tratamento escrevendo para o endereço abaixo. Seu representante legal ou alguém autorizado por você também pode fazer o pedido no mesmo endereço. Fora esse e-mail, o desenvolvedor não guarda informações pessoais suas. Você pode desativar o acesso aos calendários e aos lembretes quando quiser nos ajustes do aparelho. Em caso de dúvida, escreva para o mesmo endereço."
     ],
     "bullets": []
    },
@@ -324,7 +324,8 @@
     "title": "Medidas de segurança",
     "paragraphs": [
      "O que o app guarda fica nas Chaves do aparelho e é lido pelo app e pelos widgets. Outros apps não conseguem ler esses dados. O que está nas Chaves não é sincronizado pelas Chaves do iCloud e, mesmo que seja incluído em um backup do aparelho, não pode ser usado em outro aparelho. O iOS e o watchOS também guardam duas coisas no aparelho: as telas dos widgets e da complicação preparadas para um dia e os últimos ajustes trocados entre os dois aparelhos. Essas telas contêm títulos e horários dos eventos e são substituídas quando atualizadas. Os ajustes trocados incluem os nomes dos calendários e das listas e os nomes das contas, e podem fazer parte dos backups que você ativou no aparelho. O desenvolvedor não tem servidor.",
-     "Entre o iPhone e o Apple Watch passam só ajustes. São os nomes dos calendários e das listas de lembretes que você ativou ou desativou, os nomes das contas deles, se os títulos dos eventos são mostrados, o formato da hora, os valores que distinguem os eventos e as tarefas que você pulou, os horários de fim deles, quando cada ajuste foi alterado e quando foi enviado. O valor que distingue um evento ou uma tarefa é o título e o horário convertidos em uma forma ilegível (um hash). Eventos e tarefas não são enviados: cada aparelho lê os calendários e os lembretes que estão nele."
+     "Entre o iPhone e o Apple Watch passam só ajustes. São os nomes dos calendários e das listas de lembretes que você ativou ou desativou, os nomes das contas deles, se os títulos dos eventos são mostrados, o formato da hora, os valores que distinguem os eventos e as tarefas que você pulou, os horários de fim deles, quando cada ajuste foi alterado e quando foi enviado. O valor que distingue um evento ou uma tarefa é o título e o horário convertidos em uma forma ilegível (um hash). Eventos e tarefas não são enviados: cada aparelho lê os calendários e os lembretes que estão nele.",
+     "Os e-mails que você envia ao desenvolvedor ficam na caixa de entrada dele no Naver, que só pode ser aberta com login."
     ],
     "bullets": []
    },

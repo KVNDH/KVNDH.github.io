@@ -177,7 +177,7 @@
    {
     "title": "Informações tratadas",
     "paragraphs": [
-     "O desenvolvedor não coleta informações pessoais por meio do app. Se você enviar um e-mail ao desenvolvedor, ele recebe o seu nome, o seu endereço de e-mail e o que você escrever no e-mail. O app usa os dados de baixo, todos guardados no armazenamento do app no seu aparelho. O desenvolvedor não recebe esses dados."
+     "O desenvolvedor não coleta informações pessoais por meio do app. Se você enviar um e-mail ao desenvolvedor, ele recebe o seu nome, o seu endereço de e-mail e o que você escrever no e-mail. Essas informações são necessárias para responder a você, por isso ele as trata sem pedir o seu consentimento, conforme o artigo 15, parágrafo 1, item 4, da Lei de Proteção de Informações Pessoais da Coreia. O app usa os dados de baixo, todos guardados no armazenamento do app no seu aparelho. O desenvolvedor não recebe esses dados."
     ],
     "bullets": [
      "Configurações dos dados e Minhas predefinições: usadas para continuar na próxima vez de onde você parou",
@@ -205,7 +205,7 @@
    {
     "title": "Tratamento por prestadores de serviço",
     "paragraphs": [
-     "O tratamento de informações pessoais não é terceirizado. A Apple processa o pagamento do Dice Master Pro pela App Store, e os dados de pagamento seguem a política de privacidade da Apple. O desenvolvedor não recebe formas de pagamento nem dados da Conta Apple.",
+     "O tratamento de informações pessoais não é terceirizado. A Apple processa o pagamento do Dice Master Pro pela App Store, e os dados de pagamento seguem a política de privacidade da Apple. O desenvolvedor não recebe dados do meio de pagamento nem da Conta Apple.",
      "Um e-mail que você envia ao desenvolvedor chega à caixa de entrada dele no Naver pelo serviço de e-mail que você usa."
     ],
     "bullets": []
@@ -220,14 +220,15 @@
    {
     "title": "Seus direitos e como exercê-los",
     "paragraphs": [
-     "Se você enviou um e-mail ao desenvolvedor, pode pedir o acesso às informações pessoais desse e-mail, a correção ou a exclusão delas escrevendo para o endereço abaixo. Fora isso, o desenvolvedor não guarda informações pessoais suas. Em caso de dúvida, escreva para o mesmo endereço."
+     "Se você enviou um e-mail ao desenvolvedor, pode pedir o acesso às informações pessoais desse e-mail, a correção ou a exclusão delas ou a suspensão do tratamento escrevendo para o endereço abaixo. Seu representante legal ou alguém autorizado por você também pode fazer o pedido no mesmo endereço. Fora esse e-mail, o desenvolvedor não guarda informações pessoais suas. Em caso de dúvida, escreva para o mesmo endereço."
     ],
     "bullets": []
    },
    {
     "title": "Medidas de segurança",
     "paragraphs": [
-     "O app não pede acesso a fotos, localização, contatos, câmera nem microfone. A permissão de Rede Local é usada só para encontrar aparelhos por perto e se conectar a eles no Rolar juntos, e as conexões da sala são sempre criptografadas. Agitar para rolar lê o acelerômetro do aparelho apenas para perceber o movimento, e não guarda essas leituras. “Avaliar o app”, em Config. do app, abre a página de avaliações da App Store quando você toca nele. A Apple processa as notas e avaliações que você deixa na App Store."
+     "O app não pede acesso a fotos, localização, contatos, câmera nem microfone. A permissão de Rede Local é usada só para encontrar aparelhos por perto e se conectar a eles no Rolar juntos, e as conexões da sala são sempre criptografadas. Agitar para rolar lê o acelerômetro do aparelho apenas para perceber o movimento, e não guarda essas leituras. “Avaliar o app”, em Config. do app, abre a página de avaliações da App Store quando você toca nele. A Apple processa as notas e avaliações que você deixa na App Store.",
+     "Os e-mails que você envia ao desenvolvedor ficam na caixa de entrada dele no Naver, que só pode ser aberta com login."
     ],
     "bullets": []
    },
@@ -274,7 +275,7 @@
     "title": "Mudanças nesta política",
     "paragraphs": [
      "Se esta política mudar, esta página trará as mudanças e a nova data de vigência.",
-     "2026-12-28: Foi incluído como o desenvolvedor trata os e-mails que os usuários enviam. Ele já recebia esses e-mails, mas eles faltavam nesta política. Em “Vias de reclamação”, foi retirada a Procuradoria-Geral, que não existe mais, e a autoridade do Reino Unido agora aparece com o nome atual. Os dados que o app usa não mudaram. A data de vigência anterior era 2026-12-22.",
+     "2026-12-28: Foi incluído como o desenvolvedor trata os e-mails que os usuários enviam. Ele já recebia esses e-mails, mas eles faltavam nesta política. Em “Vias de reclamação”, foi retirada a Procuradoria-Geral da Coreia, que não existe mais, e a autoridade do Reino Unido agora aparece com o nome atual. Os dados que o app usa não mudaram. A data de vigência anterior era 2026-12-22.",
      "2026-12-22: O registro de pedidos de avaliação foi incluído em “Informações tratadas” e “Exclusão das informações”. Desses dados, o número de dias em que o app foi usado, o último dia de uso, o número de rolagens e o momento do último pedido de avaliação já eram guardados pelo app no aparelho antes da versão 1.2.7, e a versão do app no último pedido é guardada a partir da 1.2.7. Em “Medidas de segurança” foi incluída a página de avaliações da App Store que “Avaliar o app” abre na versão 1.2.7. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-10-29."
     ],
     "bullets": []

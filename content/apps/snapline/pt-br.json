@@ -205,7 +205,7 @@
    {
     "title": "Informações tratadas",
     "paragraphs": [
-     "O desenvolvedor não coleta informações pessoais por meio do app. Se você enviar um e-mail ao desenvolvedor, ele recebe o seu nome, o seu endereço de e-mail e o que você escrever no e-mail. O app trabalha com os dados abaixo, todos guardados no armazenamento do app no seu aparelho. O desenvolvedor não recebe nenhum deles."
+     "O desenvolvedor não coleta informações pessoais por meio do app. Se você enviar um e-mail ao desenvolvedor, ele recebe o seu nome, o seu endereço de e-mail e o que você escrever no e-mail. Essas informações são necessárias para responder a você, por isso ele as trata sem pedir o seu consentimento, conforme o artigo 15, parágrafo 1, item 4, da Lei de Proteção de Informações Pessoais da Coreia. O app trabalha com os dados abaixo, todos guardados no armazenamento do app no seu aparelho. O desenvolvedor não recebe nenhum deles."
     ],
     "bullets": [
      "Projetos recentes (suas edições, uma cópia da foto original, uma miniatura): usados para reabrir o trabalho",
@@ -231,7 +231,7 @@
    {
     "title": "Tratamento por prestadores de serviço",
     "paragraphs": [
-     "O tratamento de informações pessoais não é terceirizado. A Apple processa o pagamento do SnapLine Pro pela App Store, e os dados de pagamento seguem a política de privacidade da Apple. O desenvolvedor nunca recebe a forma de pagamento nem os dados da Conta Apple.",
+     "O tratamento de informações pessoais não é terceirizado. A Apple processa o pagamento do SnapLine Pro pela App Store, e os dados de pagamento seguem a política de privacidade da Apple. O desenvolvedor não recebe dados do meio de pagamento nem da Conta Apple.",
      "Um e-mail que você envia ao desenvolvedor chega à caixa de entrada dele no Naver pelo serviço de e-mail que você usa."
     ],
     "bullets": []
@@ -246,14 +246,15 @@
    {
     "title": "Direitos dos usuários e de representantes legais",
     "paragraphs": [
-     "Se você enviou um e-mail ao desenvolvedor, pode pedir o acesso às informações pessoais desse e-mail, a correção ou a exclusão delas escrevendo para o endereço abaixo. Fora isso, o desenvolvedor não guarda informações pessoais suas. Em caso de dúvida, escreva para o mesmo endereço."
+     "Se você enviou um e-mail ao desenvolvedor, pode pedir o acesso às informações pessoais desse e-mail, a correção ou a exclusão delas ou a suspensão do tratamento escrevendo para o endereço abaixo. Seu representante legal ou alguém autorizado por você também pode fazer o pedido no mesmo endereço. Fora esse e-mail, o desenvolvedor não guarda informações pessoais suas. Em caso de dúvida, escreva para o mesmo endereço."
     ],
     "bullets": []
    },
    {
     "title": "Medidas de segurança",
     "paragraphs": [
-     "O app só recebe as fotos que você escolhe no seletor de fotos do iOS. Para salvar uma foto editada ele usa a permissão de adicionar fotos e nunca pede permissão para ler a sua fototeca."
+     "O app só recebe as fotos que você escolhe no seletor de fotos do iOS. Para salvar uma foto editada ele usa só a permissão de adicionar fotos e não pede permissão para ler a sua fototeca.",
+     "Os e-mails que você envia ao desenvolvedor ficam na caixa de entrada dele no Naver, que só pode ser aberta com login."
     ],
     "bullets": []
    },
@@ -300,7 +301,7 @@
     "title": "Mudanças nesta política",
     "paragraphs": [
      "Se esta política mudar, esta página mostrará o que mudou e a nova data de vigência.",
-     "2026-12-28: Foi incluído como o desenvolvedor trata os e-mails que os usuários enviam. Ele já recebia esses e-mails, mas eles faltavam nesta política. Em “Vias de reclamação”, foi retirada a Procuradoria-Geral, que não existe mais, e a autoridade do Reino Unido agora aparece com o nome atual. Os dados que o app usa não mudaram. A data de vigência anterior era 2026-09-19."
+     "2026-12-28: Foi incluído como o desenvolvedor trata os e-mails que os usuários enviam. Ele já recebia esses e-mails, mas eles faltavam nesta política. Em “Vias de reclamação”, foi retirada a Procuradoria-Geral da Coreia, que não existe mais, e a autoridade do Reino Unido agora aparece com o nome atual. Os dados que o app usa não mudaram. A data de vigência anterior era 2026-09-19."
     ],
     "bullets": []
    }

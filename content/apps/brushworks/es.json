@@ -189,7 +189,7 @@
    {
     "title": "Información que se trata",
     "paragraphs": [
-     "El desarrollador no recoge información personal a través de la app. Si le escribes un correo, recibe tu nombre, tu dirección de correo y lo que cuentes en él. La app trabaja con los datos que se indican abajo, todos guardados en el almacenamiento de la app dentro de tu dispositivo. El desarrollador no recibe ninguno de ellos."
+     "El desarrollador no recoge información personal a través de la app. Si le escribes un correo, recibe tu nombre, tu dirección de correo y lo que cuentes en él. Necesita esta información para responderte, así que la trata sin pedirte el consentimiento, conforme al artículo 15, apartado 1, número 4, de la Ley de Protección de Información Personal de Corea. La app trabaja con los datos que se indican abajo, todos guardados en el almacenamiento de la app dentro de tu dispositivo. El desarrollador no recibe ninguno de ellos."
     ],
     "bullets": [
      "Copia de la foto elegida: sirve para volver a abrir tu cuadro",
@@ -229,14 +229,15 @@
    {
     "title": "Derechos de la persona interesada y de su representante legal",
     "paragraphs": [
-     "Si has enviado un correo al desarrollador, puedes pedir el acceso a la información personal de ese correo, su rectificación o su supresión escribiendo a la dirección de abajo. Aparte de eso, el desarrollador no conserva información personal sobre ti. Si tienes dudas, escribe a la misma dirección."
+     "Si has enviado un correo al desarrollador, puedes pedir el acceso a la información personal de ese correo, su rectificación, su supresión o la suspensión de su tratamiento escribiendo a la dirección de abajo. También puede pedirlo en la misma dirección tu representante legal o una persona autorizada por ti. Aparte de ese correo, el desarrollador no conserva información personal sobre ti. Si tienes dudas, escribe a la misma dirección."
     ],
     "bullets": []
    },
    {
     "title": "Medidas de seguridad",
     "paragraphs": [
-     "El selector de fotos de iOS entrega a la app solo la foto que eliges. Para guardar un cuadro terminado, la app usa únicamente el permiso de añadir fotos y no aparece ninguna solicitud de acceso a toda la fototeca. «Valorar BrushWorks», en los ajustes de la app, abre la página de reseñas del App Store cuando lo tocas. Apple gestiona las valoraciones y reseñas que dejas en el App Store."
+     "El selector de fotos de iOS entrega a la app solo la foto que eliges. Para guardar un cuadro terminado, la app usa únicamente el permiso de añadir fotos y no aparece ninguna solicitud de acceso a toda la fototeca. «Valorar BrushWorks», en los ajustes de la app, abre la página de reseñas del App Store cuando lo tocas. Apple gestiona las valoraciones y reseñas que dejas en el App Store.",
+     "Los correos que envías al desarrollador se guardan en su buzón de Naver, que solo se puede abrir iniciando sesión."
     ],
     "bullets": []
    },
@@ -283,7 +284,7 @@
     "title": "Cambios en esta política",
     "paragraphs": [
      "Si esta política cambia, se publicarán en esta página los cambios y la nueva fecha de entrada en vigor.",
-     "2026-12-28: Se añadió cómo trata el desarrollador los correos que le envían quienes usan la app. Ya recibía esos correos, pero faltaban en esta política. En «Vías de reclamación» se quitó la Fiscalía Suprema, que ya no existe, y la autoridad del Reino Unido figura ahora con su nombre actual. Los datos que usa la app no han cambiado. La fecha de entrada en vigor anterior era el 2026-12-22.",
+     "2026-12-28: Se añadió cómo trata el desarrollador los correos que le envían quienes usan la app. Ya recibía esos correos, pero faltaban en esta política. En «Vías de reclamación» se quitó la Fiscalía Suprema de Corea, que ya no existe, y la autoridad del Reino Unido figura ahora con su nombre actual. Los datos que usa la app no han cambiado. La fecha de entrada en vigor anterior era el 2026-12-22.",
      "2026-12-22: Por las solicitudes de reseña y «Valorar BrushWorks» de la versión 1.0.7, se añadió el registro de solicitudes de reseña a «Información que se trata» y «Procedimiento de destrucción», y la página de reseñas del App Store a «Medidas de seguridad». Lo que el desarrollador recoge o facilita a terceros no ha cambiado. La fecha de entrada en vigor anterior era el 2026-09-19."
     ],
     "bullets": []

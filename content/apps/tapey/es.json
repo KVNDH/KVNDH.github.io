@@ -205,7 +205,7 @@
    {
     "title": "Información que se trata",
     "paragraphs": [
-     "El desarrollador no recoge información personal a través de la app. Si le escribes un correo, recibe tu nombre, tu dirección de correo y lo que cuentes en él. Los datos que usa la app son los de abajo. Todos se guardan en el almacenamiento de la app en tu dispositivo. Si actualizas desde una versión anterior a la 2.0.0, la app lee una sola vez, al abrirse por primera vez, el trabajo y los ajustes que la versión anterior guardó en el dispositivo y los pasa a la nueva ubicación. Los datos anteriores se quedan donde estaban. El desarrollador no recibe ninguno de estos datos.",
+     "El desarrollador no recoge información personal a través de la app. Si le escribes un correo, recibe tu nombre, tu dirección de correo y lo que cuentes en él. Necesita esta información para responderte, así que la trata sin pedirte el consentimiento, conforme al artículo 15, apartado 1, número 4, de la Ley de Protección de Información Personal de Corea. Los datos que usa la app son los de abajo. Todos se guardan en el almacenamiento de la app en tu dispositivo. Si actualizas desde una versión anterior a la 2.0.0, la app lee una sola vez, al abrirse por primera vez, el trabajo y los ajustes que la versión anterior guardó en el dispositivo y los pasa a la nueva ubicación. Los datos anteriores se quedan donde estaban. El desarrollador no recibe ninguno de estos datos.",
      "La información que AdMob puede recoger al mostrar anuncios figura en el apartado 9."
     ],
     "bullets": [
@@ -227,20 +227,20 @@
    {
     "title": "Comunicación a terceros",
     "paragraphs": [
-     "El desarrollador no comunica a terceros la información personal de quienes usan la app. Ahora bien, cuando se carga y se muestra un anuncio, el SDK de Google Mobile Ads incluido en la app envía a Google directamente la información del apartado 9, del modo siguiente."
+     "El desarrollador no comunica a terceros la información personal de quienes usan la app. Ahora bien, el SDK de Google Mobile Ads y el SDK de Google User Messaging Platform incluidos en la app envían a Google directamente la información del apartado 9, del modo siguiente."
     ],
     "bullets": [
      "Destinatario: Google LLC (Estados Unidos), AdMob",
-     "Finalidad: mostrar anuncios y medir su rendimiento",
+     "Finalidad: comprobar el consentimiento de anuncios, mostrar anuncios y medir su rendimiento",
      "Información: la información del dispositivo y los registros de interacción con anuncios del apartado 9",
-     "Cuándo y cómo: se envía por internet cuando se carga y se muestra un anuncio. Un anuncio puede cargarse por adelantado, antes de que toques guardar",
+     "Cuándo y cómo: se envía por internet cuando se comprueba el consentimiento y cuando se carga y se muestra un anuncio. Un anuncio puede cargarse por adelantado, antes de que toques guardar",
      "Conservación: la indicada en la Política de Privacidad de Google"
     ]
    },
    {
     "title": "Encargo del tratamiento",
     "paragraphs": [
-     "El desarrollador no encarga a terceros el tratamiento de información personal. Apple procesa el pago de Tapey Pro a través del App Store, y los datos de pago se rigen por la política de privacidad de Apple. El desarrollador no recibe tu forma de pago ni los datos de tu cuenta de Apple.",
+     "El desarrollador no encarga a terceros el tratamiento de información personal. Apple procesa el pago de Tapey Pro a través del App Store, y los datos de pago se rigen por la política de privacidad de Apple. El desarrollador no recibe datos del medio de pago ni de la cuenta de Apple.",
      "Un correo que envíes al desarrollador llega a su buzón de Naver a través del servicio de correo que uses."
     ],
     "bullets": []
@@ -255,7 +255,7 @@
    {
     "title": "Derechos de los usuarios y de sus representantes legales, y cómo ejercerlos",
     "paragraphs": [
-     "Si has enviado un correo al desarrollador, puedes pedir el acceso a la información personal de ese correo, su rectificación o su supresión escribiendo a la dirección de abajo. Aparte de eso, el desarrollador no conserva información personal sobre ti. Si tienes dudas, escribe a la misma dirección.",
+     "Si has enviado un correo al desarrollador, puedes pedir el acceso a la información personal de ese correo, su rectificación, su supresión o la suspensión de su tratamiento escribiendo a la dirección de abajo. También puede pedirlo en la misma dirección tu representante legal o una persona autorizada por ti. Aparte de ese correo, el desarrollador no conserva información personal sobre ti. Si tienes dudas, escribe a la misma dirección.",
      "Puedes pedir a Google acceso a la información recogida por AdMob o su supresión (policies.google.com/privacy). Para rechazar el uso del identificador de publicidad, sigue el apartado 9. Los datos de pago están en manos de Apple y se rigen por la política de privacidad de Apple (apple.com/legal/privacy)."
     ],
     "bullets": []
@@ -263,14 +263,15 @@
    {
     "title": "Medidas de seguridad",
     "paragraphs": [
-     "A la app solo llegan las fotos que eliges en el selector de fotos o de archivos de iOS, que arrastras a la app o que haces con Hacer foto. iOS pide acceso a la cámara la primera vez que tocas Hacer foto. Si no lo permites, puedes seguir añadiendo fotos de las otras formas. Una foto que haces se guarda como copia en el almacenamiento de la app, igual que las fotos que eliges, y solo se usa para el trabajo de tu fondo. Solo va también a la app Fotos si activas Guardar también las fotos en Fotos en Ajustes. Este ajuste está desactivado al principio, y al activarlo iOS pide el permiso de añadir fotos. El desarrollador no recibe las fotos que haces. La app no pide permiso para leer tu fototeca. Para llevar a la app Fotos un fondo terminado o una foto que haces, la app usa únicamente el permiso de añadir fotos. Al tocar Fecha de la foto en una nota, la app lee en el dispositivo la fecha de captura guardada en la foto elegida y la escribe como texto de la nota. No usa otra información de la foto, como la ubicación, y el desarrollador no recibe esa fecha. Guardar también para la pantalla de inicio usa el mismo permiso de añadir fotos para llevar a la app Fotos otro fondo, sin las fotos."
+     "A la app solo llegan las fotos que eliges en el selector de fotos o de archivos de iOS, que arrastras a la app o que haces con Hacer foto. iOS pide acceso a la cámara la primera vez que tocas Hacer foto. Si no lo permites, puedes seguir añadiendo fotos de las otras formas. Una foto que haces se guarda como copia en el almacenamiento de la app, igual que las fotos que eliges, y solo se usa para el trabajo de tu fondo. Solo va también a la app Fotos si activas Guardar también las fotos en Fotos en Ajustes. Este ajuste está desactivado al principio, y al activarlo iOS pide el permiso de añadir fotos. El desarrollador no recibe las fotos que haces. La app no pide permiso para leer tu fototeca. Para llevar a la app Fotos un fondo terminado o una foto que haces, la app usa únicamente el permiso de añadir fotos. Al tocar Fecha de la foto en una nota, la app lee en el dispositivo la fecha de captura guardada en la foto elegida y la escribe como texto de la nota. No usa otra información de la foto, como la ubicación, y el desarrollador no recibe esa fecha. Guardar también para la pantalla de inicio usa el mismo permiso de añadir fotos para llevar a la app Fotos otro fondo, sin las fotos.",
+     "Los correos que envías al desarrollador se guardan en su buzón de Naver, que solo se puede abrir iniciando sesión."
     ],
     "bullets": []
    },
    {
     "title": "Recogida automática y cómo rechazarla",
     "paragraphs": [
-     "La app no usa cookies ni herramientas de analítica. Para la publicidad incluye el SDK de Google Mobile Ads (AdMob), que puede recoger la información de abajo cuando carga y muestra anuncios.",
+     "La app no usa cookies ni herramientas de analítica. Para la publicidad incluye el SDK de Google Mobile Ads (AdMob) y el SDK de Google User Messaging Platform, que pueden recoger la información de abajo cuando comprueban el consentimiento y cargan y muestran anuncios.",
      "En un dispositivo recién instalado, la app prepara los anuncios solo después de que pegues la primera foto en la pared, y lo que guardes antes no lleva anuncios. Una vez que un dispositivo ha preparado los anuncios, la app lo hace cada vez que se abre. Cuando la app prepara los anuncios, iOS muestra el aviso de transparencia del rastreo (ATT) si aún no lo has respondido. No aparece al guardar. Si no permites el rastreo, AdMob no recibe el identificador de publicidad (IDFA), y los anuncios siguen apareciendo. Puedes cambiarlo en Ajustes > Privacidad y seguridad > Rastreo.",
      "Desde la versión 2.2.1, cuando los anuncios están preparados y hay alguna foto en la pared, la app carga por adelantado, antes de que toques guardar, el anuncio a pantalla completa del siguiente guardado. También lo carga cuando cierras la pantalla que aparece después de guardar y vuelves a editar, y un anuncio cargado hace más de 50 minutos se descarta y se carga de nuevo. Por eso la información de abajo puede enviarse a Google con una solicitud de anuncio aunque no guardes. Los anuncios siguen apareciendo solo al guardar.",
      "En las regiones donde hace falta consentimiento de anuncios, como el Espacio Económico Europeo, primero aparece el formulario de consentimiento de Google. Si el resultado es que no se pueden solicitar anuncios, tampoco aparece el aviso de rastreo. Allí puedes cambiar tus opciones en Preferencias de anuncios, abajo en la pantalla de inicio.",
@@ -279,7 +280,7 @@
     "bullets": [
      "Identificadores del dispositivo, y el identificador de publicidad (IDFA) si permites el rastreo",
      "Ubicación aproximada estimada a partir de tu dirección IP",
-     "Registros de interacción con los anuncios, como impresiones y toques",
+     "Registros de interacción con los anuncios, como impresiones y toques, y registros de uso de la app",
      "Información de rendimiento, fallos y diagnóstico de la app"
     ]
    },
@@ -319,7 +320,7 @@
     "title": "Cambios en esta política",
     "paragraphs": [
      "Si esta política cambia, en esta página aparecerá qué ha cambiado y la nueva fecha de entrada en vigor.",
-     "2026-12-28: se añadió cómo trata el desarrollador los correos que le envían quienes usan la app. Ya recibía esos correos, pero faltaban en esta política. En «Vías de reclamación en materia de privacidad» se quitó la Fiscalía Suprema, que ya no existe, y la autoridad del Reino Unido figura ahora con su nombre actual. Los datos que usa la app no han cambiado. La fecha de entrada en vigor anterior era el 2026-11-24.",
+     "2026-12-28: se añadió cómo trata el desarrollador los correos que le envían quienes usan la app. Ya recibía esos correos, pero faltaban en esta política. En «Comunicación a terceros» y «Recogida automática y cómo rechazarla» se añadió el SDK de Google User Messaging Platform, que faltaba. En «Recogida automática y cómo rechazarla» se añadieron además los registros de uso de la app, que también faltaban. En «Vías de reclamación en materia de privacidad» se quitó la Fiscalía Suprema de Corea, que ya no existe, y la autoridad del Reino Unido figura ahora con su nombre actual. Los datos que usa la app no han cambiado. La fecha de entrada en vigor anterior era el 2026-11-24.",
      "2026-11-24: se añadió a «Comunicación a terceros» y «Recogida automática y cómo rechazarla» que la versión 2.2.1 carga por adelantado el anuncio del siguiente guardado, y a «Tratamiento y plazo de conservación» y «Destrucción de la información» que los proyectos recientes se pueden eliminar uno a uno. La fecha de entrada en vigor anterior era el 2026-11-18.",
      "2026-11-18: se añadió a «Tratamiento y plazo de conservación» y «Medidas de seguridad» que Fecha de la foto, de la versión 2.2.0, lee en el dispositivo la fecha de captura de la foto elegida, y que Guardar también para la pantalla de inicio guarda una imagen más. La fecha de entrada en vigor anterior era el 2026-10-20.",
      "2026-10-20: se añadieron a «Información que se trata», «Tratamiento y plazo de conservación» y «Medidas de seguridad» el ajuste de la versión 2.1.0 que guarda también en la app Fotos las fotos que haces, la copia del último fondo guardado que usa el atajo, y la cinta, el marco y la parte visible elegidos para cada foto. Se corrigió el momento en que un dispositivo recién instalado prepara los anuncios. La fecha de entrada en vigor anterior era el 2026-10-19.",

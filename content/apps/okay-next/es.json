@@ -262,7 +262,7 @@
    {
     "title": "Información que se trata",
     "paragraphs": [
-     "El desarrollador no recoge información personal a través de la app. Si le escribes un correo, recibe tu nombre, tu dirección de correo y lo que cuentes en él. La app trabaja con los datos que figuran abajo, y el desarrollador no recibe ninguno.",
+     "El desarrollador no recoge información personal a través de la app. Si le escribes un correo, recibe tu nombre, tu dirección de correo y lo que cuentes en él. Necesita esta información para responderte, así que la trata sin pedirte el consentimiento, conforme al artículo 15, apartado 1, número 4, de la Ley de Protección de Información Personal de Corea. La app trabaja con los datos que figuran abajo, y el desarrollador no recibe ninguno.",
      "La app pide por separado el acceso total a los calendarios y el acceso a los recordatorios. iOS y watchOS no tienen un permiso aparte para solo leer los calendarios, por eso se pide el acceso total, pero la app solo lee los calendarios y los recordatorios y no los modifica. Para que el tiempo restante sea correcto, los widgets, la complicación y la app en segundo plano leen los calendarios y los recordatorios también cuando la app no está abierta. Si desactivas el acceso tanto a los calendarios como a los recordatorios, dejan de leerse. Sin embargo, en el Apple Watch la complicación puede seguir mostrando los últimos eventos y tareas leídos hasta que vuelvas a abrir la app o esta se ejecute en segundo plano.",
      "Cuando la ley exige comprobar la edad, la app del iPhone comprueba, al abrirse, solo el rango de edad, con una función que ofrece Apple, y el resultado no se guarda ni se facilita a nadie."
     ],
@@ -316,7 +316,7 @@
    {
     "title": "Derechos de los usuarios y de sus representantes legales",
     "paragraphs": [
-     "Si has enviado un correo al desarrollador, puedes pedir el acceso a la información personal de ese correo, su rectificación o su supresión escribiendo a la dirección de abajo. Aparte de eso, el desarrollador no conserva información personal sobre ti. Puedes desactivar el acceso a los calendarios y los recordatorios cuando quieras en los ajustes del dispositivo. Si tienes dudas, escribe a la misma dirección."
+     "Si has enviado un correo al desarrollador, puedes pedir el acceso a la información personal de ese correo, su rectificación, su supresión o la suspensión de su tratamiento escribiendo a la dirección de abajo. También puede pedirlo en la misma dirección tu representante legal o una persona autorizada por ti. Aparte de ese correo, el desarrollador no conserva información personal sobre ti. Puedes desactivar el acceso a los calendarios y los recordatorios cuando quieras en los ajustes del dispositivo. Si tienes dudas, escribe a la misma dirección."
     ],
     "bullets": []
    },
@@ -324,7 +324,8 @@
     "title": "Medidas de seguridad",
     "paragraphs": [
      "Lo que guarda la app está en el llavero del dispositivo y lo leen la app y los widgets. Las demás apps no pueden leerlo. Lo que está en el llavero no se sincroniza con el llavero de iCloud y, aunque se incluya en una copia de seguridad del dispositivo, no se puede usar en otro dispositivo. iOS y watchOS también guardan dos cosas en el dispositivo: las pantallas de los widgets y la complicación preparadas para un día, y los últimos ajustes intercambiados entre los dos dispositivos. Esas pantallas contienen títulos y horas de los eventos y se sustituyen al actualizarse. Los ajustes intercambiados incluyen los nombres de los calendarios y las listas y los nombres de las cuentas, y pueden formar parte de las copias de seguridad del dispositivo que tengas activadas. El desarrollador no tiene servidor.",
-     "Entre el iPhone y el Apple Watch solo pasan ajustes. Son los nombres de los calendarios y las listas de recordatorios que has activado o desactivado, los nombres de sus cuentas, si se muestran los títulos de los eventos, el formato de hora, los valores que distinguen los eventos y las tareas que has omitido, sus horas de fin, cuándo se cambió cada ajuste y cuándo se envió. El valor que distingue un evento o una tarea es su título y su hora convertidos en una forma ilegible (un hash). Los eventos y las tareas no se envían: cada dispositivo lee los calendarios y los recordatorios que hay en él."
+     "Entre el iPhone y el Apple Watch solo pasan ajustes. Son los nombres de los calendarios y las listas de recordatorios que has activado o desactivado, los nombres de sus cuentas, si se muestran los títulos de los eventos, el formato de hora, los valores que distinguen los eventos y las tareas que has omitido, sus horas de fin, cuándo se cambió cada ajuste y cuándo se envió. El valor que distingue un evento o una tarea es su título y su hora convertidos en una forma ilegible (un hash). Los eventos y las tareas no se envían: cada dispositivo lee los calendarios y los recordatorios que hay en él.",
+     "Los correos que envías al desarrollador se guardan en su buzón de Naver, que solo se puede abrir iniciando sesión."
     ],
     "bullets": []
    },

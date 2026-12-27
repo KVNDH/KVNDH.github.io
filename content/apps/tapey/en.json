@@ -205,7 +205,7 @@
    {
     "title": "Information processed",
     "paragraphs": [
-     "The developer collects no personal information through the app. If you email the developer, the developer receives your name, your email address and what you write in the email. The data the app uses is listed below. All of it is kept in the app's storage on your device. If you update from a version earlier than 2.0.0, the app reads the work and settings that the earlier version stored on the device once, the first time it opens, and moves them to the new storage location. The earlier data is left in place. The developer does not receive any of this data.",
+     "The developer collects no personal information through the app. If you email the developer, the developer receives your name, your email address and what you write in the email. The developer needs this information to answer you, so the developer processes it without asking for your consent, as Article 15(1)4 of Korea's Personal Information Protection Act allows. The data the app uses is listed below. All of it is kept in the app's storage on your device. If you update from a version earlier than 2.0.0, the app reads the work and settings that the earlier version stored on the device once, the first time it opens, and moves them to the new storage location. The earlier data is left in place. The developer does not receive any of this data.",
      "Information that AdMob may collect when showing ads is listed in section 9."
     ],
     "bullets": [
@@ -227,21 +227,21 @@
    {
     "title": "Disclosure to third parties",
     "paragraphs": [
-     "The developer does not provide users' personal information to third parties. When an ad is loaded and shown, however, the Google Mobile Ads SDK built into the app sends the information in section 9 directly to Google, as follows."
+     "The developer does not provide users' personal information to third parties. However, the Google Mobile Ads SDK and Google User Messaging Platform SDK built into the app send the information in section 9 directly to Google, as follows."
     ],
     "bullets": [
      "Recipient: Google LLC (United States), AdMob",
-     "Purpose: showing ads and measuring ad performance",
+     "Purpose: checking ad consent, showing ads and measuring ad performance",
      "Information: the device information and ad interaction records listed in section 9",
-     "When and how: sent over the internet when an ad is loaded and shown. An ad may be loaded ahead of time, before you tap save",
+     "When and how: sent over the internet when ad consent is checked and when an ad is loaded and shown. An ad may be loaded ahead of time, before you tap save",
      "Retention: as set out in Google's Privacy Policy"
     ]
    },
    {
     "title": "Outsourcing of processing",
     "paragraphs": [
-     "The developer does not outsource the processing of personal information. Apple processes payment for Tapey Pro through the App Store, and payment information is governed by Apple's privacy policy. The developer does not receive your payment method or Apple Account details.",
-     "An email you send reaches the developer's Naver mailbox through the mail service you use."
+     "The developer does not outsource the processing of personal information. Apple processes payment for Tapey Pro through the App Store, and payment information is governed by Apple's privacy policy. The developer receives no information about your payment method or Apple Account.",
+     "An email you send to the developer reaches the developer's Naver mailbox through the mail service you use."
     ],
     "bullets": []
    },
@@ -255,7 +255,7 @@
    {
     "title": "Rights of users and legal guardians, and how to exercise them",
     "paragraphs": [
-     "If you have emailed the developer, you can ask to access, correct or delete the personal information in that email by writing to the address below. Apart from that, the developer holds no personal information about you. If you have questions, email us at the same address.",
+     "If you have emailed the developer, you can ask to access, correct or delete the personal information in that email, or ask the developer to stop processing it, by writing to the address below. Your legal guardian or someone you authorize can also ask at the same address. Apart from the emails you send, the developer holds no personal information about you. If you have questions, email us at the same address.",
      "You can ask Google to give you access to, or delete, information collected by AdMob (policies.google.com/privacy). To refuse use of the advertising identifier, follow section 9. Payment information is held by Apple and is covered by Apple's privacy policy (apple.com/legal/privacy)."
     ],
     "bullets": []
@@ -263,14 +263,15 @@
    {
     "title": "Security measures",
     "paragraphs": [
-     "Only photos you choose in the iOS photo picker or file picker, drag into the app, or take with Take Photo are passed to the app. iOS asks for camera access the first time you tap Take Photo. If you decline, you can still add photos the other ways. A photo you take is kept as a copy in the app's storage, like the photos you pick, and is used only for your wallpaper work. It also goes to the Photos app only if you turn on Also save shots to Photos in Settings. This setting is off at first, and iOS asks for the permission to add photos when you turn it on. The developer does not receive photos you take. The app does not ask for permission to read your photo library. When adding a finished wallpaper or a photo you take to the Photos app, the app uses only the permission to add photos. When you tap Date taken in a note, the app reads the capture date stored in the chosen photo on the device and writes it as note text. It does not use other photo information such as location, and the developer does not receive this date. Also save one for the Home Screen uses the same permission to add photos to put one more wallpaper, without the photos, in the Photos app."
+     "Only photos you choose in the iOS photo picker or file picker, drag into the app, or take with Take Photo are passed to the app. iOS asks for camera access the first time you tap Take Photo. If you decline, you can still add photos the other ways. A photo you take is kept as a copy in the app's storage, like the photos you pick, and is used only for your wallpaper work. It also goes to the Photos app only if you turn on Also save shots to Photos in Settings. This setting is off at first, and iOS asks for the permission to add photos when you turn it on. The developer does not receive photos you take. The app does not ask for permission to read your photo library. When adding a finished wallpaper or a photo you take to the Photos app, the app uses only the permission to add photos. When you tap Date taken in a note, the app reads the capture date stored in the chosen photo on the device and writes it as note text. It does not use other photo information such as location, and the developer does not receive this date. Also save one for the Home Screen uses the same permission to add photos to put one more wallpaper, without the photos, in the Photos app.",
+     "Emails you send to the developer are kept in the developer's Naver mailbox, which can only be opened by signing in."
     ],
     "bullets": []
    },
    {
     "title": "Automatic collection and how to refuse it",
     "paragraphs": [
-     "The app does not use cookies or analytics tools. It includes the Google Mobile Ads SDK (AdMob) for advertising, which may collect the information below when it loads and shows ads.",
+     "The app does not use cookies or analytics tools. It includes the Google Mobile Ads SDK (AdMob) and Google User Messaging Platform SDK for advertising, which may collect the information below when they check ad consent and load and show ads.",
      "On a newly installed device, the app gets ads ready only after you first add a photo to the wall, and saves before that have no ads. Once a device has gotten ads ready, the app does so each time it opens. When it gets ads ready, iOS shows the App Tracking Transparency (ATT) prompt if you haven't answered it yet. It is not shown when you save. If you don't allow tracking, AdMob does not receive the advertising identifier (IDFA), and ads still appear. You can change this in iOS Settings > Privacy & Security > Tracking.",
      "From 2.2.1, once ads are ready and the wall has a photo, the app loads the full-screen ad for your next save ahead of time, before you tap save. It also loads one when you close the screen that appears after saving and return to editing, and an ad loaded more than 50 minutes ago is discarded and loaded again. As a result, the information below may be sent to Google with an ad request even when you do not save. Ads still appear only when you save.",
      "In regions where ad consent is required, such as the European Economic Area, Google's consent form appears first. If the result is that ads can't be requested, the tracking prompt is not shown either. There, you can change your choices under Ad preferences at the bottom of the start screen.",
@@ -279,7 +280,7 @@
     "bullets": [
      "Device identifiers, and the advertising identifier (IDFA) if you allow tracking",
      "Approximate location estimated from your IP address",
-     "Ad interaction records such as impressions and taps",
+     "Ad interaction records such as impressions and taps, and app usage records",
      "App performance, crash, and diagnostic information"
     ]
    },
@@ -319,7 +320,7 @@
     "title": "Changes to this policy",
     "paragraphs": [
      "If this policy changes, this page will show what changed and the new effective date.",
-     "2026-12-28: Added how the developer handles the emails that users send. The developer had been receiving these emails, but they were missing from this policy. In Remedies for privacy concerns, the Supreme Prosecutors' Office, which no longer exists, was removed, and the UK authority now appears under its current name. The data the app uses has not changed. The previous effective date was 2026-11-24.",
+     "2026-12-28: Added how the developer handles the emails that users send. The developer had been receiving these emails, but they were missing from this policy. The Google User Messaging Platform SDK, which was missing, was added to Disclosure to third parties and Automatic collection and how to refuse it. App usage records, which were also missing, were added to Automatic collection and how to refuse it. In Remedies for privacy concerns, Korea's Supreme Prosecutors' Office, which no longer exists, was removed, and the UK authority now appears under its current name. The data the app uses has not changed. The previous effective date was 2026-11-24.",
      "2026-11-24: Added to Disclosure to third parties and Automatic collection and how to refuse it that 2.2.1 loads the ad for your next save ahead of time, and added to Processing and retention period and Destruction of information that recent projects can be deleted one at a time. The previous effective date was 2026-11-18.",
      "2026-11-18: Added to Processing and retention period and Security measures that Date taken in 2.2.0 reads the capture date of a chosen photo on the device, and that Also save one for the Home Screen saves one more image. The previous effective date was 2026-10-20.",
      "2026-10-20: Added the setting that also saves photos you take to the Photos app, the one last saved wallpaper kept for the shortcut, and the tape, frame, and visible part set for each photo in 2.1.0 to Information processed, Processing and retention period, and Security measures. Corrected when ads are prepared on a newly installed device. The previous effective date was 2026-10-19.",

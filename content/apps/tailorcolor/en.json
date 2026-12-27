@@ -269,7 +269,7 @@
    {
     "title": "Personal information processed",
     "paragraphs": [
-     "The developer collects no personal information through the app. If you email the developer, the developer receives your name, your email address and what you write in the email. The app works with the data below, all of it kept in the app's storage on your device. The developer does not receive any of it.",
+     "The developer collects no personal information through the app. If you email the developer, the developer receives your name, your email address and what you write in the email. The developer needs this information to answer you, so the developer processes it without asking for your consent, as Article 15(1)4 of Korea's Personal Information Protection Act allows. The app works with the data below, all of it kept in the app's storage on your device. The developer does not receive any of it.",
      "Information that AdMob may collect when showing ads is listed in section 9."
     ],
     "bullets": [
@@ -290,21 +290,21 @@
    {
     "title": "Disclosure to third parties",
     "paragraphs": [
-     "The developer does not provide users' personal information to third parties. When an ad is loaded and shown, however, the Google Mobile Ads SDK built into the app sends the information in section 9 directly to Google, as follows."
+     "The developer does not provide users' personal information to third parties. However, the Google Mobile Ads SDK and Google User Messaging Platform SDK built into the app send the information in section 9 directly to Google, as follows."
     ],
     "bullets": [
      "Recipient: Google LLC (United States), AdMob",
-     "Purpose: showing ads and measuring ad performance",
+     "Purpose: checking ad consent, showing ads and measuring ad performance",
      "Information: the device information and ad interaction records listed in section 9",
-     "When and how: sent over the internet when an ad is loaded and shown",
+     "When and how: sent over the internet when ad consent is checked and when an ad is loaded and shown",
      "Retention: as set out in Google's Privacy Policy"
     ]
    },
    {
     "title": "Outsourcing",
     "paragraphs": [
-     "The developer does not outsource the processing of personal information. Apple processes payment for TailorColor Pro through the App Store, and payment information is governed by Apple's privacy policy. The developer does not receive your payment method or Apple Account details.",
-     "An email you send reaches the developer's Naver mailbox through the mail service you use."
+     "The developer does not outsource the processing of personal information. Apple processes payment for TailorColor Pro through the App Store, and payment information is governed by Apple's privacy policy. The developer receives no information about your payment method or Apple Account.",
+     "An email you send to the developer reaches the developer's Naver mailbox through the mail service you use."
     ],
     "bullets": []
    },
@@ -318,7 +318,7 @@
    {
     "title": "Your rights and how to exercise them",
     "paragraphs": [
-     "If you have emailed the developer, you can ask to access, correct or delete the personal information in that email by writing to the address below. Apart from that, the developer holds no personal information about you. If you have questions, email us at the same address.",
+     "If you have emailed the developer, you can ask to access, correct or delete the personal information in that email, or ask the developer to stop processing it, by writing to the address below. Your legal representative or someone you authorize can also ask at the same address. Apart from the emails you send, the developer holds no personal information about you. If you have questions, email us at the same address.",
      "You can ask Google to give you access to, or delete, information collected by AdMob (policies.google.com/privacy). To refuse use of the advertising identifier, follow section 9. Payment information is held by Apple and is covered by Apple's privacy policy (apple.com/legal/privacy)."
     ],
     "bullets": []
@@ -328,14 +328,15 @@
     "paragraphs": [
      "When you pick a color from a photo or use Dress from a photo, the app receives one photo: one you take with Take a photo, or one you choose in the iOS photo picker. iOS asks for camera permission the first time you tap Take a photo, and the app does not request permission to read your photo library. The photo is read on the device. Picking a color reads the color at the spot you tap, and Dress from a photo uses Apple's Vision framework to estimate the colors and kinds of the clothes. The photo is held in memory while that screen is open and is not saved to a file, and the developer does not receive it.",
      "iOS asks for calendar permission only when you turn on Show calendar events in the Record tab. If you allow it, the date card in the Record tab shows up to two titles of that day's events. iOS presents this as full calendar access, but the app only reads the titles, start times, all-day flags and count of that day's events, and does not create or change events. The titles are not saved and are read again each time a card is shown, and the developer does not receive them.",
-     "iOS asks for location permission only when you pick a background or set the background's day and night to Auto, and does not ask when the app opens. The app requests approximate location with reduced accuracy, rounds the coordinates to one decimal place (about 11 km) and keeps them in the app's settings on the device. The value is used to work out sunrise and sunset there on the device, so the background can follow day, sunset and night, and it is not written into saved fits. If you don't allow it, the app estimates from the device's time zone. The app does not use this value for ads, and the developer does not receive your location."
+     "iOS asks for location permission only when you pick a background or set the background's day and night to Auto, and does not ask when the app opens. The app requests approximate location with reduced accuracy, rounds the coordinates to one decimal place (about 11 km) and keeps them in the app's settings on the device. The value is used to work out sunrise and sunset there on the device, so the background can follow day, sunset and night, and it is not written into saved fits. If you don't allow it, the app estimates from the device's time zone. The app does not use this value for ads, and the developer does not receive your location.",
+     "Emails you send to the developer are kept in the developer's Naver mailbox, which can only be opened by signing in."
     ],
     "bullets": []
    },
    {
     "title": "Automatic collection devices",
     "paragraphs": [
-     "The app does not use cookies or analytics tools. It includes the Google Mobile Ads SDK (AdMob) for advertising, which may collect the information below when it loads and shows ads.",
+     "The app does not use cookies or analytics tools. It includes the Google Mobile Ads SDK (AdMob) and Google User Messaging Platform SDK for advertising, which may collect the information below when they check ad consent and load and show ads.",
      "The app gets ads ready after the intro screens are done. When it gets ads ready, iOS shows the App Tracking Transparency (ATT) prompt if you haven't answered it yet. The app works the same if you don't allow tracking. In that case AdMob does not receive the advertising identifier (IDFA), and ads still appear. You can change this in iOS Settings > Privacy & Security > Tracking.",
      "Banner ads appear at the bottom of the Today and Record tabs. The full-screen ad appears just before today's fit is saved. It does not appear in the first 3 days after the app first runs, and after that at most once every 24 hours. Saving goes through even if no ad loads.",
      "In regions where ad consent is required, such as the European Economic Area, Google's consent form appears first. If the result is that ads can't be requested, the tracking prompt is not shown either. There, you can change your choices under Privacy choices on the About screen.",
@@ -384,7 +385,7 @@
     "title": "Changes to this policy",
     "paragraphs": [
      "If this policy changes, this page will show what changed and the new effective date.",
-     "2026-12-28: Added how the developer handles the emails that users send. The developer had been receiving these emails, but they were missing from this policy. In Remedies, the Supreme Prosecutors' Office, which no longer exists, was removed, and the UK authority now appears under its current name. The data the app uses has not changed. The previous effective date was 2026-11-24.",
+     "2026-12-28: Added how the developer handles the emails that users send. The developer had been receiving these emails, but they were missing from this policy. The Google User Messaging Platform SDK, which was missing, was added to Disclosure to third parties and Automatic collection devices. In Remedies, Korea's Supreme Prosecutors' Office, which no longer exists, was removed, and the UK authority now appears under its current name. The data the app uses has not changed. The previous effective date was 2026-11-24.",
      "2026-11-24: Rewritten in full for 1.0.0. It now covers Google AdMob ads and ad consent, the tracking prompt, payment for TailorColor Pro, how camera, calendar and location permissions are used, and the data kept on the device. The previous effective date was 2026-09-20."
     ],
     "bullets": []

@@ -276,7 +276,7 @@
    {
     "title": "Information processed",
     "paragraphs": [
-     "The developer collects no personal information through the app. If you email the developer, the developer receives your name, your email address and what you write in the email. The data the app uses is listed below and is kept in the app's storage on your device. When you are signed in to iCloud, people, envelope and upcoming records are also kept in your own iCloud. Records can include other people's names and birthdays and the amounts you exchanged, as you write them. The developer does not receive any of this data.",
+     "The developer collects no personal information through the app. If you email the developer, the developer receives your name, your email address and what you write in the email. The developer needs this information to answer you, so the developer processes it without asking for your consent, as Article 15(1)4 of Korea's Personal Information Protection Act allows. The data the app uses is listed below and is kept in the app's storage on your device. When you are signed in to iCloud, people, envelope and upcoming records are also kept in your own iCloud. Records can include other people's names and birthdays and the amounts you exchanged, as you write them. The developer does not receive any of this data.",
      "Information that AdMob may collect when showing ads is listed in section 9."
     ],
     "bullets": [
@@ -312,8 +312,8 @@
    {
     "title": "Outsourcing of processing",
     "paragraphs": [
-     "The developer does not outsource the processing of personal information. iCloud sync runs on Apple's iCloud (CloudKit), and synced data is governed by Apple's privacy policy. Apple processes payment for Life Tally Pro through the App Store. The developer does not receive your payment method, your Apple Account details or what is in your iCloud.",
-     "An email you send reaches the developer's Naver mailbox through the mail service you use."
+     "The developer does not outsource the processing of personal information. iCloud sync runs on Apple's iCloud (CloudKit), and synced data is governed by Apple's privacy policy. Apple processes payment for Life Tally Pro through the App Store. The developer receives no information about your payment method or Apple Account, and nothing held in iCloud.",
+     "An email you send to the developer reaches the developer's Naver mailbox through the mail service you use."
     ],
     "bullets": []
    },
@@ -327,7 +327,7 @@
    {
     "title": "Rights of users and legal guardians, and how to exercise them",
     "paragraphs": [
-     "If you have emailed the developer, you can ask to access, correct or delete the personal information in that email by writing to the address below. Apart from that, the developer holds no personal information about you. Records synced to iCloud are in your own Apple Account, and the developer cannot view or delete them. If you have questions, email us at the same address.",
+     "If you have emailed the developer, you can ask to access, correct or delete the personal information in that email, or ask the developer to stop processing it, by writing to the address below. Your legal guardian or someone you authorize can also ask at the same address. Apart from the emails you send, the developer holds no personal information about you. Records synced to iCloud are in your own Apple Account, and the developer cannot view or delete them. If you have questions, email us at the same address.",
      "You can ask Google to give you access to, or delete, information collected by AdMob (policies.google.com/privacy). To refuse use of the advertising identifier, follow section 9. Payment information is held by Apple and is covered by Apple's privacy policy (apple.com/legal/privacy)."
     ],
     "bullets": []
@@ -335,7 +335,8 @@
    {
     "title": "Security measures",
     "paragraphs": [
-     "Records are kept in the app's storage on the device, and iCloud sync uses the private database (CloudKit) in your own iCloud account. The developer has no server. When the lock is on in Settings, the app asks for iOS device authentication (Face ID or the device passcode) when it opens, and face data is not passed to the app. The app asks for notification permission only when you turn on reminders in Settings, and reminders for occasions and birthdays are local notifications scheduled on the device. Fill in from a photo in Life Tally Pro receives only the one photo you choose in the iOS photo picker and reads its text on the device, and the app does not send the photo anywhere or store it. The app does not ask for access to your photo library. Fill in from a link opens the invitation or obituary page you paste in a hidden web view that keeps no cookies or browsing history, and reads its text. The server of that page receives the request as with any web visit, and the app does not send the text it reads anywhere else. Backup files and CSV files are made only when you tap, and are handed to the iOS share sheet. Send to Calendar opens the iOS event screen, and an event goes into Calendar only when you tap Add. The app does not request calendar access and does not read your calendar. Widgets read only the widget summary the app keeps on the device, and with the lock on that summary leaves out names, places and times. Thank-you notes are handed over only when you tap Copy, Send Text or share, and you choose who receives them."
+     "Records are kept in the app's storage on the device, and iCloud sync uses the private database (CloudKit) in your own iCloud account. The developer has no server. When the lock is on in Settings, the app asks for iOS device authentication (Face ID or the device passcode) when it opens, and face data is not passed to the app. The app asks for notification permission only when you turn on reminders in Settings, and reminders for occasions and birthdays are local notifications scheduled on the device. Fill in from a photo in Life Tally Pro receives only the one photo you choose in the iOS photo picker and reads its text on the device, and the app does not send the photo anywhere or store it. The app does not ask for access to your photo library. Fill in from a link opens the invitation or obituary page you paste in a hidden web view that keeps no cookies or browsing history, and reads its text. The server of that page receives the request as with any web visit, and the app does not send the text it reads anywhere else. Backup files and CSV files are made only when you tap, and are handed to the iOS share sheet. Send to Calendar opens the iOS event screen, and an event goes into Calendar only when you tap Add. The app does not request calendar access and does not read your calendar. Widgets read only the widget summary the app keeps on the device, and with the lock on that summary leaves out names, places and times. Thank-you notes are handed over only when you tap Copy, Send Text or share, and you choose who receives them.",
+     "Emails you send to the developer are kept in the developer's Naver mailbox, which can only be opened by signing in."
     ],
     "bullets": []
    },
@@ -350,7 +351,7 @@
     "bullets": [
      "Device identifiers, and the advertising identifier (IDFA) if you allow tracking",
      "Approximate location estimated from your IP address",
-     "Ad interaction records such as impressions and taps",
+     "Ad interaction records such as impressions and taps, and app usage records",
      "App performance, crash, and diagnostic information"
     ]
    },
@@ -390,7 +391,7 @@
     "title": "Changes to this policy",
     "paragraphs": [
      "If this policy changes, this page will show what changed and the new effective date.",
-     "2026-12-28: Added how the developer handles the emails that users send. The developer had been receiving these emails, but they were missing from this policy. In Remedies for privacy concerns, the Supreme Prosecutors' Office, which no longer exists, was removed, and the UK authority now appears under its current name. The data the app uses has not changed. The previous effective date was 2026-12-19.",
+     "2026-12-28: Added how the developer handles the emails that users send. The developer had been receiving these emails, but they were missing from this policy. App usage records, which were missing, were added to Automatic collection and how to refuse it. In Remedies for privacy concerns, Korea's Supreme Prosecutors' Office, which no longer exists, was removed, and the UK authority now appears under its current name. The data the app uses has not changed. The previous effective date was 2026-12-19.",
      "2026-12-19: Added to the information processed the values used to decide when to ask for a rating (how many times you finished your thanks, and when and on which app version a rating was last requested). The previous effective date was 2026-12-17."
     ],
     "bullets": []

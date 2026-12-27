@@ -227,13 +227,13 @@
    {
     "title": "Personal information processed",
     "paragraphs": [
-     "The developer collects no personal information through the app. If you email the developer, the developer receives your name, your email address and what you write in the email. The app works with the data below, kept in the app's storage on your device. When the device is signed in to iCloud, rolls and codes are also kept in your own iCloud account (the CloudKit private database). The developer does not receive any of it."
+     "The developer collects no personal information through the app. If you email the developer, the developer receives your name, your email address and what you write in the email. The developer needs this information to answer you, so the developer processes it without asking for your consent, as Article 15(1)4 of Korea's Personal Information Protection Act allows. The app works with the data below, kept in the app's storage on your device. When the device is signed in to iCloud, rolls and codes are also kept in your own iCloud account (the CloudKit private database). The developer does not receive any of it."
     ],
     "bullets": [
      "Rolls (name, type, copy setting, App Store ID, expiration date, when it was created, when it was moved to the Trash, and for a roll issued or imported in the app, the identifier of its App Store Connect batch): used to list rolls and count the codes left",
      "Codes (the code, whether it was handed out, and when): used to give the next code and show the Handed out list",
      "Recipient names: optional text you type when you hand out a code, which may be another person's name or nickname. Shown in the Handed out list, on the card after a hand-out, in images you save and in the CSV you export. Kept with rolls and codes on your device and in your own iCloud account",
-     "App Store Connect API key (Key ID, private key, and the Issuer ID for a team key): used only if you add one, to read and create apps' products, offers and codes in your App Store Connect. Stored only in the Keychain of the device you add it on and not synced through iCloud",
+     "App Store Connect API key (Key ID, private key, and the Issuer ID for a team key): used only if you add one, to read apps, products, offers and codes in your App Store Connect, create offers and codes, and deactivate offers. Stored only in the Keychain of the device you add it on and not synced through iCloud",
      "App icon cache (the icon and name of the app for a roll's App Store ID): shown on rolls and in saved images. Kept in the device's cache folder and fetched again after 7 days",
      "App flags (whether the sample roll was added and the how-to was seen) and whether Codematic Pro was bought: to show the sample roll and the how-to once on a device opening the app for the first time, and to decide whether a new roll can be created from App Store Connect. Kept on the device and not synced to iCloud"
     ]
@@ -255,8 +255,8 @@
    {
     "title": "Outsourcing of processing",
     "paragraphs": [
-     "No processing of personal information is outsourced. Storing rolls and codes and syncing them between devices runs on Apple's iCloud (CloudKit). That data belongs to your Apple Account and is covered by Apple's privacy policy. The developer can't see it and doesn't receive it. The Codematic Pro purchase and restore are handled by Apple on the App Store, and payment information is subject to Apple's privacy policy. The developer doesn't receive your payment method or Apple Account information. When a roll has an App Store ID, the app gets that app's icon and name from Apple's public App Store information (itunes.apple.com) and from the icon image address given in that response. It sends the App Store ID and a region code, and as with any web request Apple receives your device's IP address. No cookies or sign-in details are sent. If the public information has no entry for the app and an App Store Connect API key is added, the icon and name come from App Store Connect instead. If you add an App Store Connect API key, the app sends requests signed with that key directly to Apple's App Store Connect API (api.appstoreconnect.apple.com) to read and create apps' products, offers and codes. These requests don't go through any developer server.",
-     "An email you send reaches the developer's Naver mailbox through the mail service you use."
+     "No processing of personal information is outsourced. Storing rolls and codes and syncing them between devices runs on Apple's iCloud (CloudKit). That data belongs to your Apple Account and is covered by Apple's privacy policy. The developer can't see it and doesn't receive it. The Codematic Pro purchase and restore are handled by Apple on the App Store, and payment information is subject to Apple's privacy policy. The developer receives no information about your payment method or Apple Account. When a roll has an App Store ID, the app gets that app's icon and name from Apple's public App Store information (itunes.apple.com) and from the icon image address given in that response. It sends the App Store ID and a region code, and as with any web request Apple receives your device's IP address. No cookies or sign-in details are sent. If the public information has no entry for the app and an App Store Connect API key is added, the icon and name come from App Store Connect instead. If you add an App Store Connect API key, the app sends requests signed with that key directly to Apple's App Store Connect API (api.appstoreconnect.apple.com) to read apps, products, offers and codes, create offers and codes, and deactivate offers. These requests don't go through any developer server.",
+     "An email you send to the developer reaches the developer's Naver mailbox through the mail service you use."
     ],
     "bullets": []
    },
@@ -270,14 +270,15 @@
    {
     "title": "Rights of users and legal representatives",
     "paragraphs": [
-     "If you have emailed the developer, you can ask to access, correct or delete the personal information in that email by writing to the address below. Apart from that, the developer holds no personal information about you. If you have questions, email us at the same address."
+     "If you have emailed the developer, you can ask to access, correct or delete the personal information in that email, or ask the developer to stop processing it, by writing to the address below. Your legal representative or someone you authorize can also ask at the same address. Apart from the emails you send, the developer holds no personal information about you. If you have questions, email us at the same address."
     ],
     "bullets": []
    },
    {
     "title": "Security measures",
     "paragraphs": [
-     "What the app uses sits in the app's storage on your device. The developer runs no server. iCloud storage uses the private database (CloudKit) in your own iCloud account. The app has no switch to turn it off, and on a device not signed in to iCloud the data is stored on that device only. An App Store Connect API key is checked with Apple once when you add it, then stored only in that device's Keychain, readable only while the device is not locked, and not synced through iCloud Keychain. On another device you add it separately. When a .p8 file is passed to the app from Files or AirDrop, the app's copy of the file is deleted once it has been read. Photos are only added, with add-only permission, when you tap Save as image, and the app does not read your photo library. The app puts a code or link on the clipboard when you hand out a code or copy it again, and reads the clipboard only when you tap the paste button. If you back up your device (for example with iCloud Backup), the data in the app's storage is included like any other app's, and Apple handles that backup."
+     "What the app uses sits in the app's storage on your device. The developer runs no server. iCloud storage uses the private database (CloudKit) in your own iCloud account. The app has no switch to turn it off, and on a device not signed in to iCloud the data is stored on that device only. An App Store Connect API key is checked with Apple once when you add it, then stored only in that device's Keychain, readable only while the device is not locked, and not synced through iCloud Keychain. On another device you add it separately. When a .p8 file is passed to the app from Files or AirDrop, the app's copy of the file is deleted once it has been read. Photos are only added, with add-only permission, when you tap Save as image, and the app does not read your photo library. The app puts a code or link on the clipboard when you hand out a code or copy it again, and reads the clipboard only when you tap the paste button. If you back up your device (for example with iCloud Backup), the data in the app's storage is included like any other app's, and Apple handles that backup.",
+     "Emails you send to the developer are kept in the developer's Naver mailbox, which can only be opened by signing in."
     ],
     "bullets": []
    },
@@ -324,7 +325,7 @@
     "title": "Changes to this policy",
     "paragraphs": [
      "If this policy changes, this page will show what changed and the new effective date.",
-     "2026-12-28: Added how the developer handles the emails that users send. The developer had been receiving these emails, but they were missing from this policy. In Remedies, the Supreme Prosecutors' Office, which no longer exists, was removed, and the UK authority now appears under its current name. The data the app uses has not changed. The previous effective date was 2026-10-30."
+     "2026-12-28: Added how the developer handles the emails that users send. The developer had been receiving these emails, but they were missing from this policy. In Personal information processed and Outsourcing of processing, the description of what the App Store Connect API key is used for was corrected to match what the app actually does. In Remedies, Korea's Supreme Prosecutors' Office, which no longer exists, was removed, and the UK authority now appears under its current name. The data the app uses has not changed. The previous effective date was 2026-10-30."
     ],
     "bullets": []
    }

@@ -177,7 +177,7 @@
    {
     "title": "Verarbeitete Daten",
     "paragraphs": [
-     "Über die App erhebt der Entwickler keine personenbezogenen Daten. Wenn Sie dem Entwickler eine E-Mail schreiben, erhält er Ihren Namen, Ihre E-Mail-Adresse und das, was Sie in der E-Mail schreiben. Die App nutzt die unten genannten Daten, die alle im Speicher der App auf Ihrem Gerät liegen. Der Entwickler erhält diese Daten nicht."
+     "Über die App erhebt der Entwickler keine personenbezogenen Daten. Wenn Sie dem Entwickler eine E-Mail schreiben, erhält er Ihren Namen, Ihre E-Mail-Adresse und das, was Sie in der E-Mail schreiben. Diese Daten sind nötig, um Ihnen zu antworten; er verarbeitet sie deshalb nach Artikel 15 Absatz 1 Nummer 4 des Datenschutzgesetzes der Republik Korea ohne Einwilligung. Die App nutzt die unten genannten Daten, die alle im Speicher der App auf Ihrem Gerät liegen. Der Entwickler erhält diese Daten nicht."
     ],
     "bullets": [
      "Würfeleinstellungen und Meine Vorlagen: um beim nächsten Mal dort weiterzumachen",
@@ -220,14 +220,15 @@
    {
     "title": "Ihre Rechte und wie Sie sie ausüben",
     "paragraphs": [
-     "Wenn Sie dem Entwickler eine E-Mail geschickt haben, können Sie unter der unten genannten Adresse Auskunft über die personenbezogenen Daten in dieser E-Mail sowie deren Berichtigung oder Löschung verlangen. Darüber hinaus bewahrt der Entwickler keine personenbezogenen Daten über Sie auf. Bei Fragen schreiben Sie an dieselbe Adresse."
+     "Wenn Sie dem Entwickler eine E-Mail geschickt haben, können Sie unter der unten genannten Adresse Auskunft über die personenbezogenen Daten in dieser E-Mail sowie deren Berichtigung oder Löschung oder die Einstellung ihrer Verarbeitung verlangen. Auch Ihre gesetzliche Vertretung oder eine von Ihnen bevollmächtigte Person kann das unter derselben Adresse verlangen. Außer Ihren E-Mails bewahrt der Entwickler keine personenbezogenen Daten über Sie auf. Bei Fragen schreiben Sie an dieselbe Adresse."
     ],
     "bullets": []
    },
    {
     "title": "Maßnahmen zur Sicherheit",
     "paragraphs": [
-     "Die App fordert keinen Zugriff auf Fotos, Standort, Kontakte, Kamera oder Mikrofon an. Die Berechtigung Lokales Netzwerk dient nur dazu, bei Gemeinsam würfeln Geräte in der Nähe zu finden und mit ihnen zu verbinden, und die Verbindungen im Raum sind immer verschlüsselt. Schütteln zum Würfeln liest den Beschleunigungssensor des Geräts allein dafür, das Schütteln zu erkennen, und speichert diese Messwerte nicht. „App bewerten“ in den App-Einstellungen öffnet die Rezensionsseite im App Store, wenn Sie darauf tippen. Bewertungen und Rezensionen im App Store verarbeitet Apple."
+     "Die App fordert keinen Zugriff auf Fotos, Standort, Kontakte, Kamera oder Mikrofon an. Die Berechtigung Lokales Netzwerk dient nur dazu, bei Gemeinsam würfeln Geräte in der Nähe zu finden und mit ihnen zu verbinden, und die Verbindungen im Raum sind immer verschlüsselt. Schütteln zum Würfeln liest den Beschleunigungssensor des Geräts allein dafür, das Schütteln zu erkennen, und speichert diese Messwerte nicht. „App bewerten“ in den App-Einstellungen öffnet die Rezensionsseite im App Store, wenn Sie darauf tippen. Bewertungen und Rezensionen im App Store verarbeitet Apple.",
+     "E-Mails, die Sie dem Entwickler schicken, liegen im Naver-Postfach des Entwicklers, das sich nur nach einer Anmeldung öffnen lässt."
     ],
     "bullets": []
    },
@@ -274,7 +275,7 @@
     "title": "Änderungen dieser Erklärung",
     "paragraphs": [
      "Ändert sich diese Erklärung, zeigt diese Seite die Änderungen und das neue Datum des Inkrafttretens.",
-     "2026-12-28: Ergänzt wurde, wie der Entwickler mit den E-Mails umgeht, die Nutzerinnen und Nutzer ihm schicken. Solche E-Mails hat er schon bisher erhalten, sie fehlten aber in dieser Erklärung. Unter „Rechtsbehelfe“ wurde die Oberste Staatsanwaltschaft gestrichen, die es nicht mehr gibt, und die Behörde des Vereinigten Königreichs steht dort jetzt mit ihrem heutigen Namen. Die Daten, die die App nutzt, haben sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-12-22.",
+     "2026-12-28: Ergänzt wurde, wie der Entwickler mit den E-Mails umgeht, die Nutzerinnen und Nutzer ihm schicken. Solche E-Mails hat er schon bisher erhalten, sie fehlten aber in dieser Erklärung. Unter „Rechtsbehelfe“ wurde die Oberste Staatsanwaltschaft Koreas gestrichen, die es nicht mehr gibt, und die Behörde des Vereinigten Königreichs steht dort jetzt mit ihrem heutigen Namen. Die Daten, die die App nutzt, haben sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-12-22.",
      "2026-12-22: Der Vermerk zu Bewertungsanfragen wurde unter „Verarbeitete Daten“ und „Löschung der Daten“ ergänzt. Die Zahl der Tage, an denen die App genutzt wurde, den letzten Nutzungstag, die Zahl der Würfe und den Zeitpunkt der letzten Bewertungsanfrage hat die App schon vor Version 1.2.7 auf dem Gerät gespeichert; die App-Version bei der letzten Anfrage speichert sie ab Version 1.2.7. Unter „Maßnahmen zur Sicherheit“ wurde die Rezensionsseite im App Store ergänzt, die „App bewerten“ in Version 1.2.7 öffnet. Was der Entwickler erhebt oder an Dritte weitergibt, hat sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-10-29."
     ],
     "bullets": []

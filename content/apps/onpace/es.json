@@ -181,7 +181,7 @@
  "privacy": {
   "title": "Política de privacidad de OnPace",
   "effectiveDate": "2026-12-28",
-  "summary": "OnPace no recoge información personal. No hay cuenta ni inicio de sesión. Tus rutas y trayectos se guardan en tu dispositivo, y la búsqueda de lugares, las indicaciones, la búsqueda de lugares cercanos para nombrar los puntos de control y la compra de Pro los gestiona Apple.",
+  "summary": "OnPace no recoge información personal. No hay cuenta ni inicio de sesión. Tus rutas y trayectos se guardan en tu dispositivo, y la búsqueda de lugares, las indicaciones, la búsqueda de lugares cercanos para nombrar los puntos de control y la compra de Pro las gestiona Apple.",
   "intro": [
    "kvndh (en adelante, el desarrollador) trata la información personal de quienes usan la app OnPace (en adelante, la app) conforme a la Ley de Protección de Información Personal de Corea, según se expone a continuación."
   ],
@@ -196,10 +196,10 @@
    {
     "title": "Información que se trata",
     "paragraphs": [
-     "El desarrollador no recoge información personal a través de la app. Si le escribes un correo, recibe tu nombre, tu dirección de correo y lo que cuentes en él. La app trabaja con los datos que figuran abajo, todos ellos guardados en el almacenamiento de la app en tu dispositivo. El desarrollador no recibe ninguno."
+     "El desarrollador no recoge información personal a través de la app. Si le escribes un correo, recibe tu nombre, tu dirección de correo y lo que cuentes en él. Necesita esta información para responderte, así que la trata sin pedirte el consentimiento, conforme al artículo 15, apartado 1, número 4, de la Ley de Protección de Información Personal de Corea. La app trabaja con los datos que figuran abajo, todos ellos guardados en el almacenamiento de la app en tu dispositivo. El desarrollador no recibe ninguno."
     ],
     "bullets": [
-     "Rutas (nombre; nombre, lugar y hora de cada punto de control; márgenes; forma de la ruta; recordatorio de salida y días): para calcular el adelanto o el retraso y programar los recordatorios de salida",
+     "Rutas (nombre; nombre, lugar y hora de cada punto de control; márgenes; forma de la ruta; aviso de salida y días): para calcular el adelanto o el retraso y programar los avisos de salida",
      "Historial de trayectos (la hora prevista y la real en cada punto de control): para las sugerencias de «Ajustar con trayectos»",
      "El recorrido de tu último trayecto (ubicaciones), los momentos en que cambiaste entre caminar e ir en un vehículo y las marcas que dejaste durante el trayecto (hora y nombre): para dibujar por dónde fuiste al crear una ruta a partir de un trayecto o al ajustar con este trayecto, y para marcar dónde subiste y bajaste en una ruta creada a partir de un trayecto",
      "Registro de diagnóstico (ubicaciones y horas, y el tipo de actividad, como caminar o ir en un vehículo, con su grado de certeza): para revisar cómo se comportó la app. Al llegar a 20 MB empieza un registro nuevo (solo se conserva el anterior), y la versión publicada no puede exportarlo",
@@ -239,14 +239,15 @@
    {
     "title": "Derechos de los usuarios y de sus representantes legales",
     "paragraphs": [
-     "Si has enviado un correo al desarrollador, puedes pedir el acceso a la información personal de ese correo, su rectificación o su supresión escribiendo a la dirección de abajo. Aparte de eso, el desarrollador no conserva información personal sobre ti. Si tienes dudas, escribe a la misma dirección."
+     "Si has enviado un correo al desarrollador, puedes pedir el acceso a la información personal de ese correo, su rectificación, su supresión o la suspensión de su tratamiento escribiendo a la dirección de abajo. También puede pedirlo en la misma dirección tu representante legal o una persona autorizada por ti. Aparte de ese correo, el desarrollador no conserva información personal sobre ti. Si tienes dudas, escribe a la misma dirección."
     ],
     "bullets": []
    },
    {
     "title": "Medidas de seguridad",
     "paragraphs": [
-     "Lo que usa la app está en archivos dentro de su almacenamiento en tu dispositivo. El desarrollador no tiene servidor y la app no usa iCloud. La ubicación se pide solo «Al usar la app»; en segundo plano se usa solo durante un trayecto que tú inicias, y mientras tanto la tarjeta de la pantalla bloqueada sigue visible. Los datos de movimiento y forma física solo sirven para distinguir, durante un trayecto, si caminas o vas en un vehículo, de modo que una ruta creada a partir de ese trayecto marque dónde subiste y bajaste. Los recordatorios de salida que activas son notificaciones locales: se crean en el dispositivo y suenan en el dispositivo. El sonido de retraso es un archivo de sonido incluido en la app y se reproduce en el dispositivo. «Valorar OnPace», en los ajustes de la app, abre la página de reseñas del App Store cuando lo tocas. Apple gestiona las valoraciones y reseñas que dejas en el App Store."
+     "Lo que usa la app está en archivos dentro de su almacenamiento en tu dispositivo. El desarrollador no tiene servidor y la app no usa iCloud. La ubicación se pide solo «Cuando se use la app»; en segundo plano se usa solo durante un trayecto que tú inicias, y mientras tanto la tarjeta de la pantalla de bloqueo sigue visible. Los datos de movimiento y forma física solo sirven para distinguir, durante un trayecto, si caminas o vas en un vehículo, de modo que una ruta creada a partir de ese trayecto marque dónde subiste y bajaste. Los avisos de salida que activas son notificaciones locales: se crean en el dispositivo y suenan en el dispositivo. El sonido de retraso es un archivo de sonido incluido en la app y se reproduce en el dispositivo. «Valorar OnPace», en los ajustes de la app, abre la página de reseñas del App Store cuando lo tocas. Apple gestiona las valoraciones y reseñas que dejas en el App Store.",
+     "Los correos que envías al desarrollador se guardan en su buzón de Naver, que solo se puede abrir iniciando sesión."
     ],
     "bullets": []
    },
@@ -293,11 +294,11 @@
     "title": "Cambios en esta política",
     "paragraphs": [
      "Si esta política cambia, en esta página aparecerá qué ha cambiado y la nueva fecha de entrada en vigor.",
-     "2026-12-28: se añadió cómo trata el desarrollador los correos que le envían quienes usan la app. Ya recibía esos correos, pero faltaban en esta política. En «Vías de reclamación» se quitó la Fiscalía Suprema, que ya no existe, y la autoridad del Reino Unido figura ahora con su nombre actual. Los datos que usa la app no han cambiado. La fecha de entrada en vigor anterior era el 2026-12-20.",
+     "2026-12-28: se añadió cómo trata el desarrollador los correos que le envían quienes usan la app. Ya recibía esos correos, pero faltaban en esta política. En «Vías de reclamación» se quitó la Fiscalía Suprema de Corea, que ya no existe, y la autoridad del Reino Unido figura ahora con su nombre actual. Los datos que usa la app no han cambiado. La fecha de entrada en vigor anterior era el 2026-12-20.",
      "2026-12-20: por las solicitudes de reseña y «Valorar OnPace» de la versión 1.0.9, se añadió el registro de solicitudes de reseña a «Información que se trata» y «Plazo de conservación», y la página de reseñas del App Store a «Medidas de seguridad». Lo que el desarrollador recoge o facilita a terceros no ha cambiado. La fecha de entrada en vigor anterior era el 2026-11-16.",
      "2026-11-16: la versión 1.0.5 explica con más detalle el permiso de movimiento, y la frase sobre los datos de movimiento en «Medidas de seguridad» ahora dice que sirven, durante un trayecto, para distinguir si caminas o vas en un vehículo y marcar dónde subiste y bajaste en una ruta creada a partir de ese trayecto. En «Información que se trata» figuran ahora los momentos en que cambiaste entre caminar e ir en un vehículo, que el registro de tu último trayecto ya guardaba. No se trata información personal nueva. La fecha de entrada en vigor anterior era el 2026-10-15. También se añadieron las marcas que dejas durante un trayecto y que del registro de diagnóstico solo se conserva el anterior.",
      "2026-10-15: la versión 1.0.2 sustituyó los avisos de margen por el sonido de retraso, y se corrigió la frase sobre notificaciones en «Medidas de seguridad». No se trata información personal nueva. La fecha de entrada en vigor anterior era el 2026-10-02.",
-     "2026-10-02: para la versión 1.0.1 se añadieron el recordatorio de salida, los días y el momento en que elegiste tú una ruta por última vez a «Información que se trata», la búsqueda en Mapas de Apple de nombres para los puntos de control sin nombre propio a «Encargo del tratamiento» y los recordatorios de salida a «Medidas de seguridad». La fecha de entrada en vigor anterior era el 2026-09-26."
+     "2026-10-02: para la versión 1.0.1 se añadieron el aviso de salida, los días y el momento en que elegiste tú una ruta por última vez a «Información que se trata», la búsqueda en Mapas de Apple de nombres para los puntos de control sin nombre propio a «Encargo del tratamiento» y los avisos de salida a «Medidas de seguridad». La fecha de entrada en vigor anterior era el 2026-09-26."
     ],
     "bullets": []
    }

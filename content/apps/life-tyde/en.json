@@ -235,7 +235,7 @@
    {
     "title": "Information processed",
     "paragraphs": [
-     "The developer collects no personal information through the app. If you email the developer, the developer receives your name, your email address and what you write in the email. The data the app uses is listed below and is kept in the app's storage on your device. With iCloud sync on, your entries are also kept in your own iCloud account. The developer does not receive this data."
+     "The developer collects no personal information through the app. If you email the developer, the developer receives your name, your email address and what you write in the email. The developer needs this information to answer you, so the developer processes it without asking for your consent, as Article 15(1)4 of Korea's Personal Information Protection Act allows. The data the app uses is listed below and is kept in the app's storage on your device. With iCloud sync on, your entries are also kept in your own iCloud account. The developer does not receive this data."
     ],
     "bullets": [
      "Events (year, month, day, title, note, highlight, schedule and reminder settings), tags, and timeline names: used to show your timeline",
@@ -268,7 +268,7 @@
     "title": "Outsourcing of processing",
     "paragraphs": [
      "No processing of personal information is outsourced. iCloud sync runs on Apple's iCloud (CloudKit), and synced data is covered by Apple's privacy policy. Apple handles Life Tyde Pro payments through the App Store. The developer does not receive payment details or Apple Account information.",
-     "An email you send reaches the developer's Naver mailbox through the mail service you use."
+     "An email you send to the developer reaches the developer's Naver mailbox through the mail service you use."
     ],
     "bullets": []
    },
@@ -283,7 +283,7 @@
    {
     "title": "Your rights and how to exercise them",
     "paragraphs": [
-     "If you have emailed the developer, you can ask to access, correct or delete the personal information in that email by writing to the address below. Apart from that, the developer holds no personal information about you. You can view, edit, and delete your entries in the app and export them as a CSV file. If you have questions, email us at the same address."
+     "If you have emailed the developer, you can ask to access, correct or delete the personal information in that email, or ask the developer to stop processing it, by writing to the address below. Your legal representative or someone you authorize can also ask at the same address. Apart from the emails you send, the developer holds no personal information about you. You can view, edit, and delete your entries in the app and export them as a CSV file. If you have questions, email us at the same address."
     ],
     "bullets": []
    },
@@ -292,7 +292,8 @@
     "paragraphs": [
      "iCloud sync uses the private database in your own iCloud account. Exchange nearby works only over an encrypted connection. The app asks only for permission to add timeline images to Photos and does not ask to read your photo library. Notification permission is requested only when a reminder for an event is scheduled.",
      "The app receives only the photos you choose in the system photo picker or, on a Mac, drag onto an entry. It does not use photo library read permission or camera permission. Photos are resized before saving, and metadata from the original such as location and device information is not carried over. With Spotlight search on, a small preview of an event's first photo appears in device search results. Photos are not included in AI summaries and drafts, Exchange nearby, timeline images, or CSV files. With Include photos on in Make a book, the first photo of each entry is reduced further on the device and placed in the book (PDF).",
-     "With Spotlight search on, the only text in device search results is event titles and years. With the same setting on, on iOS 18.4 and macOS 15.4 or later, titles, dates, tags and notes also go into an on-device semantic index that Siri uses to find your records. Its contents do not appear in search results. Events moved to the Trash are left out of both indexes, and turning off Spotlight search in Settings clears both. The app does not send these indexes anywhere, and the developer does not collect them. AI summaries and drafts are written by the Apple Intelligence model on your device."
+     "With Spotlight search on, the only text in device search results is event titles and years. With the same setting on, on iOS 18.4 and macOS 15.4 or later, titles, dates, tags and notes also go into an on-device semantic index that Siri uses to find your records. Its contents do not appear in search results. Events moved to the Trash are left out of both indexes, and turning off Spotlight search in Settings clears both. The app does not send these indexes anywhere, and the developer does not collect them. AI summaries and drafts are written by the Apple Intelligence model on your device.",
+     "Emails you send to the developer are kept in the developer's Naver mailbox, which can only be opened by signing in."
     ],
     "bullets": []
    },
@@ -339,7 +340,7 @@
     "title": "Changes to this policy",
     "paragraphs": [
      "If this policy changes, this page will show what changed and the new effective date.",
-     "2026-12-28: Added how the developer handles the emails that users send. The developer had been receiving these emails, but they were missing from this policy. In Remedies, the Supreme Prosecutors' Office, which no longer exists, was removed, and the UK authority now appears under its current name. The data the app uses has not changed. The previous effective date was 2026-12-24.",
+     "2026-12-28: Added how the developer handles the emails that users send. The developer had been receiving these emails, but they were missing from this policy. In Remedies, Korea's Supreme Prosecutors' Office, which no longer exists, was removed, and the UK authority now appears under its current name. The data the app uses has not changed. The previous effective date was 2026-12-24.",
      "2026-12-24: Corrected the Retention period and Destruction of information sections, which had said that deleting the app removes all of its data. That is true on iPhone and iPad, but on the Mac data may remain. The Information processed section now includes the Mac widgets, which had been missing. What the developer collects or provides to third parties has not changed. The previous effective date was 2026-12-23.",
      "2026-12-23: Added to Information processed: a copy of text you haven't saved, whether Pro was bought, the App Store country or region, and the review request record. The copy of unsaved text was already kept on the Mac and is kept on iPhone and iPad starting with version 1.5.3; the App Store country or region has been kept since version 1.5.2; the other two were already kept but had been missing from this policy. The Sharing with third parties section now says that the timeline's name is visible to nearby devices while the Exchange nearby screen is open, and that the exchange also includes whether each entry is an upcoming event. The Security measures section now says that photos you drag onto an entry on a Mac are also received, and corrects the description of when notification permission is requested. What the developer collects or provides to third parties has not changed. The previous effective date was 2026-11-29."
     ],

@@ -269,7 +269,7 @@
    {
     "title": "Informações tratadas",
     "paragraphs": [
-     "O desenvolvedor não coleta informações pessoais por meio do app. Se você enviar um e-mail ao desenvolvedor, ele recebe o seu nome, o seu endereço de e-mail e o que você escrever no e-mail. O app trabalha com os dados abaixo, todos guardados no armazenamento do app no seu aparelho. O desenvolvedor não recebe nenhum deles.",
+     "O desenvolvedor não coleta informações pessoais por meio do app. Se você enviar um e-mail ao desenvolvedor, ele recebe o seu nome, o seu endereço de e-mail e o que você escrever no e-mail. Essas informações são necessárias para responder a você, por isso ele as trata sem pedir o seu consentimento, conforme o artigo 15, parágrafo 1, item 4, da Lei de Proteção de Informações Pessoais da Coreia. O app trabalha com os dados abaixo, todos guardados no armazenamento do app no seu aparelho. O desenvolvedor não recebe nenhum deles.",
      "As informações que o AdMob pode coletar ao exibir anúncios estão na seção 9."
     ],
     "bullets": [
@@ -290,20 +290,20 @@
    {
     "title": "Fornecimento a terceiros",
     "paragraphs": [
-     "O desenvolvedor não fornece a terceiros as informações pessoais de quem usa o app. Quando um anúncio é carregado e exibido, porém, o SDK do Google Mobile Ads embutido no app envia diretamente ao Google as informações da seção 9, do seguinte modo."
+     "O desenvolvedor não fornece a terceiros as informações pessoais de quem usa o app. Porém, o SDK do Google Mobile Ads e o SDK do Google User Messaging Platform embutidos no app enviam diretamente ao Google as informações da seção 9, do seguinte modo."
     ],
     "bullets": [
      "Destinatário: Google LLC (Estados Unidos), AdMob",
-     "Finalidade: exibir anúncios e medir o desempenho deles",
+     "Finalidade: verificar o consentimento de anúncios, exibir anúncios e medir o desempenho deles",
      "Informações: as informações do aparelho e os registros de interação com anúncios da seção 9",
-     "Quando e como: enviadas pela internet quando um anúncio é carregado e exibido",
+     "Quando e como: enviadas pela internet quando o consentimento é verificado e quando um anúncio é carregado e exibido",
      "Retenção: conforme a Política de Privacidade do Google"
     ]
    },
    {
     "title": "Tratamento por prestadores de serviço",
     "paragraphs": [
-     "O desenvolvedor não terceiriza o tratamento de informações pessoais. A Apple processa o pagamento do TailorColor Pro pela App Store, e os dados de pagamento seguem a política de privacidade da Apple. O desenvolvedor não recebe a sua forma de pagamento nem os dados da Conta Apple.",
+     "O desenvolvedor não terceiriza o tratamento de informações pessoais. A Apple processa o pagamento do TailorColor Pro pela App Store, e os dados de pagamento seguem a política de privacidade da Apple. O desenvolvedor não recebe dados do meio de pagamento nem da Conta Apple.",
      "Um e-mail que você envia ao desenvolvedor chega à caixa de entrada dele no Naver pelo serviço de e-mail que você usa."
     ],
     "bullets": []
@@ -318,7 +318,7 @@
    {
     "title": "Direitos dos usuários e de representantes legais",
     "paragraphs": [
-     "Se você enviou um e-mail ao desenvolvedor, pode pedir o acesso às informações pessoais desse e-mail, a correção ou a exclusão delas escrevendo para o endereço abaixo. Fora isso, o desenvolvedor não guarda informações pessoais suas. Em caso de dúvida, escreva para o mesmo endereço.",
+     "Se você enviou um e-mail ao desenvolvedor, pode pedir o acesso às informações pessoais desse e-mail, a correção ou a exclusão delas ou a suspensão do tratamento escrevendo para o endereço abaixo. Seu representante legal ou alguém autorizado por você também pode fazer o pedido no mesmo endereço. Fora esse e-mail, o desenvolvedor não guarda informações pessoais suas. Em caso de dúvida, escreva para o mesmo endereço.",
      "Você pode pedir ao Google acesso às informações coletadas pelo AdMob, ou a exclusão delas (policies.google.com/privacy). Para recusar o uso do identificador de publicidade, siga a seção 9. Os dados de pagamento ficam com a Apple e seguem a política de privacidade da Apple (apple.com/legal/privacy)."
     ],
     "bullets": []
@@ -328,14 +328,15 @@
     "paragraphs": [
      "Quando você pega uma cor de uma foto ou usa Vestir a partir de uma foto, o app recebe uma única foto: a que você tira com Tirar foto ou a que escolhe no seletor de fotos do iOS. O iOS pede permissão para a câmera na primeira vez que você toca em Tirar foto, e o app não pede permissão para acessar a fototeca. A foto é lida no aparelho. Ao pegar uma cor, o app lê a cor do ponto tocado, e Vestir a partir de uma foto usa o Vision da Apple para estimar as cores e os tipos das roupas. A foto fica na memória enquanto essa tela está aberta e não é salva em arquivo, e o desenvolvedor não a recebe.",
      "O iOS pede permissão para o calendário só quando você ativa Mostrar eventos do calendário na aba Registro. Se você permitir, o cartão de data da aba Registro mostra até dois títulos dos eventos daquele dia. O iOS apresenta isso como acesso total ao calendário, mas o app só lê os títulos, os horários de início, se duram o dia inteiro e a quantidade de eventos daquele dia, e não cria nem altera eventos. Os títulos não são salvos e são lidos de novo cada vez que um cartão é mostrado, e o desenvolvedor não os recebe.",
-     "O iOS pede permissão de localização só quando você escolhe um fundo ou coloca o dia e a noite do fundo em Automático, e não ao abrir o app. O app solicita a localização aproximada com precisão reduzida, arredonda as coordenadas para uma casa decimal (cerca de 11 km) e as guarda nos ajustes do app no aparelho. O valor é usado para calcular no aparelho o nascer e o pôr do sol naquele lugar, para que o fundo acompanhe o dia, o entardecer e a noite, e não é gravado nos looks salvos. Se você não permitir, o app faz uma estimativa pelo fuso horário do aparelho. O app não usa esse valor para anúncios, e o desenvolvedor não recebe a sua localização."
+     "O iOS pede permissão de localização só quando você escolhe um fundo ou coloca o dia e a noite do fundo em Automático, e não ao abrir o app. O app solicita a localização aproximada com precisão reduzida, arredonda as coordenadas para uma casa decimal (cerca de 11 km) e as guarda nos ajustes do app no aparelho. O valor é usado para calcular no aparelho o nascer e o pôr do sol naquele lugar, para que o fundo acompanhe o dia, o entardecer e a noite, e não é gravado nos looks salvos. Se você não permitir, o app faz uma estimativa pelo fuso horário do aparelho. O app não usa esse valor para anúncios, e o desenvolvedor não recebe a sua localização.",
+     "Os e-mails que você envia ao desenvolvedor ficam na caixa de entrada dele no Naver, que só pode ser aberta com login."
     ],
     "bullets": []
    },
    {
     "title": "Cookies e outra coleta automática",
     "paragraphs": [
-     "O app não usa cookies nem ferramentas de análise. Para a publicidade, ele inclui o SDK do Google Mobile Ads (AdMob), que pode coletar as informações de baixo quando carrega e exibe anúncios.",
+     "O app não usa cookies nem ferramentas de análise. Para a publicidade, ele inclui o SDK do Google Mobile Ads (AdMob) e o SDK do Google User Messaging Platform, que podem coletar as informações de baixo quando verificam o consentimento e carregam e exibem anúncios.",
      "O app prepara os anúncios depois que as telas de introdução terminam. Quando o app prepara os anúncios, o iOS mostra o aviso de transparência de rastreamento (ATT), caso você ainda não tenha respondido. O app funciona do mesmo jeito se você não permitir o rastreamento. Nesse caso o AdMob não recebe o identificador de publicidade (IDFA), e os anúncios continuam aparecendo. Isso pode ser alterado em Ajustes > Privacidade e Segurança > Rastreamento.",
      "Os anúncios em banner aparecem na parte de baixo das abas Hoje e Registro. O anúncio em tela cheia aparece logo antes de salvar o look de hoje. Ele não aparece nos 3 primeiros dias depois que o app é aberto pela primeira vez, e depois disso no máximo uma vez a cada 24 horas. O salvamento acontece mesmo que nenhum anúncio seja carregado.",
      "Nas regiões onde o consentimento de anúncios é exigido, como o Espaço Econômico Europeu, o formulário de consentimento do Google aparece primeiro. Se o resultado for que os anúncios não podem ser solicitados, o aviso de rastreamento também não aparece. Lá você muda suas escolhas em Opções de privacidade, na tela Sobre.",
@@ -384,7 +385,7 @@
     "title": "Mudanças nesta política",
     "paragraphs": [
      "Se esta política mudar, esta página mostrará o que mudou e a nova data de vigência.",
-     "2026-12-28: foi incluído como o desenvolvedor trata os e-mails que os usuários enviam. Ele já recebia esses e-mails, mas eles faltavam nesta política. Em “Vias de reclamação”, foi retirada a Procuradoria-Geral, que não existe mais, e a autoridade do Reino Unido agora aparece com o nome atual. Os dados que o app usa não mudaram. A data de vigência anterior era 2026-11-24.",
+     "2026-12-28: foi incluído como o desenvolvedor trata os e-mails que os usuários enviam. Ele já recebia esses e-mails, mas eles faltavam nesta política. Em “Fornecimento a terceiros” e “Cookies e outra coleta automática”, foi incluído o SDK do Google User Messaging Platform, que faltava. Em “Vias de reclamação”, foi retirada a Procuradoria-Geral da Coreia, que não existe mais, e a autoridade do Reino Unido agora aparece com o nome atual. Os dados que o app usa não mudaram. A data de vigência anterior era 2026-11-24.",
      "2026-11-24: reescrita por inteiro para a versão 1.0.0. Agora cobre os anúncios do Google AdMob e o consentimento de anúncios, o aviso de rastreamento, o pagamento do TailorColor Pro, o uso das permissões de câmera, calendário e localização, e os dados guardados no aparelho. A data de vigência anterior era 2026-09-20."
     ],
     "bullets": []

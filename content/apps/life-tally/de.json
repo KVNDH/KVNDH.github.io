@@ -276,7 +276,7 @@
    {
     "title": "Verarbeitete Daten",
     "paragraphs": [
-     "Über die App erhebt der Entwickler keine personenbezogenen Daten. Wenn Sie dem Entwickler eine E-Mail schreiben, erhält er Ihren Namen, Ihre E-Mail-Adresse und das, was Sie in der E-Mail schreiben. Die Daten, die die App nutzt, stehen unten und liegen im Speicher der App auf Ihrem Gerät. Sind Sie bei iCloud angemeldet, liegen die Einträge zu Personen, Umschlägen und Demnächst auch in Ihrem eigenen iCloud. Die Einträge können Namen und Geburtstage anderer Menschen und die ausgetauschten Beträge enthalten, so wie Sie sie eintragen. Der Entwickler erhält diese Daten nicht.",
+     "Über die App erhebt der Entwickler keine personenbezogenen Daten. Wenn Sie dem Entwickler eine E-Mail schreiben, erhält er Ihren Namen, Ihre E-Mail-Adresse und das, was Sie in der E-Mail schreiben. Diese Daten sind nötig, um Ihnen zu antworten; er verarbeitet sie deshalb nach Artikel 15 Absatz 1 Nummer 4 des Datenschutzgesetzes der Republik Korea ohne Einwilligung. Die Daten, die die App nutzt, stehen unten und liegen im Speicher der App auf Ihrem Gerät. Sind Sie bei iCloud angemeldet, liegen die Einträge zu Personen, Umschlägen und Demnächst auch in Ihrem eigenen iCloud. Die Einträge können Namen und Geburtstage anderer Menschen und die ausgetauschten Beträge enthalten, so wie Sie sie eintragen. Der Entwickler erhält diese Daten nicht.",
      "Welche Informationen AdMob beim Anzeigen von Werbung erfassen kann, steht in Abschnitt 9."
     ],
     "bullets": [
@@ -312,7 +312,7 @@
    {
     "title": "Auftragsverarbeitung",
     "paragraphs": [
-     "Der Entwickler lagert die Verarbeitung personenbezogener Daten nicht aus. Die iCloud-Synchronisierung läuft über Apples iCloud (CloudKit), und synchronisierte Daten unterliegen der Datenschutzerklärung von Apple. Apple wickelt die Zahlung für Life Tally Pro über den App Store ab. Der Entwickler erhält weder Ihr Zahlungsmittel noch Angaben zu Ihrem Apple Account noch Inhalte aus Ihrem iCloud.",
+     "Der Entwickler lagert die Verarbeitung personenbezogener Daten nicht aus. Die iCloud-Synchronisierung läuft über Apples iCloud (CloudKit), und synchronisierte Daten unterliegen der Datenschutzerklärung von Apple. Apple wickelt die Zahlung für Life Tally Pro über den App Store ab. Der Entwickler erhält weder Angaben zum Zahlungsmittel noch zum Apple Account noch Inhalte aus Ihrem iCloud.",
      "Eine E-Mail, die Sie dem Entwickler schicken, gelangt über den Mail-Dienst, den Sie nutzen, in das Naver-Postfach des Entwicklers."
     ],
     "bullets": []
@@ -327,7 +327,7 @@
    {
     "title": "Rechte der Nutzerinnen und Nutzer sowie der gesetzlichen Vertretung",
     "paragraphs": [
-     "Wenn Sie dem Entwickler eine E-Mail geschickt haben, können Sie unter der unten genannten Adresse Auskunft über die personenbezogenen Daten in dieser E-Mail sowie deren Berichtigung oder Löschung verlangen. Darüber hinaus bewahrt der Entwickler keine personenbezogenen Daten über Sie auf. In iCloud synchronisierte Einträge liegen in Ihrem eigenen Apple Account, und der Entwickler kann sie weder einsehen noch löschen. Bei Fragen schreiben Sie an dieselbe Adresse.",
+     "Wenn Sie dem Entwickler eine E-Mail geschickt haben, können Sie unter der unten genannten Adresse Auskunft über die personenbezogenen Daten in dieser E-Mail sowie deren Berichtigung oder Löschung oder die Einstellung ihrer Verarbeitung verlangen. Auch Ihre gesetzliche Vertretung oder eine von Ihnen bevollmächtigte Person kann das unter derselben Adresse verlangen. Außer Ihren E-Mails bewahrt der Entwickler keine personenbezogenen Daten über Sie auf. In iCloud synchronisierte Einträge liegen in Ihrem eigenen Apple Account, und der Entwickler kann sie weder einsehen noch löschen. Bei Fragen schreiben Sie an dieselbe Adresse.",
      "Sie können bei Google Auskunft über die von AdMob erfassten Informationen verlangen oder deren Löschung (policies.google.com/privacy). Um die Nutzung der Werbekennung abzulehnen, folgen Sie Abschnitt 9. Die Zahlungsdaten liegen bei Apple und unterliegen der Datenschutzerklärung von Apple (apple.com/legal/privacy)."
     ],
     "bullets": []
@@ -335,7 +335,8 @@
    {
     "title": "Maßnahmen zur Sicherheit",
     "paragraphs": [
-     "Die Einträge liegen im Speicher der App auf dem Gerät, und die iCloud-Synchronisierung nutzt die private Datenbank (CloudKit) in Ihrem eigenen iCloud-Konto. Der Entwickler hat keinen Server. Ist die Sperre in den Einstellungen an, verlangt die App beim Öffnen die Geräteauthentifizierung von iOS (Face ID oder Gerätecode), und Gesichtsdaten gehen nicht an die App. Die Erlaubnis für Mitteilungen erfragt die App nur, wenn Sie Erinnerungen in den Einstellungen einschalten, und Erinnerungen an Anlässe und Geburtstage sind lokale Mitteilungen, die auf dem Gerät geplant werden. Ausfüllen aus einem Foto in Life Tally Pro erhält nur das eine Foto, das Sie in der Fotoauswahl von iOS wählen, und liest den Text auf dem Gerät. Das Foto sendet die App nicht weiter und speichert es nicht. Die App fragt nicht nach Zugriff auf Ihre Fotomediathek. Ausfüllen aus einem Link öffnet die eingefügte Einladungs- oder Traueranzeigenseite in einer unsichtbaren Webansicht, die keine Cookies und keinen Verlauf behält, und liest ihren Text. Der Server dieser Seite erhält die Anfrage wie bei jedem Webseitenbesuch, und den gelesenen Text sendet die App nirgendwohin weiter. Sicherungsdateien und CSV-Dateien entstehen nur, wenn Sie tippen, und gehen an das iOS-Teilen-Menü. An den Kalender senden öffnet das iOS-Fenster für neue Termine; ein Termin kommt nur in den Kalender, wenn Sie auf Hinzufügen tippen. Die App fragt nicht nach Kalenderzugriff und liest Ihren Kalender nicht. Die Widgets lesen nur die Widget-Zusammenfassung, die die App auf dem Gerät ablegt; ist die Sperre an, fehlen darin Namen, Orte und Uhrzeiten. Dankestexte werden nur weitergegeben, wenn Sie sie kopieren, per Nachricht senden oder teilen, und den Empfänger wählen Sie selbst."
+     "Die Einträge liegen im Speicher der App auf dem Gerät, und die iCloud-Synchronisierung nutzt die private Datenbank (CloudKit) in Ihrem eigenen iCloud-Konto. Der Entwickler hat keinen Server. Ist die Sperre in den Einstellungen an, verlangt die App beim Öffnen die Geräteauthentifizierung von iOS (Face ID oder Gerätecode), und Gesichtsdaten gehen nicht an die App. Die Erlaubnis für Mitteilungen erfragt die App nur, wenn Sie Erinnerungen in den Einstellungen einschalten, und Erinnerungen an Anlässe und Geburtstage sind lokale Mitteilungen, die auf dem Gerät geplant werden. Ausfüllen aus einem Foto in Life Tally Pro erhält nur das eine Foto, das Sie in der Fotoauswahl von iOS wählen, und liest den Text auf dem Gerät. Das Foto sendet die App nicht weiter und speichert es nicht. Die App fragt nicht nach Zugriff auf Ihre Fotomediathek. Ausfüllen aus einem Link öffnet die eingefügte Einladungs- oder Traueranzeigenseite in einer unsichtbaren Webansicht, die keine Cookies und keinen Verlauf behält, und liest ihren Text. Der Server dieser Seite erhält die Anfrage wie bei jedem Webseitenbesuch, und den gelesenen Text sendet die App nirgendwohin weiter. Sicherungsdateien und CSV-Dateien entstehen nur, wenn Sie tippen, und gehen an das iOS-Teilen-Menü. An den Kalender senden öffnet das iOS-Fenster für neue Termine; ein Termin kommt nur in den Kalender, wenn Sie auf Hinzufügen tippen. Die App fragt nicht nach Kalenderzugriff und liest Ihren Kalender nicht. Die Widgets lesen nur die Widget-Zusammenfassung, die die App auf dem Gerät ablegt; ist die Sperre an, fehlen darin Namen, Orte und Uhrzeiten. Dankestexte werden nur weitergegeben, wenn Sie sie kopieren, per Nachricht senden oder teilen, und den Empfänger wählen Sie selbst.",
+     "E-Mails, die Sie dem Entwickler schicken, liegen im Naver-Postfach des Entwicklers, das sich nur nach einer Anmeldung öffnen lässt."
     ],
     "bullets": []
    },
@@ -350,7 +351,7 @@
     "bullets": [
      "Gerätekennungen sowie die Werbekennung (IDFA), wenn Sie das Tracking erlauben",
      "Ungefährer Standort, geschätzt anhand Ihrer IP-Adresse",
-     "Interaktionsdaten zu Werbung wie Einblendungen und Antippen",
+     "Interaktionsdaten zu Werbung wie Einblendungen und Antippen sowie Daten zur Nutzung der App",
      "Informationen zu Leistung, Abstürzen und Diagnose der App"
     ]
    },
@@ -390,7 +391,7 @@
     "title": "Änderungen dieser Erklärung",
     "paragraphs": [
      "Ändert sich diese Erklärung, zeigt diese Seite, was sich geändert hat, und das neue Datum des Inkrafttretens.",
-     "2026-12-28: Ergänzt wurde, wie der Entwickler mit den E-Mails umgeht, die Nutzerinnen und Nutzer ihm schicken. Solche E-Mails hat er schon bisher erhalten, sie fehlten aber in dieser Erklärung. Unter „Rechtsbehelfe in Datenschutzfragen“ wurde die Oberste Staatsanwaltschaft gestrichen, die es nicht mehr gibt, und die Behörde des Vereinigten Königreichs steht dort jetzt mit ihrem heutigen Namen. Die Daten, die die App nutzt, haben sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-12-19.",
+     "2026-12-28: Ergänzt wurde, wie der Entwickler mit den E-Mails umgeht, die Nutzerinnen und Nutzer ihm schicken. Solche E-Mails hat er schon bisher erhalten, sie fehlten aber in dieser Erklärung. Unter „Automatische Erfassung und wie Sie sie ablehnen“ wurden die Daten zur Nutzung der App ergänzt, die dort fehlten. Unter „Rechtsbehelfe in Datenschutzfragen“ wurde die Oberste Staatsanwaltschaft Koreas gestrichen, die es nicht mehr gibt, und die Behörde des Vereinigten Königreichs steht dort jetzt mit ihrem heutigen Namen. Die Daten, die die App nutzt, haben sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-12-19.",
      "2026-12-19: In die verarbeiteten Daten wurden die Werte aufgenommen, die bestimmen, wann um eine Bewertung gebeten wird (wie oft Sie einen Dank abgeschlossen haben sowie wann und in welcher App-Version zuletzt um eine Bewertung gebeten wurde). Das vorige Datum des Inkrafttretens war der 2026-12-17."
     ],
     "bullets": []

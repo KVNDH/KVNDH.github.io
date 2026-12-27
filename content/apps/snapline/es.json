@@ -205,7 +205,7 @@
    {
     "title": "Información que se trata",
     "paragraphs": [
-     "El desarrollador no recoge información personal a través de la app. Si le escribes un correo, recibe tu nombre, tu dirección de correo y lo que cuentes en él. La app trabaja con los datos que figuran abajo, todos ellos guardados en el almacenamiento de la app en tu dispositivo. El desarrollador no recibe ninguno."
+     "El desarrollador no recoge información personal a través de la app. Si le escribes un correo, recibe tu nombre, tu dirección de correo y lo que cuentes en él. Necesita esta información para responderte, así que la trata sin pedirte el consentimiento, conforme al artículo 15, apartado 1, número 4, de la Ley de Protección de Información Personal de Corea. La app trabaja con los datos que figuran abajo, todos ellos guardados en el almacenamiento de la app en tu dispositivo. El desarrollador no recibe ninguno."
     ],
     "bullets": [
      "Proyectos recientes (tus ediciones, una copia de la foto original, una miniatura): para volver a abrir tu trabajo",
@@ -231,7 +231,7 @@
    {
     "title": "Encargo del tratamiento",
     "paragraphs": [
-     "El tratamiento de información personal no se encarga a terceros. Apple procesa el pago de SnapLine Pro a través del App Store, y los datos de pago se rigen por la política de privacidad de Apple. El desarrollador nunca recibe tu forma de pago ni los datos de tu cuenta de Apple.",
+     "El tratamiento de información personal no se encarga a terceros. Apple procesa el pago de SnapLine Pro a través del App Store, y los datos de pago se rigen por la política de privacidad de Apple. El desarrollador no recibe datos del medio de pago ni de la cuenta de Apple.",
      "Un correo que envíes al desarrollador llega a su buzón de Naver a través del servicio de correo que uses."
     ],
     "bullets": []
@@ -246,14 +246,15 @@
    {
     "title": "Derechos de los usuarios y de sus representantes legales",
     "paragraphs": [
-     "Si has enviado un correo al desarrollador, puedes pedir el acceso a la información personal de ese correo, su rectificación o su supresión escribiendo a la dirección de abajo. Aparte de eso, el desarrollador no conserva información personal sobre ti. Si tienes dudas, escribe a la misma dirección."
+     "Si has enviado un correo al desarrollador, puedes pedir el acceso a la información personal de ese correo, su rectificación, su supresión o la suspensión de su tratamiento escribiendo a la dirección de abajo. También puede pedirlo en la misma dirección tu representante legal o una persona autorizada por ti. Aparte de ese correo, el desarrollador no conserva información personal sobre ti. Si tienes dudas, escribe a la misma dirección."
     ],
     "bullets": []
    },
    {
     "title": "Medidas de seguridad",
     "paragraphs": [
-     "La app solo recibe las fotos que eliges en el selector de fotos de iOS. Para guardar una foto editada usa el permiso de añadir fotos, y nunca pide permiso para leer tu fototeca."
+     "La app solo recibe las fotos que eliges en el selector de fotos de iOS. Para guardar una foto editada usa solo el permiso de añadir fotos y no pide permiso para leer tu fototeca.",
+     "Los correos que envías al desarrollador se guardan en su buzón de Naver, que solo se puede abrir iniciando sesión."
     ],
     "bullets": []
    },
@@ -300,7 +301,7 @@
     "title": "Cambios en esta política",
     "paragraphs": [
      "Si esta política cambia, en esta página aparecerá qué ha cambiado y la nueva fecha de entrada en vigor.",
-     "2026-12-28: Se añadió cómo trata el desarrollador los correos que le envían quienes usan la app. Ya recibía esos correos, pero faltaban en esta política. En «Vías de reclamación» se quitó la Fiscalía Suprema, que ya no existe, y la autoridad del Reino Unido figura ahora con su nombre actual. Los datos que usa la app no han cambiado. La fecha de entrada en vigor anterior era el 2026-09-19."
+     "2026-12-28: Se añadió cómo trata el desarrollador los correos que le envían quienes usan la app. Ya recibía esos correos, pero faltaban en esta política. En «Vías de reclamación» se quitó la Fiscalía Suprema de Corea, que ya no existe, y la autoridad del Reino Unido figura ahora con su nombre actual. Los datos que usa la app no han cambiado. La fecha de entrada en vigor anterior era el 2026-09-19."
     ],
     "bullets": []
    }

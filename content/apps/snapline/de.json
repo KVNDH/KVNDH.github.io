@@ -205,7 +205,7 @@
    {
     "title": "Verarbeitete Daten",
     "paragraphs": [
-     "Über die App erhebt der Entwickler keine personenbezogenen Daten. Wenn Sie dem Entwickler eine E-Mail schreiben, erhält er Ihren Namen, Ihre E-Mail-Adresse und das, was Sie in der E-Mail schreiben. Die App arbeitet mit den unten genannten Daten, die alle im Speicher der App auf Ihrem Gerät bleiben. Der Entwickler erhält nichts davon."
+     "Über die App erhebt der Entwickler keine personenbezogenen Daten. Wenn Sie dem Entwickler eine E-Mail schreiben, erhält er Ihren Namen, Ihre E-Mail-Adresse und das, was Sie in der E-Mail schreiben. Diese Daten sind nötig, um Ihnen zu antworten; er verarbeitet sie deshalb nach Artikel 15 Absatz 1 Nummer 4 des Datenschutzgesetzes der Republik Korea ohne Einwilligung. Die App arbeitet mit den unten genannten Daten, die alle im Speicher der App auf Ihrem Gerät bleiben. Der Entwickler erhält nichts davon."
     ],
     "bullets": [
      "Letzte Projekte (Ihre Bearbeitungen, eine Kopie des Originalfotos, eine Miniatur): zum Wiederöffnen Ihrer Arbeit",
@@ -231,7 +231,7 @@
    {
     "title": "Auftragsverarbeitung",
     "paragraphs": [
-     "Die Verarbeitung personenbezogener Daten wird nicht ausgelagert. Die Zahlung für SnapLine Pro wickelt Apple über den App Store ab, und die Zahlungsdaten unterliegen der Datenschutzerklärung von Apple. Der Entwickler erhält weder Ihr Zahlungsmittel noch Angaben zu Ihrem Apple Account.",
+     "Die Verarbeitung personenbezogener Daten wird nicht ausgelagert. Die Zahlung für SnapLine Pro wickelt Apple über den App Store ab, und die Zahlungsdaten unterliegen der Datenschutzerklärung von Apple. Der Entwickler erhält weder Angaben zum Zahlungsmittel noch zum Apple Account.",
      "Eine E-Mail, die Sie dem Entwickler schicken, gelangt über den Mail-Dienst, den Sie nutzen, in das Naver-Postfach des Entwicklers."
     ],
     "bullets": []
@@ -246,14 +246,15 @@
    {
     "title": "Rechte der Betroffenen und der gesetzlichen Vertretung",
     "paragraphs": [
-     "Wenn Sie dem Entwickler eine E-Mail geschickt haben, können Sie unter der unten genannten Adresse Auskunft über die personenbezogenen Daten in dieser E-Mail sowie deren Berichtigung oder Löschung verlangen. Darüber hinaus bewahrt der Entwickler keine personenbezogenen Daten über Sie auf. Bei Fragen schreiben Sie an dieselbe Adresse."
+     "Wenn Sie dem Entwickler eine E-Mail geschickt haben, können Sie unter der unten genannten Adresse Auskunft über die personenbezogenen Daten in dieser E-Mail sowie deren Berichtigung oder Löschung oder die Einstellung ihrer Verarbeitung verlangen. Auch Ihre gesetzliche Vertretung oder eine von Ihnen bevollmächtigte Person kann das unter derselben Adresse verlangen. Außer Ihren E-Mails bewahrt der Entwickler keine personenbezogenen Daten über Sie auf. Bei Fragen schreiben Sie an dieselbe Adresse."
     ],
     "bullets": []
    },
    {
     "title": "Maßnahmen zur Sicherheit",
     "paragraphs": [
-     "Die App erhält nur die Fotos, die Sie in der Fotoauswahl von iOS aussuchen. Zum Sichern eines bearbeiteten Fotos genügt die Berechtigung, Fotos hinzuzufügen; eine Berechtigung zum Lesen Ihrer Mediathek fordert die App nicht an."
+     "Die App erhält nur die Fotos, die Sie in der Fotoauswahl von iOS aussuchen. Zum Sichern eines bearbeiteten Fotos genügt die Berechtigung, Fotos hinzuzufügen; eine Berechtigung zum Lesen Ihrer Mediathek fordert die App nicht an.",
+     "E-Mails, die Sie dem Entwickler schicken, liegen im Naver-Postfach des Entwicklers, das sich nur nach einer Anmeldung öffnen lässt."
     ],
     "bullets": []
    },
@@ -300,7 +301,7 @@
     "title": "Änderungen dieser Erklärung",
     "paragraphs": [
      "Ändert sich diese Erklärung, zeigt diese Seite, was sich geändert hat, und das neue Datum des Inkrafttretens.",
-     "2026-12-28: Ergänzt wurde, wie der Entwickler mit den E-Mails umgeht, die Nutzerinnen und Nutzer ihm schicken. Solche E-Mails hat er schon bisher erhalten, sie fehlten aber in dieser Erklärung. Unter „Rechtsbehelfe“ wurde die Oberste Staatsanwaltschaft gestrichen, die es nicht mehr gibt, und die Behörde des Vereinigten Königreichs steht dort jetzt mit ihrem heutigen Namen. Die Daten, die die App nutzt, haben sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-09-19."
+     "2026-12-28: Ergänzt wurde, wie der Entwickler mit den E-Mails umgeht, die Nutzerinnen und Nutzer ihm schicken. Solche E-Mails hat er schon bisher erhalten, sie fehlten aber in dieser Erklärung. Unter „Rechtsbehelfe“ wurde die Oberste Staatsanwaltschaft Koreas gestrichen, die es nicht mehr gibt, und die Behörde des Vereinigten Königreichs steht dort jetzt mit ihrem heutigen Namen. Die Daten, die die App nutzt, haben sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-09-19."
     ],
     "bullets": []
    }
