@@ -374,5 +374,13 @@
    ]
   },
   "store": "LifeTally-ipad-duo/docs/store"
+ },
+ "okay-next": {
+  "icon": "Phew Next/Phone/Assets.xcassets/AppIcon.appiconset/icon.png",
+  "shots": {
+   "en": [
+    "Phew Next/Phone/Assets.xcassets/AppIcon.appiconset/icon.png"
+   ]
+  }
  }
 }

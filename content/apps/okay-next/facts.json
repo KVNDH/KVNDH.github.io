@@ -1,0 +1,62 @@
+{
+ "describesVersion": "1.0.0",
+ "purchase": "paid",
+ "ads": false,
+ "account": false,
+ "platform": [
+  "iPhone(iOS 26 이상)와 Apple Watch(watchOS 26 이상). iPad 앱 없음 (project.yml). 번들 com.kimdh.glance",
+  "화면 언어 46개 (project.yml CFBundleLocalizations)"
+ ],
+ "release": {
+  "appStoreId": "6852034331",
+  "note": "출시되는 날 content/site.json 의 okay-next 에 appStoreId 와 firstRelease 를 넣고 unreleased 를 뺀다. 판매 전에는 스토어 링크가 열리지 않아 비워 둔다"
+ },
+ "products": [
+  "처음에 한 번 사는 유료 앱. 앱 안 결제, 구독, 광고 없음 (docs/store/site-1.0.0-facts.md). 가격은 쓰지 않음",
+  "'한 번 구매'와 '구독은 없습니다'는 이 앱에서만 씀(사용자 2026-12-22). check.py 가 소개 칸(summary, hero, sections)에서는 이 말을 막아 지원 FAQ 와 처리방침 5절에만 둠"
+ ],
+ "features": [
+  "컴플리케이션: watchOS 위젯은 accessoryRectangular 하나 (Widgets/GlanceWidget.swift GlanceWidget.families). 가운데 칸이 큰 페이스와 스마트 스택",
+  "진행 중이면 종료까지 남은 시간과 다음 일정의 이름, 시작 시각, 남은 시간. 없으면 다음 일정까지 남은 시간 (GlanceFace/FaceView.swift content, beside, far, near)",
+  "시작 10분 전부터 빨간색 (GlanceCore/FaceState.swift FaceRule.soonMinutes)",
+  "7일 안의 다음 일정 (FaceRule.lookaheadDays). 종일과 24시간 넘는 일정은 목록에만 (CalEvent.spansDays)",
+  "iPhone 위젯: 소형, 중형, 잠금 화면 직사각형과 원형과 시계 위 한 줄 (GlanceWidget), 대형과 iOS 27 의 세로로 더 큰 것 (WeekWidget). 큰 위젯에서 날을 누르면 앱을 열지 않고 그날을 보임 (ShowDay)",
+  "참여와 길찾기: iPhone 의 일정 화면, 첫 화면과 중간, 큰 위젯은 시작 한 시간 전부터 (FaceRule.action). 회의 서비스 11개 (GlanceCore/MeetingLink.swift), 할 일은 메모만 (Shared/CalendarReader.swift)",
+  "건너뛰기: 두 기기에 같이 걸리고 캘린더는 그대로 (App/AgendaModel.swift skip). 구별하는 값은 일정이 끝난 뒤에도 다음에 건너뛰거나 취소할 때까지 남음",
+  "다시 읽는 간격 15분, 30분, 60분 (FaceRule.reloadInterval). 위젯이 오래 새로 그려지지 못했거나 캘린더를 못 읽은 때, 다시 시작한 뒤 첫 잠금 해제 전에 '오래된 정보' (FaceRule.trustSeconds, Store.isLocked). 며칠이라는 숫자는 쓰지 않음",
+  "보기만 하는 앱: 만들기, 고치기, 지우기 호출과 알림 없음. iPhone 일정 화면의 '캘린더' 는 기본 캘린더 앱의 그날을 열고, 할 일에는 이 버튼이 없음",
+  "앱의 목록과 할 일도 오늘부터 7일 뒤까지 (DayPlan.days). 저장은 열흘 치"
+ ],
+ "storage": [
+  "키체인 kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly, 공유 접근 그룹 (Shared/Store.swift). 앱을 지워도 남을 수 있어 '함께 지워진다'고 쓰지 않음",
+  "더 읽지 않게 하려면 캘린더와 미리 알림 접근을 모두 끔. 그 뒤 앱을 한 번 열면 저장한 일정과 할 일이 지워짐 (App/AgendaModel.swift update). 캘린더만 끄면 저장한 것은 모두 지워지지만 미리 알림은 계속 읽고 저장하지 않음. 미리 알림만 끄면 할 일만 지워짐. 설정과 이름, 건너뛴 것의 구별 값, 읽은 시각과 접근 허용 여부는 남음(키체인 항목을 지우는 코드 없음). iPhone 과 Apple Watch 에서 각각",
+  "오늘 0시부터 열흘 치, 시각이 정해진 끝내지 않은 할 일만 (Shared/CalendarReader.swift read, tasks). 설정에서 끈 캘린더의 일정도 저장하고 표시만 하지 않음",
+  "두 기기 사이에는 설정만 (App/SettingsSync.swift, GlanceCore/SharedSettings.swift)",
+  "그 밖에 저장: 읽은 시각과 접근 허용 여부, 설정을 바꾼 시각과 다른 기기로 보낸 시각, 위젯을 새로 고친 기록, 큰 위젯에서 고른 날. 이름이 같은 캘린더의 수는 '이름과 계정'에 묶어 씀",
+  "시스템이 기기에 보관: 하루치 위젯과 컴플리케이션 화면(제목과 시각이 보임), 두 기기가 마지막으로 주고받은 설정. 그래서 '키체인에만 저장한다'고 쓰지 않음",
+  "건너뛰기는 할 일에도 걸림. 구별 값(제목과 시각의 해시)과 종료 시각을 저장하고 다른 기기로 보냄 (App/AgendaModel.swift skip, GlanceCore/SharedSettings.swift)"
+ ],
+ "permissions": [
+  "캘린더 전체 접근, 이어서 미리 알림 접근. 따로 물음 (App/AgendaModel.swift askAccess, askTasks)",
+  "나이 구간(Declared Age Range): 법이 정한 사람에게만, 답은 버림 (Phone/AgeSignal.swift). Apple Watch 없음",
+  "위치, 연락처, 사진, 알림 권한 없음. 네트워크 연결 코드와 외부 SDK 없음"
+ ],
+ "names": {
+  "all": "이름은 여덟 언어 모두 Okay Next. 부제와 첫 문장은 docs/store/metadata.json 의 그 언어 글(ko 는 사용자가 정한 글). de 는 사이트 말투(Sie)에 맞춰 du 만 바꿈, ja 는 영문자 앞뒤에 빈칸만 더함",
+  "ui": "따옴표로 인용한 앱 화면 이름은 07fd974 의 Strings/Localizable.xcstrings 글자 그대로. ko 의 '건너뛰기 취소' 는 01245c2 에서 '되돌리기' 를 바꾼 이름"
+ },
+ "numbers": [
+  "1",
+  "7",
+  "10",
+  "27"
+ ],
+ "numbersNote": "소개의 숫자: 시작 10분 전, 앞으로 7일, iOS 27, ja '1週間'과 '1行'과 '1色'의 1",
+ "shots": "화면 그림은 아직 없음. assets/okay-next/shots/en/01.webp 는 앱 아이콘을 그대로 옮긴 자리 그림(content/asset-sources.json shots.en). 새 원본은 Phew Next/docs/store/shots-raw/<로케일>/ (이름은 docs/store/shots.json). 배정: 맨 위 now, 1절 컴플리케이션 far, 2절 강조 soon, 3절 Apple Watch 앱 week, 4절 iPhone 위젯 home 과 lock, 5절 iPhone 앱 app, 6절은 그림 없이 표 유지. 할 일: asset-sources 의 shots 와 store, looks.json (import_assets.py okay-next, --looks okay-next), 각 언어 hero.shotAlt, 소개 1, 4, 5절의 visual 을 kit 에서 crop(shot, focus, alt, caption)으로 바꾸고 2, 3절에 visual 을 더함. 여덟 언어 모양을 같게",
+ "effectiveDate": "처리방침 시행일 2026-12-28. 게시하는 날이 바뀌면 여덟 언어 json 의 privacy.effectiveDate 를 함께 고친다",
+ "versionNote": "1.0.0 출시 전. site.json unreleased",
+ "sources": [
+  "Phew Next(폴더 이름만 옛 이름) 07fd974 docs/PRIVACY_FACTS_for_HQ.md, docs/store/site-1.0.0-facts.md, docs/store/metadata.json, Strings/Localizable.xcstrings 와 위에 적은 코드"
+ ],
+ "meetingNote": "Amazon Chime 은 앱이 주소를 알아보지만 2026-02-20 에 서비스가 끝나(aws.amazon.com/chime/trial) 지원 FAQ 의 이름 목록에서 뺌"
+}

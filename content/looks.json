@@ -544,5 +544,11 @@
     "Escolha uma fita e cole na foto"
    ]
   }
+ },
+ "okay-next": {
+  "mode": "line",
+  "ink": "dark",
+  "color": "#FFFFFF",
+  "alts": {}
  }
 }
