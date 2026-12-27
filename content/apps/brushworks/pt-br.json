@@ -174,7 +174,7 @@
  ],
  "privacy": {
   "title": "Política de Privacidade do BrushWorks",
-  "effectiveDate": "2026-12-22",
+  "effectiveDate": "2026-12-28",
   "intro": [
    "kvndh (a seguir, o desenvolvedor) trata as informações pessoais de quem usa o app BrushWorks (a seguir, o app) conforme a Lei de Proteção de Informações Pessoais da Coreia, e apresenta a seguir os seus critérios."
   ],
@@ -182,14 +182,14 @@
    {
     "title": "Finalidade do tratamento",
     "paragraphs": [
-     "O app não tem cadastro nem login, e o desenvolvedor não trata informações pessoais de quem o usa. Não há, portanto, nenhuma finalidade a declarar."
+     "O app não tem cadastro nem login, e o desenvolvedor só trata informações pessoais para ler e responder os e-mails que os usuários enviam."
     ],
     "bullets": []
    },
    {
     "title": "Informações tratadas",
     "paragraphs": [
-     "O desenvolvedor não coleta nenhuma informação pessoal. O app trabalha com os dados abaixo, todos guardados no armazenamento do app no seu aparelho. O desenvolvedor não recebe nada disso."
+     "O desenvolvedor não coleta informações pessoais por meio do app. Se você enviar um e-mail ao desenvolvedor, ele recebe o seu nome, o seu endereço de e-mail e o que você escrever no e-mail. O app trabalha com os dados abaixo, todos guardados no armazenamento do app no seu aparelho. O desenvolvedor não recebe nada disso."
     ],
     "bullets": [
      "Cópia da foto escolhida: usada para reabrir a pintura",
@@ -200,7 +200,7 @@
    {
     "title": "Período de tratamento e retenção",
     "paragraphs": [
-     "O desenvolvedor não guarda informações pessoais. Os dados no armazenamento do app somem quando você exclui o app. As pinturas salvas no app Fotos ficam lá até você apagá-las por lá."
+     "As únicas informações pessoais que o desenvolvedor guarda são os e-mails que os usuários enviam. Cada e-mail é apagado sem demora depois que o atendimento é concluído. Os dados no armazenamento do app somem quando você exclui o app. As pinturas salvas no app Fotos ficam lá até você apagá-las por lá."
     ],
     "bullets": []
    },
@@ -214,21 +214,22 @@
    {
     "title": "Tratamento por prestadores de serviço",
     "paragraphs": [
-     "O tratamento de informações pessoais não é terceirizado. As compras dentro do app, como o BrushWorks Pro, são processadas pela Apple na App Store, e os dados de pagamento seguem a política de privacidade da Apple. O desenvolvedor não recebe a forma de pagamento nem os dados da Conta Apple."
+     "O tratamento de informações pessoais não é terceirizado. As compras dentro do app, como o BrushWorks Pro, são processadas pela Apple na App Store, e os dados de pagamento seguem a política de privacidade da Apple. O desenvolvedor não recebe a forma de pagamento nem os dados da Conta Apple.",
+     "Um e-mail que você envia ao desenvolvedor chega à caixa de entrada dele no Naver pelo serviço de e-mail que você usa."
     ],
     "bullets": []
    },
    {
     "title": "Exclusão das informações",
     "paragraphs": [
-     "O desenvolvedor não guarda informações pessoais, então não há o que excluir do lado dele. A cópia da foto escolhida é apagada ao tocar em Recomeçar do zero nos Ajustes, e todos os dados do app somem quando você exclui o app. Recomeçar do zero não apaga o registro de pedidos de avaliação, que some quando você exclui o app."
+     "Os e-mails que os usuários enviam são apagados da caixa de entrada sem demora depois que o atendimento é concluído. A cópia da foto escolhida é apagada ao tocar em Recomeçar do zero nos Ajustes, e todos os dados do app somem quando você exclui o app. Recomeçar do zero não apaga o registro de pedidos de avaliação, que some quando você exclui o app."
     ],
     "bullets": []
    },
    {
     "title": "Seus direitos e como exercê-los",
     "paragraphs": [
-     "Como o desenvolvedor não guarda informações pessoais suas nem de seu representante legal, não há o que acessar, corrigir ou excluir. Em caso de dúvida, escreva para o endereço abaixo."
+     "Se você enviou um e-mail ao desenvolvedor, pode pedir o acesso às informações pessoais desse e-mail, a correção ou a exclusão delas escrevendo para o endereço abaixo. Fora isso, o desenvolvedor não guarda informações pessoais suas. Em caso de dúvida, escreva para o mesmo endereço."
     ],
     "bullets": []
    },
@@ -271,10 +272,9 @@
     "bullets": [
      "Comitê de Mediação de Conflitos sobre Informações Pessoais: 1833-6972 na Coreia (www.kopico.go.kr)",
      "Centro de Denúncias de Violação de Informações Pessoais: 118 na Coreia (privacy.kisa.or.kr)",
-     "Procuradoria-Geral: 1301 na Coreia (www.spo.go.kr)",
      "Agência Nacional de Polícia: 182 na Coreia (ecrm.police.go.kr)",
      "União Europeia e EEE: a autoridade de proteção de dados do seu país (edpb.europa.eu)",
-     "Reino Unido: Information Commissioner's Office (ico.org.uk)",
+     "Reino Unido: Information Commission (ico.org.uk)",
      "Estados Unidos: Federal Trade Commission (reportfraud.ftc.gov)",
      "Outros países: a autoridade de proteção de dados ou de defesa do consumidor do lugar onde mora"
     ]
@@ -283,6 +283,7 @@
     "title": "Mudanças nesta política",
     "paragraphs": [
      "Se esta política mudar, esta página trará as mudanças e a nova data de vigência.",
+     "2026-12-28: Foi incluído como o desenvolvedor trata os e-mails que os usuários enviam. Ele já recebia esses e-mails, mas eles faltavam nesta política. Em “Vias de reclamação”, foi retirada a Procuradoria-Geral, que não existe mais, e a autoridade do Reino Unido agora aparece com o nome atual. Os dados que o app usa não mudaram. A data de vigência anterior era 2026-12-22.",
      "2026-12-22: Para os pedidos de avaliação e o “Avaliar o BrushWorks” da versão 1.0.7, o registro de pedidos de avaliação foi incluído em “Informações tratadas” e “Exclusão das informações”, e a página de avaliações da App Store, em “Medidas de segurança”. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-09-19."
     ],
     "bullets": []

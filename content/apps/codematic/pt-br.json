@@ -211,23 +211,23 @@
  ],
  "privacy": {
   "title": "Política de Privacidade do Codematic",
-  "effectiveDate": "2026-10-30",
-  "summary": "O Codematic não coleta dados pessoais. Não há conta nem login. Os códigos que você adiciona e seu registro de entregas, incluindo os nomes de destinatários que você escreve, ficam guardados no seu aparelho e na sua própria conta do iCloud. A chave de API do App Store Connect fica guardada só nas Chaves do aparelho em que você a adiciona, e as requisições assinadas com ela vão diretamente para a Apple. A compra do Codematic Pro fica a cargo da Apple.",
+  "effectiveDate": "2026-12-28",
+  "summary": "O Codematic não coleta informações pessoais. Não há conta nem login. Os códigos que você adiciona e seu registro de entregas, incluindo os nomes de destinatários que você escreve, ficam guardados no seu aparelho e na sua própria conta do iCloud. A chave de API do App Store Connect fica guardada só nas Chaves do aparelho em que você a adiciona, e as requisições assinadas com ela vão diretamente para a Apple. A compra do Codematic Pro fica a cargo da Apple.",
   "intro": [
-   "kvndh (o desenvolvedor) trata os dados pessoais de quem usa o app Codematic (o app) conforme descrito a seguir."
+   "kvndh (a seguir, o desenvolvedor) trata as informações pessoais de quem usa o app Codematic (a seguir, o app) conforme a Lei de Proteção de Informações Pessoais da Coreia, como exposto abaixo."
   ],
   "sections": [
    {
     "title": "Finalidade do tratamento",
     "paragraphs": [
-     "O app não tem cadastro nem login, e o desenvolvedor não trata informações pessoais de quem o usa. O app usa os códigos que você adiciona e os nomes de destinatários que você escreve para contar os códigos restantes, mostrar seu registro de entregas e manter os lotes e os códigos iguais nos aparelhos com a mesma Conta Apple. A chave de API do App Store Connect só é usada se você adicionar uma, para enviar requisições ao seu próprio App Store Connect."
+     "O app não tem cadastro nem login, e o desenvolvedor só trata informações pessoais para ler e responder os e-mails que os usuários enviam. O app usa os códigos que você adiciona e os nomes de destinatários que você escreve para contar os códigos restantes, mostrar seu registro de entregas e manter os lotes, que o app chama de “conjuntos”, e os códigos iguais nos aparelhos com a mesma Conta Apple. A chave de API do App Store Connect só é usada se você adicionar uma, para enviar requisições ao seu próprio App Store Connect."
     ],
     "bullets": []
    },
    {
     "title": "Informações tratadas",
     "paragraphs": [
-     "O desenvolvedor não coleta informações pessoais. O app trabalha com os dados abaixo, guardados no armazenamento do app no seu aparelho. Se o aparelho estiver com uma sessão do iCloud iniciada, os lotes e os códigos também ficam na sua própria conta do iCloud (no banco de dados privado do CloudKit). O desenvolvedor não recebe nenhum deles."
+     "O desenvolvedor não coleta informações pessoais por meio do app. Se você enviar um e-mail ao desenvolvedor, ele recebe o seu nome, o seu endereço de e-mail e o que você escrever no e-mail. O app trabalha com os dados abaixo, guardados no armazenamento do app no seu aparelho. Se o aparelho estiver com uma sessão do iCloud iniciada, os lotes e os códigos também ficam na sua própria conta do iCloud (no banco de dados privado do CloudKit). O desenvolvedor não recebe nenhum deles."
     ],
     "bullets": [
      "Lotes (nome, tipo, ajuste de cópia, ID da App Store, data de validade, quando foi criado, quando foi para o lixo e, nos lotes gerados ou importados no app, o identificador com que o App Store Connect agrupa esses códigos): para listar os lotes e contar os códigos restantes",
@@ -241,7 +241,7 @@
    {
     "title": "Período de retenção",
     "paragraphs": [
-     "O desenvolvedor não guarda dados pessoais. Os lotes, os códigos e os nomes de destinatários ficam até você apagá-los. Um lote enviado ao lixo é removido de vez, com os códigos, quando o app é aberto depois de 30 dias, e você também pode apagá-lo do lixo na hora. O que você apaga num aparelho é apagado também da cópia no iCloud e dos seus outros aparelhos. Apagar o app remove o que ele guardava naquele aparelho, mas a cópia no iCloud continua na sua conta do iCloud. A chave de API do App Store Connect fica nas Chaves daquele aparelho até você apagá-la em “Chave do App Store Connect”, na tela “Informações”."
+     "As únicas informações pessoais que o desenvolvedor guarda são os e-mails que os usuários enviam. Cada e-mail é apagado sem demora depois que o atendimento é concluído. Os lotes, os códigos e os nomes de destinatários ficam até você apagá-los. Um lote enviado ao lixo é removido de vez, com os códigos, quando o app é aberto depois de 30 dias, e você também pode apagá-lo do lixo na hora. O que você apaga num aparelho é apagado também da cópia no iCloud e dos seus outros aparelhos com a mesma Conta Apple. Apagar o app remove o que ele guardava naquele aparelho, mas a cópia no iCloud continua na sua conta do iCloud. A chave de API do App Store Connect fica nas Chaves daquele aparelho até você apagá-la em “Chave do App Store Connect”, na tela “Informações”."
     ],
     "bullets": []
    },
@@ -255,21 +255,22 @@
    {
     "title": "Tratamento por prestadores de serviço",
     "paragraphs": [
-     "Nenhum tratamento é terceirizado. O armazenamento dos lotes e dos códigos e a sincronização entre aparelhos rodam no iCloud da Apple (CloudKit). Esses dados pertencem à sua Conta Apple e seguem a política de privacidade da Apple. O desenvolvedor não pode vê-los nem os recebe. A compra e a restauração do Codematic Pro são feitas pela Apple na App Store, e os dados de pagamento seguem a política de privacidade da Apple. O desenvolvedor não recebe meio de pagamento nem dados da sua Conta Apple. Quando um lote tem um ID da App Store, o app busca o ícone e o nome daquele app nas informações públicas da App Store da Apple (itunes.apple.com) e no endereço da imagem indicado nessa resposta. Ele envia o ID do app e um código de região e, como em qualquer requisição da web, a Apple recebe o endereço IP do seu aparelho. Cookies e dados de login não são enviados. Se as informações públicas não tiverem o app e houver uma chave de API do App Store Connect adicionada, o ícone e o nome vêm do App Store Connect. Se você adicionar uma chave de API do App Store Connect, o app envia requisições assinadas com essa chave diretamente para a API do App Store Connect da Apple (api.appstoreconnect.apple.com) para ler e criar apps, produtos, ofertas e códigos. Essas requisições não passam por nenhum servidor do desenvolvedor."
+     "Nenhum tratamento de informações pessoais é terceirizado. O armazenamento dos lotes e dos códigos e a sincronização entre aparelhos rodam no iCloud da Apple (CloudKit). Esses dados pertencem à sua Conta Apple e seguem a política de privacidade da Apple. O desenvolvedor não pode vê-los nem os recebe. A compra e a restauração do Codematic Pro são processadas pela Apple na App Store, e os dados de pagamento seguem a política de privacidade da Apple. O desenvolvedor não recebe dados do meio de pagamento nem da Conta Apple. Quando um lote tem um ID da App Store, o app busca o ícone e o nome daquele app nas informações públicas da App Store da Apple (itunes.apple.com) e no endereço da imagem indicado nessa resposta. Ele envia o ID do app e um código de região e, como em qualquer requisição da web, a Apple recebe o endereço IP do seu aparelho. Cookies e dados de login não são enviados. Se as informações públicas não tiverem o app e houver uma chave de API do App Store Connect adicionada, o ícone e o nome vêm do App Store Connect. Se você adicionar uma chave de API do App Store Connect, o app envia requisições assinadas com essa chave diretamente para a API do App Store Connect da Apple (api.appstoreconnect.apple.com) para ler e criar apps, produtos, ofertas e códigos. Essas requisições não passam por nenhum servidor do desenvolvedor.",
+     "Um e-mail que você envia ao desenvolvedor chega à caixa de entrada dele no Naver pelo serviço de e-mail que você usa."
     ],
     "bullets": []
    },
    {
     "title": "Exclusão das informações",
     "paragraphs": [
-     "O desenvolvedor não guarda dados pessoais, então não há o que destruir. Apagar de vez um lote do lixo apaga junto os códigos e os nomes de destinatários dele, e desfazer um código entregue apaga o nome do destinatário escrito para ele. Ao apagar o app, tudo que ele guardava neste aparelho some. Apague a chave de API do App Store Connect com “Apagar chave”, em “Chave do App Store Connect” na tela “Informações”, antes de apagar o app. Para apagar a cópia no iCloud, vá em Ajustes > seu nome > iCloud > Gerenciar Armazenamento > Codematic."
+     "Os e-mails que os usuários enviam são apagados da caixa de entrada sem demora depois que o atendimento é concluído. Apagar de vez um lote do lixo apaga junto os códigos e os nomes de destinatários dele, e desfazer um código entregue apaga o nome do destinatário escrito para ele. Ao apagar o app, o que ele guardava neste aparelho some. Apague a chave de API do App Store Connect com “Apagar chave”, em “Chave do App Store Connect” na tela “Informações”, antes de apagar o app. Para apagar a cópia no iCloud, vá em Ajustes > seu nome > iCloud > Armazenamento > Codematic."
     ],
     "bullets": []
    },
    {
     "title": "Direitos dos usuários e de representantes legais",
     "paragraphs": [
-     "Como o desenvolvedor não guarda informações pessoais suas, não há o que acessar, corrigir ou excluir. Em caso de dúvida, escreva para o endereço abaixo."
+     "Se você enviou um e-mail ao desenvolvedor, pode pedir o acesso às informações pessoais desse e-mail, a correção ou a exclusão delas escrevendo para o endereço abaixo. Fora isso, o desenvolvedor não guarda informações pessoais suas. Em caso de dúvida, escreva para o mesmo endereço."
     ],
     "bullets": []
    },
@@ -312,10 +313,9 @@
     "bullets": [
      "Comitê de Mediação de Conflitos sobre Informações Pessoais: 1833-6972 na Coreia (www.kopico.go.kr)",
      "Centro de Denúncias de Violação de Informações Pessoais: 118 na Coreia (privacy.kisa.or.kr)",
-     "Procuradoria-Geral: 1301 na Coreia (www.spo.go.kr)",
      "Agência Nacional de Polícia: 182 na Coreia (ecrm.police.go.kr)",
      "União Europeia e EEE: a autoridade de proteção de dados do seu país (edpb.europa.eu)",
-     "Reino Unido: Information Commissioner's Office (ico.org.uk)",
+     "Reino Unido: Information Commission (ico.org.uk)",
      "Estados Unidos: Federal Trade Commission (reportfraud.ftc.gov)",
      "Outros países: a autoridade de proteção de dados ou de defesa do consumidor do lugar onde mora"
     ]
@@ -323,7 +323,8 @@
    {
     "title": "Mudanças nesta política",
     "paragraphs": [
-     "Se esta política mudar, esta página trará o novo texto e a nova data de vigência."
+     "Se esta política mudar, esta página mostrará o que mudou e a nova data de vigência.",
+     "2026-12-28: Foi incluído como o desenvolvedor trata os e-mails que os usuários enviam. Ele já recebia esses e-mails, mas eles faltavam nesta política. Em “Vias de reclamação”, foi retirada a Procuradoria-Geral, que não existe mais, e a autoridade do Reino Unido agora aparece com o nome atual. Os dados que o app usa não mudaram. A data de vigência anterior era 2026-10-30."
     ],
     "bullets": []
    }

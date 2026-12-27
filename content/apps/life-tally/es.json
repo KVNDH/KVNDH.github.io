@@ -259,8 +259,8 @@
  ],
  "privacy": {
   "title": "Política de privacidad de Life Tally",
-  "effectiveDate": "2026-12-19",
-  "summary": "El desarrollador no recoge información personal. Los registros se guardan en tu dispositivo y, si tienes la sesión iniciada en iCloud, se sincronizan a través de tu propio iCloud. El anuncio de banner viene de Google AdMob, que trata información del dispositivo como el identificador de publicidad. Del pago de Life Tally Pro se encarga Apple.",
+  "effectiveDate": "2026-12-28",
+  "summary": "El desarrollador no recoge información personal a través de la app. Los registros se guardan en tu dispositivo y, si tienes la sesión iniciada en iCloud, se sincronizan a través de tu propio iCloud. El anuncio de banner viene de Google AdMob, que trata información del dispositivo como el identificador de publicidad. Del pago de Life Tally Pro se encarga Apple.",
   "intro": [
    "kvndh (en adelante, el desarrollador) trata la información personal de quienes usan la app Life Tally (en adelante, la app) conforme a la Ley de Protección de Información Personal de Corea, según se expone a continuación."
   ],
@@ -268,7 +268,7 @@
    {
     "title": "Finalidad del tratamiento",
     "paragraphs": [
-     "La app no tiene registro ni inicio de sesión, y el desarrollador no recoge información personal de quienes la usan. Con los registros que escribes, la app muestra los totales por persona, Te toca, los próximos eventos y los recordatorios. El desarrollador no tiene servidor.",
+     "La app no tiene registro ni inicio de sesión, y el desarrollador solo trata información personal para leer y responder los correos que le envían quienes usan la app. Con los registros que escribes, la app muestra los totales por persona, Te toca, los próximos eventos y los recordatorios. El desarrollador no tiene servidor.",
      "La app muestra un anuncio de banner en la parte inferior de las pestañas Inicio, Personas y Ajustes. El servicio publicitario de Google, AdMob, elige y muestra ese anuncio, y usa información del dispositivo para mostrar anuncios y medir su rendimiento."
     ],
     "bullets": []
@@ -276,7 +276,7 @@
    {
     "title": "Información que se trata",
     "paragraphs": [
-     "El desarrollador no recoge información personal. Los datos que usa la app son los de abajo y se guardan en el almacenamiento de la app en tu dispositivo. Si tienes la sesión iniciada en iCloud, los registros de personas, sobres y próximos eventos también se guardan en tu propio iCloud. Los registros pueden incluir nombres y cumpleaños de otras personas y los importes intercambiados, tal como los escribes. El desarrollador no recibe estos datos.",
+     "El desarrollador no recoge información personal a través de la app. Si le escribes un correo, recibe tu nombre, tu dirección de correo y lo que cuentes en él. Los datos que usa la app son los de abajo y se guardan en el almacenamiento de la app en tu dispositivo. Si tienes la sesión iniciada en iCloud, los registros de personas, sobres y próximos eventos también se guardan en tu propio iCloud. Los registros pueden incluir nombres y cumpleaños de otras personas y los importes intercambiados, tal como los escribes. El desarrollador no recibe estos datos.",
      "La información que AdMob puede recoger al mostrar anuncios figura en el apartado 9."
     ],
     "bullets": [
@@ -291,7 +291,7 @@
    {
     "title": "Tratamiento y plazo de conservación",
     "paragraphs": [
-     "El desarrollador no conserva información personal. Los datos del almacenamiento de la app y el resumen para widgets se borran al eliminar la app. Las copias automáticas que las versiones anteriores hacían una vez al día también están en el almacenamiento de la app y se borran con ella. Los registros sincronizados con iCloud permanecen en tu propia cuenta de iCloud. Los archivos de copia y los archivos CSV que envías con la hoja para compartir quedan donde los pongas y puedes borrarlos allí.",
+     "La única información personal que guarda el desarrollador son los correos que le envían quienes usan la app. Cada correo se borra sin demora una vez resuelta la consulta. Los datos del almacenamiento de la app y el resumen para widgets se borran al eliminar la app. Las copias automáticas que las versiones anteriores hacían una vez al día también están en el almacenamiento de la app y se borran con ella. Los registros sincronizados con iCloud permanecen en tu propia cuenta de iCloud. Los archivos de copia y los archivos CSV que envías con la hoja para compartir quedan donde los pongas y puedes borrarlos allí.",
      "La información recogida por AdMob se conserva conforme a la Política de Privacidad de Google (policies.google.com/privacy)."
     ],
     "bullets": []
@@ -312,21 +312,22 @@
    {
     "title": "Encargo del tratamiento",
     "paragraphs": [
-     "El desarrollador no encarga a terceros el tratamiento de información personal. La sincronización con iCloud funciona con iCloud de Apple (CloudKit), y los datos sincronizados se rigen por la política de privacidad de Apple. Apple procesa el pago de Life Tally Pro a través del App Store. El desarrollador no recibe tu forma de pago, los datos de tu cuenta de Apple ni el contenido de tu iCloud."
+     "El desarrollador no encarga a terceros el tratamiento de información personal. La sincronización con iCloud funciona con iCloud de Apple (CloudKit), y los datos sincronizados se rigen por la política de privacidad de Apple. Apple procesa el pago de Life Tally Pro a través del App Store. El desarrollador no recibe tu forma de pago, los datos de tu cuenta de Apple ni el contenido de tu iCloud.",
+     "Un correo que envíes al desarrollador llega a su buzón de Naver a través del servicio de correo que uses."
     ],
     "bullets": []
    },
    {
     "title": "Destrucción de la información",
     "paragraphs": [
-     "El desarrollador no conserva información personal, así que no hay nada que destruir. Los datos del almacenamiento de la app, el resumen para widgets y las copias automáticas de versiones anteriores se borran al eliminar la app. Los registros sincronizados con iCloud se gestionan en tu propia cuenta de Apple."
+     "Los correos que envían quienes usan la app se borran del buzón sin demora una vez resuelta la consulta. Los datos del almacenamiento de la app, el resumen para widgets y las copias automáticas de versiones anteriores se borran al eliminar la app. Los registros sincronizados con iCloud se gestionan en tu propia cuenta de Apple."
     ],
     "bullets": []
    },
    {
     "title": "Derechos de los usuarios y de sus representantes legales, y cómo ejercerlos",
     "paragraphs": [
-     "Como el desarrollador no conserva información personal, no hay nada a lo que acceder ni que rectificar o suprimir. Los registros sincronizados con iCloud están en tu propia cuenta de Apple, y el desarrollador no puede verlos ni borrarlos. Si tienes dudas, escribe a la dirección de abajo.",
+     "Si has enviado un correo al desarrollador, puedes pedir el acceso a la información personal de ese correo, su rectificación o su supresión escribiendo a la dirección de abajo. Aparte de eso, el desarrollador no conserva información personal sobre ti. Los registros sincronizados con iCloud están en tu propia cuenta de Apple, y el desarrollador no puede verlos ni borrarlos. Si tienes dudas, escribe a la misma dirección.",
      "Puedes pedir a Google acceso a la información recogida por AdMob o su supresión (policies.google.com/privacy). Para rechazar el uso del identificador de publicidad, sigue el apartado 9. Los datos de pago están en manos de Apple y se rigen por la política de privacidad de Apple (apple.com/legal/privacy)."
     ],
     "bullets": []
@@ -378,10 +379,9 @@
     "bullets": [
      "Comité de Mediación de Conflictos sobre Información Personal: 1833-6972 en Corea (www.kopico.go.kr)",
      "Centro de Denuncias por Vulneración de la Información Personal: 118 en Corea (privacy.kisa.or.kr)",
-     "Fiscalía Suprema: 1301 en Corea (www.spo.go.kr)",
      "Agencia Nacional de Policía: 182 en Corea (ecrm.police.go.kr)",
      "Unión Europea y EEE: la autoridad de protección de datos de tu país (edpb.europa.eu)",
-     "Reino Unido: Information Commissioner's Office (ico.org.uk)",
+     "Reino Unido: Information Commission (ico.org.uk)",
      "Estados Unidos: Federal Trade Commission (reportfraud.ftc.gov)",
      "Otros países: la autoridad de protección de datos o de consumo del lugar donde vives"
     ]
@@ -390,6 +390,7 @@
     "title": "Cambios en esta política",
     "paragraphs": [
      "Si esta política cambia, en esta página aparecerá qué ha cambiado y la nueva fecha de entrada en vigor.",
+     "2026-12-28: Se añadió cómo trata el desarrollador los correos que le envían quienes usan la app. Ya recibía esos correos, pero faltaban en esta política. En «Vías de reclamación en materia de privacidad» se quitó la Fiscalía Suprema, que ya no existe, y la autoridad del Reino Unido figura ahora con su nombre actual. Los datos que usa la app no han cambiado. La fecha de entrada en vigor anterior era el 2026-12-19.",
      "2026-12-19: Se añadieron a la información tratada los valores que sirven para decidir cuándo pedir una valoración (cuántas veces completaste un agradecimiento, y cuándo y en qué versión de la app se pidió por última vez). La fecha de entrada en vigor anterior era el 2026-12-17."
     ],
     "bullets": []

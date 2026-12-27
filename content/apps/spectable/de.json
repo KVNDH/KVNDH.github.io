@@ -163,7 +163,7 @@
  ],
  "privacy": {
   "title": "Datenschutzerklärung für SpecTable",
-  "effectiveDate": "2026-12-22",
+  "effectiveDate": "2026-12-28",
   "summary": "Die App sendet keine personenbezogenen Daten an den Entwickler. Das Werbebanner unter dem Vergleichsbildschirm und die Vollbildanzeige beim Hinzufügen eines dritten oder weiteren Produkts kommen von Google AdMob, das dabei Geräteinformationen wie die Werbekennung verarbeitet. Wenn Sie selbst eine E-Mail über Produkt anfragen senden, erhält der Entwickler sie und nutzt sie nur, um die Aufnahme des Produkts zu prüfen und zu antworten. Die Zahlung für Werbung entfernen wickelt Apple ab.",
   "intro": [
    "kvndh (im Folgenden der Entwickler) behandelt die personenbezogenen Daten der Nutzerinnen und Nutzer der App SpecTable (im Folgenden die App) nach dem Datenschutzgesetz der Republik Korea, wie im Folgenden dargelegt."
@@ -174,7 +174,7 @@
     "paragraphs": [
      "Die App hat weder Registrierung noch Anmeldung, und die App sendet keine personenbezogenen Daten von Nutzerinnen und Nutzern an den Entwickler.",
      "Die App zeigt unter dem Vergleichsbildschirm ein Werbebanner und nach 10 Vergleichen beim Hinzufügen eines dritten oder weiteren Produkts eine Vollbildanzeige (höchstens einmal alle 10 Minuten). Googles Werbedienst AdMob wählt diese Werbung aus und zeigt sie an und nutzt dafür Geräteinformationen, um Werbung auszuspielen und ihre Wirkung zu messen.",
-     "Wenn Sie eine E-Mail über Produkt anfragen senden, erhält der Entwickler sie. Sie dient nur dazu, die Aufnahme des angefragten Produkts zu prüfen und zu antworten, und zu keinem anderen Zweck."
+     "Wenn Sie eine E-Mail über Produkt anfragen senden, erhält der Entwickler sie. Sie dient nur dazu, die Aufnahme des angefragten Produkts zu prüfen und zu antworten, und zu keinem anderen Zweck. Andere E-Mails, die Sie dem Entwickler schicken, nutzt er nur, um sie zu lesen und zu beantworten."
     ],
     "bullets": []
    },
@@ -182,7 +182,7 @@
     "title": "Verarbeitete Daten",
     "paragraphs": [
      "Die Daten, die die App nutzt, stehen unten. Sie alle liegen im Speicher der App auf Ihrem Gerät. Der Entwickler erhält keine dieser Daten. Die App verarbeitet weder Namen noch Kontakte, Standorte, Fotos oder Zahlungsmittel.",
-     "Wenn Sie eine E-Mail über Produkt anfragen senden, erhält der Entwickler die Absenderadresse, den Betreff, den Text und Angaben, die Ihre Mail-App hinzufügt (etwa den Namen des Absenders, je nach Einstellung Ihres Mail-Kontos). Die App füllt den Text mit einer Zeile mit dem, was Sie ins Suchfeld geschrieben haben, und fügt nichts anderes hinzu, etwa Ihr Gerät, gewählte Produkte oder gespeicherte Kombinationen. Die App sendet diese E-Mail nicht. Sie senden sie selbst aus Ihrer Mail-App und können sie vorher löschen oder ändern.",
+     "Wenn Sie eine E-Mail über Produkt anfragen senden, erhält der Entwickler die Absenderadresse, den Betreff, den Text und Angaben, die Ihre Mail-App hinzufügt (etwa den Namen des Absenders, je nach Einstellung Ihres Mail-Kontos). Die App füllt den Text mit einer Zeile mit dem, was Sie ins Suchfeld geschrieben haben, und fügt nichts anderes hinzu, etwa Ihr Gerät, gewählte Produkte oder gespeicherte Kombinationen. Die App sendet diese E-Mail nicht. Sie senden sie selbst aus Ihrer Mail-App und können sie vorher löschen oder ändern. Wenn Sie dem Entwickler aus einem anderen Anlass eine E-Mail schreiben, erhält er Ihren Namen, Ihre E-Mail-Adresse und das, was Sie in der E-Mail schreiben.",
      "Welche Informationen AdMob beim Anzeigen von Werbung erfassen kann, steht in Abschnitt 9."
     ],
     "bullets": [
@@ -200,7 +200,7 @@
     "title": "Verarbeitung und Aufbewahrungsdauer",
     "paragraphs": [
      "Daten im Speicher der App werden mit dem Löschen der App entfernt. Gespeicherte Kombinationen bleiben, bis Sie sie in der App entfernen oder die App löschen. Die Liste Zuletzt gewählt behält die letzten 8 Produkte, und Löschen in Produkt wählen leert sie.",
-     "Eine E-Mail über Produkt anfragen wird unverzüglich gelöscht, sobald entschieden ist, ob das Produkt aufgenommen wird, und geantwortet wurde, spätestens ein Jahr nach Eingang.",
+     "Eine E-Mail über Produkt anfragen wird unverzüglich gelöscht, sobald entschieden ist, ob das Produkt aufgenommen wird, und geantwortet wurde, spätestens ein Jahr nach Eingang. Jede andere E-Mail wird unverzüglich gelöscht, sobald die Anfrage abgeschlossen ist.",
      "Die von AdMob erfassten Informationen werden gemäß der Datenschutzerklärung von Google aufbewahrt (policies.google.com/privacy)."
     ],
     "bullets": []
@@ -222,23 +222,23 @@
    {
     "title": "Auftragsverarbeitung",
     "paragraphs": [
-     "Der Entwickler lagert die Verarbeitung personenbezogener Daten nicht aus. Apple wickelt die Zahlung für Werbung entfernen und das Wiederherstellen des Kaufs über den App Store ab, und die Zahlungsdaten unterliegen der Datenschutzerklärung von Apple. Der Entwickler erhält weder Ihr Zahlungsmittel noch Angaben zu Ihrem Apple-Account.",
+     "Der Entwickler lagert die Verarbeitung personenbezogener Daten nicht aus. Apple wickelt die Zahlung für Werbung entfernen und das Wiederherstellen des Kaufs über den App Store ab, und die Zahlungsdaten unterliegen der Datenschutzerklärung von Apple. Der Entwickler erhält weder Ihr Zahlungsmittel noch Angaben zu Ihrem Apple Account.",
      "Der Preislink bei einem Produkt öffnet je nach Region Ihres Geräts Coupang oder die Amazon-Suche Ihres Landes in Ihrem Standardbrowser. Bei einigen Produkten ist der Coupang-Link ein Partnerlink von Coupang Partners, und unter diesen Produkten steht ein entsprechender Hinweis. Wenn Sie einen Partnerlink öffnen, kann Coupang den Klick erfassen, um Käufe zu zählen. Dafür gilt die Datenschutzerklärung von Coupang. Der Entwickler erfährt nicht, wer was gekauft hat, sondern sieht nur die Summen von Klicks und Käufen, die Coupang meldet. In Taiwan und Hongkong erscheint dieser Link nicht. Eine Adresse unter Quellen öffnet die Seite des Herstellers in Ihrem Standardbrowser. Dort gilt die Datenschutzerklärung der geöffneten Website, und der Entwickler erhält nicht, was Sie auf dieser Website ansehen.",
-     "Eine E-Mail über Produkt anfragen gelangt über den Mail-Dienst, den Sie nutzen, in das Naver-Postfach des Entwicklers."
+     "Eine E-Mail über Produkt anfragen oder jede andere E-Mail, die Sie dem Entwickler schicken, gelangt über den Mail-Dienst, den Sie nutzen, in das Naver-Postfach des Entwicklers."
     ],
     "bullets": []
    },
    {
     "title": "Löschung der Daten",
     "paragraphs": [
-     "E-Mails über Produkt anfragen werden innerhalb der in Abschnitt 3 genannten Frist aus dem Postfach gelöscht. Gespeicherte Kombinationen und die Liste Zuletzt gewählt lassen sich in der App entfernen, und mit dem Löschen der App verschwinden alle ihre Daten."
+     "E-Mails über Produkt anfragen und andere E-Mails werden innerhalb der in Abschnitt 3 genannten Frist aus dem Postfach gelöscht. Gespeicherte Kombinationen und die Liste Zuletzt gewählt lassen sich in der App entfernen, und mit dem Löschen der App verschwinden alle ihre Daten."
     ],
     "bullets": []
    },
    {
     "title": "Rechte der Nutzerinnen und Nutzer sowie der gesetzlichen Vertretung",
     "paragraphs": [
-     "Wenn Sie eine E-Mail über Produkt anfragen gesendet haben, können Sie unter der unten genannten Adresse Auskunft darüber oder ihre Löschung verlangen. Darüber hinaus bewahrt der Entwickler keine personenbezogenen Daten auf. Bei Fragen schreiben Sie an dieselbe Adresse.",
+     "Wenn Sie eine E-Mail über Produkt anfragen oder dem Entwickler eine andere E-Mail gesendet haben, können Sie unter der unten genannten Adresse Auskunft darüber oder ihre Löschung verlangen. Darüber hinaus bewahrt der Entwickler keine personenbezogenen Daten auf. Bei Fragen schreiben Sie an dieselbe Adresse.",
      "Sie können bei Google Auskunft über die von AdMob erfassten Informationen verlangen oder deren Löschung (policies.google.com/privacy). Um die Nutzung der Werbekennung abzulehnen, folgen Sie Abschnitt 9. Die Zahlungsdaten liegen bei Apple und unterliegen der Datenschutzerklärung von Apple (apple.com/legal/privacy)."
     ],
     "bullets": []
@@ -292,10 +292,9 @@
     "bullets": [
      "Schlichtungsausschuss für Datenschutzstreitigkeiten: 1833-6972 in Korea (www.kopico.go.kr)",
      "Meldestelle für Datenschutzverstöße: 118 in Korea (privacy.kisa.or.kr)",
-     "Oberste Staatsanwaltschaft: 1301 in Korea (www.spo.go.kr)",
      "Nationale Polizeibehörde: 182 in Korea (ecrm.police.go.kr)",
      "Europäische Union und EWR: die Datenschutzbehörde Ihres Landes (edpb.europa.eu)",
-     "Vereinigtes Königreich: Information Commissioner's Office (ico.org.uk)",
+     "Vereinigtes Königreich: Information Commission (ico.org.uk)",
      "Vereinigte Staaten: Federal Trade Commission (reportfraud.ftc.gov)",
      "Andere Länder: die Datenschutz- oder Verbraucherschutzbehörde in Ihrem Land"
     ]
@@ -304,6 +303,7 @@
     "title": "Änderungen dieser Erklärung",
     "paragraphs": [
      "Ändert sich diese Erklärung, zeigt diese Seite, was sich geändert hat, und das neue Datum des Inkrafttretens.",
+     "2026-12-28: Ergänzt wurde, wie der Entwickler mit E-Mails umgeht, die nicht über Produkt anfragen gesendet werden. Solche E-Mails hat er schon bisher erhalten, sie fehlten aber in dieser Erklärung. Unter „Rechtsbehelfe in Datenschutzfragen“ wurde die Oberste Staatsanwaltschaft gestrichen, die es nicht mehr gibt, und die Behörde des Vereinigten Königreichs steht dort jetzt mit ihrem heutigen Namen. Die Daten, die die App nutzt, haben sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-12-22.",
      "2026-12-22: Für die Bewertungsanfragen und „App bewerten“ in Version 1.0.7 wurde der Vermerk zu Bewertungsanfragen unter „Verarbeitete Daten“ ergänzt und die Rezensionsseite im App Store unter „Maßnahmen zur Sicherheit“. Was der Entwickler erhebt oder an Dritte weitergibt, hat sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-11-18.",
      "2026-11-18: Für die Vollbildanzeige und die E-Mail über Produkt anfragen in Version 1.0.3 wurden beide in den Abschnitten zu Zweck, verarbeiteten Daten, Aufbewahrung, Weitergabe an Dritte, Auftragsverarbeitung, Löschung, Rechten, Sicherheit und automatischer Erfassung ergänzt, und die auf dem Gerät gespeicherte Zahl der Vergleiche und der Zeitpunkt der letzten Vollbildanzeige wurden den verarbeiteten Daten hinzugefügt. Das vorherige Datum des Inkrafttretens war der 2026-11-11."
     ],

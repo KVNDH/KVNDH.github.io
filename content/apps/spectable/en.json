@@ -163,7 +163,7 @@
  ],
  "privacy": {
   "title": "SpecTable Privacy Policy",
-  "effectiveDate": "2026-12-22",
+  "effectiveDate": "2026-12-28",
   "summary": "The app does not send personal information to the developer. The banner ad under the comparison screen and the full-screen ad shown when you add a third or later product come from Google AdMob, which processes device information such as the advertising identifier. If you send a Request a product email yourself, the developer receives it and uses it only to consider adding the product and to reply. Apple handles payment for Remove ads.",
   "intro": [
    "kvndh (\"the developer\") handles the personal information of people who use the SpecTable app (\"the app\") under Korea's Personal Information Protection Act, as set out below."
@@ -174,7 +174,7 @@
     "paragraphs": [
      "The app has no sign-up or login, and the app does not send users' personal information to the developer.",
      "The app shows a banner ad under the comparison screen, and after 10 comparisons it shows a full-screen ad when you add a third or later product (at most once every 10 minutes). Google's ad service AdMob selects and displays these ads, and uses device information to show ads and measure how they perform.",
-     "If you send a Request a product email, the developer receives it. It is used only to consider adding the requested product and to reply, and for nothing else."
+     "If you send a Request a product email, the developer receives it. It is used only to consider adding the requested product and to reply, and for nothing else. The developer uses any other email you send them only to read and answer it."
     ],
     "bullets": []
    },
@@ -182,7 +182,7 @@
     "title": "Information processed",
     "paragraphs": [
      "The data the app uses is listed below. All of it is kept in the app's storage on your device, and the developer does not receive it. The app does not handle names, contacts, location, photos or payment methods.",
-     "If you send a Request a product email, the developer receives the sender's email address, the subject, the body, and information your mail app adds (such as the sender's name, depending on your mail account settings). The app fills the body with one line containing what you typed in the search field, and adds nothing else such as your device, chosen products or saved combos. The app does not send this email. You send it yourself from your own mail app, and you can delete or edit it before sending.",
+     "If you send a Request a product email, the developer receives the sender's email address, the subject, the body, and information your mail app adds (such as the sender's name, depending on your mail account settings). The app fills the body with one line containing what you typed in the search field, and adds nothing else such as your device, chosen products or saved combos. The app does not send this email. You send it yourself from your own mail app, and you can delete or edit it before sending. If you email the developer about something else, the developer receives your name, your email address and what you write in the email.",
      "Information that AdMob may collect when showing ads is listed in section 9."
     ],
     "bullets": [
@@ -200,7 +200,7 @@
     "title": "Processing and retention period",
     "paragraphs": [
      "Data in the app's storage is deleted when you delete the app. Saved combos stay until you remove them in the app or delete the app. The Recently picked list keeps the last 8 products, and Clear in Choose a product empties it.",
-     "A Request a product email is deleted without delay once the developer has decided whether to add the product and has replied, and no later than one year after it was received.",
+     "A Request a product email is deleted without delay once the developer has decided whether to add the product and has replied, and no later than one year after it was received. Any other email is deleted without delay once the inquiry is closed.",
      "Information collected by AdMob is kept as set out in Google's Privacy Policy (policies.google.com/privacy)."
     ],
     "bullets": []
@@ -224,21 +224,21 @@
     "paragraphs": [
      "The developer does not outsource the processing of personal information. Apple processes payment for Remove ads and restoring it through the App Store, and payment information is governed by Apple's privacy policy. The developer does not receive your payment method or Apple Account details.",
      "The price link on a product opens Coupang or the Amazon search of your country in your default browser, depending on your device's region. For some products the Coupang link is a Coupang Partners affiliate link, and a disclosure appears below those products. When you open an affiliate link, Coupang may record the click to count purchases, and Coupang's privacy policy applies to that record. The developer does not receive who bought what, only the click and purchase totals Coupang reports. In Taiwan and Hong Kong this link does not appear. An address under Sources opens the maker's page in your default browser. The privacy policy of the site you open applies there, and the developer does not receive what you view on that site.",
-     "A Request a product email reaches the developer's Naver mailbox through the mail service you use."
+     "A Request a product email or any other email you send to the developer reaches the developer's Naver mailbox through the mail service you use."
     ],
     "bullets": []
    },
    {
     "title": "Destruction of information",
     "paragraphs": [
-     "Request a product emails are deleted from the mailbox within the period in section 3. Saved combos and the Recently picked list can be removed in the app, and deleting the app removes all of its data."
+     "Request a product emails and other emails are deleted from the mailbox within the period in section 3. Saved combos and the Recently picked list can be removed in the app, and deleting the app removes all of its data."
     ],
     "bullets": []
    },
    {
     "title": "Rights of users and legal guardians, and how to exercise them",
     "paragraphs": [
-     "If you have sent a Request a product email, you can ask for access to it or its deletion at the address below. Apart from that, the developer holds no personal information. If you have questions, email the same address.",
+     "If you have sent a Request a product email or any other email to the developer, you can ask for access to it or its deletion at the address below. Apart from that, the developer holds no personal information. If you have questions, email the same address.",
      "You can ask Google to give you access to, or delete, information collected by AdMob (policies.google.com/privacy). To refuse use of the advertising identifier, follow section 9. Payment information is held by Apple and is covered by Apple's privacy policy (apple.com/legal/privacy)."
     ],
     "bullets": []
@@ -257,7 +257,7 @@
      "After the intro closes, or when the app opens if you have already seen the intro, the app checks ad consent information. Where ad consent is required, such as the European Economic Area, Google's consent form appears first. If ads can be requested and you haven't answered yet, iOS shows the App Tracking Transparency (ATT) prompt. If you don't allow tracking, AdMob does not get the advertising identifier (IDFA), and ads keep appearing. You can change this choice in iOS Settings > Privacy & Security > Tracking.",
      "If the consent result means ads can't be requested, the tracking prompt is not shown and ads are not requested. Where consent is required, change it from Ad privacy choices on the Remove ads screen, which opens from the bottom row of the first screen.",
      "After you buy Remove ads, the app checks your purchase when it opens and then skips the consent check, the tracking prompt and the SDK start, and ads are not requested. If you buy while the app is open, the banner goes away at once and full-screen ads stop appearing, but an SDK that has already started stays until you quit the app. Once the SDK has started, it may collect the information below.",
-     "Cookies on outside sites you open from the app are run by those sites and follow their policies."
+     "Cookies on outside sites you open from the app are run by those sites and are subject to their policies."
     ],
     "bullets": [
      "Device identifiers, and the advertising identifier (IDFA) if you allow tracking",
@@ -292,10 +292,9 @@
     "bullets": [
      "Personal Information Dispute Mediation Committee: 1833-6972 in Korea (www.kopico.go.kr)",
      "Personal Information Infringement Report Center: 118 in Korea (privacy.kisa.or.kr)",
-     "Supreme Prosecutors' Office: 1301 in Korea (www.spo.go.kr)",
      "National Police Agency: 182 in Korea (ecrm.police.go.kr)",
      "European Union and EEA: the data protection authority of your country (edpb.europa.eu)",
-     "United Kingdom: Information Commissioner's Office (ico.org.uk)",
+     "United Kingdom: Information Commission (ico.org.uk)",
      "United States: Federal Trade Commission (reportfraud.ftc.gov)",
      "Other countries: the data protection or consumer protection authority where you live"
     ]
@@ -304,6 +303,7 @@
     "title": "Changes to this policy",
     "paragraphs": [
      "If this policy changes, this page will show what changed and the new effective date.",
+     "2026-12-28: Added how the developer handles emails other than Request a product emails. The developer had been receiving these emails, but they were missing from this policy. In Remedies for privacy concerns, the Supreme Prosecutors' Office, which no longer exists, was removed, and the UK authority now appears under its current name. The data the app uses has not changed. The previous effective date was 2026-12-22.",
      "2026-12-22: For review requests and Rate the app in version 1.0.7, the review request record was added to Information processed, and the App Store review page was added to Security measures. What the developer collects or provides to third parties has not changed. The previous effective date was 2026-11-18.",
      "2026-11-18: For the full-screen ad and the Request a product email in version 1.0.3, both were added to the sections on purpose, information processed, retention, disclosure to third parties, outsourcing, destruction, users' rights, security measures and automatic collection, and the number of comparisons and the time a full-screen ad was last shown, stored on the device, were added to the information processed. The previous effective date was 2026-11-11."
     ],

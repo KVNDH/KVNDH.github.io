@@ -177,24 +177,24 @@
   }
  ],
  "privacy": {
-  "title": "Readride Datenschutzerklärung",
-  "effectiveDate": "2026-12-19",
+  "title": "Datenschutzerklärung für Readride",
+  "effectiveDate": "2026-12-28",
   "summary": "Readride erhebt keine personenbezogenen Daten. Es gibt kein Konto und keine Anmeldung. Was Sie hinzufügen, und Ihre Einstellungen liegen auf Ihrem Gerät, und bei eingeschalteter iCloud-Synchronisierung liegt Ihr Regal zusätzlich in Ihrem eigenen iCloud-Account. Den Kauf von Pro übernimmt Apple.",
   "intro": [
-   "kvndh (der Entwickler) verarbeitet personenbezogene Daten der Nutzerinnen und Nutzer der App Readride (die App) wie folgt."
+   "kvndh (im Folgenden der Entwickler) behandelt die personenbezogenen Daten der Nutzerinnen und Nutzer der App Readride (im Folgenden die App) nach dem Datenschutzgesetz der Republik Korea, wie im Folgenden dargelegt."
   ],
   "sections": [
    {
     "title": "Zweck der Verarbeitung",
     "paragraphs": [
-     "Die App hat keine Registrierung und keine Anmeldung, und der Entwickler verarbeitet keine personenbezogenen Daten ihrer Nutzerinnen und Nutzer. Die App verwendet den Text, den Sie hinzufügen, nur, um ihn aufzuräumen und auf dem Lesebildschirm zu zeigen und, bei eingeschalteter iCloud-Synchronisierung, um Ihr Regal auf Geräten mit demselben iCloud-Account gleich zu halten. Aufräumen und Lesen geschehen auf Ihrem Gerät."
+     "Die App hat keine Registrierung und keine Anmeldung, und der Entwickler verarbeitet personenbezogene Daten nur, um die E-Mails zu lesen und zu beantworten, die Nutzerinnen und Nutzer ihm schicken. Die App verwendet den Text, den Sie hinzufügen, nur, um ihn aufzuräumen und auf dem Lesebildschirm zu zeigen und, bei eingeschalteter iCloud-Synchronisierung, um Ihr Regal auf Geräten mit demselben iCloud-Account gleich zu halten. Aufräumen und Lesen geschehen auf Ihrem Gerät."
     ],
     "bullets": []
    },
    {
     "title": "Verarbeitete Daten",
     "paragraphs": [
-     "Der Entwickler erhebt keine personenbezogenen Daten. Die App arbeitet mit den unten genannten Daten, die im Speicher der App auf Ihrem Gerät liegen. Bei eingeschalteter iCloud-Synchronisierung liegen die unter „iCloud-Synchronisierung“ genannten Daten zusätzlich in Ihrem eigenen iCloud-Account. Der Entwickler erhält nichts davon."
+     "Über die App erhebt der Entwickler keine personenbezogenen Daten. Wenn Sie dem Entwickler eine E-Mail schreiben, erhält er Ihren Namen, Ihre E-Mail-Adresse und das, was Sie in der E-Mail schreiben. Die App arbeitet mit den unten genannten Daten, die im Speicher der App auf Ihrem Gerät liegen. Bei eingeschalteter iCloud-Synchronisierung liegen die unter „iCloud-Synchronisierung“ genannten Daten zusätzlich in Ihrem eigenen iCloud-Account. Der Entwickler erhält nichts davon."
     ],
     "bullets": [
      "Hinzugefügte Dokumente (der aufgeräumte Text, die Originaldatei, die Lesesprache, Ihre Stelle, das bereits Gelesene und die ausgeschalteten Abschnitte): um sie im Regal zu halten und dort weiterzulesen, wo Sie aufgehört haben",
@@ -208,7 +208,7 @@
    {
     "title": "Aufbewahrungsdauer",
     "paragraphs": [
-     "Der Entwickler speichert keine personenbezogenen Daten. Alles im Speicher der App wird entfernt, wenn die App gelöscht wird. Dokumente bleiben, bis Sie sie löschen, und beim Löschen eines Dokuments werden seine Dateien mit entfernt. Eine von der Freigabeerweiterung empfangene Seite wird gelöscht, sobald Sie sie in der Vorbereitung hinzufügen oder abbrechen. Mit iCloud synchronisierte Kopien bleiben in Ihrem iCloud-Account, auch wenn Sie die Synchronisierung ausschalten oder die App löschen. Löschen Sie ein Dokument auf einem Gerät, wird es auch auf Ihren anderen Geräten gelöscht. In iCloud werden sein Text und sein Lesestand entfernt, und es bleibt nur ein Vermerk, dass es gelöscht wurde, mit Angaben wie dem Titel."
+     "An personenbezogenen Daten bewahrt der Entwickler nur die E-Mails auf, die Nutzerinnen und Nutzer ihm schicken. Jede E-Mail wird unverzüglich gelöscht, sobald die Anfrage abgeschlossen ist. Alles im Speicher der App wird entfernt, wenn die App gelöscht wird. Dokumente bleiben, bis Sie sie löschen, und beim Löschen eines Dokuments werden seine Dateien mit entfernt. Eine von der Freigabeerweiterung empfangene Seite wird gelöscht, sobald Sie sie in der Vorbereitung hinzufügen oder abbrechen. Mit iCloud synchronisierte Kopien bleiben in Ihrem iCloud-Account, auch wenn Sie die Synchronisierung ausschalten oder die App löschen. Löschen Sie ein Dokument auf einem Gerät, wird es auch auf Ihren anderen Geräten gelöscht. In iCloud werden sein Text und sein Lesestand entfernt, und es bleibt nur ein Vermerk, dass es gelöscht wurde, mit Angaben wie dem Titel."
     ],
     "bullets": []
    },
@@ -222,28 +222,29 @@
    {
     "title": "Auftragsverarbeitung",
     "paragraphs": [
-     "Es wird keine Verarbeitung ausgelagert. Die iCloud-Synchronisierung läuft über Apples iCloud (CloudKit). Die synchronisierten Daten gehören zu Ihrem Apple Account und unterliegen der Datenschutzrichtlinie von Apple. Der Entwickler kann sie weder einsehen noch erhält er sie. Kauf und Wiederherstellung von Readride Pro übernimmt Apple im App Store, und für Zahlungsdaten gilt die Datenschutzrichtlinie von Apple. Der Entwickler erhält weder Zahlungsmittel noch Informationen zu Ihrem Apple Account. Teilt eine andere App nur eine Webadresse oder ist eine aus Safari geteilte Seite zu groß, sodass nur ihre Adresse ankommt, lädt die App diese Seite einmal von der Website. Wie bei jeder Webanfrage erhält die Website die IP-Adresse Ihres Geräts, eine Browserkennung, die Readride nennt, und die bevorzugten Sprachen Ihres Geräts. Die Anfrage läuft über keinen Server des Entwicklers und sendet oder speichert weder Cookies noch Cache noch gespeicherte Anmeldungen."
+     "Die Verarbeitung personenbezogener Daten wird nicht an Dritte ausgelagert. Die iCloud-Synchronisierung läuft über Apples iCloud (CloudKit). Die synchronisierten Daten gehören zu Ihrem Apple Account und unterliegen der Datenschutzrichtlinie von Apple. Der Entwickler kann sie weder einsehen noch erhält er sie. Kauf und Wiederherstellung von Readride Pro übernimmt Apple im App Store, und für Zahlungsdaten gilt die Datenschutzrichtlinie von Apple. Der Entwickler erhält weder Angaben zum Zahlungsmittel noch zum Apple Account. Teilt eine andere App nur eine Webadresse oder ist eine aus Safari geteilte Seite zu groß, sodass nur ihre Adresse ankommt, lädt die App diese Seite einmal von der Website. Wie bei jeder Webanfrage erhält die Website die IP-Adresse Ihres Geräts, eine Browserkennung, die Readride nennt, und die bevorzugten Sprachen Ihres Geräts. Die Anfrage läuft über keinen Server des Entwicklers und sendet oder speichert weder Cookies noch Cache noch gespeicherte Anmeldungen.",
+     "Eine E-Mail, die Sie dem Entwickler schicken, gelangt über den Mail-Dienst, den Sie nutzen, in das Naver-Postfach des Entwicklers."
     ],
     "bullets": []
    },
    {
     "title": "Löschung der Daten",
     "paragraphs": [
-     "Der Entwickler speichert keine personenbezogenen Daten, daher gibt es nichts zu vernichten. Beim Löschen eines Dokuments wird sein Ordner entfernt, und beim Löschen der App alles, was sie auf diesem Gerät enthält. Die Kopie in iCloud löschen Sie unter Einstellungen > Ihr Name > iCloud > Speicher > Readride. Danach hält Readride die Synchronisierung an und lässt das Regal auf diesem Gerät, wie es ist. Ob es erneut hochgeladen wird, wählen Sie in den Einstellungen von Readride."
+     "E-Mails, die Nutzerinnen und Nutzer schicken, werden unverzüglich aus dem Postfach gelöscht, sobald die Anfrage abgeschlossen ist. Beim Löschen eines Dokuments wird sein Ordner entfernt, und beim Löschen der App alles, was sie auf diesem Gerät enthält. Die Kopie in iCloud löschen Sie unter Einstellungen > Ihr Name > iCloud > Speicher > Readride. Danach hält Readride die Synchronisierung an und lässt das Regal auf diesem Gerät, wie es ist. Ob es erneut hochgeladen wird, wählen Sie in den Einstellungen von Readride."
     ],
     "bullets": []
    },
    {
     "title": "Rechte der Betroffenen und der gesetzlichen Vertretung",
     "paragraphs": [
-     "Da der Entwickler keine personenbezogenen Daten über Sie aufbewahrt, gibt es nichts, worauf Sie zugreifen oder was Sie berichtigen oder löschen lassen könnten. Bei Fragen schreiben Sie an die unten genannte Adresse."
+     "Wenn Sie dem Entwickler eine E-Mail geschickt haben, können Sie unter der unten genannten Adresse Auskunft über die personenbezogenen Daten in dieser E-Mail sowie deren Berichtigung oder Löschung verlangen. Darüber hinaus bewahrt der Entwickler keine personenbezogenen Daten über Sie auf. Bei Fragen schreiben Sie an dieselbe Adresse."
     ],
     "bullets": []
    },
    {
     "title": "Maßnahmen zur Sicherheit",
     "paragraphs": [
-     "Was die App verwendet, liegt als Dateien im Speicher der App auf Ihrem Gerät. Der Entwickler betreibt keinen Server. Die iCloud-Synchronisierung nutzt die private Datenbank (CloudKit) in Ihrem eigenen iCloud-Account, und Titel, Adressen von Webartikeln und Dateinamen in einem ZIP liegen in den verschlüsselten Feldern von CloudKit. Bei PDFs mit Passwort wird der aufgeräumte Text synchronisiert, das Passwort wird nie gespeichert. Melden Sie sich von iCloud ab oder wechseln Sie den Account, hält die Synchronisierung an, und das Regal auf diesem Gerät bleibt, wie es ist. Mit einem anderen Account wird es nur zusammengeführt, wenn Sie in den Einstellungen von Readride auf „Mit diesem Account zusammenführen“ tippen. Wenn Sie Ihr Gerät sichern (etwa mit dem iCloud-Backup), sind diese Daten wie die jeder anderen App enthalten, und um dieses Backup kümmert sich Apple. Eingefügter Text wird nur gelesen, wenn Sie auf die Taste zum Einfügen tippen. Das Aufspüren von Überflüssigem mit KI erledigt das Sprachmodell auf diesem Gerät, und Ihr Text wird weder an den Entwickler noch an einen anderen Server gesendet. Die Funktion läuft nur, wenn Sie auf „Mit KI mehr finden“ tippen. Beschädigte PDF-Seiten aus ihren Seitenbildern neu zu lesen, erledigt die Texterkennung auf diesem Gerät, und weder Seitenbilder noch Text werden an den Entwickler oder an einen anderen Server gesendet. Webseiten werden nur über https geladen und nie von Adressen in Ihrem lokalen Netzwerk."
+     "Was die App verwendet, liegt als Dateien im Speicher der App auf Ihrem Gerät. Der Entwickler betreibt keinen Server. Die iCloud-Synchronisierung nutzt die private Datenbank (CloudKit) in Ihrem eigenen iCloud-Account, und Titel, Adressen von Webartikeln und Dateinamen in einem ZIP liegen in den verschlüsselten Feldern von CloudKit. Bei PDFs mit Passwort wird der aufgeräumte Text synchronisiert, das Passwort wird nicht gespeichert. Melden Sie sich von iCloud ab oder wechseln Sie den Account, hält Readride die Synchronisierung an, und das Regal auf diesem Gerät bleibt, wie es ist. Mit einem anderen Account wird es nur zusammengeführt, wenn Sie in den Einstellungen von Readride auf „Mit diesem Account zusammenführen“ tippen. Wenn Sie Ihr Gerät sichern (etwa mit dem iCloud-Backup), sind diese Daten wie die jeder anderen App enthalten, und um dieses Backup kümmert sich Apple. Die Zwischenablage wird nur gelesen, wenn Sie auf die Taste zum Einfügen tippen. Das Aufspüren von Überflüssigem mit KI erledigt das Sprachmodell auf diesem Gerät, und Ihr Text wird weder an den Entwickler noch an einen anderen Server gesendet. Die Funktion läuft nur, wenn Sie auf „Mit KI mehr finden“ tippen. Beschädigte PDF-Seiten aus ihren Seitenbildern neu zu lesen, erledigt die Texterkennung auf diesem Gerät, und weder Seitenbilder noch Text werden an den Entwickler oder an einen anderen Server gesendet. Webseiten werden nur über https geladen, und die App stellt keine Verbindung zu Adressen im lokalen Netzwerk (private IP-Adressen) her."
     ],
     "bullets": []
    },
@@ -279,10 +280,9 @@
     "bullets": [
      "Schlichtungsausschuss für Datenschutzstreitigkeiten: 1833-6972 in Korea (www.kopico.go.kr)",
      "Meldestelle für Datenschutzverstöße: 118 in Korea (privacy.kisa.or.kr)",
-     "Oberste Staatsanwaltschaft: 1301 in Korea (www.spo.go.kr)",
      "Nationale Polizeibehörde: 182 in Korea (ecrm.police.go.kr)",
      "Europäische Union und EWR: die Datenschutzbehörde Ihres Landes (edpb.europa.eu)",
-     "Vereinigtes Königreich: Information Commissioner's Office (ico.org.uk)",
+     "Vereinigtes Königreich: Information Commission (ico.org.uk)",
      "Vereinigte Staaten: Federal Trade Commission (reportfraud.ftc.gov)",
      "Andere Länder: die Datenschutz- oder Verbraucherschutzbehörde in Ihrem Land"
     ]
@@ -290,7 +290,8 @@
    {
     "title": "Änderungen dieser Erklärung",
     "paragraphs": [
-     "Ändert sich diese Erklärung, stehen der neue Text und das neue Datum des Inkrafttretens auf dieser Seite.",
+     "Ändert sich diese Erklärung, zeigt diese Seite, was sich geändert hat, und das neue Datum des Inkrafttretens.",
+     "2026-12-28: Ergänzt wurde, wie der Entwickler mit den E-Mails umgeht, die Nutzerinnen und Nutzer ihm schicken. Solche E-Mails hat er schon bisher erhalten, sie fehlten aber in dieser Erklärung. Unter „Rechtsbehelfe“ wurde die Oberste Staatsanwaltschaft gestrichen, die es nicht mehr gibt, und die Behörde des Vereinigten Königreichs steht dort jetzt mit ihrem heutigen Namen. Die Daten, die die App nutzt, haben sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-12-19.",
      "2026-12-19: Unter „Verarbeitete Daten“ den Vermerk zu Bewertungsanfragen ergänzt. Vorheriges Datum des Inkrafttretens: 2026-10-06.",
      "2026-10-06: Die iCloud-Synchronisierung des Regals unter „Zweck der Verarbeitung“, „Verarbeitete Daten“, „Aufbewahrungsdauer“, „Auftragsverarbeitung“, „Löschung der Daten“ und „Maßnahmen zur Sicherheit“ ergänzt, mit dem Weg, die Kopie in iCloud zu löschen. Vorheriges Datum des Inkrafttretens: 2026-10-03.",
      "2026-10-03: Unter „Verarbeitete Daten“ die Lesesprache jedes Dokuments und das Tempo je Sprache ergänzt, unter „Maßnahmen zur Sicherheit“ das Neulesen beschädigter PDF-Seiten mit der Texterkennung auf diesem iPhone. Vorheriges Datum des Inkrafttretens: 2026-09-30.",

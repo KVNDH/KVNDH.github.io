@@ -174,7 +174,7 @@
  ],
  "privacy": {
   "title": "BrushWorks Privacy Policy",
-  "effectiveDate": "2026-12-22",
+  "effectiveDate": "2026-12-28",
   "intro": [
    "This policy explains how kvndh (\"we\") handles personal information in the BrushWorks app (\"the app\"). We follow the Personal Information Protection Act of the Republic of Korea."
   ],
@@ -182,14 +182,14 @@
    {
     "title": "Purpose of processing",
     "paragraphs": [
-     "The app has no sign-up or sign-in, and we do not process personal information about its users. There is therefore no processing purpose to state."
+     "The app has no sign-up or sign-in, and we process personal information only to read and answer the emails that users send."
     ],
     "bullets": []
    },
    {
     "title": "Personal information we process",
     "paragraphs": [
-     "We collect no personal information. The app works with the data below, all of it kept in the app's storage on your device. We do not receive any of it."
+     "We collect no personal information through the app. If you email us, we receive your name, your email address and what you write in the email. The app works with the data below, all of it kept in the app's storage on your device. We do not receive any of it."
     ],
     "bullets": [
      "Copy of the photo you picked: used to reopen your painting",
@@ -200,7 +200,7 @@
    {
     "title": "Processing and retention period",
     "paragraphs": [
-     "We hold no personal information. Data in the app's storage is deleted when you delete the app. Paintings you saved to Photos stay there until you delete them in the Photos app."
+     "The only personal information we hold is the emails that users send. Each email is deleted without delay once the inquiry is closed. Data in the app's storage is deleted when you delete the app. Paintings you saved to Photos stay there until you delete them in the Photos app."
     ],
     "bullets": []
    },
@@ -214,21 +214,22 @@
    {
     "title": "Processing by service providers",
     "paragraphs": [
-     "We do not have anyone process personal information on our behalf. In-app purchases, including BrushWorks Pro, are processed by Apple through the App Store, and Apple's privacy policy covers that payment information. We do not receive your payment details or Apple Account information."
+     "We do not have anyone process personal information on our behalf. In-app purchases, including BrushWorks Pro, are processed by Apple through the App Store, and Apple's privacy policy covers that payment information. We do not receive your payment details or Apple Account information.",
+     "An email you send reaches our Naver mailbox through the mail service you use."
     ],
     "bullets": []
    },
    {
     "title": "Deletion",
     "paragraphs": [
-     "We hold no personal information, so there is nothing for us to delete. The copy of the photo you picked is deleted when you tap Start over in Settings, and all app data is deleted when you delete the app. Start over does not remove the review request record, which is deleted when you delete the app."
+     "Emails that users send are deleted from the mailbox without delay once the inquiry is closed. The copy of the photo you picked is deleted when you tap Start over in Settings, and all app data is deleted when you delete the app. Start over does not remove the review request record, which is deleted when you delete the app."
     ],
     "bullets": []
    },
    {
     "title": "Your rights and how to exercise them",
     "paragraphs": [
-     "Because we hold no personal information about you or your legal representative, there is nothing to access, correct or delete. If you have questions, email us at the address below."
+     "If you have emailed us, you can ask to access, correct or delete the personal information in that email by writing to the address below. Apart from that, we hold no personal information about you. If you have questions, email us at the same address."
     ],
     "bullets": []
    },
@@ -271,10 +272,9 @@
     "bullets": [
      "Personal Information Dispute Mediation Committee: 1833-6972 in Korea (www.kopico.go.kr)",
      "Personal Information Infringement Report Center: 118 in Korea (privacy.kisa.or.kr)",
-     "Supreme Prosecutors' Office: 1301 in Korea (www.spo.go.kr)",
      "National Police Agency: 182 in Korea (ecrm.police.go.kr)",
      "European Union and EEA: the data protection authority of your country (edpb.europa.eu)",
-     "United Kingdom: Information Commissioner's Office (ico.org.uk)",
+     "United Kingdom: Information Commission (ico.org.uk)",
      "United States: Federal Trade Commission (reportfraud.ftc.gov)",
      "Other countries: the data protection or consumer protection authority where you live"
     ]
@@ -283,6 +283,7 @@
     "title": "Changes to this policy",
     "paragraphs": [
      "If this policy changes, we will post the changes and the new effective date on this page.",
+     "2026-12-28: Added how we handle the emails that users send. We had been receiving these emails, but they were missing from this policy. In Complaints and remedies, the Supreme Prosecutors' Office, which no longer exists, was removed, and the UK authority now appears under its current name. The data the app uses has not changed. The previous effective date was 2026-12-22.",
      "2026-12-22: For review requests and Rate BrushWorks in version 1.0.7, the review request record was added to Personal information we process and Deletion, and the App Store review page was added to Security measures. What we collect or provide to third parties has not changed. The previous effective date was 2026-09-19."
     ],
     "bullets": []

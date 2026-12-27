@@ -163,7 +163,7 @@
  ],
  "privacy": {
   "title": "Política de Privacidade do SpecTable",
-  "effectiveDate": "2026-12-22",
+  "effectiveDate": "2026-12-28",
   "summary": "O app não envia informações pessoais ao desenvolvedor. O banner de anúncio abaixo da tela de comparação e o anúncio em tela cheia que aparece ao adicionar o terceiro produto ou mais vêm do Google AdMob, que trata informações do aparelho como o identificador de publicidade. Se você mesmo enviar um e-mail de “Pedir um produto”, o desenvolvedor o recebe e o usa só para avaliar se adiciona o produto e para responder. O pagamento de “Remover anúncios” é processado pela Apple.",
   "intro": [
    "kvndh (a seguir, o desenvolvedor) trata as informações pessoais de quem usa o app SpecTable (a seguir, o app) conforme a Lei de Proteção de Informações Pessoais da Coreia, como exposto abaixo."
@@ -174,7 +174,7 @@
     "paragraphs": [
      "O app não tem cadastro nem login, e o app não envia ao desenvolvedor informações pessoais de quem o usa.",
      "O app mostra um banner de anúncio abaixo da tela de comparação e, depois de 10 comparações, um anúncio em tela cheia ao adicionar o terceiro produto ou mais (no máximo uma vez a cada 10 minutos). O serviço de publicidade do Google, o AdMob, escolhe e exibe esses anúncios e usa informações do aparelho para exibir anúncios e medir o desempenho deles.",
-     "Se você enviar um e-mail de “Pedir um produto”, o desenvolvedor o recebe. Ele é usado só para avaliar se o produto pedido será adicionado e para responder, e para nada mais."
+     "Se você enviar um e-mail de “Pedir um produto”, o desenvolvedor o recebe. Ele é usado só para avaliar se o produto pedido será adicionado e para responder, e para nada mais. Os outros e-mails que você enviar ao desenvolvedor são usados só para leitura e resposta."
     ],
     "bullets": []
    },
@@ -182,7 +182,7 @@
     "title": "Informações tratadas",
     "paragraphs": [
      "Os dados que o app usa são os de baixo. Todos ficam no armazenamento do app no seu aparelho. O desenvolvedor não recebe nenhum desses dados. O app não lida com nomes, contatos, localização, fotos nem formas de pagamento.",
-     "Se você enviar um e-mail de “Pedir um produto”, o desenvolvedor recebe o endereço de e-mail do remetente, o assunto, o texto e as informações que o seu app de e-mail acrescentar (como o nome do remetente, conforme as configurações da sua conta de e-mail). O app preenche o texto com uma linha que contém o que você digitou no campo de busca e não acrescenta mais nada, como o seu aparelho, os produtos escolhidos ou as combinações salvas. O app não envia esse e-mail. Você mesmo o envia pelo seu app de e-mail e pode apagá-lo ou mudá-lo antes de enviar.",
+     "Se você enviar um e-mail de “Pedir um produto”, o desenvolvedor recebe o endereço de e-mail do remetente, o assunto, o texto e as informações que o seu app de e-mail acrescentar (como o nome do remetente, conforme as configurações da sua conta de e-mail). O app preenche o texto com uma linha que contém o que você digitou no campo de busca e não acrescenta mais nada, como o seu aparelho, os produtos escolhidos ou as combinações salvas. O app não envia esse e-mail. Você mesmo o envia pelo seu app de e-mail e pode apagá-lo ou mudá-lo antes de enviar. Se você enviar um e-mail ao desenvolvedor por outro motivo, ele recebe o seu nome, o seu endereço de e-mail e o que você escrever no e-mail.",
      "As informações que o AdMob pode coletar ao exibir anúncios estão na seção 9."
     ],
     "bullets": [
@@ -200,7 +200,7 @@
     "title": "Tratamento e período de retenção",
     "paragraphs": [
      "Os dados no armazenamento do app somem quando você exclui o app. As combinações salvas ficam até você removê-las no app ou excluir o app. A lista “Escolhidos recentemente” guarda os últimos 8 produtos e se esvazia com “Limpar” em “Escolher produto”.",
-     "Um e-mail de “Pedir um produto” é apagado sem demora depois de decidido se o produto será adicionado e enviada a resposta, e no máximo um ano depois de recebido.",
+     "Um e-mail de “Pedir um produto” é apagado sem demora depois de decidido se o produto será adicionado e enviada a resposta, e no máximo um ano depois de recebido. Qualquer outro e-mail é apagado sem demora depois que o atendimento é concluído.",
      "As informações coletadas pelo AdMob são mantidas conforme a Política de Privacidade do Google (policies.google.com/privacy)."
     ],
     "bullets": []
@@ -224,21 +224,21 @@
     "paragraphs": [
      "O desenvolvedor não terceiriza o tratamento de informações pessoais. A Apple processa o pagamento de “Remover anúncios” e a restauração dele pela App Store, e os dados de pagamento seguem a política de privacidade da Apple. O desenvolvedor não recebe a sua forma de pagamento nem os dados da Conta Apple.",
      "O link de preço de um produto abre no seu navegador padrão a Coupang ou a busca da Amazon do seu país, conforme a região do aparelho. Em alguns produtos o link da Coupang é um link de afiliado do Coupang Partners, e um aviso aparece abaixo desses produtos. Ao abrir um link de afiliado, a Coupang pode registrar o clique para contar compras, e a política de privacidade da Coupang vale para esse registro. O desenvolvedor não recebe quem comprou o quê, só os totais de cliques e compras que a Coupang informa. Em Taiwan e Hong Kong esse link não aparece. Um endereço em “Fontes” abre a página do fabricante no seu navegador padrão. No site aberto vale a política de privacidade dele, e o desenvolvedor não recebe o que você vê nesse site.",
-     "Um e-mail de “Pedir um produto” chega à caixa de entrada do Naver do desenvolvedor pelo serviço de e-mail que você usa."
+     "Um e-mail de “Pedir um produto” ou qualquer outro que você envie ao desenvolvedor chega à caixa de entrada dele no Naver pelo serviço de e-mail que você usa."
     ],
     "bullets": []
    },
    {
     "title": "Exclusão das informações",
     "paragraphs": [
-     "Os e-mails de “Pedir um produto” são apagados da caixa de entrada dentro do prazo da seção 3. As combinações salvas e a lista “Escolhidos recentemente” podem ser removidas no app, e excluir o app leva junto todos os dados dele."
+     "Os e-mails de “Pedir um produto” e os outros e-mails são apagados da caixa de entrada dentro do prazo da seção 3. As combinações salvas e a lista “Escolhidos recentemente” podem ser removidas no app, e excluir o app leva junto todos os dados dele."
     ],
     "bullets": []
    },
    {
     "title": "Direitos dos usuários e de responsáveis legais, e como exercê-los",
     "paragraphs": [
-     "Se você enviou um e-mail de “Pedir um produto”, pode pedir acesso a ele ou a exclusão dele no endereço abaixo. Fora isso, o desenvolvedor não guarda informações pessoais. Em caso de dúvida, escreva para o mesmo endereço.",
+     "Se você enviou um e-mail de “Pedir um produto” ou qualquer outro ao desenvolvedor, pode pedir acesso a esse e-mail ou a exclusão dele no endereço abaixo. Fora isso, o desenvolvedor não guarda informações pessoais. Em caso de dúvida, escreva para o mesmo endereço.",
      "Você pode pedir ao Google acesso às informações coletadas pelo AdMob, ou a exclusão delas (policies.google.com/privacy). Para recusar o uso do identificador de publicidade, siga a seção 9. Os dados de pagamento ficam com a Apple e seguem a política de privacidade da Apple (apple.com/legal/privacy)."
     ],
     "bullets": []
@@ -292,10 +292,9 @@
     "bullets": [
      "Comitê de Mediação de Conflitos sobre Informações Pessoais: 1833-6972 na Coreia (www.kopico.go.kr)",
      "Centro de Denúncias de Violação de Informações Pessoais: 118 na Coreia (privacy.kisa.or.kr)",
-     "Procuradoria-Geral: 1301 na Coreia (www.spo.go.kr)",
      "Agência Nacional de Polícia: 182 na Coreia (ecrm.police.go.kr)",
      "União Europeia e EEE: a autoridade de proteção de dados do seu país (edpb.europa.eu)",
-     "Reino Unido: Information Commissioner's Office (ico.org.uk)",
+     "Reino Unido: Information Commission (ico.org.uk)",
      "Estados Unidos: Federal Trade Commission (reportfraud.ftc.gov)",
      "Outros países: a autoridade de proteção de dados ou de defesa do consumidor do lugar onde mora"
     ]
@@ -304,6 +303,7 @@
     "title": "Mudanças nesta política",
     "paragraphs": [
      "Se esta política mudar, esta página mostrará o que mudou e a nova data de vigência.",
+     "2026-12-28: Foi incluído como o desenvolvedor trata os e-mails que não são de “Pedir um produto”. Ele já recebia esses e-mails, mas eles faltavam nesta política. Em “Vias de reclamação sobre privacidade”, foi retirada a Procuradoria-Geral, que não existe mais, e a autoridade do Reino Unido agora aparece com o nome atual. Os dados que o app usa não mudaram. A data de vigência anterior era 2026-12-22.",
      "2026-12-22: Para os pedidos de avaliação e o “Avaliar o app” da versão 1.0.7, o registro de pedidos de avaliação foi incluído em “Informações tratadas”, e a página de avaliações da App Store, em “Medidas de segurança”. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-11-18.",
      "2026-11-18: Por causa do anúncio em tela cheia e do e-mail de Request a product da versão 1.0.3, os dois foram acrescentados às seções de finalidade, informações tratadas, retenção, divulgação a terceiros, prestadores de serviço, exclusão, direitos, medidas de segurança e coleta automática, e o número de comparações e o horário do último anúncio em tela cheia, guardados no aparelho, foram acrescentados às informações tratadas. A data de vigência anterior era 2026-11-11."
     ],

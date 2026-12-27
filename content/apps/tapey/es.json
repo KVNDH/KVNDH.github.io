@@ -188,8 +188,8 @@
  ],
  "privacy": {
   "title": "Política de privacidad de Tapey",
-  "effectiveDate": "2026-11-24",
-  "summary": "El desarrollador no recoge información personal. El anuncio que aparece al guardar viene de Google AdMob, que trata información del dispositivo como el identificador de publicidad. Del pago de Tapey Pro se encarga Apple.",
+  "effectiveDate": "2026-12-28",
+  "summary": "El desarrollador no recoge información personal a través de la app. El anuncio que aparece al guardar viene de Google AdMob, que trata información del dispositivo como el identificador de publicidad. Del pago de Tapey Pro se encarga Apple.",
   "intro": [
    "kvndh (en adelante, el desarrollador) trata la información personal de quienes usan la app Tapey (en adelante, la app) conforme a la Ley de Protección de Información Personal de Corea, según se expone a continuación."
   ],
@@ -197,7 +197,7 @@
    {
     "title": "Finalidad del tratamiento",
     "paragraphs": [
-     "La app no tiene registro ni inicio de sesión, y el desarrollador no recoge información personal de quienes la usan.",
+     "La app no tiene registro ni inicio de sesión, y el desarrollador solo trata información personal para leer y responder los correos que le envían quienes usan la app.",
      "Al guardar un fondo, la app muestra un anuncio a pantalla completa. El servicio publicitario de Google, AdMob, elige y muestra ese anuncio, y usa información del dispositivo para mostrar anuncios y medir su rendimiento."
     ],
     "bullets": []
@@ -205,7 +205,7 @@
    {
     "title": "Información que se trata",
     "paragraphs": [
-     "El desarrollador no recoge información personal. Los datos que usa la app son los de abajo. Todos se guardan en el almacenamiento de la app en tu dispositivo. Si actualizas desde una versión anterior a la 2.0.0, la app lee una sola vez, al abrirse por primera vez, el trabajo y los ajustes que la versión anterior guardó en el dispositivo y los pasa a la nueva ubicación. Los datos anteriores se quedan donde estaban. El desarrollador no recibe ninguno de estos datos.",
+     "El desarrollador no recoge información personal a través de la app. Si le escribes un correo, recibe tu nombre, tu dirección de correo y lo que cuentes en él. Los datos que usa la app son los de abajo. Todos se guardan en el almacenamiento de la app en tu dispositivo. Si actualizas desde una versión anterior a la 2.0.0, la app lee una sola vez, al abrirse por primera vez, el trabajo y los ajustes que la versión anterior guardó en el dispositivo y los pasa a la nueva ubicación. Los datos anteriores se quedan donde estaban. El desarrollador no recibe ninguno de estos datos.",
      "La información que AdMob puede recoger al mostrar anuncios figura en el apartado 9."
     ],
     "bullets": [
@@ -219,7 +219,7 @@
    {
     "title": "Tratamiento y plazo de conservación",
     "paragraphs": [
-     "El desarrollador no conserva información personal. Los datos del almacenamiento de la app desaparecen al eliminar la app. Recientes conserva hasta 3 proyectos y retira el más antiguo cuando entra uno nuevo, y también puedes eliminarlos uno a uno. La copia del fondo para compartir, que se crea al guardar, queda en una carpeta temporal y se elimina la próxima vez que se abre la app. El último fondo que usa el atajo se sustituye cada vez que guardas, así que solo queda uno. Empezar de nuevo, en el menú, no lo borra, y desaparece al eliminar la app. Los fondos, las imágenes para la pantalla de inicio y las fotos hechas que se guardan en la app Fotos se borran desde la app Fotos.",
+     "La única información personal que guarda el desarrollador son los correos que le envían quienes usan la app. Cada correo se borra sin demora una vez resuelta la consulta. Los datos del almacenamiento de la app desaparecen al eliminar la app. Recientes conserva hasta 3 proyectos y retira el más antiguo cuando entra uno nuevo, y también puedes eliminarlos uno a uno. La copia del fondo para compartir, que se crea al guardar, queda en una carpeta temporal y se elimina la próxima vez que se abre la app. El último fondo que usa el atajo se sustituye cada vez que guardas, así que solo queda uno. Empezar de nuevo, en el menú, no lo borra, y desaparece al eliminar la app. Los fondos, las imágenes para la pantalla de inicio y las fotos hechas que se guardan en la app Fotos se borran desde la app Fotos.",
      "La información recogida por AdMob se conserva conforme a la Política de Privacidad de Google (policies.google.com/privacy)."
     ],
     "bullets": []
@@ -240,21 +240,22 @@
    {
     "title": "Encargo del tratamiento",
     "paragraphs": [
-     "El desarrollador no encarga a terceros el tratamiento de información personal. Apple procesa el pago de Tapey Pro a través del App Store, y los datos de pago se rigen por la política de privacidad de Apple. El desarrollador no recibe tu forma de pago ni los datos de tu cuenta de Apple."
+     "El desarrollador no encarga a terceros el tratamiento de información personal. Apple procesa el pago de Tapey Pro a través del App Store, y los datos de pago se rigen por la política de privacidad de Apple. El desarrollador no recibe tu forma de pago ni los datos de tu cuenta de Apple.",
+     "Un correo que envíes al desarrollador llega a su buzón de Naver a través del servicio de correo que uses."
     ],
     "bullets": []
    },
    {
     "title": "Destrucción de la información",
     "paragraphs": [
-     "El desarrollador no conserva información personal, así que no hay nada que destruir. Empezar de nuevo, en el menú, borra el trabajo actual. Para borrar un solo proyecto reciente, mantenlo pulsado en Recientes, en la pantalla de inicio o en el menú, y elige Eliminar; un proyecto eliminado no se puede recuperar. Al eliminar la app desaparecen todos sus datos."
+     "Los correos que envían quienes usan la app se borran del buzón sin demora una vez resuelta la consulta. Empezar de nuevo, en el menú, borra el trabajo actual. Para borrar un solo proyecto reciente, mantenlo pulsado en Recientes, en la pantalla de inicio o en el menú, y elige Eliminar; un proyecto eliminado no se puede recuperar. Al eliminar la app desaparecen todos sus datos."
     ],
     "bullets": []
    },
    {
     "title": "Derechos de los usuarios y de sus representantes legales, y cómo ejercerlos",
     "paragraphs": [
-     "Como el desarrollador no conserva información personal, no hay nada a lo que acceder ni que rectificar o suprimir. Si tienes dudas, escribe a la dirección de abajo.",
+     "Si has enviado un correo al desarrollador, puedes pedir el acceso a la información personal de ese correo, su rectificación o su supresión escribiendo a la dirección de abajo. Aparte de eso, el desarrollador no conserva información personal sobre ti. Si tienes dudas, escribe a la misma dirección.",
      "Puedes pedir a Google acceso a la información recogida por AdMob o su supresión (policies.google.com/privacy). Para rechazar el uso del identificador de publicidad, sigue el apartado 9. Los datos de pago están en manos de Apple y se rigen por la política de privacidad de Apple (apple.com/legal/privacy)."
     ],
     "bullets": []
@@ -307,10 +308,9 @@
     "bullets": [
      "Comité de Mediación de Conflictos sobre Información Personal: 1833-6972 en Corea (www.kopico.go.kr)",
      "Centro de Denuncias por Vulneración de la Información Personal: 118 en Corea (privacy.kisa.or.kr)",
-     "Fiscalía Suprema: 1301 en Corea (www.spo.go.kr)",
      "Agencia Nacional de Policía: 182 en Corea (ecrm.police.go.kr)",
      "Unión Europea y EEE: la autoridad de protección de datos de tu país (edpb.europa.eu)",
-     "Reino Unido: Information Commissioner's Office (ico.org.uk)",
+     "Reino Unido: Information Commission (ico.org.uk)",
      "Estados Unidos: Federal Trade Commission (reportfraud.ftc.gov)",
      "Otros países: la autoridad de protección de datos o de consumo del lugar donde vives"
     ]
@@ -319,6 +319,7 @@
     "title": "Cambios en esta política",
     "paragraphs": [
      "Si esta política cambia, en esta página aparecerá qué ha cambiado y la nueva fecha de entrada en vigor.",
+     "2026-12-28: se añadió cómo trata el desarrollador los correos que le envían quienes usan la app. Ya recibía esos correos, pero faltaban en esta política. En «Vías de reclamación en materia de privacidad» se quitó la Fiscalía Suprema, que ya no existe, y la autoridad del Reino Unido figura ahora con su nombre actual. Los datos que usa la app no han cambiado. La fecha de entrada en vigor anterior era el 2026-11-24.",
      "2026-11-24: se añadió a «Comunicación a terceros» y «Recogida automática y cómo rechazarla» que la versión 2.2.1 carga por adelantado el anuncio del siguiente guardado, y a «Tratamiento y plazo de conservación» y «Destrucción de la información» que los proyectos recientes se pueden eliminar uno a uno. La fecha de entrada en vigor anterior era el 2026-11-18.",
      "2026-11-18: se añadió a «Tratamiento y plazo de conservación» y «Medidas de seguridad» que Fecha de la foto, de la versión 2.2.0, lee en el dispositivo la fecha de captura de la foto elegida, y que Guardar también para la pantalla de inicio guarda una imagen más. La fecha de entrada en vigor anterior era el 2026-10-20.",
      "2026-10-20: se añadieron a «Información que se trata», «Tratamiento y plazo de conservación» y «Medidas de seguridad» el ajuste de la versión 2.1.0 que guarda también en la app Fotos las fotos que haces, la copia del último fondo guardado que usa el atajo, y la cinta, el marco y la parte visible elegidos para cada foto. Se corrigió el momento en que un dispositivo recién instalado prepara los anuncios. La fecha de entrada en vigor anterior era el 2026-10-19.",

@@ -189,7 +189,7 @@
  ],
  "privacy": {
   "title": "Datenschutzerklärung für SnapLine",
-  "effectiveDate": "2026-09-19",
+  "effectiveDate": "2026-12-28",
   "summary": "SnapLine erfasst keine personenbezogenen Daten. Es gibt weder Registrierung noch Anmeldung, und die Zahlung für Pro wickelt Apple ab.",
   "intro": [
    "kvndh (im Folgenden der Entwickler) behandelt die personenbezogenen Daten der Nutzerinnen und Nutzer der App SnapLine (im Folgenden die App) nach dem Datenschutzgesetz der Republik Korea und legt die Grundsätze dafür wie folgt dar."
@@ -198,14 +198,14 @@
    {
     "title": "Zweck der Verarbeitung",
     "paragraphs": [
-     "Die App hat weder Registrierung noch Anmeldung, und der Entwickler verarbeitet keine personenbezogenen Daten der Nutzerinnen und Nutzer. Es gibt daher keinen Zweck anzugeben."
+     "Die App hat weder Registrierung noch Anmeldung, und der Entwickler verarbeitet personenbezogene Daten nur, um die E-Mails zu lesen und zu beantworten, die Nutzerinnen und Nutzer ihm schicken."
     ],
     "bullets": []
    },
    {
     "title": "Verarbeitete Daten",
     "paragraphs": [
-     "Der Entwickler erhebt keine personenbezogenen Daten. Die App arbeitet mit den unten genannten Daten, die alle im Speicher der App auf Ihrem Gerät bleiben. Der Entwickler erhält nichts davon."
+     "Über die App erhebt der Entwickler keine personenbezogenen Daten. Wenn Sie dem Entwickler eine E-Mail schreiben, erhält er Ihren Namen, Ihre E-Mail-Adresse und das, was Sie in der E-Mail schreiben. Die App arbeitet mit den unten genannten Daten, die alle im Speicher der App auf Ihrem Gerät bleiben. Der Entwickler erhält nichts davon."
     ],
     "bullets": [
      "Letzte Projekte (Ihre Bearbeitungen, eine Kopie des Originalfotos, eine Miniatur): zum Wiederöffnen Ihrer Arbeit",
@@ -217,7 +217,7 @@
    {
     "title": "Aufbewahrungsdauer",
     "paragraphs": [
-     "Der Entwickler bewahrt keine personenbezogenen Daten auf. Daten im Speicher der App werden mit dem Löschen der App entfernt, und ältere Projekte weichen neuen. Fotos, die Sie in Fotos gesichert haben, bleiben dort, bis Sie sie in Fotos löschen."
+     "An personenbezogenen Daten bewahrt der Entwickler nur die E-Mails auf, die Nutzerinnen und Nutzer ihm schicken. Jede E-Mail wird unverzüglich gelöscht, sobald die Anfrage abgeschlossen ist. Daten im Speicher der App werden mit dem Löschen der App entfernt, und ältere Projekte weichen neuen. Fotos, die Sie in Fotos gesichert haben, bleiben dort, bis Sie sie in Fotos löschen."
     ],
     "bullets": []
    },
@@ -231,21 +231,22 @@
    {
     "title": "Auftragsverarbeitung",
     "paragraphs": [
-     "Die Verarbeitung personenbezogener Daten wird nicht ausgelagert. Die Zahlung für SnapLine Pro wickelt Apple über den App Store ab, und die Zahlungsdaten unterliegen der Datenschutzerklärung von Apple. Der Entwickler erhält weder Ihr Zahlungsmittel noch Angaben zu Ihrem Apple-Account."
+     "Die Verarbeitung personenbezogener Daten wird nicht ausgelagert. Die Zahlung für SnapLine Pro wickelt Apple über den App Store ab, und die Zahlungsdaten unterliegen der Datenschutzerklärung von Apple. Der Entwickler erhält weder Ihr Zahlungsmittel noch Angaben zu Ihrem Apple Account.",
+     "Eine E-Mail, die Sie dem Entwickler schicken, gelangt über den Mail-Dienst, den Sie nutzen, in das Naver-Postfach des Entwicklers."
     ],
     "bullets": []
    },
    {
     "title": "Löschung der Daten",
     "paragraphs": [
-     "Der Entwickler bewahrt keine personenbezogenen Daten auf, es gibt also nichts zu löschen. Ein letztes Projekt löschen Sie, indem Sie seine Miniatur auf dem Startbildschirm gedrückt halten und Löschen wählen; mit dem Löschen der App verschwinden alle ihre Daten."
+     "E-Mails, die Nutzerinnen und Nutzer schicken, werden unverzüglich aus dem Postfach gelöscht, sobald die Anfrage abgeschlossen ist. Ein letztes Projekt löschen Sie, indem Sie seine Miniatur auf dem Startbildschirm gedrückt halten und Löschen wählen; mit dem Löschen der App verschwinden alle ihre Daten."
     ],
     "bullets": []
    },
    {
     "title": "Rechte der Betroffenen und der gesetzlichen Vertretung",
     "paragraphs": [
-     "Da der Entwickler keine personenbezogenen Daten über Sie aufbewahrt, gibt es nichts, worauf Sie zugreifen oder was Sie berichtigen oder löschen lassen könnten. Bei Fragen schreiben Sie an die unten genannte Adresse."
+     "Wenn Sie dem Entwickler eine E-Mail geschickt haben, können Sie unter der unten genannten Adresse Auskunft über die personenbezogenen Daten in dieser E-Mail sowie deren Berichtigung oder Löschung verlangen. Darüber hinaus bewahrt der Entwickler keine personenbezogenen Daten über Sie auf. Bei Fragen schreiben Sie an dieselbe Adresse."
     ],
     "bullets": []
    },
@@ -288,10 +289,9 @@
     "bullets": [
      "Schlichtungsausschuss für Datenschutzstreitigkeiten: 1833-6972 in Korea (www.kopico.go.kr)",
      "Meldestelle für Datenschutzverstöße: 118 in Korea (privacy.kisa.or.kr)",
-     "Oberste Staatsanwaltschaft: 1301 in Korea (www.spo.go.kr)",
      "Nationale Polizeibehörde: 182 in Korea (ecrm.police.go.kr)",
      "Europäische Union und EWR: die Datenschutzbehörde Ihres Landes (edpb.europa.eu)",
-     "Vereinigtes Königreich: Information Commissioner's Office (ico.org.uk)",
+     "Vereinigtes Königreich: Information Commission (ico.org.uk)",
      "Vereinigte Staaten: Federal Trade Commission (reportfraud.ftc.gov)",
      "Andere Länder: die Datenschutz- oder Verbraucherschutzbehörde in Ihrem Land"
     ]
@@ -299,7 +299,8 @@
    {
     "title": "Änderungen dieser Erklärung",
     "paragraphs": [
-     "Ändert sich diese Erklärung, stehen der neue Text und das neue Datum des Inkrafttretens auf dieser Seite."
+     "Ändert sich diese Erklärung, zeigt diese Seite, was sich geändert hat, und das neue Datum des Inkrafttretens.",
+     "2026-12-28: Ergänzt wurde, wie der Entwickler mit den E-Mails umgeht, die Nutzerinnen und Nutzer ihm schicken. Solche E-Mails hat er schon bisher erhalten, sie fehlten aber in dieser Erklärung. Unter „Rechtsbehelfe“ wurde die Oberste Staatsanwaltschaft gestrichen, die es nicht mehr gibt, und die Behörde des Vereinigten Königreichs steht dort jetzt mit ihrem heutigen Namen. Die Daten, die die App nutzt, haben sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-09-19."
     ],
     "bullets": []
    }

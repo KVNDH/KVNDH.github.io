@@ -211,23 +211,23 @@
  ],
  "privacy": {
   "title": "Codematic Privacy Policy",
-  "effectiveDate": "2026-10-30",
-  "summary": "Codematic collects no personal data. There is no account and no sign-in. The codes you add and your hand-out record, including any recipient names you type, are kept on your device and in your own iCloud account. An App Store Connect API key is stored only in the Keychain of the device you add it on, and requests signed with it go directly to Apple. Apple handles the Codematic Pro purchase.",
+  "effectiveDate": "2026-12-28",
+  "summary": "Codematic collects no personal information. There is no account and no sign-in. The codes you add and your hand-out record, including any recipient names you type, are kept on your device and in your own iCloud account. An App Store Connect API key is stored only in the Keychain of the device you add it on, and requests signed with it go directly to Apple. Apple handles the Codematic Pro purchase.",
   "intro": [
-   "kvndh (the developer) handles the personal data of users of the Codematic app (the app) as described below."
+   "kvndh (\"the developer\") handles the personal information of people who use the Codematic app (\"the app\") under Korea's Personal Information Protection Act, as set out below."
   ],
   "sections": [
    {
     "title": "Purposes of processing",
     "paragraphs": [
-     "The app has no sign-up or login, and the developer does not process personal information about its users. The app uses the codes you add and the recipient names you type to count the codes left, to show your hand-out record, and to keep rolls and codes the same on devices signed in to the same Apple Account. An App Store Connect API key is used only if you add one, to send requests to your own App Store Connect."
+     "The app has no sign-up or login, and the developer processes personal information only to read and answer the emails that users send. The app uses the codes you add and the recipient names you type to count the codes left, to show your hand-out record, and to keep rolls and codes the same on devices signed in to the same Apple Account. An App Store Connect API key is used only if you add one, to send requests to your own App Store Connect."
     ],
     "bullets": []
    },
    {
     "title": "Personal information processed",
     "paragraphs": [
-     "The developer collects no personal information. The app works with the data below, kept in the app's storage on your device. When the device is signed in to iCloud, rolls and codes are also kept in your own iCloud account (the CloudKit private database). The developer does not receive any of it."
+     "The developer collects no personal information through the app. If you email the developer, the developer receives your name, your email address and what you write in the email. The app works with the data below, kept in the app's storage on your device. When the device is signed in to iCloud, rolls and codes are also kept in your own iCloud account (the CloudKit private database). The developer does not receive any of it."
     ],
     "bullets": [
      "Rolls (name, type, copy setting, App Store ID, expiration date, when it was created, when it was moved to the Trash, and for a roll issued or imported in the app, the identifier of its App Store Connect batch): used to list rolls and count the codes left",
@@ -241,7 +241,7 @@
    {
     "title": "Retention period",
     "paragraphs": [
-     "The developer holds no personal data. Rolls, codes and recipient names stay until you delete them. A roll moved to the Trash is removed for good, with its codes, when the app opens after 30 days, and you can also delete it from the Trash right away. Deleting on one device also deletes the copy in iCloud and on your other devices. Deleting the app removes what it kept on that device, but the copy in iCloud stays in your iCloud account. An App Store Connect API key stays in that device's Keychain until you delete it under App Store Connect key on the Info screen."
+     "The only personal information the developer holds is the emails that users send. Each email is deleted without delay once the inquiry is closed. Rolls, codes and recipient names stay until you delete them. A roll moved to the Trash is removed for good, with its codes, when the app opens after 30 days, and you can also delete it from the Trash right away. Deleting on one device also deletes the copy in iCloud and on your other devices with the same Apple Account. Deleting the app removes what it kept on that device, but the copy in iCloud stays in your iCloud account. An App Store Connect API key stays in that device's Keychain until you delete it under App Store Connect key on the Info screen."
     ],
     "bullets": []
    },
@@ -255,28 +255,29 @@
    {
     "title": "Outsourcing of processing",
     "paragraphs": [
-     "No processing is outsourced. Storing rolls and codes and syncing them between devices runs on Apple's iCloud (CloudKit). That data belongs to your Apple Account and is covered by Apple's privacy policy. The developer can't see it and doesn't receive it. The Codematic Pro purchase and restore are handled by Apple on the App Store, and payment information follows Apple's privacy policy. The developer doesn't receive your payment method or Apple Account information. When a roll has an App Store ID, the app gets that app's icon and name from Apple's public App Store information (itunes.apple.com) and from the icon image address given in that response. It sends the App Store ID and a region code, and as with any web request Apple receives your device's IP address. No cookies or sign-in details are sent. If the public information has no entry for the app and an App Store Connect API key is added, the icon and name come from App Store Connect instead. If you add an App Store Connect API key, the app sends requests signed with that key directly to Apple's App Store Connect API (api.appstoreconnect.apple.com) to read and create apps' products, offers and codes. These requests don't go through any developer server."
+     "No processing of personal information is outsourced. Storing rolls and codes and syncing them between devices runs on Apple's iCloud (CloudKit). That data belongs to your Apple Account and is covered by Apple's privacy policy. The developer can't see it and doesn't receive it. The Codematic Pro purchase and restore are handled by Apple on the App Store, and payment information is subject to Apple's privacy policy. The developer doesn't receive your payment method or Apple Account information. When a roll has an App Store ID, the app gets that app's icon and name from Apple's public App Store information (itunes.apple.com) and from the icon image address given in that response. It sends the App Store ID and a region code, and as with any web request Apple receives your device's IP address. No cookies or sign-in details are sent. If the public information has no entry for the app and an App Store Connect API key is added, the icon and name come from App Store Connect instead. If you add an App Store Connect API key, the app sends requests signed with that key directly to Apple's App Store Connect API (api.appstoreconnect.apple.com) to read and create apps' products, offers and codes. These requests don't go through any developer server.",
+     "An email you send reaches the developer's Naver mailbox through the mail service you use."
     ],
     "bullets": []
    },
    {
     "title": "Destruction of personal information",
     "paragraphs": [
-     "The developer holds no personal data, so there is nothing to destroy. Deleting a roll from the Trash for good removes its codes and recipient names with it, and undoing a handed-out code clears the recipient name typed for it. Deleting the app removes everything it kept on this device. Delete an App Store Connect API key with Delete key, under App Store Connect key on the Info screen, before you delete the app. To delete the copy in iCloud, go to Settings > your name > iCloud > Manage Storage > Codematic."
+     "Emails that users send are deleted from the mailbox without delay once the inquiry is closed. Deleting a roll from the Trash for good removes its codes and recipient names with it, and undoing a handed-out code clears the recipient name typed for it. Deleting the app removes what it kept on this device. Delete an App Store Connect API key with Delete key, under App Store Connect key on the Info screen, before you delete the app. To delete the copy in iCloud, go to Settings > your name > iCloud > Storage > Codematic."
     ],
     "bullets": []
    },
    {
     "title": "Rights of users and legal representatives",
     "paragraphs": [
-     "Because the developer holds no personal information about you, there is nothing to access, correct or delete. If you have questions, email us at the address below."
+     "If you have emailed the developer, you can ask to access, correct or delete the personal information in that email by writing to the address below. Apart from that, the developer holds no personal information about you. If you have questions, email us at the same address."
     ],
     "bullets": []
    },
    {
     "title": "Security measures",
     "paragraphs": [
-     "What the app uses sits in the app's storage on your device. The developer runs no server. iCloud storage uses the private database (CloudKit) in your own iCloud account. The app has no switch to turn it off, and on a device not signed in to iCloud the data is stored on that device only. An App Store Connect API key is checked with Apple once when you add it, then stored only in that device's Keychain, readable only while the device is not locked, and not synced through iCloud Keychain. On another device you add it separately. When a .p8 file is passed to the app from Files or AirDrop, the app's copy of the file is deleted once it has been read. Photos are only added, with add-only permission, when you tap Save as image, and the app does not read your photo library. The app puts a code or link on the clipboard when you hand out or copy a code, and reads the clipboard only when you tap the paste button. If you back up your device (for example with iCloud Backup), the data in the app's storage is included like any other app's, and Apple handles that backup."
+     "What the app uses sits in the app's storage on your device. The developer runs no server. iCloud storage uses the private database (CloudKit) in your own iCloud account. The app has no switch to turn it off, and on a device not signed in to iCloud the data is stored on that device only. An App Store Connect API key is checked with Apple once when you add it, then stored only in that device's Keychain, readable only while the device is not locked, and not synced through iCloud Keychain. On another device you add it separately. When a .p8 file is passed to the app from Files or AirDrop, the app's copy of the file is deleted once it has been read. Photos are only added, with add-only permission, when you tap Save as image, and the app does not read your photo library. The app puts a code or link on the clipboard when you hand out a code or copy it again, and reads the clipboard only when you tap the paste button. If you back up your device (for example with iCloud Backup), the data in the app's storage is included like any other app's, and Apple handles that backup."
     ],
     "bullets": []
    },
@@ -312,10 +313,9 @@
     "bullets": [
      "Personal Information Dispute Mediation Committee: 1833-6972 in Korea (www.kopico.go.kr)",
      "Personal Information Infringement Report Center: 118 in Korea (privacy.kisa.or.kr)",
-     "Supreme Prosecutors' Office: 1301 in Korea (www.spo.go.kr)",
      "National Police Agency: 182 in Korea (ecrm.police.go.kr)",
      "European Union and EEA: the data protection authority of your country (edpb.europa.eu)",
-     "United Kingdom: Information Commissioner's Office (ico.org.uk)",
+     "United Kingdom: Information Commission (ico.org.uk)",
      "United States: Federal Trade Commission (reportfraud.ftc.gov)",
      "Other countries: the data protection or consumer protection authority where you live"
     ]
@@ -323,7 +323,8 @@
    {
     "title": "Changes to this policy",
     "paragraphs": [
-     "If this policy changes, this page will show the new text and its new effective date."
+     "If this policy changes, this page will show what changed and the new effective date.",
+     "2026-12-28: Added how the developer handles the emails that users send. The developer had been receiving these emails, but they were missing from this policy. In Remedies, the Supreme Prosecutors' Office, which no longer exists, was removed, and the UK authority now appears under its current name. The data the app uses has not changed. The previous effective date was 2026-10-30."
     ],
     "bullets": []
    }

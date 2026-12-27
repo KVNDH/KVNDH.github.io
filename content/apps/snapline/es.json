@@ -189,7 +189,7 @@
  ],
  "privacy": {
   "title": "Política de privacidad de SnapLine",
-  "effectiveDate": "2026-09-19",
+  "effectiveDate": "2026-12-28",
   "summary": "SnapLine no recoge información personal. No hay registro ni inicio de sesión, y del pago de Pro se encarga Apple.",
   "intro": [
    "kvndh (en adelante, el desarrollador) trata la información personal de quienes usan la app SnapLine (en adelante, la app) conforme a la Ley de Protección de Información Personal de Corea, y expone a continuación sus criterios."
@@ -198,14 +198,14 @@
    {
     "title": "Finalidad del tratamiento",
     "paragraphs": [
-     "La app no tiene registro ni inicio de sesión, y el desarrollador no trata información personal de quienes la usan, de modo que no hay ninguna finalidad que declarar."
+     "La app no tiene registro ni inicio de sesión, y el desarrollador solo trata información personal para leer y responder los correos que le envían quienes usan la app."
     ],
     "bullets": []
    },
    {
     "title": "Información que se trata",
     "paragraphs": [
-     "El desarrollador no recoge información personal. La app trabaja con los datos que figuran abajo, todos ellos guardados en el almacenamiento de la app en tu dispositivo. El desarrollador no recibe ninguno."
+     "El desarrollador no recoge información personal a través de la app. Si le escribes un correo, recibe tu nombre, tu dirección de correo y lo que cuentes en él. La app trabaja con los datos que figuran abajo, todos ellos guardados en el almacenamiento de la app en tu dispositivo. El desarrollador no recibe ninguno."
     ],
     "bullets": [
      "Proyectos recientes (tus ediciones, una copia de la foto original, una miniatura): para volver a abrir tu trabajo",
@@ -217,7 +217,7 @@
    {
     "title": "Plazo de conservación",
     "paragraphs": [
-     "El desarrollador no conserva información personal. Los datos del almacenamiento de la app desaparecen al eliminar la app, y los proyectos recientes más antiguos se van retirando a medida que llegan otros nuevos. Las fotos guardadas en Fotos siguen ahí hasta que las borres en Fotos."
+     "La única información personal que guarda el desarrollador son los correos que le envían quienes usan la app. Cada correo se borra sin demora una vez resuelta la consulta. Los datos del almacenamiento de la app desaparecen al eliminar la app, y los proyectos recientes más antiguos se van retirando a medida que llegan otros nuevos. Las fotos guardadas en Fotos siguen ahí hasta que las borres en Fotos."
     ],
     "bullets": []
    },
@@ -231,21 +231,22 @@
    {
     "title": "Encargo del tratamiento",
     "paragraphs": [
-     "El tratamiento de información personal no se encarga a terceros. Apple procesa el pago de SnapLine Pro a través del App Store, y los datos de pago se rigen por la política de privacidad de Apple. El desarrollador nunca recibe tu forma de pago ni los datos de tu cuenta de Apple."
+     "El tratamiento de información personal no se encarga a terceros. Apple procesa el pago de SnapLine Pro a través del App Store, y los datos de pago se rigen por la política de privacidad de Apple. El desarrollador nunca recibe tu forma de pago ni los datos de tu cuenta de Apple.",
+     "Un correo que envíes al desarrollador llega a su buzón de Naver a través del servicio de correo que uses."
     ],
     "bullets": []
    },
    {
     "title": "Destrucción de la información",
     "paragraphs": [
-     "El desarrollador no conserva información personal, así que no hay nada que destruir. Puedes eliminar un proyecto reciente manteniendo pulsada su miniatura en la pantalla de inicio y eligiendo Eliminar, y al eliminar la app desaparecen todos sus datos."
+     "Los correos que envían quienes usan la app se borran del buzón sin demora una vez resuelta la consulta. Puedes eliminar un proyecto reciente manteniendo pulsada su miniatura en la pantalla de inicio y eligiendo Eliminar, y al eliminar la app desaparecen todos sus datos."
     ],
     "bullets": []
    },
    {
     "title": "Derechos de los usuarios y de sus representantes legales",
     "paragraphs": [
-     "Como el desarrollador no conserva información personal sobre ti, no hay nada a lo que acceder ni que rectificar o suprimir. Si tienes dudas, escribe a la dirección de abajo."
+     "Si has enviado un correo al desarrollador, puedes pedir el acceso a la información personal de ese correo, su rectificación o su supresión escribiendo a la dirección de abajo. Aparte de eso, el desarrollador no conserva información personal sobre ti. Si tienes dudas, escribe a la misma dirección."
     ],
     "bullets": []
    },
@@ -288,10 +289,9 @@
     "bullets": [
      "Comité de Mediación de Conflictos sobre Información Personal: 1833-6972 en Corea (www.kopico.go.kr)",
      "Centro de Denuncias por Vulneración de la Información Personal: 118 en Corea (privacy.kisa.or.kr)",
-     "Fiscalía Suprema: 1301 en Corea (www.spo.go.kr)",
      "Agencia Nacional de Policía: 182 en Corea (ecrm.police.go.kr)",
      "Unión Europea y EEE: la autoridad de protección de datos de tu país (edpb.europa.eu)",
-     "Reino Unido: Information Commissioner's Office (ico.org.uk)",
+     "Reino Unido: Information Commission (ico.org.uk)",
      "Estados Unidos: Federal Trade Commission (reportfraud.ftc.gov)",
      "Otros países: la autoridad de protección de datos o de consumo del lugar donde vives"
     ]
@@ -299,7 +299,8 @@
    {
     "title": "Cambios en esta política",
     "paragraphs": [
-     "Si esta política cambia, en esta página aparecerá el texto nuevo y su nueva fecha de entrada en vigor."
+     "Si esta política cambia, en esta página aparecerá qué ha cambiado y la nueva fecha de entrada en vigor.",
+     "2026-12-28: Se añadió cómo trata el desarrollador los correos que le envían quienes usan la app. Ya recibía esos correos, pero faltaban en esta política. En «Vías de reclamación» se quitó la Fiscalía Suprema, que ya no existe, y la autoridad del Reino Unido figura ahora con su nombre actual. Los datos que usa la app no han cambiado. La fecha de entrada en vigor anterior era el 2026-09-19."
     ],
     "bullets": []
    }

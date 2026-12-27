@@ -220,7 +220,7 @@
  ],
  "privacy": {
   "title": "Life Tyde Privacy Policy",
-  "effectiveDate": "2026-12-24",
+  "effectiveDate": "2026-12-28",
   "intro": [
    "kvndh (\"the developer\") handles the personal information of people who use the Life Tyde app (\"the app\") in accordance with the Personal Information Protection Act of Korea. This policy explains how."
   ],
@@ -228,14 +228,14 @@
    {
     "title": "Purpose of processing",
     "paragraphs": [
-     "The app has no sign-up or login, and the developer does not process users' personal information. There is therefore no processing purpose to state."
+     "The app has no sign-up or login, and the developer processes personal information only to read and answer the emails that users send."
     ],
     "bullets": []
    },
    {
     "title": "Information processed",
     "paragraphs": [
-     "The developer collects no personal information. The data the app uses is listed below and is kept in the app's storage on your device. With iCloud sync on, your entries are also kept in your own iCloud account. The developer does not receive this data."
+     "The developer collects no personal information through the app. If you email the developer, the developer receives your name, your email address and what you write in the email. The data the app uses is listed below and is kept in the app's storage on your device. With iCloud sync on, your entries are also kept in your own iCloud account. The developer does not receive this data."
     ],
     "bullets": [
      "Events (year, month, day, title, note, highlight, schedule and reminder settings), tags, and timeline names: used to show your timeline",
@@ -252,7 +252,7 @@
    {
     "title": "Retention period",
     "paragraphs": [
-     "The developer holds no personal information. On iPhone and iPad, data in the app's storage is removed when you delete the app. On the Mac, it may remain after you delete the app. Entries synced to iCloud remain in your iCloud account, and deleting an entry in the app removes it from the synced copies as well. Timeline images saved to Photos and exported files are yours to delete."
+     "The only personal information the developer holds is the emails that users send. Each email is deleted without delay once the inquiry is closed. On iPhone and iPad, data in the app's storage is removed when you delete the app. On the Mac, it may remain after you delete the app. Entries synced to iCloud remain in your iCloud account, and deleting an entry in the app removes it from the synced copies as well. Timeline images saved to Photos and exported files are yours to delete."
     ],
     "bullets": []
    },
@@ -267,14 +267,15 @@
    {
     "title": "Outsourcing of processing",
     "paragraphs": [
-     "No processing of personal information is outsourced. iCloud sync runs on Apple's iCloud (CloudKit), and synced data is covered by Apple's privacy policy. Apple handles Life Tyde Pro payments through the App Store. The developer does not receive payment details or Apple Account information."
+     "No processing of personal information is outsourced. iCloud sync runs on Apple's iCloud (CloudKit), and synced data is covered by Apple's privacy policy. Apple handles Life Tyde Pro payments through the App Store. The developer does not receive payment details or Apple Account information.",
+     "An email you send reaches the developer's Naver mailbox through the mail service you use."
     ],
     "bullets": []
    },
    {
     "title": "Destruction of information",
     "paragraphs": [
-     "The developer holds no personal information, so there is nothing to destroy. Deleted entries stay in Trash for 7 days and are then removed, or you can remove them at once with Delete Permanently. On iPhone and iPad, deleting the app removes all of its data from the device. On the Mac, data may remain after you delete the app, in the Containers and Group Containers folders inside the Library folder of your home folder.",
+     "Emails that users send are deleted from the mailbox without delay once the inquiry is closed. Deleted entries stay in Trash for 7 days and are then removed, or you can remove them at once with Delete Permanently. On iPhone and iPad, deleting the app removes all of its data from the device. On the Mac, data may remain after you delete the app, in the Containers and Group Containers folders inside the Library folder of your home folder.",
      "You can delete photos from an entry one at a time, and an entry's photos are deleted when the entry is permanently deleted."
     ],
     "bullets": []
@@ -282,7 +283,7 @@
    {
     "title": "Your rights and how to exercise them",
     "paragraphs": [
-     "The developer holds no personal information, so there is nothing to request access to, correct, or delete. You can view, edit, and delete your entries in the app and export them as a CSV file. If you have questions, email us at the address below."
+     "If you have emailed the developer, you can ask to access, correct or delete the personal information in that email by writing to the address below. Apart from that, the developer holds no personal information about you. You can view, edit, and delete your entries in the app and export them as a CSV file. If you have questions, email us at the same address."
     ],
     "bullets": []
    },
@@ -327,10 +328,9 @@
     "bullets": [
      "Personal Information Dispute Mediation Committee: 1833-6972 in Korea (www.kopico.go.kr)",
      "Personal Information Infringement Report Center: 118 in Korea (privacy.kisa.or.kr)",
-     "Supreme Prosecutors' Office: 1301 in Korea (www.spo.go.kr)",
      "National Police Agency: 182 in Korea (ecrm.police.go.kr)",
      "European Union and EEA: the data protection authority of your country (edpb.europa.eu)",
-     "United Kingdom: Information Commissioner's Office (ico.org.uk)",
+     "United Kingdom: Information Commission (ico.org.uk)",
      "United States: Federal Trade Commission (reportfraud.ftc.gov)",
      "Other countries: the data protection or consumer protection authority where you live"
     ]
@@ -339,6 +339,7 @@
     "title": "Changes to this policy",
     "paragraphs": [
      "If this policy changes, this page will show what changed and the new effective date.",
+     "2026-12-28: Added how the developer handles the emails that users send. The developer had been receiving these emails, but they were missing from this policy. In Remedies, the Supreme Prosecutors' Office, which no longer exists, was removed, and the UK authority now appears under its current name. The data the app uses has not changed. The previous effective date was 2026-12-24.",
      "2026-12-24: Corrected the Retention period and Destruction of information sections, which had said that deleting the app removes all of its data. That is true on iPhone and iPad, but on the Mac data may remain. The Information processed section now includes the Mac widgets, which had been missing. What the developer collects or provides to third parties has not changed. The previous effective date was 2026-12-23.",
      "2026-12-23: Added to Information processed: a copy of text you haven't saved, whether Pro was bought, the App Store country or region, and the review request record. The copy of unsaved text was already kept on the Mac and is kept on iPhone and iPad starting with version 1.5.3; the App Store country or region has been kept since version 1.5.2; the other two were already kept but had been missing from this policy. The Sharing with third parties section now says that the timeline's name is visible to nearby devices while the Exchange nearby screen is open, and that the exchange also includes whether each entry is an upcoming event. The Security measures section now says that photos you drag onto an entry on a Mac are also received, and corrects the description of when notification permission is requested. What the developer collects or provides to third parties has not changed. The previous effective date was 2026-11-29."
     ],

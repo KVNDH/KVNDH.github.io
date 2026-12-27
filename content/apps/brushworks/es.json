@@ -174,7 +174,7 @@
  ],
  "privacy": {
   "title": "Política de privacidad de BrushWorks",
-  "effectiveDate": "2026-12-22",
+  "effectiveDate": "2026-12-28",
   "intro": [
    "kvndh (en adelante, el desarrollador) trata la información personal de quienes usan la app BrushWorks (en adelante, la app) conforme a la Ley de Protección de Información Personal de Corea, y expone a continuación sus criterios."
   ],
@@ -182,14 +182,14 @@
    {
     "title": "Finalidad del tratamiento",
     "paragraphs": [
-     "La app no tiene registro ni inicio de sesión, y el desarrollador no trata información personal de quienes la usan. Por tanto, no hay ninguna finalidad que declarar."
+     "La app no tiene registro ni inicio de sesión, y el desarrollador solo trata información personal para leer y responder los correos que le envían quienes usan la app."
     ],
     "bullets": []
    },
    {
     "title": "Información que se trata",
     "paragraphs": [
-     "El desarrollador no recopila información personal. La app trabaja con los datos que se indican abajo, todos guardados en el almacenamiento de la app dentro de tu dispositivo. El desarrollador no recibe ninguno de ellos."
+     "El desarrollador no recoge información personal a través de la app. Si le escribes un correo, recibe tu nombre, tu dirección de correo y lo que cuentes en él. La app trabaja con los datos que se indican abajo, todos guardados en el almacenamiento de la app dentro de tu dispositivo. El desarrollador no recibe ninguno de ellos."
     ],
     "bullets": [
      "Copia de la foto elegida: sirve para volver a abrir tu cuadro",
@@ -200,7 +200,7 @@
    {
     "title": "Plazo de tratamiento y conservación",
     "paragraphs": [
-     "El desarrollador no conserva información personal. Los datos del almacenamiento de la app se borran al eliminar la app. Los cuadros guardados en Fotos siguen ahí hasta que los borras en la app Fotos."
+     "La única información personal que guarda el desarrollador son los correos que le envían quienes usan la app. Cada correo se borra sin demora una vez resuelta la consulta. Los datos del almacenamiento de la app se borran al eliminar la app. Los cuadros guardados en Fotos siguen ahí hasta que los borras en la app Fotos."
     ],
     "bullets": []
    },
@@ -214,21 +214,22 @@
    {
     "title": "Encargo del tratamiento",
     "paragraphs": [
-     "No se encarga a nadie el tratamiento de información personal. Las compras dentro de la app, como BrushWorks Pro, las procesa Apple a través del App Store, y los datos de pago se rigen por la política de privacidad de Apple. El desarrollador no recibe tu medio de pago ni los datos de tu cuenta de Apple."
+     "No se encarga a nadie el tratamiento de información personal. Las compras dentro de la app, como BrushWorks Pro, las procesa Apple a través del App Store, y los datos de pago se rigen por la política de privacidad de Apple. El desarrollador no recibe tu medio de pago ni los datos de tu cuenta de Apple.",
+     "Un correo que envíes al desarrollador llega a su buzón de Naver a través del servicio de correo que uses."
     ],
     "bullets": []
    },
    {
     "title": "Procedimiento de destrucción",
     "paragraphs": [
-     "El desarrollador no conserva información personal, así que no hay nada que destruir. La copia de la foto elegida se borra al tocar Volver a empezar en Ajustes, y todos los datos de la app se borran al eliminar la app. Volver a empezar no borra el registro de solicitudes de reseña, que se borra al eliminar la app."
+     "Los correos que envían quienes usan la app se borran del buzón sin demora una vez resuelta la consulta. La copia de la foto elegida se borra al tocar Volver a empezar en Ajustes, y todos los datos de la app se borran al eliminar la app. Volver a empezar no borra el registro de solicitudes de reseña, que se borra al eliminar la app."
     ],
     "bullets": []
    },
    {
     "title": "Derechos de la persona interesada y de su representante legal",
     "paragraphs": [
-     "Como el desarrollador no conserva información personal sobre ti ni sobre tu representante legal, no hay nada que consultar, rectificar o suprimir. Si tienes dudas, escribe a la dirección de abajo."
+     "Si has enviado un correo al desarrollador, puedes pedir el acceso a la información personal de ese correo, su rectificación o su supresión escribiendo a la dirección de abajo. Aparte de eso, el desarrollador no conserva información personal sobre ti. Si tienes dudas, escribe a la misma dirección."
     ],
     "bullets": []
    },
@@ -271,10 +272,9 @@
     "bullets": [
      "Comité de Mediación de Conflictos sobre Información Personal: 1833-6972 en Corea (www.kopico.go.kr)",
      "Centro de Denuncias por Vulneración de la Información Personal: 118 en Corea (privacy.kisa.or.kr)",
-     "Fiscalía Suprema: 1301 en Corea (www.spo.go.kr)",
      "Agencia Nacional de Policía: 182 en Corea (ecrm.police.go.kr)",
      "Unión Europea y EEE: la autoridad de protección de datos de tu país (edpb.europa.eu)",
-     "Reino Unido: Information Commissioner's Office (ico.org.uk)",
+     "Reino Unido: Information Commission (ico.org.uk)",
      "Estados Unidos: Federal Trade Commission (reportfraud.ftc.gov)",
      "Otros países: la autoridad de protección de datos o de consumo del lugar donde vives"
     ]
@@ -283,6 +283,7 @@
     "title": "Cambios en esta política",
     "paragraphs": [
      "Si esta política cambia, se publicarán en esta página los cambios y la nueva fecha de entrada en vigor.",
+     "2026-12-28: Se añadió cómo trata el desarrollador los correos que le envían quienes usan la app. Ya recibía esos correos, pero faltaban en esta política. En «Vías de reclamación» se quitó la Fiscalía Suprema, que ya no existe, y la autoridad del Reino Unido figura ahora con su nombre actual. Los datos que usa la app no han cambiado. La fecha de entrada en vigor anterior era el 2026-12-22.",
      "2026-12-22: Por las solicitudes de reseña y «Valorar BrushWorks» de la versión 1.0.7, se añadió el registro de solicitudes de reseña a «Información que se trata» y «Procedimiento de destrucción», y la página de reseñas del App Store a «Medidas de seguridad». Lo que el desarrollador recoge o facilita a terceros no ha cambiado. La fecha de entrada en vigor anterior era el 2026-09-19."
     ],
     "bullets": []

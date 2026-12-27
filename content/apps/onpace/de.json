@@ -179,30 +179,30 @@
   }
  ],
  "privacy": {
-  "title": "OnPace Datenschutzerklärung",
-  "effectiveDate": "2026-12-20",
-  "summary": "OnPace erhebt keine personenbezogenen Daten. Es gibt kein Konto und keine Anmeldung. Routen und Wege liegen auf Ihrem Gerät, und Ortssuche, Routenplanung, die Suche nach Orten in der Nähe für Namen von Checkpoints und den Kauf von Pro übernimmt Apple.",
+  "title": "Datenschutzerklärung für OnPace",
+  "effectiveDate": "2026-12-28",
+  "summary": "OnPace erhebt keine personenbezogenen Daten. Es gibt kein Konto und keine Anmeldung. Routen und Fahrtverlauf liegen auf Ihrem Gerät, und Ortssuche, Routenplanung, die Suche nach Orten in der Nähe für Namen von Checkpoints und den Kauf von Pro übernimmt Apple.",
   "intro": [
-   "kvndh (der Entwickler) verarbeitet personenbezogene Daten der Nutzerinnen und Nutzer der App OnPace (die App) wie folgt."
+   "kvndh (im Folgenden der Entwickler) behandelt die personenbezogenen Daten der Nutzerinnen und Nutzer der App OnPace (im Folgenden die App) nach dem Datenschutzgesetz der Republik Korea, wie im Folgenden dargelegt."
   ],
   "sections": [
    {
     "title": "Zweck der Verarbeitung",
     "paragraphs": [
-     "Die App hat weder Registrierung noch Anmeldung, und der Entwickler verarbeitet keine personenbezogenen Daten der Nutzerinnen und Nutzer. Die App nutzt Ihren Standort, um Ihre Position mit Ihrem Plan zu vergleichen und Ihren Standort auf der Karte zu zeigen; das geschieht auf Ihrem Gerät."
+     "Die App hat weder Registrierung noch Anmeldung, und der Entwickler verarbeitet personenbezogene Daten nur, um die E-Mails zu lesen und zu beantworten, die Nutzerinnen und Nutzer ihm schicken. Die App nutzt Ihren Standort, um Ihre Position mit Ihrem Plan zu vergleichen, Vorsprung oder Rückstand zu berechnen und Ihren Standort auf der Karte zu zeigen; das geschieht auf Ihrem Gerät."
     ],
     "bullets": []
    },
    {
     "title": "Verarbeitete Daten",
     "paragraphs": [
-     "Der Entwickler erhebt keine personenbezogenen Daten. Die App arbeitet mit den unten genannten Daten, die alle im Speicher der App auf Ihrem Gerät bleiben. Der Entwickler erhält nichts davon."
+     "Über die App erhebt der Entwickler keine personenbezogenen Daten. Wenn Sie dem Entwickler eine E-Mail schreiben, erhält er Ihren Namen, Ihre E-Mail-Adresse und das, was Sie in der E-Mail schreiben. Die App arbeitet mit den unten genannten Daten, die alle im Speicher der App auf Ihrem Gerät bleiben. Der Entwickler erhält nichts davon."
     ],
     "bullets": [
      "Routen (Name; Name, Ort und Zeit jedes Checkpoints; Zeitfenster; Verlauf der Strecke; Abfahrtserinnerung und Tage): um Vorsprung oder Rückstand zu berechnen und Abfahrtserinnerungen zu stellen",
-     "Wegverlauf (geplante und tatsächliche Zeit an jedem Checkpoint): für die Vorschläge von „An Fahrten anpassen“",
-     "Die Spur Ihres letzten Wegs (Standorte), die Zeitpunkte, an denen Sie zwischen Gehen und Fahren gewechselt haben, und die während des Wegs gesetzten Markierungen (Zeit und Name): um den zurückgelegten Weg zu zeichnen, wenn Sie eine Route aus einem Weg anlegen oder nach diesem Weg abstimmen, und um in einer Route aus einem Weg Ein- und Ausstiege zu markieren",
-     "Diagnoseprotokoll (Standorte und Zeiten, Art der Bewegung wie Gehen oder Fahren mit ihrer Sicherheit): um das Verhalten der App nachzuvollziehen. Bei 20 MB beginnt ein neues Protokoll, nur das vorherige bleibt erhalten, und die veröffentlichte Version kann es nicht exportieren",
+     "Fahrtverlauf (geplante und tatsächliche Zeit an jedem Checkpoint): für die Vorschläge von „An Fahrten anpassen“",
+     "Die Spur Ihres letzten Wegs (Standorte), die Zeitpunkte, an denen Sie zwischen Gehen und Fahren gewechselt haben, und die während des Wegs gesetzten Markierungen (Zeit und Name): um den zurückgelegten Weg zu zeichnen, wenn Sie eine Route aus einem Weg anlegen oder an diesen Weg anpassen, und um in einer Route aus einem Weg Ein- und Ausstiege zu markieren",
+     "Diagnoseprotokoll (Standorte und Zeiten, Art der Bewegung wie Gehen oder Fahren und wie sicher sie erkannt wurde): um das Verhalten der App nachzuvollziehen. Bei 20 MB beginnt ein neues Protokoll, nur das vorherige bleibt erhalten, und die veröffentlichte Version kann es nicht exportieren",
      "Einstellungen, ob Pro gekauft wurde, und wann Sie zuletzt selbst eine Route gewählt haben: für den Aufbau der App, die verfügbaren Funktionen und die Wahl der Route zur Tageszeit",
      "Vermerk zu Bewertungsanfragen (wann Sie die App zuerst genutzt haben, wie oft Sie pünktlich angekommen sind und wann zuletzt sowie wann und in welcher App-Version zuletzt um eine Bewertung gebeten wurde): um zu entscheiden, wann um eine Bewertung gebeten wird. Die Zahl der Ankünfte und der Zeitpunkt einer Anfrage stehen auch im Diagnoseprotokoll"
     ]
@@ -210,7 +210,7 @@
    {
     "title": "Aufbewahrungsdauer",
     "paragraphs": [
-     "Der Entwickler hält keine personenbezogenen Daten. Alles im Speicher der App wird mit der App gelöscht. Routen bleiben, bis Sie sie löschen, und den Wegverlauf löschen Sie mit „Verlauf löschen“ in den Einstellungen der App. Gelöschte Routen warten in „Zuletzt gelöscht“, das die letzten drei behält. Den Vermerk zu Bewertungsanfragen löscht „Verlauf löschen“ nicht; er wird mit der App gelöscht."
+     "An personenbezogenen Daten bewahrt der Entwickler nur die E-Mails auf, die Nutzerinnen und Nutzer ihm schicken. Jede E-Mail wird unverzüglich gelöscht, sobald die Anfrage abgeschlossen ist. Alles im Speicher der App wird mit der App gelöscht. Routen bleiben, bis Sie sie löschen, und den Fahrtverlauf löschen Sie mit „Verlauf löschen“ in den Einstellungen der App. Gelöschte Routen warten in „Zuletzt gelöscht“, das die letzten drei behält. Den Vermerk zu Bewertungsanfragen löscht „Verlauf löschen“ nicht; er wird mit der App gelöscht."
     ],
     "bullets": []
    },
@@ -224,21 +224,22 @@
    {
     "title": "Auftragsverarbeitung",
     "paragraphs": [
-     "Es wird keine Verarbeitung ausgelagert. Den Kauf von OnPace Pro wickelt Apple im App Store ab, Zahlungsdaten folgen der Datenschutzerklärung von Apple. Ortssuche, Routen zu Fuß und mit dem Auto und die Karte übernimmt Apple Karten, ebenfalls nach der Datenschutzerklärung von Apple. Checkpoints, die Sie nicht selbst benannt haben und die nur eine Nummer wie „Checkpoint 3“ tragen, benennt die App nach einer nahen Station oder Straße; dazu sucht sie anhand ihres Orts in Apple Karten nach Orten und der Adresse in der Nähe. Das gilt für Checkpoints, die die App gesetzt hat, die Sie ohne Namen auf der Karte gesetzt oder mit „Aktuellen Standort hinzufügen“ hinzugefügt haben und die aus einem Weg entstanden sind. Beim Öffnen der App sucht sie auch für solche Checkpoints auf früher angelegten Routen. Der Entwickler erhält weder Zahlungsmittel noch Daten Ihres Apple Accounts noch das, wonach Sie suchen."
+     "Die Verarbeitung personenbezogener Daten wird nicht an Dritte ausgelagert. Den Kauf von OnPace Pro wickelt Apple im App Store ab, für Zahlungsdaten gilt die Datenschutzerklärung von Apple. Ortssuche, Routen zu Fuß und mit dem Auto und die Karte übernimmt Apple Karten, ebenfalls nach der Datenschutzerklärung von Apple. Checkpoints, die Sie nicht selbst benannt haben und die nur eine Nummer wie „Checkpoint 3“ tragen, benennt die App nach einer nahen Station oder Straße; dazu sucht sie anhand ihres Orts in Apple Karten nach Orten und der Adresse in der Nähe. Das gilt für Checkpoints, die die App gesetzt hat, die Sie ohne Namen auf der Karte gesetzt oder mit „Aktuellen Standort hinzufügen“ hinzugefügt haben und die aus einem Weg entstanden sind. Beim Öffnen der App sucht sie auch für solche Checkpoints auf früher angelegten Routen. Der Entwickler erhält weder Angaben zum Zahlungsmittel noch zum Apple Account noch das, wonach Sie suchen.",
+     "Eine E-Mail, die Sie dem Entwickler schicken, gelangt über den Mail-Dienst, den Sie nutzen, in das Naver-Postfach des Entwicklers."
     ],
     "bullets": []
    },
    {
     "title": "Löschung der Daten",
     "paragraphs": [
-     "Der Entwickler hält keine personenbezogenen Daten, also gibt es nichts zu vernichten. Eine gelöschte Route kommt in „Zuletzt gelöscht“, den Wegverlauf löschen Sie mit „Verlauf löschen“ in den Einstellungen der App, und mit der App wird alles in ihr gelöscht."
+     "E-Mails, die Nutzerinnen und Nutzer schicken, werden unverzüglich aus dem Postfach gelöscht, sobald die Anfrage abgeschlossen ist. Eine gelöschte Route kommt in „Zuletzt gelöscht“, den Fahrtverlauf löschen Sie mit „Verlauf löschen“ in den Einstellungen der App, und mit der App wird alles in ihr gelöscht."
     ],
     "bullets": []
    },
    {
     "title": "Rechte der Betroffenen und der gesetzlichen Vertretung",
     "paragraphs": [
-     "Da der Entwickler keine personenbezogenen Daten über Sie aufbewahrt, gibt es nichts, worauf Sie zugreifen oder was Sie berichtigen oder löschen lassen könnten. Bei Fragen schreiben Sie an die unten genannte Adresse."
+     "Wenn Sie dem Entwickler eine E-Mail geschickt haben, können Sie unter der unten genannten Adresse Auskunft über die personenbezogenen Daten in dieser E-Mail sowie deren Berichtigung oder Löschung verlangen. Darüber hinaus bewahrt der Entwickler keine personenbezogenen Daten über Sie auf. Bei Fragen schreiben Sie an dieselbe Adresse."
     ],
     "bullets": []
    },
@@ -281,10 +282,9 @@
     "bullets": [
      "Schlichtungsausschuss für Datenschutzstreitigkeiten: 1833-6972 in Korea (www.kopico.go.kr)",
      "Meldestelle für Datenschutzverstöße: 118 in Korea (privacy.kisa.or.kr)",
-     "Oberste Staatsanwaltschaft: 1301 in Korea (www.spo.go.kr)",
      "Nationale Polizeibehörde: 182 in Korea (ecrm.police.go.kr)",
      "Europäische Union und EWR: die Datenschutzbehörde Ihres Landes (edpb.europa.eu)",
-     "Vereinigtes Königreich: Information Commissioner's Office (ico.org.uk)",
+     "Vereinigtes Königreich: Information Commission (ico.org.uk)",
      "Vereinigte Staaten: Federal Trade Commission (reportfraud.ftc.gov)",
      "Andere Länder: die Datenschutz- oder Verbraucherschutzbehörde in Ihrem Land"
     ]
@@ -292,7 +292,8 @@
    {
     "title": "Änderungen dieser Erklärung",
     "paragraphs": [
-     "Ändert sich diese Erklärung, stehen der neue Text und das neue Datum des Inkrafttretens auf dieser Seite.",
+     "Ändert sich diese Erklärung, zeigt diese Seite, was sich geändert hat, und das neue Datum des Inkrafttretens.",
+     "2026-12-28: Ergänzt wurde, wie der Entwickler mit den E-Mails umgeht, die Nutzerinnen und Nutzer ihm schicken. Solche E-Mails hat er schon bisher erhalten, sie fehlten aber in dieser Erklärung. Unter „Rechtsbehelfe“ wurde die Oberste Staatsanwaltschaft gestrichen, die es nicht mehr gibt, und die Behörde des Vereinigten Königreichs steht dort jetzt mit ihrem heutigen Namen. Die Daten, die die App nutzt, haben sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-12-20.",
      "2026-12-20: Für die Bewertungsanfragen und „OnPace bewerten“ in Version 1.0.9 wurde der Vermerk zu Bewertungsanfragen unter „Verarbeitete Daten“ und „Aufbewahrungsdauer“ ergänzt und die Rezensionsseite im App Store unter „Maßnahmen zur Sicherheit“. Was der Entwickler erhebt oder an Dritte weitergibt, hat sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-11-16.",
      "2026-11-16: Version 1.0.5 erklärt die Freigabe für Bewegungsdaten genauer; der Satz zu Bewegungsdaten unter „Maßnahmen zur Sicherheit“ sagt jetzt, dass sie während eines Wegs Gehen und Fahren unterscheiden, damit eine Route aus diesem Weg Ein- und Ausstiege markieren kann. Unter „Verarbeitete Daten“ stehen nun auch die Zeitpunkte der Wechsel zwischen Gehen und Fahren, die schon bisher mit Ihrem letzten Weg gespeichert wurden. Es werden keine neuen Daten verarbeitet. Das vorherige Datum des Inkrafttretens war der 2026-10-15. Ergänzt wurden außerdem die während eines Wegs gesetzten Markierungen und dass vom Diagnoseprotokoll nur das vorherige erhalten bleibt.",
      "2026-10-15: Mit Version 1.0.2 wurden die Hinweise zum Zeitfenster durch den Ton bei Verspätung ersetzt; der Satz zu Mitteilungen unter „Maßnahmen zur Sicherheit“ wurde angepasst. Es werden keine neuen Daten verarbeitet. Das vorherige Datum des Inkrafttretens war der 2026-10-02.",

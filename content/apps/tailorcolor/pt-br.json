@@ -252,8 +252,8 @@
  ],
  "privacy": {
   "title": "Política de Privacidade do TailorColor",
-  "effectiveDate": "2026-11-24",
-  "summary": "O desenvolvedor não coleta informações pessoais. Não há cadastro, login nem servidor do desenvolvedor, e os seus registros ficam guardados no armazenamento do app no seu aparelho. Os anúncios vêm do Google AdMob, que trata informações do aparelho como o identificador de publicidade. O pagamento do TailorColor Pro é processado pela Apple.",
+  "effectiveDate": "2026-12-28",
+  "summary": "O desenvolvedor não coleta informações pessoais por meio do app. Não há cadastro, login nem servidor do desenvolvedor, e os seus registros ficam guardados no armazenamento do app no seu aparelho. Os anúncios vêm do Google AdMob, que trata informações do aparelho como o identificador de publicidade. O pagamento do TailorColor Pro é processado pela Apple.",
   "intro": [
    "kvndh (a seguir, o desenvolvedor) trata as informações pessoais de quem usa o app TailorColor (a seguir, o app) conforme a Lei de Proteção de Informações Pessoais da Coreia, e expõe abaixo os seus critérios."
   ],
@@ -261,7 +261,7 @@
    {
     "title": "Finalidade do tratamento",
     "paragraphs": [
-     "O app não tem cadastro nem login, e o desenvolvedor não coleta informações pessoais de quem o usa.",
+     "O app não tem cadastro nem login, e o desenvolvedor só trata informações pessoais para ler e responder os e-mails que os usuários enviam.",
      "O app mostra anúncios em banner na parte de baixo das abas Hoje e Registro, e pode mostrar um anúncio em tela cheia logo antes de salvar o look de hoje. O serviço de publicidade do Google, o AdMob, escolhe e exibe esses anúncios e usa informações do aparelho para exibir anúncios e medir o desempenho deles."
     ],
     "bullets": []
@@ -269,7 +269,7 @@
    {
     "title": "Informações tratadas",
     "paragraphs": [
-     "O desenvolvedor não coleta informações pessoais. O app trabalha com os dados abaixo, todos guardados no armazenamento do app no seu aparelho. O desenvolvedor não recebe nenhum deles.",
+     "O desenvolvedor não coleta informações pessoais por meio do app. Se você enviar um e-mail ao desenvolvedor, ele recebe o seu nome, o seu endereço de e-mail e o que você escrever no e-mail. O app trabalha com os dados abaixo, todos guardados no armazenamento do app no seu aparelho. O desenvolvedor não recebe nenhum deles.",
      "As informações que o AdMob pode coletar ao exibir anúncios estão na seção 9."
     ],
     "bullets": [
@@ -282,7 +282,7 @@
    {
     "title": "Período de retenção",
     "paragraphs": [
-     "O desenvolvedor não guarda informações pessoais. Os dados no armazenamento do app somem quando você exclui o app. Um look salvo pode ser apagado dia a dia na aba Registro. A localização aproximada é lida uma vez e guardada. Enquanto o dia e a noite do fundo estão em Automático, o app a lê de novo ao voltar para o primeiro plano se o valor tiver mais de uma semana, e o substitui. Fotos e títulos de eventos do calendário não são guardados.",
+     "As únicas informações pessoais que o desenvolvedor guarda são os e-mails que os usuários enviam. Cada e-mail é apagado sem demora depois que o atendimento é concluído. Os dados no armazenamento do app somem quando você exclui o app. Um look salvo pode ser apagado dia a dia na aba Registro. A localização aproximada é lida uma vez e guardada. Enquanto o dia e a noite do fundo estão em Automático, o app a lê de novo ao voltar para o primeiro plano se o valor tiver mais de uma semana, e o substitui. Fotos e títulos de eventos do calendário não são guardados.",
      "As informações coletadas pelo AdMob são mantidas conforme a Política de Privacidade do Google (policies.google.com/privacy)."
     ],
     "bullets": []
@@ -303,21 +303,22 @@
    {
     "title": "Tratamento por prestadores de serviço",
     "paragraphs": [
-     "O desenvolvedor não terceiriza o tratamento de informações pessoais. A Apple processa o pagamento do TailorColor Pro pela App Store, e os dados de pagamento seguem a política de privacidade da Apple. O desenvolvedor não recebe a sua forma de pagamento nem os dados da Conta Apple."
+     "O desenvolvedor não terceiriza o tratamento de informações pessoais. A Apple processa o pagamento do TailorColor Pro pela App Store, e os dados de pagamento seguem a política de privacidade da Apple. O desenvolvedor não recebe a sua forma de pagamento nem os dados da Conta Apple.",
+     "Um e-mail que você envia ao desenvolvedor chega à caixa de entrada dele no Naver pelo serviço de e-mail que você usa."
     ],
     "bullets": []
    },
    {
     "title": "Exclusão das informações",
     "paragraphs": [
-     "O desenvolvedor não guarda informações pessoais, então não há o que excluir. Para remover um look salvo, escolha o dia na aba Registro e toque em Apagar. Excluir o app leva junto tudo o que ele guarda."
+     "Os e-mails que os usuários enviam são apagados da caixa de entrada sem demora depois que o atendimento é concluído. Para remover um look salvo, escolha o dia na aba Registro e toque em Apagar. Excluir o app leva junto tudo o que ele guarda."
     ],
     "bullets": []
    },
    {
     "title": "Direitos dos usuários e de representantes legais",
     "paragraphs": [
-     "Como o desenvolvedor não guarda informações pessoais suas, não há o que acessar, corrigir ou excluir. Em caso de dúvida, escreva para o endereço abaixo.",
+     "Se você enviou um e-mail ao desenvolvedor, pode pedir o acesso às informações pessoais desse e-mail, a correção ou a exclusão delas escrevendo para o endereço abaixo. Fora isso, o desenvolvedor não guarda informações pessoais suas. Em caso de dúvida, escreva para o mesmo endereço.",
      "Você pode pedir ao Google acesso às informações coletadas pelo AdMob, ou a exclusão delas (policies.google.com/privacy). Para recusar o uso do identificador de publicidade, siga a seção 9. Os dados de pagamento ficam com a Apple e seguem a política de privacidade da Apple (apple.com/legal/privacy)."
     ],
     "bullets": []
@@ -372,10 +373,9 @@
     "bullets": [
      "Comitê de Mediação de Conflitos sobre Informações Pessoais: 1833-6972 na Coreia (www.kopico.go.kr)",
      "Centro de Denúncias de Violação de Informações Pessoais: 118 na Coreia (privacy.kisa.or.kr)",
-     "Procuradoria-Geral: 1301 na Coreia (www.spo.go.kr)",
      "Agência Nacional de Polícia: 182 na Coreia (ecrm.police.go.kr)",
      "União Europeia e EEE: a autoridade de proteção de dados do seu país (edpb.europa.eu)",
-     "Reino Unido: Information Commissioner's Office (ico.org.uk)",
+     "Reino Unido: Information Commission (ico.org.uk)",
      "Estados Unidos: Federal Trade Commission (reportfraud.ftc.gov)",
      "Outros países: a autoridade de proteção de dados ou de defesa do consumidor do lugar onde mora"
     ]
@@ -383,7 +383,8 @@
    {
     "title": "Mudanças nesta política",
     "paragraphs": [
-     "Se esta política mudar, esta página trará o novo texto e a nova data de vigência.",
+     "Se esta política mudar, esta página mostrará o que mudou e a nova data de vigência.",
+     "2026-12-28: foi incluído como o desenvolvedor trata os e-mails que os usuários enviam. Ele já recebia esses e-mails, mas eles faltavam nesta política. Em “Vias de reclamação”, foi retirada a Procuradoria-Geral, que não existe mais, e a autoridade do Reino Unido agora aparece com o nome atual. Os dados que o app usa não mudaram. A data de vigência anterior era 2026-11-24.",
      "2026-11-24: reescrita por inteiro para a versão 1.0.0. Agora cobre os anúncios do Google AdMob e o consentimento de anúncios, o aviso de rastreamento, o pagamento do TailorColor Pro, o uso das permissões de câmera, calendário e localização, e os dados guardados no aparelho. A data de vigência anterior era 2026-09-20."
     ],
     "bullets": []

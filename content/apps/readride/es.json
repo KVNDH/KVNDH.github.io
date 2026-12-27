@@ -178,23 +178,23 @@
  ],
  "privacy": {
   "title": "Política de privacidad de Readride",
-  "effectiveDate": "2026-12-19",
-  "summary": "Readride no recoge datos personales. No hay cuenta ni inicio de sesión. Lo que añades y tus ajustes se guardan en tu dispositivo y, con la sincronización con iCloud activada, tu estantería también se guarda en tu propia cuenta de iCloud. La compra de Pro la gestiona Apple.",
+  "effectiveDate": "2026-12-28",
+  "summary": "Readride no recoge información personal. No hay cuenta ni inicio de sesión. Lo que añades y tus ajustes se guardan en tu dispositivo y, con la sincronización con iCloud activada, tu estantería también se guarda en tu propia cuenta de iCloud. La compra de Pro la gestiona Apple.",
   "intro": [
-   "kvndh (el desarrollador) trata los datos personales de quienes usan la app Readride (la app) del modo que se indica a continuación."
+   "kvndh (en adelante, el desarrollador) trata la información personal de quienes usan la app Readride (en adelante, la app) conforme a la Ley de Protección de Información Personal de Corea, según se expone a continuación."
   ],
   "sections": [
    {
     "title": "Finalidad del tratamiento",
     "paragraphs": [
-     "La app no tiene registro ni inicio de sesión, y el desarrollador no trata información personal de quienes la usan. La app usa el texto que añades solo para ordenarlo y mostrarlo en la pantalla de lectura y, con la sincronización con iCloud activada, para mantener igual tu estantería en los dispositivos con la misma cuenta de iCloud. Ordenar y leer ocurre en tu dispositivo."
+     "La app no tiene registro ni inicio de sesión, y el desarrollador solo trata información personal para leer y responder los correos que le envían quienes usan la app. La app usa el texto que añades solo para ordenarlo y mostrarlo en la pantalla de lectura y, con la sincronización con iCloud activada, para mantener igual tu estantería en los dispositivos con la misma cuenta de iCloud. Ordenar y leer ocurre en tu dispositivo."
     ],
     "bullets": []
    },
    {
     "title": "Información que se trata",
     "paragraphs": [
-     "El desarrollador no recoge información personal. La app trabaja con los datos que figuran abajo, guardados en el almacenamiento de la app en tu dispositivo. Con la sincronización con iCloud activada, los datos del apartado Sincronización con iCloud también se guardan en tu propia cuenta de iCloud. El desarrollador no recibe ninguno."
+     "El desarrollador no recoge información personal a través de la app. Si le escribes un correo, recibe tu nombre, tu dirección de correo y lo que cuentes en él. La app trabaja con los datos que figuran abajo, guardados en el almacenamiento de la app en tu dispositivo. Con la sincronización con iCloud activada, los datos del apartado Sincronización con iCloud también se guardan en tu propia cuenta de iCloud. El desarrollador no recibe ninguno."
     ],
     "bullets": [
      "Documentos añadidos (el texto ordenado, el archivo original, el idioma de lectura, dónde ibas, lo que ya leíste y las secciones que desactivaste): para tenerlos en la estantería y seguir donde lo dejaste",
@@ -208,7 +208,7 @@
    {
     "title": "Plazo de conservación",
     "paragraphs": [
-     "El desarrollador no guarda datos personales. Todo lo que hay en el almacenamiento de la app se borra al borrar la app. Los documentos se quedan hasta que los borras, y al borrar un documento se borran sus archivos. Una página recibida por la extensión para compartir se borra en cuanto la añades o cancelas en Preparación. Las copias sincronizadas con iCloud se quedan en tu cuenta de iCloud aunque desactives la sincronización o borres la app. Al borrar un documento en un dispositivo, se borra también en los demás. En iCloud se quitan su texto y su registro de lectura, y solo queda una marca de que se borró, con datos como su título."
+     "La única información personal que guarda el desarrollador son los correos que le envían quienes usan la app. Cada correo se borra sin demora una vez resuelta la consulta. Todo lo que hay en el almacenamiento de la app se borra al borrar la app. Los documentos se quedan hasta que los borras, y al borrar un documento se borran sus archivos. Una página recibida por la extensión para compartir se borra en cuanto la añades o cancelas en Preparación. Las copias sincronizadas con iCloud se quedan en tu cuenta de iCloud aunque desactives la sincronización o borres la app. Al borrar un documento en un dispositivo, se borra también en los demás. En iCloud se quitan su texto y su registro de lectura, y solo queda una marca de que se borró, con datos como su título."
     ],
     "bullets": []
    },
@@ -222,28 +222,29 @@
    {
     "title": "Encargo del tratamiento",
     "paragraphs": [
-     "No se encarga ningún tratamiento a terceros. La sincronización con iCloud funciona sobre iCloud de Apple (CloudKit). Los datos sincronizados pertenecen a tu cuenta de Apple y se rigen por la política de privacidad de Apple. El desarrollador no puede verlos ni los recibe. La compra y la restauración de Readride Pro las gestiona Apple en el App Store, y los datos de pago siguen la política de privacidad de Apple. El desarrollador no recibe ningún medio de pago ni datos de tu cuenta de Apple. Si otra app comparte solo una dirección web, o si una página compartida desde Safari es demasiado grande y solo llega su dirección, la app descarga esa página del sitio una vez. Como en cualquier solicitud web, el sitio recibe la dirección IP de tu dispositivo, una descripción del navegador que nombra a Readride y los idiomas preferidos de tu dispositivo. La solicitud no pasa por ningún servidor del desarrollador y no envía ni guarda cookies, caché ni inicios de sesión guardados."
+     "No se encarga a terceros ningún tratamiento de información personal. La sincronización con iCloud funciona sobre iCloud de Apple (CloudKit). Los datos sincronizados pertenecen a tu cuenta de Apple y se rigen por la política de privacidad de Apple. El desarrollador no puede verlos ni los recibe. La compra y la restauración de Readride Pro las gestiona Apple en el App Store, y los datos de pago se rigen por la política de privacidad de Apple. El desarrollador no recibe datos del medio de pago ni de la cuenta de Apple. Si otra app comparte solo una dirección web, o si una página compartida desde Safari es demasiado grande y solo llega su dirección, la app descarga esa página del sitio una vez. Como en cualquier solicitud web, el sitio recibe la dirección IP de tu dispositivo, una descripción del navegador que nombra a Readride y los idiomas preferidos de tu dispositivo. La solicitud no pasa por ningún servidor del desarrollador y no envía ni guarda cookies, caché ni inicios de sesión guardados.",
+     "Un correo que envíes al desarrollador llega a su buzón de Naver a través del servicio de correo que uses."
     ],
     "bullets": []
    },
    {
     "title": "Destrucción de la información",
     "paragraphs": [
-     "El desarrollador no guarda datos personales, así que no hay nada que destruir. Al borrar un documento se borra su carpeta, y al borrar la app se borra todo lo que contiene en este dispositivo. Para borrar la copia de iCloud, ve a Ajustes > tu nombre > iCloud > Almacenamiento > Readride. Después, Readride deja de sincronizar y mantiene la estantería de este dispositivo como está, y en los ajustes de Readride eliges si volver a subirla."
+     "Los correos que envían quienes usan la app se borran del buzón sin demora una vez resuelta la consulta. Al borrar un documento se borra su carpeta, y al borrar la app se borra todo lo que contiene en este dispositivo. Para borrar la copia de iCloud, ve a Ajustes > tu nombre > iCloud > Almacenamiento > Readride. Después, Readride deja de sincronizar y mantiene la estantería de este dispositivo como está, y en los ajustes de Readride eliges si volver a subirla."
     ],
     "bullets": []
    },
    {
     "title": "Derechos de los usuarios y de sus representantes legales",
     "paragraphs": [
-     "Como el desarrollador no conserva información personal sobre ti, no hay nada a lo que acceder ni que rectificar o suprimir. Si tienes dudas, escribe a la dirección de abajo."
+     "Si has enviado un correo al desarrollador, puedes pedir el acceso a la información personal de ese correo, su rectificación o su supresión escribiendo a la dirección de abajo. Aparte de eso, el desarrollador no conserva información personal sobre ti. Si tienes dudas, escribe a la misma dirección."
     ],
     "bullets": []
    },
    {
     "title": "Medidas de seguridad",
     "paragraphs": [
-     "Lo que usa la app está en archivos dentro de su almacenamiento en tu dispositivo. El desarrollador no tiene servidor. La sincronización con iCloud usa la base de datos privada (CloudKit) de tu propia cuenta de iCloud, y los títulos, las direcciones de artículos web y los nombres de archivo dentro de un ZIP se guardan en los campos cifrados de CloudKit. En los PDF con contraseña se sincroniza el texto ordenado, y la contraseña no se guarda nunca. Si cierras sesión en iCloud o cambias de cuenta, la sincronización se detiene y la estantería de este dispositivo se queda como está. Solo se combina con otra cuenta si tocas Combinar con esta cuenta en los ajustes de Readride. Si haces copias de seguridad del dispositivo (por ejemplo, con la copia de seguridad de iCloud), estos datos se incluyen como los de cualquier otra app, y esa copia la gestiona Apple. El texto pegado solo se lee cuando tocas el botón de pegar. La búsqueda de restos con IA la hace el modelo de lenguaje de este dispositivo, y tu texto no se envía al desarrollador ni a ningún otro servidor. La función solo se ejecuta cuando tocas Buscar más con IA. Volver a leer las páginas dañadas de un PDF desde sus imágenes lo hace el reconocimiento de texto de este dispositivo, y ni las imágenes de página ni el texto se envían al desarrollador ni a ningún otro servidor. Las páginas web se descargan solo por https y nunca desde direcciones de tu red local."
+     "Lo que usa la app está en archivos dentro de su almacenamiento en tu dispositivo. El desarrollador no tiene servidor. La sincronización con iCloud usa la base de datos privada (CloudKit) de tu propia cuenta de iCloud, y los títulos, las direcciones de artículos web y los nombres de archivo dentro de un ZIP se guardan en los campos cifrados de CloudKit. En los PDF con contraseña se sincroniza el texto ordenado, y la contraseña no se guarda. Si cierras sesión en iCloud o cambias de cuenta, la sincronización se detiene y la estantería de este dispositivo se queda como está. Solo se combina con otra cuenta si tocas Combinar con esta cuenta en los ajustes de Readride. Si haces copias de seguridad del dispositivo (por ejemplo, con la copia de seguridad de iCloud), estos datos se incluyen como los de cualquier otra app, y esa copia la gestiona Apple. La app solo lee el portapapeles cuando tocas el botón de pegar. La búsqueda de restos con IA la hace el modelo de lenguaje de este dispositivo, y tu texto no se envía al desarrollador ni a ningún otro servidor. La función solo se ejecuta cuando tocas Buscar más con IA. Volver a leer las páginas dañadas de un PDF desde sus imágenes lo hace el reconocimiento de texto de este dispositivo, y ni las imágenes de página ni el texto se envían al desarrollador ni a ningún otro servidor. Las páginas web se descargan solo por https, y la app no se conecta a direcciones de tu red local (IP privadas)."
     ],
     "bullets": []
    },
@@ -279,10 +280,9 @@
     "bullets": [
      "Comité de Mediación de Conflictos sobre Información Personal: 1833-6972 en Corea (www.kopico.go.kr)",
      "Centro de Denuncias por Vulneración de la Información Personal: 118 en Corea (privacy.kisa.or.kr)",
-     "Fiscalía Suprema: 1301 en Corea (www.spo.go.kr)",
      "Agencia Nacional de Policía: 182 en Corea (ecrm.police.go.kr)",
      "Unión Europea y EEE: la autoridad de protección de datos de tu país (edpb.europa.eu)",
-     "Reino Unido: Information Commissioner's Office (ico.org.uk)",
+     "Reino Unido: Information Commission (ico.org.uk)",
      "Estados Unidos: Federal Trade Commission (reportfraud.ftc.gov)",
      "Otros países: la autoridad de protección de datos o de consumo del lugar donde vives"
     ]
@@ -290,7 +290,8 @@
    {
     "title": "Cambios en esta política",
     "paragraphs": [
-     "Si esta política cambia, en esta página aparecerá el texto nuevo y su nueva fecha de entrada en vigor.",
+     "Si esta política cambia, en esta página aparecerá qué ha cambiado y la nueva fecha de entrada en vigor.",
+     "2026-12-28: Se añadió cómo trata el desarrollador los correos que le envían quienes usan la app. Ya recibía esos correos, pero faltaban en esta política. En «Vías de reclamación» se quitó la Fiscalía Suprema, que ya no existe, y la autoridad del Reino Unido figura ahora con su nombre actual. Los datos que usa la app no han cambiado. La fecha de entrada en vigor anterior era el 2026-12-19.",
      "2026-12-19: Se añadió en «Información que se trata» el registro de solicitudes de reseña. La fecha de entrada en vigor anterior era el 2026-10-06.",
      "2026-10-06: Se añadió la sincronización de la estantería con iCloud en «Finalidad del tratamiento», «Información que se trata», «Plazo de conservación», «Encargo del tratamiento», «Destrucción de la información» y «Medidas de seguridad», con la forma de borrar la copia de iCloud. La fecha de entrada en vigor anterior era el 2026-10-03.",
      "2026-10-03: Se añadieron en «Información que se trata» el idioma de lectura de cada documento y la velocidad de cada idioma, y en «Medidas de seguridad» la nueva lectura de páginas dañadas de un PDF con el reconocimiento de texto de este iPhone. La fecha de entrada en vigor anterior era el 2026-09-30.",

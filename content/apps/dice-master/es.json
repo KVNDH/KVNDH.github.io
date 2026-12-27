@@ -162,7 +162,7 @@
  ],
  "privacy": {
   "title": "Política de privacidad de Dice Master",
-  "effectiveDate": "2026-12-22",
+  "effectiveDate": "2026-12-28",
   "intro": [
    "kvndh (en adelante, el desarrollador) trata la información personal de quienes usan la app Dice Master (en adelante, la app) conforme a la Ley de Protección de Información Personal de Corea. Esta política explica cómo lo hace."
   ],
@@ -170,14 +170,14 @@
    {
     "title": "Finalidad del tratamiento",
     "paragraphs": [
-     "La app no tiene registro ni inicio de sesión, y el desarrollador no trata información personal de quienes la usan. Por tanto, no hay ninguna finalidad que declarar."
+     "La app no tiene registro ni inicio de sesión, y el desarrollador solo trata información personal para leer y responder los correos que le envían quienes usan la app."
     ],
     "bullets": []
    },
    {
     "title": "Información que se trata",
     "paragraphs": [
-     "El desarrollador no recoge información personal. La app usa los datos que figuran abajo, todos guardados en el almacenamiento de la app en tu dispositivo. El desarrollador no recibe estos datos."
+     "El desarrollador no recoge información personal a través de la app. Si le escribes un correo, recibe tu nombre, tu dirección de correo y lo que cuentes en él. La app usa los datos que figuran abajo, todos guardados en el almacenamiento de la app en tu dispositivo. El desarrollador no recibe estos datos."
     ],
     "bullets": [
      "Configuración de dados y Mis preajustes: para retomar la próxima vez donde lo dejaste",
@@ -190,7 +190,7 @@
    {
     "title": "Plazo de conservación",
     "paragraphs": [
-     "El desarrollador no conserva información personal. Los datos del almacenamiento de la app desaparecen al eliminar la app."
+     "La única información personal que guarda el desarrollador son los correos que le envían quienes usan la app. Cada correo se borra sin demora una vez resuelta la consulta. Los datos del almacenamiento de la app desaparecen al eliminar la app."
     ],
     "bullets": []
    },
@@ -205,21 +205,22 @@
    {
     "title": "Encargo del tratamiento",
     "paragraphs": [
-     "El tratamiento de información personal no se encarga a terceros. Apple procesa el pago de Dice Master Pro a través del App Store, y los datos de pago se rigen por la política de privacidad de Apple. El desarrollador no recibe formas de pago ni datos de tu cuenta de Apple."
+     "El tratamiento de información personal no se encarga a terceros. Apple procesa el pago de Dice Master Pro a través del App Store, y los datos de pago se rigen por la política de privacidad de Apple. El desarrollador no recibe formas de pago ni datos de tu cuenta de Apple.",
+     "Un correo que envíes al desarrollador llega a su buzón de Naver a través del servicio de correo que uses."
     ],
     "bullets": []
    },
    {
     "title": "Destrucción de la información",
     "paragraphs": [
-     "El desarrollador no conserva información personal, así que no hay nada que destruir por su parte. En el Historial, desliza un lanzamiento y toca Eliminar para quitarlo, o usa Borrar historial para quitarlos todos, y Restablecer app, en Ajustes de app, quita a la vez ajustes, preajustes, tu nombre y tu etiqueta de dispositivo de Tirar juntos, el registro de solicitudes de reseña e historial. Al eliminar la app desaparecen todos sus datos."
+     "Los correos que envían quienes usan la app se borran del buzón sin demora una vez resuelta la consulta. En el Historial, desliza un lanzamiento y toca Eliminar para quitarlo, o usa Borrar historial para quitarlos todos, y Restablecer app, en Ajustes de app, quita a la vez ajustes, preajustes, tu nombre y tu etiqueta de dispositivo de Tirar juntos, el registro de solicitudes de reseña e historial. Al eliminar la app desaparecen todos sus datos."
     ],
     "bullets": []
    },
    {
     "title": "Tus derechos y cómo ejercerlos",
     "paragraphs": [
-     "Como el desarrollador no conserva información personal sobre ti, no hay nada a lo que acceder ni que rectificar o suprimir. Si tienes dudas, escribe a la dirección de abajo."
+     "Si has enviado un correo al desarrollador, puedes pedir el acceso a la información personal de ese correo, su rectificación o su supresión escribiendo a la dirección de abajo. Aparte de eso, el desarrollador no conserva información personal sobre ti. Si tienes dudas, escribe a la misma dirección."
     ],
     "bullets": []
    },
@@ -262,10 +263,9 @@
     "bullets": [
      "Comité de Mediación de Conflictos sobre Información Personal: 1833-6972 en Corea (www.kopico.go.kr)",
      "Centro de Denuncias por Vulneración de la Información Personal: 118 en Corea (privacy.kisa.or.kr)",
-     "Fiscalía Suprema: 1301 en Corea (www.spo.go.kr)",
      "Agencia Nacional de Policía: 182 en Corea (ecrm.police.go.kr)",
      "Unión Europea y EEE: la autoridad de protección de datos de tu país (edpb.europa.eu)",
-     "Reino Unido: Information Commissioner's Office (ico.org.uk)",
+     "Reino Unido: Information Commission (ico.org.uk)",
      "Estados Unidos: Federal Trade Commission (reportfraud.ftc.gov)",
      "Otros países: la autoridad de protección de datos o de consumo del lugar donde vives"
     ]
@@ -274,6 +274,7 @@
     "title": "Cambios en esta política",
     "paragraphs": [
      "Si esta política cambia, en esta página aparecerán los cambios y la nueva fecha de entrada en vigor.",
+     "2026-12-28: Se añadió cómo trata el desarrollador los correos que le envían quienes usan la app. Ya recibía esos correos, pero faltaban en esta política. En «Vías de reclamación» se quitó la Fiscalía Suprema, que ya no existe, y la autoridad del Reino Unido figura ahora con su nombre actual. Los datos que usa la app no han cambiado. La fecha de entrada en vigor anterior era el 2026-12-22.",
      "2026-12-22: Se añadió el registro de solicitudes de reseña a «Información que se trata» y «Destrucción de la información». De esos datos, el número de días en que se usó la app, el último día de uso, el número de lanzamientos y el momento de la última solicitud de reseña ya los guardaba la app en el dispositivo antes de la versión 1.2.7, y la versión de la app en la última solicitud se guarda desde la 1.2.7. A «Medidas de seguridad» se añadió la página de reseñas del App Store que abre «Valorar la app» en la versión 1.2.7. Lo que el desarrollador recoge o facilita a terceros no ha cambiado. La fecha de entrada en vigor anterior era el 2026-10-29."
     ],
     "bullets": []

@@ -174,7 +174,7 @@
  ],
  "privacy": {
   "title": "Datenschutzerklärung für BrushWorks",
-  "effectiveDate": "2026-12-22",
+  "effectiveDate": "2026-12-28",
   "intro": [
    "kvndh (im Folgenden der Entwickler) behandelt die personenbezogenen Daten der Nutzerinnen und Nutzer der App BrushWorks (im Folgenden die App) nach dem Datenschutzgesetz der Republik Korea und legt die Grundsätze dafür wie folgt dar."
   ],
@@ -182,14 +182,14 @@
    {
     "title": "Zweck der Verarbeitung",
     "paragraphs": [
-     "Die App hat weder Registrierung noch Anmeldung, und der Entwickler verarbeitet keine personenbezogenen Daten der Nutzerinnen und Nutzer. Ein gesonderter Verarbeitungszweck besteht daher nicht."
+     "Die App hat weder Registrierung noch Anmeldung, und der Entwickler verarbeitet personenbezogene Daten nur, um die E-Mails zu lesen und zu beantworten, die Nutzerinnen und Nutzer ihm schicken."
     ],
     "bullets": []
    },
    {
     "title": "Verarbeitete Daten",
     "paragraphs": [
-     "Der Entwickler erhebt keine personenbezogenen Daten. Die App arbeitet mit den unten genannten Daten, die alle im Speicher der App auf Ihrem Gerät liegen. Der Entwickler erhält nichts davon."
+     "Über die App erhebt der Entwickler keine personenbezogenen Daten. Wenn Sie dem Entwickler eine E-Mail schreiben, erhält er Ihren Namen, Ihre E-Mail-Adresse und das, was Sie in der E-Mail schreiben. Die App arbeitet mit den unten genannten Daten, die alle im Speicher der App auf Ihrem Gerät liegen. Der Entwickler erhält nichts davon."
     ],
     "bullets": [
      "Kopie des gewählten Fotos: zum erneuten Öffnen des Gemäldes",
@@ -200,7 +200,7 @@
    {
     "title": "Verarbeitungs- und Aufbewahrungsdauer",
     "paragraphs": [
-     "Der Entwickler bewahrt keine personenbezogenen Daten auf. Die Daten im Speicher der App werden mit dem Löschen der App entfernt. Gemälde, die Sie in Fotos gesichert haben, bleiben dort, bis Sie sie in der App Fotos löschen."
+     "An personenbezogenen Daten bewahrt der Entwickler nur die E-Mails auf, die Nutzerinnen und Nutzer ihm schicken. Jede E-Mail wird unverzüglich gelöscht, sobald die Anfrage abgeschlossen ist. Die Daten im Speicher der App werden mit dem Löschen der App entfernt. Gemälde, die Sie in Fotos gesichert haben, bleiben dort, bis Sie sie in der App Fotos löschen."
     ],
     "bullets": []
    },
@@ -214,21 +214,22 @@
    {
     "title": "Auftragsverarbeitung",
     "paragraphs": [
-     "Der Entwickler lässt keine personenbezogenen Daten im Auftrag verarbeiten. Käufe in der App wie BrushWorks Pro wickelt Apple über den App Store ab; für die Zahlungsdaten gilt die Datenschutzerklärung von Apple. Der Entwickler erhält weder Ihr Zahlungsmittel noch Angaben zu Ihrem Apple-Account."
+     "Der Entwickler lässt keine personenbezogenen Daten im Auftrag verarbeiten. Käufe in der App wie BrushWorks Pro wickelt Apple über den App Store ab; für die Zahlungsdaten gilt die Datenschutzerklärung von Apple. Der Entwickler erhält weder Ihr Zahlungsmittel noch Angaben zu Ihrem Apple Account.",
+     "Eine E-Mail, die Sie dem Entwickler schicken, gelangt über den Mail-Dienst, den Sie nutzen, in das Naver-Postfach des Entwicklers."
     ],
     "bullets": []
    },
    {
     "title": "Löschung",
     "paragraphs": [
-     "Der Entwickler bewahrt keine personenbezogenen Daten auf, es gibt also nichts zu löschen. Die Kopie des gewählten Fotos wird entfernt, sobald Sie in den Einstellungen auf Neu beginnen tippen, und alle Daten der App werden mit dem Löschen der App entfernt. Den Vermerk zu Bewertungsanfragen entfernt Neu beginnen nicht; er wird mit dem Löschen der App entfernt."
+     "E-Mails, die Nutzerinnen und Nutzer schicken, werden unverzüglich aus dem Postfach gelöscht, sobald die Anfrage abgeschlossen ist. Die Kopie des gewählten Fotos wird entfernt, sobald Sie in den Einstellungen auf Neu beginnen tippen, und alle Daten der App werden mit dem Löschen der App entfernt. Den Vermerk zu Bewertungsanfragen entfernt Neu beginnen nicht; er wird mit dem Löschen der App entfernt."
     ],
     "bullets": []
    },
    {
     "title": "Rechte der betroffenen Person und ihrer gesetzlichen Vertretung",
     "paragraphs": [
-     "Da der Entwickler keine personenbezogenen Daten über Sie oder Ihre gesetzliche Vertretung hat, gibt es nichts, wozu Auskunft, Berichtigung oder Löschung verlangt werden könnte. Bei Fragen schreiben Sie an die unten genannte Adresse."
+     "Wenn Sie dem Entwickler eine E-Mail geschickt haben, können Sie unter der unten genannten Adresse Auskunft über die personenbezogenen Daten in dieser E-Mail sowie deren Berichtigung oder Löschung verlangen. Darüber hinaus bewahrt der Entwickler keine personenbezogenen Daten über Sie auf. Bei Fragen schreiben Sie an dieselbe Adresse."
     ],
     "bullets": []
    },
@@ -271,10 +272,9 @@
     "bullets": [
      "Schlichtungsausschuss für Datenschutzstreitigkeiten: 1833-6972 in Korea (www.kopico.go.kr)",
      "Meldestelle für Datenschutzverstöße: 118 in Korea (privacy.kisa.or.kr)",
-     "Oberste Staatsanwaltschaft: 1301 in Korea (www.spo.go.kr)",
      "Nationale Polizeibehörde: 182 in Korea (ecrm.police.go.kr)",
      "Europäische Union und EWR: die Datenschutzbehörde Ihres Landes (edpb.europa.eu)",
-     "Vereinigtes Königreich: Information Commissioner's Office (ico.org.uk)",
+     "Vereinigtes Königreich: Information Commission (ico.org.uk)",
      "Vereinigte Staaten: Federal Trade Commission (reportfraud.ftc.gov)",
      "Andere Länder: die Datenschutz- oder Verbraucherschutzbehörde in Ihrem Land"
     ]
@@ -283,6 +283,7 @@
     "title": "Änderungen dieser Erklärung",
     "paragraphs": [
      "Ändert sich diese Erklärung, werden die Änderungen und das neue Datum des Inkrafttretens auf dieser Seite veröffentlicht.",
+     "2026-12-28: Ergänzt wurde, wie der Entwickler mit den E-Mails umgeht, die Nutzerinnen und Nutzer ihm schicken. Solche E-Mails hat er schon bisher erhalten, sie fehlten aber in dieser Erklärung. Unter „Beschwerden und Rechtsbehelfe“ wurde die Oberste Staatsanwaltschaft gestrichen, die es nicht mehr gibt, und die Behörde des Vereinigten Königreichs steht dort jetzt mit ihrem heutigen Namen. Die Daten, die die App nutzt, haben sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-12-22.",
      "2026-12-22: Für die Bewertungsanfragen und „BrushWorks bewerten“ in Version 1.0.7 wurde der Vermerk zu Bewertungsanfragen unter „Verarbeitete Daten“ und „Löschung“ ergänzt und die Rezensionsseite im App Store unter „Maßnahmen zur Sicherheit“. Was der Entwickler erhebt oder an Dritte weitergibt, hat sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-09-19."
     ],
     "bullets": []

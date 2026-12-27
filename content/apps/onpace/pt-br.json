@@ -180,37 +180,37 @@
  ],
  "privacy": {
   "title": "Política de Privacidade do OnPace",
-  "effectiveDate": "2026-12-20",
-  "summary": "O OnPace não coleta dados pessoais. Não há conta nem login. Seus trajetos e viagens ficam guardados no seu aparelho, e a busca de lugares, as rotas, a busca de lugares próximos para nomear os checkpoints e a compra do Pro ficam a cargo da Apple.",
+  "effectiveDate": "2026-12-28",
+  "summary": "O OnPace não coleta informações pessoais. Não há conta nem login. Suas rotas e trajetos ficam guardados no seu aparelho, e a busca de lugares, a busca de rotas, a busca de lugares próximos para nomear os checkpoints e a compra do Pro ficam a cargo da Apple.",
   "intro": [
-   "kvndh (o desenvolvedor) trata os dados pessoais de quem usa o app OnPace (o app) conforme descrito a seguir."
+   "kvndh (a seguir, o desenvolvedor) trata as informações pessoais de quem usa o app OnPace (a seguir, o app) conforme a Lei de Proteção de Informações Pessoais da Coreia, como exposto abaixo."
   ],
   "sections": [
    {
     "title": "Finalidade do tratamento",
     "paragraphs": [
-     "O app não tem cadastro nem login, e o desenvolvedor não trata informações pessoais de quem o usa. O app usa a sua localização para comparar a sua posição com o plano e para mostrar onde você está no mapa, e isso acontece no seu aparelho."
+     "O app não tem cadastro nem login, e o desenvolvedor só trata informações pessoais para ler e responder os e-mails que os usuários enviam. O app usa a sua localização para comparar a sua posição com o plano, calcular o adiantamento ou o atraso e mostrar onde você está no mapa, e isso acontece no seu aparelho."
     ],
     "bullets": []
    },
    {
     "title": "Informações tratadas",
     "paragraphs": [
-     "O desenvolvedor não coleta informações pessoais. O app trabalha com os dados abaixo, todos guardados no armazenamento do app no seu aparelho. O desenvolvedor não recebe nenhum deles."
+     "O desenvolvedor não coleta informações pessoais por meio do app. Se você enviar um e-mail ao desenvolvedor, ele recebe o seu nome, o seu endereço de e-mail e o que você escrever no e-mail. O app trabalha com os dados abaixo, todos guardados no armazenamento do app no seu aparelho. O desenvolvedor não recebe nenhum deles."
     ],
     "bullets": [
-     "Trajetos (nome; nome, lugar e horário de cada checkpoint; janelas de horário; forma da rota; lembrete de saída e dias): para calcular o adiantamento ou o atraso e programar os lembretes de saída",
-     "Histórico de viagens (o horário previsto e o real em cada checkpoint): para as sugestões do “Ajustar pelos trajetos”",
-     "O percurso da última viagem (localizações), os momentos em que você alternou entre caminhada e veículo e as marcas que você deixou durante a viagem (horário e nome): para desenhar por onde você passou ao criar um trajeto a partir de uma viagem ou ao ajustar por esta viagem, e para marcar onde você embarcou e desembarcou num trajeto criado a partir de uma viagem",
-     "Registro de diagnóstico (localizações e horários, e o tipo de atividade, como caminhar ou andar de carro, com o grau de certeza): para rever como o app se comportou. Ao chegar a 20 MB começa um registro novo (só o anterior é mantido), e a versão publicada não tem como exportá-lo",
-     "Ajustes, se o Pro foi comprado e quando você mesmo escolheu um trajeto pela última vez: para montar o app, decidir quais recursos ficam abertos e escolher o trajeto para a hora do dia",
+     "Rotas (nome; nome, lugar e horário de cada checkpoint; janelas de horário; forma da rota; lembrete de saída e dias): para calcular o adiantamento ou o atraso e programar os lembretes de saída",
+     "Histórico de trajetos (o horário previsto e o real em cada checkpoint): para as sugestões do “Ajustar pelos trajetos”",
+     "O percurso do último trajeto (localizações), os momentos em que você alternou entre caminhada e veículo e as marcas que você deixou durante o trajeto (horário e nome): para desenhar por onde você passou ao criar uma rota a partir de um trajeto ou ao ajustar por este trajeto, e para marcar onde você embarcou e desembarcou numa rota criada a partir de um trajeto",
+     "Registro de diagnóstico (localizações e horários, e o tipo de atividade, como caminhar ou andar de veículo, com o grau de certeza): para rever como o app se comportou. Ao chegar a 20 MB começa um registro novo (só o anterior é mantido), e a versão publicada não tem como exportá-lo",
+     "Ajustes, se o Pro foi comprado e quando você mesmo escolheu uma rota pela última vez: para montar o app, decidir quais recursos ficam abertos e escolher a rota para a hora do dia",
      "Registro de pedidos de avaliação (quando você usou o app pela primeira vez, quantas vezes chegou no horário e quando foi a última, e quando e em qual versão do app uma avaliação foi pedida pela última vez): para decidir quando pedir uma avaliação. O número de chegadas e o momento de um pedido também ficam no registro de diagnóstico"
     ]
    },
    {
     "title": "Período de retenção",
     "paragraphs": [
-     "O desenvolvedor não guarda dados pessoais. Tudo que está no armazenamento do app some junto com o app. Os trajetos ficam até você apagar, e o histórico de viagens se apaga com “Limpar histórico” nos ajustes do app. Trajetos apagados ficam em “Apagados”, que guarda os três últimos. “Limpar histórico” não apaga o registro de pedidos de avaliação, que some junto com o app."
+     "As únicas informações pessoais que o desenvolvedor guarda são os e-mails que os usuários enviam. Cada e-mail é apagado sem demora depois que o atendimento é concluído. Tudo que está no armazenamento do app some junto com o app. As rotas ficam até você apagar, e o histórico de trajetos se apaga com “Limpar histórico” nos ajustes do app. Rotas apagadas ficam em “Apagados”, que guarda as três últimas. “Limpar histórico” não apaga o registro de pedidos de avaliação, que some junto com o app."
     ],
     "bullets": []
    },
@@ -224,28 +224,29 @@
    {
     "title": "Tratamento por prestadores de serviço",
     "paragraphs": [
-     "Nenhum tratamento é terceirizado. A compra do OnPace Pro é feita pela Apple na App Store e os dados de pagamento seguem a política de privacidade da Apple. A busca de lugares, as rotas a pé e de carro e o mapa ficam a cargo do Mapas da Apple, também conforme a política de privacidade da Apple. Checkpoints que você não nomeou, os que têm só um número como “Ponto 3”, recebem do app o nome de uma estação ou rua próxima, e para isso ele procura no Mapas da Apple os lugares e o endereço próximos da localização desse checkpoint. Isso vale para os checkpoints que o app distribuiu, os que você colocou no mapa sem nome, os adicionados com “Adicionar localização atual” e os criados a partir de uma viagem. Ao abrir o app, ele também faz essa busca para checkpoints desse tipo que ficaram em trajetos criados antes. O desenvolvedor não recebe meio de pagamento, dados da sua Conta Apple nem o que você pesquisa."
+     "Nenhum tratamento de informações pessoais é terceirizado. O pagamento do OnPace Pro é processado pela Apple na App Store e os dados de pagamento seguem a política de privacidade da Apple. A busca de lugares, as rotas a pé e de carro e o mapa ficam a cargo do Mapas da Apple, também conforme a política de privacidade da Apple. Checkpoints que você não nomeou, os que têm só um número como “Ponto 3”, recebem do app o nome de uma estação ou rua próxima, e para isso ele procura no Mapas da Apple os lugares e o endereço próximos da localização desse checkpoint. Isso vale para os checkpoints que o app distribuiu, os que você colocou no mapa sem nome, os adicionados com “Adicionar localização atual” e os criados a partir de um trajeto. Ao abrir o app, ele também faz essa busca para checkpoints desse tipo que ficaram em rotas criadas antes. O desenvolvedor não recebe dados do meio de pagamento nem da Conta Apple, nem o que você pesquisa.",
+     "Um e-mail que você envia ao desenvolvedor chega à caixa de entrada dele no Naver pelo serviço de e-mail que você usa."
     ],
     "bullets": []
    },
    {
     "title": "Exclusão das informações",
     "paragraphs": [
-     "O desenvolvedor não guarda dados pessoais, então não há o que destruir. Um trajeto apagado vai para “Apagados”, o histórico de viagens se apaga com “Limpar histórico” nos ajustes do app e, ao apagar o app, tudo que estava nele some."
+     "Os e-mails que os usuários enviam são apagados da caixa de entrada sem demora depois que o atendimento é concluído. Uma rota apagada vai para “Apagados”, o histórico de trajetos se apaga com “Limpar histórico” nos ajustes do app e, ao apagar o app, tudo que estava nele some."
     ],
     "bullets": []
    },
    {
     "title": "Direitos dos usuários e de representantes legais",
     "paragraphs": [
-     "Como o desenvolvedor não guarda informações pessoais suas, não há o que acessar, corrigir ou excluir. Em caso de dúvida, escreva para o endereço abaixo."
+     "Se você enviou um e-mail ao desenvolvedor, pode pedir o acesso às informações pessoais desse e-mail, a correção ou a exclusão delas escrevendo para o endereço abaixo. Fora isso, o desenvolvedor não guarda informações pessoais suas. Em caso de dúvida, escreva para o mesmo endereço."
     ],
     "bullets": []
    },
    {
     "title": "Medidas de segurança",
     "paragraphs": [
-     "O que o app usa fica em arquivos no armazenamento dele no seu aparelho. O desenvolvedor não tem servidor e o app não usa o iCloud. A localização é pedida só “Durante o Uso do App”; em segundo plano ela é usada só durante um trajeto que você iniciou, e nesse tempo o cartão na Tela Bloqueada fica visível. Os dados de movimento e condicionamento físico servem só para distinguir, durante uma viagem, caminhada de deslocamento em veículo, para que um trajeto criado a partir dessa viagem marque onde você embarcou e desembarcou. Os lembretes de saída que você ativa são notificações locais: criados no aparelho e tocados no aparelho. O som de atraso é um arquivo de som do próprio app, tocado no aparelho. “Avaliar o OnPace”, nos ajustes do app, abre a página de avaliações da App Store quando você toca nele. A Apple processa as notas e avaliações que você deixa na App Store."
+     "O que o app usa fica em arquivos no armazenamento dele no seu aparelho. O desenvolvedor não tem servidor e o app não usa o iCloud. A localização é pedida só “Durante o Uso do App”; em segundo plano ela é usada só durante um trajeto que você iniciou, e nesse tempo o cartão na Tela Bloqueada fica visível. Os dados de Movimento e Preparo Físico servem só para distinguir, durante um trajeto, caminhada de deslocamento em veículo, para que uma rota criada a partir desse trajeto marque onde você embarcou e desembarcou. Os lembretes de saída que você ativa são notificações locais: criados no aparelho e tocados no aparelho. O som de atraso é um arquivo de som do próprio app, tocado no aparelho. “Avaliar o OnPace”, nos ajustes do app, abre a página de avaliações da App Store quando você toca nele. A Apple processa as notas e avaliações que você deixa na App Store."
     ],
     "bullets": []
    },
@@ -281,10 +282,9 @@
     "bullets": [
      "Comitê de Mediação de Conflitos sobre Informações Pessoais: 1833-6972 na Coreia (www.kopico.go.kr)",
      "Centro de Denúncias de Violação de Informações Pessoais: 118 na Coreia (privacy.kisa.or.kr)",
-     "Procuradoria-Geral: 1301 na Coreia (www.spo.go.kr)",
      "Agência Nacional de Polícia: 182 na Coreia (ecrm.police.go.kr)",
      "União Europeia e EEE: a autoridade de proteção de dados do seu país (edpb.europa.eu)",
-     "Reino Unido: Information Commissioner's Office (ico.org.uk)",
+     "Reino Unido: Information Commission (ico.org.uk)",
      "Estados Unidos: Federal Trade Commission (reportfraud.ftc.gov)",
      "Outros países: a autoridade de proteção de dados ou de defesa do consumidor do lugar onde mora"
     ]
@@ -292,7 +292,8 @@
    {
     "title": "Mudanças nesta política",
     "paragraphs": [
-     "Se esta política mudar, esta página trará o novo texto e a nova data de vigência.",
+     "Se esta política mudar, esta página mostrará o que mudou e a nova data de vigência.",
+     "2026-12-28: foi incluído como o desenvolvedor trata os e-mails que os usuários enviam. Ele já recebia esses e-mails, mas eles faltavam nesta política. Em “Vias de reclamação”, foi retirada a Procuradoria-Geral, que não existe mais, e a autoridade do Reino Unido agora aparece com o nome atual. Os dados que o app usa não mudaram. A data de vigência anterior era 2026-12-20.",
      "2026-12-20: para os pedidos de avaliação e o “Avaliar o OnPace” da versão 1.0.9, o registro de pedidos de avaliação foi incluído em “Informações tratadas” e “Período de retenção”, e a página de avaliações da App Store, em “Medidas de segurança”. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-11-16.",
      "2026-11-16: a versão 1.0.5 explica com mais detalhe a permissão de movimento, e a frase sobre dados de movimento em “Medidas de segurança” agora diz que eles servem, durante uma viagem, para distinguir caminhada de veículo e marcar onde você embarcou e desembarcou num trajeto criado a partir dessa viagem. Em “Informações tratadas” constam agora os momentos em que você alternou entre caminhada e veículo, que o registro da sua última viagem já guardava. Nenhuma informação pessoal nova é tratada. A data de vigência anterior era 2026-10-15. Também foram acrescentadas as marcas que você deixa durante a viagem e o fato de o registro de diagnóstico manter só o anterior.",
      "2026-10-15: a versão 1.0.2 trocou os alertas de janela de horário pelo som de atraso, e a frase sobre notificações em “Medidas de segurança” foi corrigida. Nenhuma informação pessoal nova é tratada. A data de vigência anterior era 2026-10-02.",

@@ -259,8 +259,8 @@
  ],
  "privacy": {
   "title": "Datenschutzerklärung für Life Tally",
-  "effectiveDate": "2026-12-19",
-  "summary": "Der Entwickler erfasst keine personenbezogenen Daten. Die Einträge liegen auf Ihrem Gerät und werden, wenn Sie bei iCloud angemeldet sind, über Ihr eigenes iCloud synchronisiert. Das Werbebanner kommt von Google AdMob, das dabei Geräteinformationen wie die Werbekennung verarbeitet. Die Zahlung für Life Tally Pro wickelt Apple ab.",
+  "effectiveDate": "2026-12-28",
+  "summary": "Über die App erhebt der Entwickler keine personenbezogenen Daten. Die Einträge liegen auf Ihrem Gerät und werden, wenn Sie bei iCloud angemeldet sind, über Ihr eigenes iCloud synchronisiert. Das Werbebanner kommt von Google AdMob, das dabei Geräteinformationen wie die Werbekennung verarbeitet. Die Zahlung für Life Tally Pro wickelt Apple ab.",
   "intro": [
    "kvndh (im Folgenden der Entwickler) behandelt die personenbezogenen Daten der Nutzerinnen und Nutzer der App Life Tally (im Folgenden die App) nach dem Datenschutzgesetz der Republik Korea, wie im Folgenden dargelegt."
   ],
@@ -268,7 +268,7 @@
    {
     "title": "Zweck der Verarbeitung",
     "paragraphs": [
-     "Die App hat weder Registrierung noch Anmeldung, und der Entwickler erhebt keine personenbezogenen Daten von Nutzerinnen und Nutzern. Aus den Einträgen, die Sie schreiben, zeigt die App Summen pro Person, Du bist dran, kommende Anlässe und Erinnerungen. Der Entwickler hat keinen Server.",
+     "Die App hat weder Registrierung noch Anmeldung, und der Entwickler verarbeitet personenbezogene Daten nur, um die E-Mails zu lesen und zu beantworten, die Nutzerinnen und Nutzer ihm schicken. Aus den Einträgen, die Sie schreiben, zeigt die App Summen pro Person, Du bist dran, kommende Anlässe und Erinnerungen. Der Entwickler hat keinen Server.",
      "Die App zeigt unten in den Tabs Start, Personen und Einstellungen ein Werbebanner. Googles Werbedienst AdMob wählt diese Werbung aus und zeigt sie an und nutzt dafür Geräteinformationen, um Werbung auszuspielen und ihre Wirkung zu messen."
     ],
     "bullets": []
@@ -276,7 +276,7 @@
    {
     "title": "Verarbeitete Daten",
     "paragraphs": [
-     "Der Entwickler erhebt keine personenbezogenen Daten. Die Daten, die die App nutzt, stehen unten und liegen im Speicher der App auf Ihrem Gerät. Sind Sie bei iCloud angemeldet, liegen die Einträge zu Personen, Umschlägen und Demnächst auch in Ihrem eigenen iCloud. Die Einträge können Namen und Geburtstage anderer Menschen und die ausgetauschten Beträge enthalten, so wie Sie sie eintragen. Der Entwickler erhält diese Daten nicht.",
+     "Über die App erhebt der Entwickler keine personenbezogenen Daten. Wenn Sie dem Entwickler eine E-Mail schreiben, erhält er Ihren Namen, Ihre E-Mail-Adresse und das, was Sie in der E-Mail schreiben. Die Daten, die die App nutzt, stehen unten und liegen im Speicher der App auf Ihrem Gerät. Sind Sie bei iCloud angemeldet, liegen die Einträge zu Personen, Umschlägen und Demnächst auch in Ihrem eigenen iCloud. Die Einträge können Namen und Geburtstage anderer Menschen und die ausgetauschten Beträge enthalten, so wie Sie sie eintragen. Der Entwickler erhält diese Daten nicht.",
      "Welche Informationen AdMob beim Anzeigen von Werbung erfassen kann, steht in Abschnitt 9."
     ],
     "bullets": [
@@ -291,7 +291,7 @@
    {
     "title": "Verarbeitung und Aufbewahrungsdauer",
     "paragraphs": [
-     "Der Entwickler bewahrt keine personenbezogenen Daten auf. Daten im Speicher der App und die Widget-Zusammenfassung werden mit der App gelöscht. Automatische Kopien, die frühere Versionen einmal am Tag anlegten, liegen ebenfalls im Speicher der App und werden mit ihr gelöscht. In iCloud synchronisierte Einträge bleiben in Ihrem eigenen iCloud-Konto. Sicherungsdateien und CSV-Dateien, die Sie über das Teilen-Menü senden, bleiben dort, wo Sie sie ablegen, und lassen sich dort löschen.",
+     "An personenbezogenen Daten bewahrt der Entwickler nur die E-Mails auf, die Nutzerinnen und Nutzer ihm schicken. Jede E-Mail wird unverzüglich gelöscht, sobald die Anfrage abgeschlossen ist. Daten im Speicher der App und die Widget-Zusammenfassung werden mit der App gelöscht. Automatische Kopien, die frühere Versionen einmal am Tag anlegten, liegen ebenfalls im Speicher der App und werden mit ihr gelöscht. In iCloud synchronisierte Einträge bleiben in Ihrem eigenen iCloud-Konto. Sicherungsdateien und CSV-Dateien, die Sie über das Teilen-Menü senden, bleiben dort, wo Sie sie ablegen, und lassen sich dort löschen.",
      "Die von AdMob erfassten Informationen werden gemäß der Datenschutzerklärung von Google aufbewahrt (policies.google.com/privacy)."
     ],
     "bullets": []
@@ -312,21 +312,22 @@
    {
     "title": "Auftragsverarbeitung",
     "paragraphs": [
-     "Der Entwickler lagert die Verarbeitung personenbezogener Daten nicht aus. Die iCloud-Synchronisierung läuft über Apples iCloud (CloudKit), und synchronisierte Daten unterliegen der Datenschutzerklärung von Apple. Apple wickelt die Zahlung für Life Tally Pro über den App Store ab. Der Entwickler erhält weder Ihr Zahlungsmittel noch Angaben zu Ihrem Apple-Account noch Inhalte aus Ihrem iCloud."
+     "Der Entwickler lagert die Verarbeitung personenbezogener Daten nicht aus. Die iCloud-Synchronisierung läuft über Apples iCloud (CloudKit), und synchronisierte Daten unterliegen der Datenschutzerklärung von Apple. Apple wickelt die Zahlung für Life Tally Pro über den App Store ab. Der Entwickler erhält weder Ihr Zahlungsmittel noch Angaben zu Ihrem Apple Account noch Inhalte aus Ihrem iCloud.",
+     "Eine E-Mail, die Sie dem Entwickler schicken, gelangt über den Mail-Dienst, den Sie nutzen, in das Naver-Postfach des Entwicklers."
     ],
     "bullets": []
    },
    {
     "title": "Löschung der Daten",
     "paragraphs": [
-     "Der Entwickler bewahrt keine personenbezogenen Daten auf, es gibt also nichts zu löschen. Daten im Speicher der App, die Widget-Zusammenfassung und automatische Kopien früherer Versionen werden mit der App gelöscht. In iCloud synchronisierte Einträge werden in Ihrem eigenen Apple-Account verwaltet."
+     "E-Mails, die Nutzerinnen und Nutzer schicken, werden unverzüglich aus dem Postfach gelöscht, sobald die Anfrage abgeschlossen ist. Daten im Speicher der App, die Widget-Zusammenfassung und automatische Kopien früherer Versionen werden mit der App gelöscht. In iCloud synchronisierte Einträge werden in Ihrem eigenen Apple Account verwaltet."
     ],
     "bullets": []
    },
    {
     "title": "Rechte der Nutzerinnen und Nutzer sowie der gesetzlichen Vertretung",
     "paragraphs": [
-     "Da der Entwickler keine personenbezogenen Daten aufbewahrt, gibt es nichts, worauf Sie zugreifen oder was Sie berichtigen oder löschen lassen könnten. In iCloud synchronisierte Einträge liegen in Ihrem eigenen Apple-Account, und der Entwickler kann sie weder einsehen noch löschen. Bei Fragen schreiben Sie an die unten genannte Adresse.",
+     "Wenn Sie dem Entwickler eine E-Mail geschickt haben, können Sie unter der unten genannten Adresse Auskunft über die personenbezogenen Daten in dieser E-Mail sowie deren Berichtigung oder Löschung verlangen. Darüber hinaus bewahrt der Entwickler keine personenbezogenen Daten über Sie auf. In iCloud synchronisierte Einträge liegen in Ihrem eigenen Apple Account, und der Entwickler kann sie weder einsehen noch löschen. Bei Fragen schreiben Sie an dieselbe Adresse.",
      "Sie können bei Google Auskunft über die von AdMob erfassten Informationen verlangen oder deren Löschung (policies.google.com/privacy). Um die Nutzung der Werbekennung abzulehnen, folgen Sie Abschnitt 9. Die Zahlungsdaten liegen bei Apple und unterliegen der Datenschutzerklärung von Apple (apple.com/legal/privacy)."
     ],
     "bullets": []
@@ -378,10 +379,9 @@
     "bullets": [
      "Schlichtungsausschuss für Datenschutzstreitigkeiten: 1833-6972 in Korea (www.kopico.go.kr)",
      "Meldestelle für Datenschutzverstöße: 118 in Korea (privacy.kisa.or.kr)",
-     "Oberste Staatsanwaltschaft: 1301 in Korea (www.spo.go.kr)",
      "Nationale Polizeibehörde: 182 in Korea (ecrm.police.go.kr)",
      "Europäische Union und EWR: die Datenschutzbehörde Ihres Landes (edpb.europa.eu)",
-     "Vereinigtes Königreich: Information Commissioner's Office (ico.org.uk)",
+     "Vereinigtes Königreich: Information Commission (ico.org.uk)",
      "Vereinigte Staaten: Federal Trade Commission (reportfraud.ftc.gov)",
      "Andere Länder: die Datenschutz- oder Verbraucherschutzbehörde in Ihrem Land"
     ]
@@ -390,6 +390,7 @@
     "title": "Änderungen dieser Erklärung",
     "paragraphs": [
      "Ändert sich diese Erklärung, zeigt diese Seite, was sich geändert hat, und das neue Datum des Inkrafttretens.",
+     "2026-12-28: Ergänzt wurde, wie der Entwickler mit den E-Mails umgeht, die Nutzerinnen und Nutzer ihm schicken. Solche E-Mails hat er schon bisher erhalten, sie fehlten aber in dieser Erklärung. Unter „Rechtsbehelfe in Datenschutzfragen“ wurde die Oberste Staatsanwaltschaft gestrichen, die es nicht mehr gibt, und die Behörde des Vereinigten Königreichs steht dort jetzt mit ihrem heutigen Namen. Die Daten, die die App nutzt, haben sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-12-19.",
      "2026-12-19: In die verarbeiteten Daten wurden die Werte aufgenommen, die bestimmen, wann um eine Bewertung gebeten wird (wie oft Sie einen Dank abgeschlossen haben sowie wann und in welcher App-Version zuletzt um eine Bewertung gebeten wurde). Das vorige Datum des Inkrafttretens war der 2026-12-17."
     ],
     "bullets": []

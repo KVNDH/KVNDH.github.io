@@ -210,24 +210,24 @@
   }
  ],
  "privacy": {
-  "title": "Codematic Datenschutzerklärung",
-  "effectiveDate": "2026-10-30",
+  "title": "Datenschutzerklärung für Codematic",
+  "effectiveDate": "2026-12-28",
   "summary": "Codematic erhebt keine personenbezogenen Daten. Es gibt kein Konto und keine Anmeldung. Die Codes, die Sie hinzufügen, und Ihr Verlauf, einschließlich der Empfängernamen, die Sie eintragen, liegen auf Ihrem Gerät und in Ihrem eigenen iCloud-Account. Ein API-Schlüssel für App Store Connect wird nur im Schlüsselbund des Geräts gespeichert, auf dem Sie ihn hinzufügen, und damit signierte Anfragen gehen direkt an Apple. Den Kauf von Codematic Pro übernimmt Apple.",
   "intro": [
-   "kvndh (der Entwickler) verarbeitet personenbezogene Daten der Nutzerinnen und Nutzer der App Codematic (die App) wie folgt."
+   "kvndh (im Folgenden der Entwickler) behandelt die personenbezogenen Daten der Nutzerinnen und Nutzer der App Codematic (im Folgenden die App) nach dem Datenschutzgesetz der Republik Korea, wie im Folgenden dargelegt."
   ],
   "sections": [
    {
     "title": "Zweck der Verarbeitung",
     "paragraphs": [
-     "Die App hat keine Registrierung und keine Anmeldung, und der Entwickler verarbeitet keine personenbezogenen Daten ihrer Nutzerinnen und Nutzer. Die App verwendet die Codes, die Sie hinzufügen, und die Empfängernamen, die Sie eintragen, um die verbleibenden Codes zu zählen, Ihren Verlauf zu zeigen und Stapel und Codes auf Geräten mit demselben Apple Account gleich zu halten. Ein API-Schlüssel für App Store Connect wird nur verwendet, wenn Sie einen hinzufügen, und zwar für Anfragen an Ihr eigenes App Store Connect."
+     "Die App hat keine Registrierung und keine Anmeldung, und der Entwickler verarbeitet personenbezogene Daten nur, um die E-Mails zu lesen und zu beantworten, die Nutzerinnen und Nutzer ihm schicken. Die App verwendet die Codes, die Sie hinzufügen, und die Empfängernamen, die Sie eintragen, um die verbleibenden Codes zu zählen, Ihren Verlauf zu zeigen und Stapel und Codes auf Geräten mit demselben Apple Account gleich zu halten. Ein API-Schlüssel für App Store Connect wird nur verwendet, wenn Sie einen hinzufügen, und zwar für Anfragen an Ihr eigenes App Store Connect."
     ],
     "bullets": []
    },
    {
     "title": "Verarbeitete Daten",
     "paragraphs": [
-     "Der Entwickler erhebt keine personenbezogenen Daten. Die App arbeitet mit den unten genannten Daten, die im Speicher der App auf Ihrem Gerät liegen. Ist das Gerät bei iCloud angemeldet, liegen Stapel und Codes zusätzlich in Ihrem eigenen iCloud-Account (in der privaten CloudKit-Datenbank). Der Entwickler erhält nichts davon."
+     "Über die App erhebt der Entwickler keine personenbezogenen Daten. Wenn Sie dem Entwickler eine E-Mail schreiben, erhält er Ihren Namen, Ihre E-Mail-Adresse und das, was Sie in der E-Mail schreiben. Die App arbeitet mit den unten genannten Daten, die im Speicher der App auf Ihrem Gerät liegen. Ist das Gerät bei iCloud angemeldet, liegen Stapel und Codes zusätzlich in Ihrem eigenen iCloud-Account (in der privaten CloudKit-Datenbank). Der Entwickler erhält nichts davon."
     ],
     "bullets": [
      "Stapel (Name, Art, Kopiereinstellung, App-Store-ID, Ablaufdatum, Zeitpunkt des Anlegens, Zeitpunkt des Verschiebens in den Papierkorb und bei in der App erstellten oder importierten Stapeln die Kennung, unter der App Store Connect diese Codes führt): um Stapel aufzulisten und die verbleibenden Codes zu zählen",
@@ -241,7 +241,7 @@
    {
     "title": "Aufbewahrungsdauer",
     "paragraphs": [
-     "Der Entwickler speichert keine personenbezogenen Daten. Stapel, Codes und Empfängernamen bleiben, bis Sie sie löschen. Ein Stapel im Papierkorb wird samt seinen Codes endgültig entfernt, wenn die App nach 30 Tagen geöffnet wird, und Sie können ihn im Papierkorb auch sofort endgültig löschen. Löschen Sie etwas auf einem Gerät, wird es auch in der iCloud-Kopie und auf Ihren anderen Geräten gelöscht. Beim Löschen der App wird entfernt, was sie auf dem Gerät gespeichert hat, die Kopie in iCloud bleibt jedoch in Ihrem iCloud-Account. Ein API-Schlüssel für App Store Connect bleibt im Schlüsselbund des Geräts, bis Sie ihn im Bildschirm „Info“ unter „App Store Connect-Schlüssel“ löschen."
+     "An personenbezogenen Daten bewahrt der Entwickler nur die E-Mails auf, die Nutzerinnen und Nutzer ihm schicken. Jede E-Mail wird unverzüglich gelöscht, sobald die Anfrage abgeschlossen ist. Stapel, Codes und Empfängernamen bleiben, bis Sie sie löschen. Ein Stapel im Papierkorb wird samt seinen Codes endgültig entfernt, wenn die App nach 30 Tagen geöffnet wird, und Sie können ihn im Papierkorb auch sofort endgültig löschen. Löschen Sie etwas auf einem Gerät, wird es auch in der iCloud-Kopie und auf Ihren anderen Geräten mit demselben Apple Account gelöscht. Beim Löschen der App wird entfernt, was sie auf dem Gerät gespeichert hat, die Kopie in iCloud bleibt jedoch in Ihrem iCloud-Account. Ein API-Schlüssel für App Store Connect bleibt im Schlüsselbund des Geräts, bis Sie ihn im Bildschirm „Info“ unter „App Store Connect-Schlüssel“ löschen."
     ],
     "bullets": []
    },
@@ -255,21 +255,22 @@
    {
     "title": "Auftragsverarbeitung",
     "paragraphs": [
-     "Es wird keine Verarbeitung ausgelagert. Das Speichern von Stapeln und Codes und ihr Abgleich zwischen Geräten laufen über Apples iCloud (CloudKit). Diese Daten gehören zu Ihrem Apple Account und unterliegen der Datenschutzrichtlinie von Apple. Der Entwickler kann sie weder einsehen noch erhält er sie. Kauf und Wiederherstellung von Codematic Pro übernimmt Apple im App Store, und für Zahlungsdaten gilt die Datenschutzrichtlinie von Apple. Der Entwickler erhält weder Zahlungsmittel noch Informationen zu Ihrem Apple Account. Hat ein Stapel eine App-Store-ID, lädt die App das Symbol und den Namen dieser App aus den öffentlichen App-Store-Informationen von Apple (itunes.apple.com) und von der Bildadresse, die in dieser Antwort steht. Dabei sendet sie die App-ID und einen Regionscode, und wie bei jeder Webanfrage erhält Apple die IP-Adresse Ihres Geräts. Cookies und Anmeldedaten werden nicht gesendet. Kennen die öffentlichen Informationen die App nicht und ist ein API-Schlüssel für App Store Connect hinzugefügt, kommen Symbol und Name aus App Store Connect. Wenn Sie einen API-Schlüssel für App Store Connect hinzufügen, sendet die App mit diesem Schlüssel signierte Anfragen direkt an die App Store Connect API von Apple (api.appstoreconnect.apple.com), um Apps, Produkte, Angebote und Codes zu lesen und zu erstellen. Diese Anfragen laufen über keinen Server des Entwicklers."
+     "Die Verarbeitung personenbezogener Daten wird nicht an Dritte ausgelagert. Das Speichern von Stapeln und Codes und ihr Abgleich zwischen Geräten laufen über Apples iCloud (CloudKit). Diese Daten gehören zu Ihrem Apple Account und unterliegen der Datenschutzrichtlinie von Apple. Der Entwickler kann sie weder einsehen noch erhält er sie. Kauf und Wiederherstellung von Codematic Pro übernimmt Apple im App Store, und für Zahlungsdaten gilt die Datenschutzrichtlinie von Apple. Der Entwickler erhält weder Angaben zum Zahlungsmittel noch zum Apple Account. Hat ein Stapel eine App-Store-ID, lädt die App das Symbol und den Namen dieser App aus den öffentlichen App-Store-Informationen von Apple (itunes.apple.com) und von der Bildadresse, die in dieser Antwort steht. Dabei sendet sie die App-ID und einen Regionscode, und wie bei jeder Webanfrage erhält Apple die IP-Adresse Ihres Geräts. Cookies und Anmeldedaten werden nicht gesendet. Kennen die öffentlichen Informationen die App nicht und ist ein API-Schlüssel für App Store Connect hinzugefügt, kommen Symbol und Name aus App Store Connect. Wenn Sie einen API-Schlüssel für App Store Connect hinzufügen, sendet die App mit diesem Schlüssel signierte Anfragen direkt an die App Store Connect API von Apple (api.appstoreconnect.apple.com), um Apps, Produkte, Angebote und Codes zu lesen und zu erstellen. Diese Anfragen laufen über keinen Server des Entwicklers.",
+     "Eine E-Mail, die Sie dem Entwickler schicken, gelangt über den Mail-Dienst, den Sie nutzen, in das Naver-Postfach des Entwicklers."
     ],
     "bullets": []
    },
    {
     "title": "Löschung der Daten",
     "paragraphs": [
-     "Der Entwickler speichert keine personenbezogenen Daten, daher gibt es nichts zu vernichten. Löschen Sie einen Stapel im Papierkorb endgültig, werden seine Codes und Empfängernamen mit entfernt, und beim Widerrufen eines verteilten Codes wird der dazu eingetragene Empfängername entfernt. Beim Löschen der App wird alles entfernt, was sie auf diesem Gerät gespeichert hat. Löschen Sie einen API-Schlüssel für App Store Connect im Bildschirm „Info“ unter „App Store Connect-Schlüssel“ mit „Schlüssel löschen“, bevor Sie die App löschen. Die Kopie in iCloud löschen Sie unter Einstellungen > Ihr Name > iCloud > Speicher verwalten > Codematic."
+     "E-Mails, die Nutzerinnen und Nutzer schicken, werden unverzüglich aus dem Postfach gelöscht, sobald die Anfrage abgeschlossen ist. Löschen Sie einen Stapel im Papierkorb endgültig, werden seine Codes und Empfängernamen mit entfernt, und beim Widerrufen eines verteilten Codes wird der dazu eingetragene Empfängername entfernt. Beim Löschen der App wird entfernt, was sie auf diesem Gerät gespeichert hat. Löschen Sie einen API-Schlüssel für App Store Connect im Bildschirm „Info“ unter „App Store Connect-Schlüssel“ mit „Schlüssel löschen“, bevor Sie die App löschen. Die Kopie in iCloud löschen Sie unter Einstellungen > Ihr Name > iCloud > Speicher > Codematic."
     ],
     "bullets": []
    },
    {
     "title": "Rechte der Betroffenen und der gesetzlichen Vertretung",
     "paragraphs": [
-     "Da der Entwickler keine personenbezogenen Daten über Sie aufbewahrt, gibt es nichts, worauf Sie zugreifen oder was Sie berichtigen oder löschen lassen könnten. Bei Fragen schreiben Sie an die unten genannte Adresse."
+     "Wenn Sie dem Entwickler eine E-Mail geschickt haben, können Sie unter der unten genannten Adresse Auskunft über die personenbezogenen Daten in dieser E-Mail sowie deren Berichtigung oder Löschung verlangen. Darüber hinaus bewahrt der Entwickler keine personenbezogenen Daten über Sie auf. Bei Fragen schreiben Sie an dieselbe Adresse."
     ],
     "bullets": []
    },
@@ -312,10 +313,9 @@
     "bullets": [
      "Schlichtungsausschuss für Datenschutzstreitigkeiten: 1833-6972 in Korea (www.kopico.go.kr)",
      "Meldestelle für Datenschutzverstöße: 118 in Korea (privacy.kisa.or.kr)",
-     "Oberste Staatsanwaltschaft: 1301 in Korea (www.spo.go.kr)",
      "Nationale Polizeibehörde: 182 in Korea (ecrm.police.go.kr)",
      "Europäische Union und EWR: die Datenschutzbehörde Ihres Landes (edpb.europa.eu)",
-     "Vereinigtes Königreich: Information Commissioner's Office (ico.org.uk)",
+     "Vereinigtes Königreich: Information Commission (ico.org.uk)",
      "Vereinigte Staaten: Federal Trade Commission (reportfraud.ftc.gov)",
      "Andere Länder: die Datenschutz- oder Verbraucherschutzbehörde in Ihrem Land"
     ]
@@ -323,7 +323,8 @@
    {
     "title": "Änderungen dieser Erklärung",
     "paragraphs": [
-     "Ändert sich diese Erklärung, stehen der neue Text und das neue Datum des Inkrafttretens auf dieser Seite."
+     "Ändert sich diese Erklärung, zeigt diese Seite, was sich geändert hat, und das neue Datum des Inkrafttretens.",
+     "2026-12-28: Ergänzt wurde, wie der Entwickler mit den E-Mails umgeht, die Nutzerinnen und Nutzer ihm schicken. Solche E-Mails hat er schon bisher erhalten, sie fehlten aber in dieser Erklärung. Unter „Rechtsbehelfe“ wurde die Oberste Staatsanwaltschaft gestrichen, die es nicht mehr gibt, und die Behörde des Vereinigten Königreichs steht dort jetzt mit ihrem heutigen Namen. Die Daten, die die App nutzt, haben sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-10-30."
     ],
     "bullets": []
    }

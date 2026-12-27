@@ -258,8 +258,8 @@
  ],
  "privacy": {
   "title": "Política de Privacidade do Set & Burn",
-  "effectiveDate": "2026-12-26",
-  "summary": "O desenvolvedor não coleta informações pessoais. Os anúncios em banner vêm do Google AdMob, que trata informações do aparelho como o identificador de publicidade. Os valores de movimento são usados para contar pulos, e o desenvolvedor não os recebe. O pagamento do Pro é processado pela Apple. Se você permitir, o app do Apple Watch salva os treinos terminados no app Saúde, e o desenvolvedor não recebe esses dados.",
+  "effectiveDate": "2026-12-28",
+  "summary": "O desenvolvedor não coleta informações pessoais por meio do app. Os anúncios em banner vêm do Google AdMob, que trata informações do aparelho como o identificador de publicidade. Os valores de movimento são usados para contar pulos, e o desenvolvedor não os recebe. O pagamento do Pro é processado pela Apple. Se você permitir, o app do Apple Watch salva os treinos terminados no app Saúde, e o desenvolvedor não recebe esses dados.",
   "intro": [
    "kvndh (a seguir, o desenvolvedor) trata as informações pessoais de quem usa o app Set & Burn (a seguir, o app) conforme a Lei de Proteção de Informações Pessoais da Coreia, como exposto abaixo."
   ],
@@ -267,7 +267,7 @@
    {
     "title": "Finalidade do tratamento",
     "paragraphs": [
-     "O app não tem cadastro nem login, e o desenvolvedor não coleta informações pessoais de quem o usa.",
+     "O app não tem cadastro nem login, e o desenvolvedor só trata informações pessoais para ler e responder os e-mails que os usuários enviam.",
      "O app mostra anúncios em banner na tela final e na lista de treinos. O serviço de publicidade do Google, o AdMob, escolhe e exibe esses anúncios e usa informações do aparelho para exibir anúncios e medir o desempenho deles.",
      "Enquanto um treino com “Contagem de pulos” ligada está rodando, o app conta pulos e passos a partir dos valores de movimento dos seus AirPods, do iPhone ou do iPad. Isso acontece no seu aparelho.",
      "Se você permitir o acesso ao Saúde, o app do Apple Watch usa uma sessão de treino do HealthKit durante o treino, para que o timer e a vibração continuem com o pulso abaixado, e salva o treino terminado (tipo, hora de início e de fim) no app Saúde. O app não lê dados do Saúde. O iPhone e o Apple Watch trocam entre si a lista de treinos, os ajustes, o andamento e o tempo de exercício acumulado. Isso acontece nos seus dispositivos, e o desenvolvedor não recebe esses dados."
@@ -277,7 +277,7 @@
    {
     "title": "Informações tratadas",
     "paragraphs": [
-     "O desenvolvedor não coleta informações pessoais. Os dados que o app usa são os de baixo. Todos ficam no armazenamento do app no seu aparelho, e o desenvolvedor não os recebe. O app não recebe contatos, localização, fotos, frequência cardíaca nem dados do app Saúde.",
+     "O desenvolvedor não coleta informações pessoais por meio do app. Se você enviar um e-mail ao desenvolvedor, ele recebe o seu nome, o seu endereço de e-mail e o que você escrever no e-mail. Os dados que o app usa são os de baixo. Todos ficam no armazenamento do app no seu aparelho, e o desenvolvedor não os recebe. O app não recebe contatos, localização, fotos, frequência cardíaca nem dados do app Saúde.",
      "As informações que o AdMob pode coletar ao exibir anúncios estão na seção 9."
     ],
     "bullets": [
@@ -296,7 +296,7 @@
    {
     "title": "Tratamento e período de retenção",
     "paragraphs": [
-     "O desenvolvedor não guarda informações pessoais. Os dados no armazenamento do app somem quando você exclui o app. Os treinos e as sequências podem ser removidos no app, e “Zerar tempo acumulado”, em Ajustes, volta o tempo de exercício acumulado para 0.",
+     "As únicas informações pessoais que o desenvolvedor guarda são os e-mails que os usuários enviam. Cada e-mail é apagado sem demora depois que o atendimento é concluído. Os dados no armazenamento do app somem quando você exclui o app. Os treinos e as sequências podem ser removidos no app, e “Zerar tempo acumulado”, em Ajustes, volta o tempo de exercício acumulado para 0.",
      "As informações coletadas pelo AdMob são mantidas conforme a Política de Privacidade do Google (policies.google.com/privacy)."
     ],
     "bullets": []
@@ -318,21 +318,22 @@
    {
     "title": "Tratamento por prestadores de serviço",
     "paragraphs": [
-     "O desenvolvedor não terceiriza o tratamento de informações pessoais. A Apple processa o pagamento do Pro e a restauração pela App Store, e os dados de pagamento seguem a política de privacidade da Apple. O desenvolvedor não recebe a sua forma de pagamento nem os dados da Conta Apple."
+     "O desenvolvedor não terceiriza o tratamento de informações pessoais. A Apple processa o pagamento do Pro e a restauração pela App Store, e os dados de pagamento seguem a política de privacidade da Apple. O desenvolvedor não recebe a sua forma de pagamento nem os dados da Conta Apple.",
+     "Um e-mail que você envia ao desenvolvedor chega à caixa de entrada dele no Naver pelo serviço de e-mail que você usa."
     ],
     "bullets": []
    },
    {
     "title": "Exclusão das informações",
     "paragraphs": [
-     "O desenvolvedor não guarda informações pessoais, então não há o que excluir. Os treinos e as sequências podem ser removidos no app, e excluir o app leva junto todos os dados do armazenamento dele. Os treinos salvos no app Saúde continuam lá depois que você exclui o app, e você pode excluí-los no app Saúde."
+     "Os e-mails que os usuários enviam são apagados da caixa de entrada sem demora depois que o atendimento é concluído. Os treinos e as sequências podem ser removidos no app, e excluir o app leva junto todos os dados do armazenamento dele. Os treinos salvos no app Saúde continuam lá depois que você exclui o app, e você pode excluí-los no app Saúde."
     ],
     "bullets": []
    },
    {
     "title": "Direitos dos usuários e de responsáveis legais, e como exercê-los",
     "paragraphs": [
-     "Como o desenvolvedor não guarda informações pessoais, não há o que acessar, corrigir ou excluir. Em caso de dúvida, escreva para o endereço abaixo.",
+     "Se você enviou um e-mail ao desenvolvedor, pode pedir o acesso às informações pessoais desse e-mail, a correção ou a exclusão delas escrevendo para o endereço abaixo. Fora isso, o desenvolvedor não guarda informações pessoais suas. Em caso de dúvida, escreva para o mesmo endereço.",
      "Você pode pedir ao Google acesso às informações coletadas pelo AdMob, ou a exclusão delas (policies.google.com/privacy). Para recusar o uso do identificador de publicidade, siga a seção 9. Os dados de pagamento ficam com a Apple e seguem a política de privacidade da Apple (apple.com/legal/privacy)."
     ],
     "bullets": []
@@ -387,10 +388,9 @@
     "bullets": [
      "Comitê de Mediação de Conflitos sobre Informações Pessoais: 1833-6972 na Coreia (www.kopico.go.kr)",
      "Centro de Denúncias de Violação de Informações Pessoais: 118 na Coreia (privacy.kisa.or.kr)",
-     "Procuradoria-Geral: 1301 na Coreia (www.spo.go.kr)",
      "Agência Nacional de Polícia: 182 na Coreia (ecrm.police.go.kr)",
      "União Europeia e EEE: a autoridade de proteção de dados do seu país (edpb.europa.eu)",
-     "Reino Unido: Information Commissioner's Office (ico.org.uk)",
+     "Reino Unido: Information Commission (ico.org.uk)",
      "Estados Unidos: Federal Trade Commission (reportfraud.ftc.gov)",
      "Outros países: a autoridade de proteção de dados ou de defesa do consumidor do lugar onde mora"
     ]
@@ -399,6 +399,7 @@
     "title": "Mudanças nesta política",
     "paragraphs": [
      "Se esta política mudar, esta página mostrará o que mudou e a nova data de vigência.",
+     "2026-12-28: Foi incluído como o desenvolvedor trata os e-mails que os usuários enviam. Ele já recebia esses e-mails, mas eles faltavam nesta política. Em “Vias de reclamação sobre privacidade”, foi retirada a Procuradoria-Geral, que não existe mais, e a autoridade do Reino Unido agora aparece com o nome atual. Os dados que o app usa não mudaram. A data de vigência anterior era 2026-12-26.",
      "2026-12-26: Atualizada para a versão 1.1.4. Os nomes dos exercícios de cada rodada foram incluídos em “Informações tratadas”, e foram atualizadas a ordem e as condições em que o formulário de consentimento de anúncios e o aviso de rastreamento aparecem. O movimento do iPad, que faltava, foi incluído em “Finalidade do tratamento” e “Medidas de segurança”. Também foram incluídas explicações sobre quando os valores de movimento são recebidos em uma sequência, os anúncios personalizados quando o rastreamento é permitido e os treinos que continuam no app Saúde depois que o app é excluído. Em “Finalidade do tratamento”, agora também consta que é preciso permitir o acesso ao Saúde para que o timer e a vibração continuem com o pulso abaixado. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-12-23.",
      "2026-12-23: Atualizada para a versão 1.1.3. O treino de exemplo escolhido e o número de vezes que o botão de dois pulinhos foi mostrado foram incluídos em “Informações tratadas”, junto com dois dados que faltavam: quantas vezes o “Tempo acumulado” foi zerado e os segundos somados de cada treino iniciado no Apple Watch. O que o app verifica ao decidir se pede a permissão foi incluído em “Medidas de segurança”. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-12-18."
     ],

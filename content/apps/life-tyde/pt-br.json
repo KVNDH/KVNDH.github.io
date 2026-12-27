@@ -220,7 +220,7 @@
  ],
  "privacy": {
   "title": "Política de Privacidade do Life Tyde",
-  "effectiveDate": "2026-12-24",
+  "effectiveDate": "2026-12-28",
   "intro": [
    "kvndh (a seguir, o desenvolvedor) trata as informações pessoais de quem usa o app Life Tyde (a seguir, o app) conforme a Lei de Proteção de Informações Pessoais da Coreia. Esta política explica como."
   ],
@@ -228,14 +228,14 @@
    {
     "title": "Finalidade do tratamento",
     "paragraphs": [
-     "O app não tem cadastro nem login, e o desenvolvedor não trata informações pessoais de quem o usa. Não há, portanto, nenhuma finalidade a declarar."
+     "O app não tem cadastro nem login, e o desenvolvedor só trata informações pessoais para ler e responder os e-mails que os usuários enviam."
     ],
     "bullets": []
    },
    {
     "title": "Informações tratadas",
     "paragraphs": [
-     "O desenvolvedor não coleta informações pessoais. Os dados que o app usa são os de baixo, guardados no armazenamento do app no seu aparelho. Com a sincronização com iCloud ligada, seus registros também ficam na sua própria conta do iCloud. O desenvolvedor não recebe esses dados."
+     "O desenvolvedor não coleta informações pessoais por meio do app. Se você enviar um e-mail ao desenvolvedor, ele recebe o seu nome, o seu endereço de e-mail e o que você escrever no e-mail. Os dados que o app usa são os de baixo, guardados no armazenamento do app no seu aparelho. Com a sincronização com iCloud ligada, seus registros também ficam na sua própria conta do iCloud. O desenvolvedor não recebe esses dados."
     ],
     "bullets": [
      "Eventos (ano, mês, dia, título, nota, destaque, ajustes de data e lembrete), tags e nomes de linhas do tempo: usados para exibir sua linha do tempo",
@@ -252,7 +252,7 @@
    {
     "title": "Período de retenção",
     "paragraphs": [
-     "O desenvolvedor não guarda informações pessoais. No iPhone e no iPad, os dados no armazenamento do app somem quando você exclui o app. No Mac, eles podem permanecer depois que você exclui o app. Os registros sincronizados com o iCloud continuam na sua conta do iCloud, e apagar um registro no app o remove também das cópias sincronizadas. Cabe a você excluir as imagens da linha do tempo salvas em Fotos e os arquivos exportados."
+     "As únicas informações pessoais que o desenvolvedor guarda são os e-mails que os usuários enviam. Cada e-mail é apagado sem demora depois que o atendimento é concluído. No iPhone e no iPad, os dados no armazenamento do app somem quando você exclui o app. No Mac, eles podem permanecer depois que você exclui o app. Os registros sincronizados com o iCloud continuam na sua conta do iCloud, e apagar um registro no app o remove também das cópias sincronizadas. Cabe a você excluir as imagens da linha do tempo salvas em Fotos e os arquivos exportados."
     ],
     "bullets": []
    },
@@ -267,14 +267,15 @@
    {
     "title": "Tratamento por prestadores de serviço",
     "paragraphs": [
-     "O tratamento de informações pessoais não é terceirizado. A sincronização com iCloud roda no iCloud da Apple (CloudKit), e os dados sincronizados seguem a política de privacidade da Apple. A Apple processa o pagamento do Life Tyde Pro pela App Store. O desenvolvedor não recebe dados de pagamento nem informações da Conta Apple."
+     "O tratamento de informações pessoais não é terceirizado. A sincronização com iCloud roda no iCloud da Apple (CloudKit), e os dados sincronizados seguem a política de privacidade da Apple. A Apple processa o pagamento do Life Tyde Pro pela App Store. O desenvolvedor não recebe dados de pagamento nem informações da Conta Apple.",
+     "Um e-mail que você envia ao desenvolvedor chega à caixa de entrada dele no Naver pelo serviço de e-mail que você usa."
     ],
     "bullets": []
    },
    {
     "title": "Exclusão das informações",
     "paragraphs": [
-     "O desenvolvedor não guarda informações pessoais, então não há o que excluir. Os registros apagados ficam 7 dias na Lixeira e depois somem, ou você os remove na hora com Excluir permanentemente. No iPhone e no iPad, excluir o app leva junto todos os dados dele do aparelho. No Mac, os dados podem permanecer depois que você exclui o app, nas pastas Containers e Group Containers da pasta Biblioteca da sua pasta pessoal.",
+     "Os e-mails que os usuários enviam são apagados da caixa de entrada sem demora depois que o atendimento é concluído. Os registros apagados ficam 7 dias na Lixeira e depois somem, ou você os remove na hora com Excluir permanentemente. No iPhone e no iPad, excluir o app leva junto todos os dados dele do aparelho. No Mac, os dados podem permanecer depois que você exclui o app, nas pastas Containers e Group Containers da pasta Biblioteca da sua pasta pessoal.",
      "Você pode apagar as fotos de um registro uma a uma, e quando um registro é excluído permanentemente as fotos dele também são apagadas."
     ],
     "bullets": []
@@ -282,7 +283,7 @@
    {
     "title": "Seus direitos e como exercê-los",
     "paragraphs": [
-     "Como o desenvolvedor não guarda informações pessoais, não há o que acessar, corrigir ou excluir. Seus registros você vê, edita e apaga dentro do app, e pode exportá-los num arquivo CSV. Em caso de dúvida, escreva para o endereço abaixo."
+     "Se você enviou um e-mail ao desenvolvedor, pode pedir o acesso às informações pessoais desse e-mail, a correção ou a exclusão delas escrevendo para o endereço abaixo. Fora isso, o desenvolvedor não guarda informações pessoais suas. Seus registros você vê, edita e apaga dentro do app, e pode exportá-los num arquivo CSV. Em caso de dúvida, escreva para o mesmo endereço."
     ],
     "bullets": []
    },
@@ -327,10 +328,9 @@
     "bullets": [
      "Comitê de Mediação de Conflitos sobre Informações Pessoais: 1833-6972 na Coreia (www.kopico.go.kr)",
      "Centro de Denúncias de Violação de Informações Pessoais: 118 na Coreia (privacy.kisa.or.kr)",
-     "Procuradoria-Geral: 1301 na Coreia (www.spo.go.kr)",
      "Agência Nacional de Polícia: 182 na Coreia (ecrm.police.go.kr)",
      "União Europeia e EEE: a autoridade de proteção de dados do seu país (edpb.europa.eu)",
-     "Reino Unido: Information Commissioner's Office (ico.org.uk)",
+     "Reino Unido: Information Commission (ico.org.uk)",
      "Estados Unidos: Federal Trade Commission (reportfraud.ftc.gov)",
      "Outros países: a autoridade de proteção de dados ou de defesa do consumidor do lugar onde mora"
     ]
@@ -339,6 +339,7 @@
     "title": "Mudanças nesta política",
     "paragraphs": [
      "Se esta política mudar, esta página mostrará o que mudou e a nova data de vigência.",
+     "2026-12-28: Foi incluído como o desenvolvedor trata os e-mails que os usuários enviam. Ele já recebia esses e-mails, mas eles faltavam nesta política. Em “Vias de reclamação”, foi retirada a Procuradoria-Geral, que não existe mais, e a autoridade do Reino Unido agora aparece com o nome atual. Os dados que o app usa não mudaram. A data de vigência anterior era 2026-12-24.",
      "2026-12-24: Corrigimos “Período de retenção” e “Exclusão das informações”, que diziam que excluir o app remove todos os dados dele. Isso vale para o iPhone e o iPad, mas no Mac os dados podem permanecer. Em “Informações tratadas”, incluímos os widgets do Mac, que faltavam. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-12-23.",
      "2026-12-23: Em “Informações tratadas”, incluímos uma cópia do texto que você ainda não salvou, a situação da compra do Pro, o país ou região da App Store e o registro de pedidos de avaliação. A cópia do texto não salvo já era guardada no Mac e, no iPhone e no iPad, é guardada a partir da versão 1.5.3; o país ou região da App Store é guardado a partir da versão 1.5.2; os outros dois dados já eram guardados, mas faltavam nesta política. Em “Fornecimento a terceiros”, incluímos que o nome da linha do tempo fica visível para os aparelhos próximos enquanto a tela Trocar por perto está aberta e que também é enviada a informação de que um registro é ou não um evento agendado. Em “Medidas de segurança”, incluímos que o app também recebe as fotos que você arrasta para um registro no Mac e corrigimos a descrição de quando a permissão de notificações é pedida. O que o desenvolvedor coleta ou fornece a terceiros não mudou. A data de vigência anterior era 2026-11-29."
     ],
