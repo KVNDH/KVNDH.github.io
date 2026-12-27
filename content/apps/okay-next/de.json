@@ -83,7 +83,7 @@
     "shot": 5,
     "focus": "-80px",
     "alt": "Das große Widget auf dem Home-Bildschirm des iPhone. Es zeigt die Zeit bis zum Ende des laufenden Termins und bis zum nächsten Termin, darunter die heutigen Termine und die Tage der Woche.",
-    "caption": "Widget auf dem Home-Bildschirm",
+    "caption": "Widget",
     "focusW": "410px"
    }
   },
@@ -278,7 +278,7 @@
    {
     "title": "Aufbewahrungsdauer",
     "paragraphs": [
-     "An personenbezogenen Daten bewahrt der Entwickler nur die E-Mails auf, die Nutzerinnen und Nutzer ihm schicken. Jede E-Mail wird unverzüglich gelöscht, sobald die Anfrage abgeschlossen ist. Die auf dem Gerät gespeicherten Termine und Aufgaben werden bei jedem neuen Lesen des Kalenders durch die neu gelesenen ersetzt. Einstellungen bleiben, bis Sie sie wieder ändern. Der Wert, der einen übersprungenen Termin oder eine übersprungene Aufgabe kennzeichnet, bleibt auch nach der Endzeit, bis Sie das nächste Mal einen Termin oder eine Aufgabe überspringen oder ein Überspringen zurücknehmen. Das im großen Widget gewählte Datum und die Vermerke zur Aktualisierung der Widgets werden durch den nächsten Eintrag ersetzt. Namen von Kalendern und Listen sowie Accountnamen können auch dann bleiben, wenn Sie den Kalender oder Account löschen.",
+     "An personenbezogenen Daten bewahrt der Entwickler nur die E-Mails auf, die Nutzerinnen und Nutzer ihm schicken. Jede E-Mail wird unverzüglich gelöscht, sobald die Anfrage abgeschlossen ist. Die auf dem Gerät gespeicherten Termine und Aufgaben werden bei jedem neuen Lesen des Kalenders durch die neu gelesenen ersetzt. Einstellungen bleiben erhalten, bis Sie sie wieder ändern. Der Wert, der einen übersprungenen Termin oder eine übersprungene Aufgabe kennzeichnet, bleibt auch nach der Endzeit gespeichert, bis Sie das nächste Mal einen Termin oder eine Aufgabe überspringen oder ein Überspringen zurücknehmen. Das im großen Widget gewählte Datum und die Vermerke zur Aktualisierung der Widgets werden durch den nächsten Eintrag ersetzt. Namen von Kalendern und Listen sowie Accountnamen können auch dann gespeichert bleiben, wenn Sie den Kalender oder Account löschen.",
      "Diese Daten liegen im Schlüsselbund des Geräts und können deshalb auf dem Gerät bleiben, auch wenn Sie die App löschen. Wie Sie die gespeicherten Termine und Aufgaben löschen und was danach bleibt, steht in Abschnitt 6."
     ],
     "bullets": []

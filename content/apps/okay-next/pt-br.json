@@ -83,7 +83,7 @@
     "shot": 5,
     "focus": "-80px",
     "alt": "O widget grande na Tela de Início do iPhone. Mostra o tempo que falta para o evento atual terminar e para o próximo começar; abaixo estão os eventos de hoje e os dias da semana.",
-    "caption": "Widget da Tela de Início",
+    "caption": "Widget",
     "focusW": "410px"
    }
   },
@@ -278,7 +278,7 @@
    {
     "title": "Período de retenção",
     "paragraphs": [
-     "As únicas informações pessoais que o desenvolvedor guarda são os e-mails que os usuários enviam. Cada e-mail é apagado sem demora depois que o atendimento é concluído. Os eventos e as tarefas guardados no aparelho são substituídos pelos novos cada vez que o calendário é lido de novo. Os ajustes ficam até você mudá-los. O valor que distingue um evento ou uma tarefa que você pulou permanece mesmo depois do horário de fim, até a próxima vez que você pular outro evento ou outra tarefa ou desfizer a ação de pular. A data escolhida no widget grande e o registro de atualização dos widgets são substituídos pelo registro seguinte. Os nomes dos calendários e das listas e os nomes das contas podem permanecer mesmo depois de você apagar esse calendário ou essa conta.",
+     "As únicas informações pessoais que o desenvolvedor guarda são os e-mails que os usuários enviam. Cada e-mail é apagado sem demora depois que o atendimento é concluído. Os eventos e as tarefas guardados no aparelho são substituídos pelos novos cada vez que o calendário é lido de novo. Os ajustes são mantidos até você mudá-los. O valor que distingue um evento ou uma tarefa que você pulou permanece mesmo depois do horário de fim, até a próxima vez que você pular outro evento ou outra tarefa ou desfizer a ação de pular. A data escolhida no widget grande e o registro de atualização dos widgets são substituídos pelo registro seguinte. Os nomes dos calendários e das listas e os nomes das contas podem permanecer mesmo depois de você apagar esse calendário ou essa conta.",
      "Esses dados ficam nas Chaves do aparelho, por isso podem permanecer nele mesmo depois de apagar o app. A seção 6 explica como apagar os eventos e as tarefas guardados e o que fica depois."
     ],
     "bullets": []

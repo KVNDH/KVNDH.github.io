@@ -83,7 +83,7 @@
     "shot": 5,
     "focus": "-80px",
     "alt": "The large widget on the iPhone Home Screen. It shows the time until the current event ends and the time until the next one, with today's events and the dates of the week below.",
-    "caption": "Home Screen widget",
+    "caption": "Widget",
     "focusW": "410px"
    }
   },

@@ -51,7 +51,7 @@
    "layout": "feat",
    "title": "在 Apple Watch 上查看一週的行程",
    "body": [
-    "Apple Watch App 會顯示正在進行的行程、下一個行程和一週的行程。點一下行程就能看到地點和附註。使用永遠顯示時，可以隱藏行程標題。"
+    "Apple Watch App 會顯示正在進行的行程、下一個行程和一週的行程。點一下行程就能看到地點和附註。使用「永遠顯示」時，可以隱藏行程標題。"
    ],
    "bullets": [
     "查看一週的行程、地點與附註",
@@ -178,7 +178,7 @@
   {
    "q": "加入視訊會議和查看路線",
    "a": [
-    "行程裡有會議連結時，iPhone App 的行程頁面會出現「加入」按鈕。會議連結寫在行程的 URL、地點或附註裡都可以。待辦事項只會尋找寫在附註裡的會議連結。支援的服務包括 Zoom、Google Meet、Microsoft Teams、Webex、FaceTime、Slack、Whereby、Jitsi Meet、GoTo Meeting 和 Whale ON 等。",
+    "行程裡有會議連結時，iPhone App 的行程頁面會出現「加入」按鈕。會議連結寫在行程的 URL、地點或附註裡都可以。如果是待辦事項，App 只會尋找寫在附註裡的會議連結。支援的服務包括 Zoom、Google Meet、Microsoft Teams、Webex、FaceTime、Slack、Whereby、Jitsi Meet、GoTo Meeting 和 Whale ON 等。",
     "行程裡有地點時會出現「路線」按鈕，點一下就會打開 Apple 地圖。從開始前一小時起，App 的第一個畫面以及中型和大型小工具上也會出現按鈕。在小工具上，每個行程只會出現兩個按鈕中的一個，同時有會議連結和地點時，顯示「加入」。Apple Watch App 裡沒有這兩個按鈕。"
    ]
   },
