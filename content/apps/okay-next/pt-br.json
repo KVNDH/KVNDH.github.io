@@ -4,7 +4,7 @@
  "summary": "Veja no Apple Watch e nos widgets do iPhone quando o evento atual termina e quanto tempo falta para o próximo.",
  "hero": {
   "hook": "Veja no Apple Watch e nos widgets do iPhone quando o evento atual termina e quanto tempo falta para o próximo.",
-  "shotAlt": "Ícone do Okay Next"
+  "shotAlt": "Mostrador do Apple Watch com o tempo que falta para o evento atual terminar e para o próximo começar"
  },
  "sections": [
   {
@@ -12,7 +12,7 @@
    "title": "Veja o tempo que falta no mostrador do relógio",
    "body": [
     "Durante um evento, a complicação mostra quanto tempo falta para ele terminar. Ao lado aparecem o nome e o horário de início do próximo evento e o tempo que falta para ele começar. Quando não há nenhum evento em andamento, o tempo até o próximo aparece grande.",
-    "A complicação só funciona em mostradores com um espaço grande no centro, como o Modular."
+    "A complicação só funciona em mostradores com um espaço retangular largo, como o Modular."
    ],
    "bullets": [
     "Tempo que falta para o evento atual terminar",
@@ -20,38 +20,35 @@
     "Compatível com o Conjunto Inteligente"
    ],
    "visual": {
-    "type": "kit",
-    "label": "O que a complicação mostra. Durante um evento, o tempo até o fim e o próximo evento. Entre eventos, o tempo até o próximo. A partir de 10 minutos antes do início, destaque em vermelho",
-    "items": [
-     {
-      "name": "Durante um evento",
-      "desc": "Tempo até o fim e próximo evento"
-     },
-     {
-      "name": "Entre eventos",
-      "desc": "Tempo até o próximo evento"
-     },
-     {
-      "name": "10 minutos antes",
-      "desc": "Destaque em vermelho",
-      "on": true
-     }
-    ]
+    "type": "crop",
+    "shot": 2,
+    "focus": "20px",
+    "alt": "A complicação em um mostrador do Apple Watch. Mostra o nome e o horário de início do próximo evento e o tempo que falta para ele começar; abaixo estão o horário e o nome do evento seguinte.",
+    "caption": "Tela do Apple Watch",
+    "focusW": "304px"
    }
   },
   {
-   "layout": "card",
+   "layout": "feat",
    "title": "Eventos prestes a começar ganham destaque",
    "body": [
-    "A partir de 10 minutos antes de o próximo evento começar, o tempo restante fica vermelho. Em mostradores que usam uma só cor e na Tela Bloqueada do iPhone, ele aparece em uma cor que combina com essa tela em vez de vermelho. O destaque é só na tela: o app não envia notificações."
+    "A partir de 10 minutos antes de o próximo evento começar, o tempo restante fica vermelho. Em mostradores que usam uma só cor, na Tela Bloqueada do iPhone e em uma Tela de Início com a opção “Transparente” ou “Tingido”, ele aparece em uma cor que combina com essa tela em vez de vermelho. O destaque é só na tela: o app não envia notificações."
    ],
    "bullets": [
     "Em vermelho a partir de 10 minutos antes do início",
     "Compatível com mostradores de uma só cor"
-   ]
+   ],
+   "visual": {
+    "type": "crop",
+    "shot": 3,
+    "focus": "20px",
+    "alt": "A complicação quando um evento está prestes a começar. O tempo restante e a borda em volta do horário de início estão em vermelho.",
+    "caption": "Tela do Apple Watch",
+    "focusW": "304px"
+   }
   },
   {
-   "layout": "card",
+   "layout": "feat",
    "title": "Uma semana de eventos no Apple Watch",
    "body": [
     "O app do Apple Watch mostra o evento em andamento, o próximo e os eventos de uma semana. Toque em um evento para ver o local e as notas. Na Tela Sempre Ativada, você pode ocultar os títulos dos eventos."
@@ -59,7 +56,15 @@
    "bullets": [
     "Uma semana de eventos com locais e notas",
     "Opção de ocultar os títulos na Tela Sempre Ativada"
-   ]
+   ],
+   "visual": {
+    "type": "crop",
+    "shot": 4,
+    "focus": "20px",
+    "alt": "Tela do app do Apple Watch. No alto, dentro de um círculo, está o tempo que falta para o evento atual terminar; abaixo, o nome, o horário de início e o tempo restante do próximo. Na parte de baixo, uma linha marca em ordem os eventos de hoje.",
+    "caption": "Tela do Apple Watch",
+    "focusW": "304px"
+   }
   },
   {
    "layout": "feat",
@@ -74,23 +79,12 @@
     "Escolha entre aparência clara e escura"
    ],
    "visual": {
-    "type": "kit",
-    "label": "Tipos de widgets do iPhone. Tela de Início: pequeno, médio e grande. Tela Bloqueada: retangular, circular e uma linha acima do relógio. No iOS 27, um widget mais alto",
-    "items": [
-     {
-      "name": "Tela de Início",
-      "desc": "Pequeno, médio e grande",
-      "on": true
-     },
-     {
-      "name": "Tela Bloqueada",
-      "desc": "Retangular, circular e uma linha acima do relógio"
-     },
-     {
-      "name": "iOS 27",
-      "desc": "Um widget mais alto para a Tela de Início"
-     }
-    ]
+    "type": "crop",
+    "shot": 5,
+    "focus": "-80px",
+    "alt": "O widget grande na Tela de Início do iPhone. Mostra o tempo que falta para o evento atual terminar e para o próximo começar; abaixo estão os eventos de hoje e os dias da semana.",
+    "caption": "Widget da Tela de Início",
+    "focusW": "410px"
    }
   },
   {
@@ -106,23 +100,12 @@
     "Trajeto no Mapas da Apple até o local do compromisso"
    ],
    "visual": {
-    "type": "kit",
-    "label": "O que dá para fazer no app do iPhone. Ver o tempo livre, entrar em reuniões por vídeo e ver o trajeto no Mapas da Apple",
-    "items": [
-     {
-      "name": "Tempo livre",
-      "desc": "Mostrado entre os eventos",
-      "on": true
-     },
-     {
-      "name": "Entrar",
-      "desc": "Abre a reunião por vídeo do evento"
-     },
-     {
-      "name": "Trajeto",
-      "desc": "Abre o local do evento no Mapas da Apple"
-     }
-    ]
+    "type": "crop",
+    "shot": 6,
+    "focus": "-310px",
+    "alt": "Tela do app do iPhone. Mostra o tempo que falta para o próximo evento e os dias da semana; abaixo estão os eventos de hoje, com o tempo livre entre eles.",
+    "caption": "Tela do app, ampliada",
+    "focusW": "360px"
    }
   },
   {
@@ -162,14 +145,14 @@
   {
    "q": "Adicionar a complicação e os widgets",
    "a": [
-    "No Apple Watch, mantenha o mostrador pressionado, toque em Editar e deslize até Complicações. Toque no espaço largo do centro e escolha Okay Next.",
+    "No Apple Watch, mantenha o mostrador pressionado, toque em Editar e deslize até Complicações. Toque no espaço retangular largo e escolha Okay Next.",
     "No iPhone, mantenha pressionado um espaço vazio da Tela de Início ou a Tela Bloqueada para adicionar um widget. O passo a passo está nos ajustes do app do iPhone, em “Adicionar à Tela de Início”, “Adicionar à Tela Bloqueada” e “Adicionar ao mostrador”."
    ]
   },
   {
    "q": "Mostradores em que a complicação funciona",
    "a": [
-    "A complicação só funciona em mostradores com um espaço grande no centro, como o Modular. Se você usa outro mostrador, pode adicionar o widget do Okay Next ao Conjunto Inteligente para ver o mesmo conteúdo."
+    "A complicação só funciona em mostradores com um espaço retangular largo, como o Modular e o Modular Compacto. Se você usa outro mostrador, pode adicionar o widget do Okay Next ao Conjunto Inteligente para ver o mesmo conteúdo."
    ]
   },
   {
@@ -189,14 +172,14 @@
   {
    "q": "Ver os eventos do Google Agenda",
    "a": [
-    "Se você conectar a sua conta do Google ao app Calendário do iPhone, também vai ver os eventos do Google Agenda. Todo evento dos próximos 7 dias que está no app Calendário aparece no Okay Next sem nenhuma configuração a mais."
+    "Se você conectar a sua conta do Google ao app Calendário do iPhone, também vai ver os eventos do Google Agenda. Todo evento dos próximos 7 dias que você vê no app Calendário aparece no Okay Next sem nenhuma configuração a mais. Convites recusados e eventos cancelados não aparecem."
    ]
   },
   {
    "q": "Entrar em reuniões por vídeo e ver o trajeto",
    "a": [
     "Se um evento tem um link de reunião, “Entrar” aparece na tela do evento no app do iPhone. O link pode estar na URL, no local ou nas notas do evento. Nas tarefas, só são procurados links de reunião escritos nas notas. Entre os serviços compatíveis estão Zoom, Google Meet, Microsoft Teams, Webex, FaceTime, Slack, Whereby, Jitsi Meet, GoTo Meeting e Whale ON.",
-    "Se um evento tem um local, aparece “Trajeto”, e tocar nele abre o Mapas da Apple. A partir de uma hora antes do início, um botão também aparece na primeira tela do app e nos widgets médio e grande. Nos widgets aparece só um dos dois botões; se o evento tem link de reunião e local, é “Entrar”. O app do Apple Watch não tem esses dois botões."
+    "Se um evento tem um local, aparece “Trajeto”, e tocar nele abre o Mapas da Apple. A partir de uma hora antes do início, um botão também aparece na primeira tela do app e nos widgets médio e grande. Nos widgets aparece só um dos dois botões para cada evento; se o evento tem link de reunião e local, é “Entrar”. O app do Apple Watch não tem esses dois botões."
    ]
   },
   {
@@ -208,7 +191,7 @@
   {
    "q": "Quando um evento alterado demora a aparecer no mostrador",
    "a": [
-    "O watchOS limita quantas vezes uma complicação pode ser atualizada. Por isso o Okay Next lê o calendário de novo a cada 15 minutos durante o dia, a cada 30 minutos no começo da manhã e no fim da noite e a cada 60 minutos de madrugada. Dependendo do sistema, pode demorar mais. Se a mudança já aparece no app Calendário do Apple Watch, a atualização é imediata ao abrir o Okay Next."
+    "O watchOS limita quantas vezes uma complicação pode ser atualizada. Por isso o Okay Next lê o calendário de novo a cada 15 minutos durante o dia, a cada 30 minutos no começo da manhã e no fim da noite e a cada 60 minutos de madrugada. Dependendo do estado do sistema, pode demorar mais. Se a mudança já aparece no app Calendário do Apple Watch, a atualização é imediata ao abrir o Okay Next."
    ]
   },
   {
@@ -264,7 +247,7 @@
  "privacy": {
   "title": "Política de Privacidade do Okay Next",
   "effectiveDate": "2026-12-28",
-  "summary": "O Okay Next não coleta informações pessoais. Não há conta nem login, e calendários e lembretes são apenas lidos, não alterados. O pagamento do app é feito pela Apple.",
+  "summary": "O Okay Next não coleta informações pessoais. Não há conta nem login, e calendários e lembretes são apenas lidos, não alterados. O pagamento do app é processado pela Apple.",
   "intro": [
    "kvndh (a seguir, o desenvolvedor) trata as informações pessoais de quem usa o app Okay Next (a seguir, o app) conforme a Lei de Proteção de Informações Pessoais da Coreia, como exposto abaixo."
   ],
@@ -272,22 +255,22 @@
    {
     "title": "Finalidade do tratamento",
     "paragraphs": [
-     "O app não tem cadastro nem login, e o desenvolvedor não trata informações pessoais de quem o usa. O app usa os seus calendários e lembretes para mostrar os eventos e o tempo restante, e isso acontece no seu aparelho."
+     "O app não tem cadastro nem login, e o desenvolvedor só trata informações pessoais para ler e responder os e-mails que os usuários enviam. O app usa os seus calendários e lembretes para mostrar os eventos e o tempo restante, e isso acontece no seu aparelho."
     ],
     "bullets": []
    },
    {
     "title": "Informações tratadas",
     "paragraphs": [
-     "O desenvolvedor não coleta informações pessoais. O app trabalha com os dados abaixo, e o desenvolvedor não recebe nenhum deles.",
+     "O desenvolvedor não coleta informações pessoais por meio do app. Se você enviar um e-mail ao desenvolvedor, ele recebe o seu nome, o seu endereço de e-mail e o que você escrever no e-mail. O app trabalha com os dados abaixo, e o desenvolvedor não recebe nenhum deles.",
      "O app pede separadamente o acesso total aos calendários e o acesso aos lembretes. O iOS e o watchOS não têm uma permissão separada só para ler os calendários, por isso o app pede o acesso total, mas ele apenas lê os calendários e os lembretes e não os altera. Para que o tempo restante fique correto, os widgets, a complicação e o app em segundo plano leem os calendários e os lembretes também quando o app não está aberto. Se você desativar o acesso tanto aos calendários quanto aos lembretes, eles deixam de ser lidos. No Apple Watch, porém, a complicação pode continuar mostrando os últimos eventos e tarefas lidos até você abrir o app de novo ou ele ser executado em segundo plano.",
      "Quando a lei exige a verificação da idade, o app do iPhone verifica, ao ser aberto, apenas a faixa etária, com um recurso oferecido pela Apple, e o resultado não é guardado nem fornecido a ninguém."
     ],
     "bullets": [
-     "Eventos do calendário e tarefas dos Lembretes (título, horário de início e de fim, se é de dia inteiro, se é uma tarefa, se tem link de reunião e local, e identificadores do evento e do calendário dele): usados para mostrar os eventos e o tempo restante no app, nos widgets e na complicação. Só são guardados os eventos dos próximos dez dias, contando hoje, e as tarefas desses dias que têm horário marcado. Os de calendários e listas desativados nos ajustes do app também são guardados, mas não são mostrados",
+     "Eventos do calendário e tarefas dos Lembretes (título, horário de início e de fim, se é de dia inteiro, se é uma tarefa, se tem link de reunião e local, e identificadores do evento ou da tarefa e do calendário ou da lista): usados para mostrar os eventos e o tempo restante no app, nos widgets e na complicação. Só são guardados os eventos dos próximos dez dias, contando hoje, e as tarefas desses dias que têm horário marcado. Os de calendários e listas desativados nos ajustes do app também são guardados, mas não são mostrados",
      "Local, notas e endereços web dos eventos e das tarefas, e coordenadas do local dos eventos: usados para verificar se há link de reunião e local, para mostrá-los na tela do evento e ao tocar em “Entrar” ou “Trajeto”. O conteúdo não é guardado",
      "A sua resposta a convites, se um evento foi cancelado e se uma tarefa foi concluída: usados para deixar de fora convites recusados, eventos cancelados e tarefas concluídas. Não são guardados",
-     "Identificadores e nomes dos calendários e das listas de lembretes, nomes das contas e se cada calendário ou lista é exibido: usados para mostrar só os calendários e as listas que você escolhe. Se uma conta tiver um endereço de e-mail como nome, esse endereço também é incluído",
+     "Identificadores e nomes dos calendários e das listas de lembretes, nomes das contas e se cada calendário ou lista é exibido: usados para mostrar só os calendários e as listas que você escolhe. Se o nome de um calendário ou de uma conta for um endereço de e-mail, esse endereço também é incluído",
      "Ajustes do app (se os títulos dos eventos são mostrados, o formato da hora e a aparência no iPhone), quando cada ajuste foi alterado e quando foi enviado ao outro aparelho e, de cada evento ou tarefa que você pulou, um valor que permite distingui-lo e o horário de fim: usados para aplicar os seus ajustes no app e nos widgets e manter os mesmos ajustes nos dois aparelhos",
      "A data escolhida no widget grande, quando o calendário foi lido pela última vez e se o acesso está permitido, e o registro de atualização dos widgets (horário, se os eventos mudaram depois, versão do app, fuso horário e formato da data): usados para definir o que os widgets mostram e quando são atualizados. O conteúdo dos eventos não é incluído"
     ]
@@ -295,8 +278,8 @@
    {
     "title": "Período de retenção",
     "paragraphs": [
-     "O desenvolvedor não guarda informações pessoais. Os eventos e as tarefas guardados no aparelho são substituídos pelos novos cada vez que o calendário é lido de novo. Os ajustes ficam até você mudá-los. O valor que distingue um evento ou uma tarefa que você pulou permanece mesmo depois do horário de fim, até a próxima vez que você pular outro evento ou outra tarefa ou desfizer a ação de pular. A data escolhida no widget grande e o registro de atualização dos widgets são substituídos pelo registro seguinte. Os nomes dos calendários e das listas e os nomes das contas podem permanecer mesmo depois de você apagar esse calendário ou essa conta.",
-     "Esses dados ficam nas Chaves do aparelho, por isso podem permanecer nele mesmo depois de apagar o app. A seção 6 explica como apagá-los."
+     "As únicas informações pessoais que o desenvolvedor guarda são os e-mails que os usuários enviam. Cada e-mail é apagado sem demora depois que o atendimento é concluído. Os eventos e as tarefas guardados no aparelho são substituídos pelos novos cada vez que o calendário é lido de novo. Os ajustes ficam até você mudá-los. O valor que distingue um evento ou uma tarefa que você pulou permanece mesmo depois do horário de fim, até a próxima vez que você pular outro evento ou outra tarefa ou desfizer a ação de pular. A data escolhida no widget grande e o registro de atualização dos widgets são substituídos pelo registro seguinte. Os nomes dos calendários e das listas e os nomes das contas podem permanecer mesmo depois de você apagar esse calendário ou essa conta.",
+     "Esses dados ficam nas Chaves do aparelho, por isso podem permanecer nele mesmo depois de apagar o app. A seção 6 explica como apagar os eventos e as tarefas guardados e o que fica depois."
     ],
     "bullets": []
    },
@@ -310,15 +293,16 @@
    {
     "title": "Tratamento por prestadores de serviço",
     "paragraphs": [
-     "Nenhum tratamento de informações pessoais é terceirizado. O app é pago e comprado uma única vez, sem compras dentro do app, assinaturas ou anúncios. O pagamento é feito pela Apple na App Store e os dados de pagamento seguem a política de privacidade da Apple. O desenvolvedor não recebe dados do meio de pagamento nem da Conta Apple.",
-     "Quando você toca em “Entrar”, “Trajeto”, “Calendário” ou em um endereço web de um evento, o app ou site correspondente abre. Ao tocar em “Trajeto”, o local do evento ou as coordenadas dele são passados ao Mapas da Apple como destino, e o app não verifica a sua localização. As informações tratadas pelo app ou site aberto seguem a política de privacidade desse serviço."
+     "Nenhum tratamento de informações pessoais é terceirizado. O app é pago e comprado uma única vez, sem compras dentro do app, assinaturas ou anúncios. O pagamento é processado pela Apple na App Store e os dados de pagamento seguem a política de privacidade da Apple. O desenvolvedor não recebe dados do meio de pagamento nem da Conta Apple.",
+     "Quando você toca em “Entrar”, “Trajeto”, “Calendário” ou em um endereço web de um evento, o app ou site correspondente abre. Ao tocar em “Trajeto”, o local do evento ou as coordenadas dele são passados ao Mapas da Apple como destino, e o app não verifica a sua localização. As informações tratadas pelo app ou site aberto seguem a política de privacidade desse serviço.",
+     "Um e-mail que você envia ao desenvolvedor chega à caixa de entrada dele no Naver pelo serviço de e-mail que você usa."
     ],
     "bullets": []
    },
    {
     "title": "Exclusão das informações",
     "paragraphs": [
-     "O desenvolvedor não guarda informações pessoais, então não há o que destruir. Você mesmo pode apagar, como indicado abaixo, os eventos e as tarefas que o app guardou no aparelho, e os originais no Calendário e nos Lembretes continuam como estão. Faça isso antes de apagar o app."
+     "Os e-mails que os usuários enviam são apagados da caixa de entrada sem demora depois que o atendimento é concluído. Você mesmo pode apagar, como indicado abaixo, os eventos e as tarefas que o app guardou no aparelho, e os originais no Calendário e nos Lembretes continuam como estão. Faça isso antes de apagar o app."
     ],
     "bullets": [
      "Apagar todos os eventos e tarefas guardados e parar a leitura: nos ajustes desse aparelho, desative o acesso tanto aos calendários quanto aos lembretes e abra o Okay Next uma vez",
@@ -326,21 +310,21 @@
      "Se você desativar só o acesso aos lembretes e abrir o app: só as tarefas guardadas são apagadas",
      "Onde desativar o acesso: no iPhone, Ajustes > Apps > Okay Next; no Apple Watch, Calendários e Lembretes em Ajustes > Privacidade e Segurança",
      "É preciso fazer isso separadamente no iPhone e no Apple Watch",
-     "O que fica depois: os ajustes do app e quando cada um foi alterado, os últimos ajustes trocados entre os dois aparelhos, os identificadores e nomes dos calendários e das listas, os nomes das contas, os valores que distinguem os eventos e as tarefas que você pulou, os horários de fim, a data escolhida no widget grande, quando o calendário foi lido pela última vez e se o acesso está permitido, e o registro de atualização dos widgets. O app não tem um recurso para apagar esses dados"
+     "O que fica depois: os ajustes do app e quando cada um foi alterado, os últimos ajustes trocados entre os dois aparelhos, os identificadores e nomes dos calendários e das listas, os nomes das contas, os valores que distinguem os eventos e as tarefas que você pulou, os horários de fim deles, a data escolhida no widget grande, quando o calendário foi lido pela última vez e se o acesso está permitido, e o registro de atualização dos widgets. O app não tem um recurso para apagar esses dados"
     ]
    },
    {
     "title": "Direitos dos usuários e de representantes legais",
     "paragraphs": [
-     "Como o desenvolvedor não guarda informações pessoais suas, não há o que acessar, corrigir ou excluir. Você pode desativar o acesso aos calendários e aos lembretes quando quiser nos ajustes do aparelho. Em caso de dúvida, escreva para o endereço abaixo."
+     "Se você enviou um e-mail ao desenvolvedor, pode pedir o acesso às informações pessoais desse e-mail, a correção ou a exclusão delas escrevendo para o endereço abaixo. Fora isso, o desenvolvedor não guarda informações pessoais suas. Você pode desativar o acesso aos calendários e aos lembretes quando quiser nos ajustes do aparelho. Em caso de dúvida, escreva para o mesmo endereço."
     ],
     "bullets": []
    },
    {
     "title": "Medidas de segurança",
     "paragraphs": [
-     "O que o app guarda fica nas Chaves do aparelho e é lido pelo app e pelos widgets. Outros apps não conseguem ler esses dados. Eles não são sincronizados pelas Chaves do iCloud nem passam para outros aparelhos. O iOS e o watchOS também guardam duas coisas no aparelho: as telas dos widgets e da complicação preparadas para um dia e os últimos ajustes trocados entre os dois aparelhos. Essas telas contêm títulos e horários dos eventos e são substituídas quando atualizadas. O desenvolvedor não tem servidor.",
-     "Entre o iPhone e o Apple Watch passam só ajustes. São os nomes dos calendários e das listas de lembretes que você ativou ou desativou, os nomes das contas deles, se os títulos dos eventos são mostrados, o formato da hora, os valores que distinguem os eventos e as tarefas que você pulou, os horários de fim, quando cada ajuste foi alterado e quando foi enviado. O valor que distingue um evento ou uma tarefa é o título e o horário convertidos em uma forma ilegível (um hash). Eventos e tarefas não são enviados: cada aparelho lê os calendários e os lembretes que estão nele."
+     "O que o app guarda fica nas Chaves do aparelho e é lido pelo app e pelos widgets. Outros apps não conseguem ler esses dados. O que está nas Chaves não é sincronizado pelas Chaves do iCloud e, mesmo que seja incluído em um backup do aparelho, não pode ser usado em outro aparelho. O iOS e o watchOS também guardam duas coisas no aparelho: as telas dos widgets e da complicação preparadas para um dia e os últimos ajustes trocados entre os dois aparelhos. Essas telas contêm títulos e horários dos eventos e são substituídas quando atualizadas. Os ajustes trocados incluem os nomes dos calendários e das listas e os nomes das contas, e podem fazer parte dos backups que você ativou no aparelho. O desenvolvedor não tem servidor.",
+     "Entre o iPhone e o Apple Watch passam só ajustes. São os nomes dos calendários e das listas de lembretes que você ativou ou desativou, os nomes das contas deles, se os títulos dos eventos são mostrados, o formato da hora, os valores que distinguem os eventos e as tarefas que você pulou, os horários de fim deles, quando cada ajuste foi alterado e quando foi enviado. O valor que distingue um evento ou uma tarefa é o título e o horário convertidos em uma forma ilegível (um hash). Eventos e tarefas não são enviados: cada aparelho lê os calendários e os lembretes que estão nele."
     ],
     "bullets": []
    },
@@ -376,10 +360,9 @@
     "bullets": [
      "Comitê de Mediação de Conflitos sobre Informações Pessoais: 1833-6972 na Coreia (www.kopico.go.kr)",
      "Centro de Denúncias de Violação de Informações Pessoais: 118 na Coreia (privacy.kisa.or.kr)",
-     "Procuradoria-Geral: 1301 na Coreia (www.spo.go.kr)",
      "Agência Nacional de Polícia: 182 na Coreia (ecrm.police.go.kr)",
      "União Europeia e EEE: a autoridade de proteção de dados do seu país (edpb.europa.eu)",
-     "Reino Unido: Information Commissioner's Office (ico.org.uk)",
+     "Reino Unido: Information Commission (ico.org.uk)",
      "Estados Unidos: Federal Trade Commission (reportfraud.ftc.gov)",
      "Outros países: a autoridade de proteção de dados ou de defesa do consumidor do lugar onde mora"
     ]

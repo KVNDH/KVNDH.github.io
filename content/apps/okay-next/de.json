@@ -4,7 +4,7 @@
  "summary": "Auf Ihrer Apple Watch und in den iPhone-Widgets sehen Sie, wann Ihr aktueller Termin endet und wie viel Zeit Ihnen bis zum nächsten bleibt.",
  "hero": {
   "hook": "Auf Ihrer Apple Watch und in den iPhone-Widgets sehen Sie, wann Ihr aktueller Termin endet und wie viel Zeit Ihnen bis zum nächsten bleibt.",
-  "shotAlt": "Symbol von Okay Next"
+  "shotAlt": "Zifferblatt der Apple Watch mit der Zeit bis zum Ende des laufenden Termins und der Zeit bis zum nächsten Termin"
  },
  "sections": [
   {
@@ -12,7 +12,7 @@
    "title": "Die verbleibende Zeit auf dem Zifferblatt sehen",
    "body": [
     "Während eines Termins zeigt die Komplikation, wie viel Zeit bis zum Ende bleibt. Daneben stehen Name und Beginn des nächsten Termins und die Zeit bis dahin. Läuft gerade kein Termin, erscheint die Zeit bis zum nächsten Termin groß.",
-    "Die Komplikation funktioniert nur auf Zifferblättern mit einem breiten Feld in der Mitte, zum Beispiel „Modular“."
+    "Die Komplikation funktioniert nur auf Zifferblättern mit einem breiten rechteckigen Feld, zum Beispiel „Modular“."
    ],
    "bullets": [
     "Verbleibende Zeit bis zum Ende des aktuellen Termins",
@@ -20,38 +20,35 @@
     "Unterstützung für den Smart-Stapel"
    ],
    "visual": {
-    "type": "kit",
-    "label": "Was die Komplikation zeigt. Während eines Termins die Zeit bis zum Ende und den nächsten Termin. Zwischen Terminen die Zeit bis zum nächsten Termin. Ab 10 Minuten vor Beginn in Rot hervorgehoben",
-    "items": [
-     {
-      "name": "Während eines Termins",
-      "desc": "Zeit bis zum Ende und nächster Termin"
-     },
-     {
-      "name": "Zwischen Terminen",
-      "desc": "Zeit bis zum nächsten Termin"
-     },
-     {
-      "name": "10 Minuten vorher",
-      "desc": "In Rot hervorgehoben",
-      "on": true
-     }
-    ]
+    "type": "crop",
+    "shot": 2,
+    "focus": "20px",
+    "alt": "Die Komplikation auf einem Zifferblatt der Apple Watch. Zu sehen sind Name und Beginn des nächsten Termins und die Zeit bis dahin, darunter Uhrzeit und Name des darauffolgenden Termins.",
+    "caption": "Apple Watch-Ansicht",
+    "focusW": "304px"
    }
   },
   {
-   "layout": "card",
+   "layout": "feat",
    "title": "Termine, die gleich beginnen, sind hervorgehoben",
    "body": [
-    "Ab 10 Minuten vor Beginn des nächsten Termins wird die verbleibende Zeit rot. Auf Zifferblättern mit nur einer Farbe und auf dem Sperrbildschirm des iPhone erscheint sie statt in Rot in einer Farbe, die zur jeweiligen Anzeige passt. Hervorgehoben wird nur auf dem Bildschirm, Mitteilungen sendet die App nicht."
+    "Ab 10 Minuten vor Beginn des nächsten Termins wird die verbleibende Zeit rot. Auf Zifferblättern mit nur einer Farbe, auf dem Sperrbildschirm des iPhone und auf einem Home-Bildschirm mit der Einstellung „Transparent“ oder „Eingefärbt“ erscheint sie statt in Rot in einer Farbe, die zur jeweiligen Anzeige passt. Hervorgehoben wird nur auf dem Bildschirm, Mitteilungen sendet die App nicht."
    ],
    "bullets": [
     "Rot ab 10 Minuten vor Beginn",
     "Unterstützung für Zifferblätter mit nur einer Farbe"
-   ]
+   ],
+   "visual": {
+    "type": "crop",
+    "shot": 3,
+    "focus": "20px",
+    "alt": "Die Komplikation kurz vor Beginn eines Termins. Die verbleibende Zeit und der Rahmen um die Startzeit sind rot.",
+    "caption": "Apple Watch-Ansicht",
+    "focusW": "304px"
+   }
   },
   {
-   "layout": "card",
+   "layout": "feat",
    "title": "Eine Woche Termine auf der Apple Watch",
    "body": [
     "Die Apple Watch-App zeigt den laufenden Termin, den nächsten Termin und die Termine einer Woche. Tippen Sie auf einen Termin, sehen Sie Ort und Notizen. Bei „Immer eingeschaltet“ lassen sich die Termintitel ausblenden."
@@ -59,7 +56,15 @@
    "bullets": [
     "Wochenübersicht mit Orten und Notizen",
     "Ausblendbare Termintitel bei „Immer eingeschaltet“"
-   ]
+   ],
+   "visual": {
+    "type": "crop",
+    "shot": 4,
+    "focus": "20px",
+    "alt": "Ansicht der Apple Watch-App. Oben steht in einem Kreis die Zeit bis zum Ende des laufenden Termins, darunter Name und Beginn des nächsten Termins und die Zeit bis dahin. Ganz unten zeigt eine Linie die heutigen Termine der Reihe nach.",
+    "caption": "Apple Watch-Ansicht",
+    "focusW": "304px"
+   }
   },
   {
    "layout": "feat",
@@ -74,23 +79,12 @@
     "Auswahl zwischen Hell und Dunkel"
    ],
    "visual": {
-    "type": "kit",
-    "label": "Arten der iPhone-Widgets. Home-Bildschirm: Klein, Mittel, Groß. Sperrbildschirm: rechteckig, rund, eine Zeile über der Uhr. Unter iOS 27 ein noch höheres Widget",
-    "items": [
-     {
-      "name": "Home-Bildschirm",
-      "desc": "Klein, Mittel, Groß",
-      "on": true
-     },
-     {
-      "name": "Sperrbildschirm",
-      "desc": "Rechteckig, rund, eine Zeile über der Uhr"
-     },
-     {
-      "name": "iOS 27",
-      "desc": "Ein noch höheres Widget für den Home-Bildschirm"
-     }
-    ]
+    "type": "crop",
+    "shot": 5,
+    "focus": "-80px",
+    "alt": "Das große Widget auf dem Home-Bildschirm des iPhone. Es zeigt die Zeit bis zum Ende des laufenden Termins und bis zum nächsten Termin, darunter die heutigen Termine und die Tage der Woche.",
+    "caption": "Widget auf dem Home-Bildschirm",
+    "focusW": "410px"
    }
   },
   {
@@ -106,23 +100,12 @@
     "Route zum Treffpunkt in Apple Karten"
    ],
    "visual": {
-    "type": "kit",
-    "label": "Was Sie in der iPhone-App tun können. Freie Zeit sehen, Videomeetings beitreten, Route in Apple Karten öffnen",
-    "items": [
-     {
-      "name": "Freie Zeit",
-      "desc": "Zwischen den Terminen angezeigt",
-      "on": true
-     },
-     {
-      "name": "Beitreten",
-      "desc": "Öffnet das Videomeeting aus dem Termin"
-     },
-     {
-      "name": "Route",
-      "desc": "Öffnet den Ort des Termins in Apple Karten"
-     }
-    ]
+    "type": "crop",
+    "shot": 6,
+    "focus": "-310px",
+    "alt": "Ansicht der iPhone-App. Zu sehen sind die Zeit bis zum nächsten Termin und die Tage der Woche, darunter die heutigen Termine und die freie Zeit dazwischen.",
+    "caption": "App-Ansicht, vergrößert",
+    "focusW": "360px"
    }
   },
   {
@@ -130,7 +113,7 @@
    "title": "Kalender und Erinnerungen werden automatisch geladen",
    "body": [
     "Ihre Termine kommen automatisch aus der Kalender-App von Apple, Aufgaben mit Uhrzeit aus der App „Erinnerungen“. Ist in der Kalender-App auch Ihr Google Kalender eingerichtet, erscheinen dessen Termine ebenfalls.",
-    "Kalender und Erinnerungen werden nur gelesen, nicht geändert. Welche Kalender und Erinnerungslisten erscheinen, wählen Sie in den Einstellungen, und die Auswahl gilt für iPhone und Apple Watch."
+    "Kalender und Erinnerungen werden nur gelesen, nicht geändert. Welche Kalender und Erinnerungslisten erscheinen, wählen Sie in den Einstellungen der App, und die Auswahl gilt für iPhone und Apple Watch."
    ],
    "bullets": [
     "Auswahl der angezeigten Kalender und Erinnerungslisten",
@@ -162,14 +145,14 @@
   {
    "q": "Komplikation und Widgets hinzufügen",
    "a": [
-    "Legen Sie auf der Apple Watch den Finger auf das Zifferblatt, tippen Sie auf „Bearbeiten“ und streichen Sie zu „Komplikationen“. Tippen Sie auf das breite Feld in der Mitte und wählen Sie Okay Next.",
+    "Legen Sie auf der Apple Watch den Finger auf das Zifferblatt, tippen Sie auf „Bearbeiten“ und streichen Sie zu „Komplikationen“. Tippen Sie auf das breite rechteckige Feld und wählen Sie Okay Next.",
     "Auf dem iPhone legen Sie den Finger auf eine freie Stelle des Home-Bildschirms oder auf den Sperrbildschirm, um ein Widget hinzuzufügen. Die einzelnen Schritte stehen in den Einstellungen der iPhone-App unter „Zum Home-Bildschirm hinzufügen“, „Zum Sperrbildschirm hinzufügen“ und „Zum Zifferblatt hinzufügen“."
    ]
   },
   {
    "q": "Zifferblätter, auf denen die Komplikation funktioniert",
    "a": [
-    "Die Komplikation funktioniert nur auf Zifferblättern mit einem breiten Feld in der Mitte, zum Beispiel „Modular“. Wenn Sie ein anderes Zifferblatt nutzen, können Sie das Widget von Okay Next zum Smart-Stapel hinzufügen und sehen dort denselben Inhalt."
+    "Die Komplikation funktioniert nur auf Zifferblättern mit einem breiten rechteckigen Feld, zum Beispiel „Modular“ und „Modular Kompakt“. Wenn Sie ein anderes Zifferblatt nutzen, können Sie das Widget von Okay Next zum Smart-Stapel hinzufügen und sehen dort denselben Inhalt."
    ]
   },
   {
@@ -189,14 +172,14 @@
   {
    "q": "Termine aus Google Kalender sehen",
    "a": [
-    "Wenn Sie Ihren Google-Account auf dem iPhone in der Kalender-App von Apple einrichten, sehen Sie auch die Termine aus Google Kalender. Jeder Termin der nächsten 7 Tage, der in der Kalender-App zu sehen ist, erscheint ohne weitere Einrichtung in Okay Next."
+    "Wenn Sie Ihren Google-Account auf dem iPhone in der Kalender-App von Apple einrichten, sehen Sie auch die Termine aus Google Kalender. Jeder Termin der nächsten 7 Tage, der in der Kalender-App zu sehen ist, erscheint ohne weitere Einrichtung in Okay Next. Abgelehnte Einladungen und abgesagte Termine werden nicht angezeigt."
    ]
   },
   {
    "q": "Videomeetings beitreten und Route anzeigen",
    "a": [
     "Enthält ein Termin einen Meeting-Link, erscheint in der iPhone-App in der Ansicht des Termins die Taste „Beitreten“. Der Link kann in der URL, im Ort oder in den Notizen des Termins stehen. Bei Aufgaben werden nur Meeting-Links in den Notizen gefunden. Unterstützt werden unter anderem Zoom, Google Meet, Microsoft Teams, Webex, FaceTime, Slack, Whereby, Jitsi Meet, GoTo Meeting und Whale ON.",
-    "Hat ein Termin einen Ort, erscheint „Route“, und ein Tippen darauf öffnet Apple Karten. Ab einer Stunde vor Beginn erscheint eine Taste auch in der ersten Ansicht der App und im mittleren und großen Widget. Die Widgets zeigen nur eine der beiden Tasten; hat ein Termin sowohl einen Meeting-Link als auch einen Ort, ist es „Beitreten“. In der Apple Watch-App gibt es diese beiden Tasten nicht."
+    "Hat ein Termin einen Ort, erscheint „Route“, und ein Tippen darauf öffnet Apple Karten. Ab einer Stunde vor Beginn erscheint eine Taste auch in der ersten Ansicht der App und im mittleren und großen Widget. Die Widgets zeigen für jeden Termin nur eine der beiden Tasten; hat ein Termin sowohl einen Meeting-Link als auch einen Ort, ist es „Beitreten“. In der Apple Watch-App gibt es diese beiden Tasten nicht."
    ]
   },
   {
@@ -208,7 +191,7 @@
   {
    "q": "Wenn ein geänderter Termin spät auf dem Zifferblatt erscheint",
    "a": [
-    "watchOS begrenzt, wie oft eine Komplikation aktualisiert werden kann. Okay Next liest den Kalender deshalb tagsüber alle 15 Minuten, frühmorgens und spätabends alle 30 Minuten und nachts alle 60 Minuten neu. Je nach System kann es auch länger dauern. Ist der geänderte Termin in der Kalender-App der Apple Watch zu sehen, wird die Anzeige beim Öffnen von Okay Next sofort aktualisiert."
+    "watchOS begrenzt, wie oft eine Komplikation aktualisiert werden kann. Okay Next liest den Kalender deshalb tagsüber alle 15 Minuten, frühmorgens und spätabends alle 30 Minuten und nachts alle 60 Minuten neu. Je nach Zustand des Systems kann es auch länger dauern. Ist der geänderte Termin in der Kalender-App der Apple Watch zu sehen, wird die Anzeige beim Öffnen von Okay Next sofort aktualisiert."
    ]
   },
   {
@@ -272,22 +255,22 @@
    {
     "title": "Zweck der Verarbeitung",
     "paragraphs": [
-     "Die App hat weder Registrierung noch Anmeldung, und der Entwickler verarbeitet keine personenbezogenen Daten der Nutzerinnen und Nutzer. Die App nutzt Ihre Kalender und Erinnerungen, um Termine und verbleibende Zeit anzuzeigen; das geschieht auf Ihrem Gerät."
+     "Die App hat weder Registrierung noch Anmeldung, und der Entwickler verarbeitet personenbezogene Daten nur, um die E-Mails zu lesen und zu beantworten, die Nutzerinnen und Nutzer ihm schicken. Die App nutzt Ihre Kalender und Erinnerungen, um Termine und verbleibende Zeit anzuzeigen; das geschieht auf Ihrem Gerät."
     ],
     "bullets": []
    },
    {
     "title": "Verarbeitete Daten",
     "paragraphs": [
-     "Der Entwickler erhebt keine personenbezogenen Daten. Die App arbeitet mit den unten genannten Daten, und der Entwickler erhält nichts davon.",
+     "Über die App erhebt der Entwickler keine personenbezogenen Daten. Wenn Sie dem Entwickler eine E-Mail schreiben, erhält er Ihren Namen, Ihre E-Mail-Adresse und das, was Sie in der E-Mail schreiben. Die App arbeitet mit den unten genannten Daten, und der Entwickler erhält nichts davon.",
      "Den vollen Zugriff auf Kalender und den Zugriff auf Erinnerungen fragt die App getrennt ab. iOS und watchOS haben keine eigene Berechtigung, mit der sich Kalender nur lesen lassen, deshalb fragt die App nach vollem Zugriff; sie liest Kalender und Erinnerungen aber nur und ändert sie nicht. Damit die verbleibende Zeit stimmt, lesen die Widgets, die Komplikation und die im Hintergrund laufende App Kalender und Erinnerungen auch dann, wenn die App nicht geöffnet ist. Schalten Sie den Zugriff sowohl auf Kalender als auch auf Erinnerungen aus, wird beides nicht mehr gelesen. Auf der Apple Watch kann die Komplikation jedoch die zuletzt gelesenen Termine und Aufgaben zeigen, bis Sie die App wieder öffnen oder die App im Hintergrund ausgeführt wird.",
-     "Ist gesetzlich eine Altersprüfung vorgeschrieben, prüft die iPhone-App beim Öffnen mit einer von Apple bereitgestellten Funktion nur die Altersspanne. Das Ergebnis wird weder gespeichert noch an andere weitergegeben."
+     "Ist gesetzlich eine Altersprüfung vorgeschrieben, prüft die iPhone-App beim Öffnen mit einer von Apple bereitgestellten Funktion nur die Altersgruppe. Das Ergebnis wird weder gespeichert noch an andere weitergegeben."
     ],
     "bullets": [
-     "Termine aus dem Kalender und Aufgaben aus „Erinnerungen“ (Titel, Beginn und Ende, ob ganztägig, ob es eine Aufgabe ist, ob es einen Meeting-Link und einen Ort gibt, Kennungen für den Termin und seinen Kalender): um Termine und verbleibende Zeit in App, Widgets und Komplikation anzuzeigen. Gespeichert werden nur die Termine der zehn Tage ab heute und die Aufgaben aus diesem Zeitraum, für die eine Uhrzeit festgelegt ist. Auch Termine und Aufgaben aus Kalendern und Listen, die in den Einstellungen der App ausgeschaltet sind, werden gespeichert, aber nicht angezeigt",
+     "Termine aus dem Kalender und Aufgaben aus „Erinnerungen“ (Titel, Beginn und Ende, ob ganztägig, ob es eine Aufgabe ist, ob es einen Meeting-Link und einen Ort gibt, Kennungen für den Termin oder die Aufgabe sowie für den Kalender oder die Liste): um Termine und verbleibende Zeit in App, Widgets und Komplikation anzuzeigen. Gespeichert werden nur die Termine der zehn Tage ab heute und die Aufgaben aus diesem Zeitraum, für die eine Uhrzeit festgelegt ist. Auch Termine und Aufgaben aus Kalendern und Listen, die in den Einstellungen der App ausgeschaltet sind, werden gespeichert, aber nicht angezeigt",
      "Ort, Notizen und Webadressen von Terminen und Aufgaben sowie Kartenkoordinaten der Orte von Terminen: um festzustellen, ob es einen Meeting-Link und einen Ort gibt, zur Anzeige in der Ansicht des Termins und beim Tippen auf „Beitreten“ oder „Route“. Der Inhalt wird nicht gespeichert",
      "Ihre Antwort auf Einladungen, ob ein Termin abgesagt und ob eine Aufgabe erledigt ist: um abgelehnte Einladungen, abgesagte Termine und erledigte Aufgaben auszulassen. Wird nicht gespeichert",
-     "Kennungen und Namen von Kalendern und Erinnerungslisten, Accountnamen und ob der jeweilige Kalender oder die jeweilige Liste angezeigt wird: um nur die ausgewählten Kalender und Listen anzuzeigen. Ist ein Account nach einer E-Mail-Adresse benannt, gehört auch diese Adresse dazu",
+     "Kennungen und Namen von Kalendern und Erinnerungslisten, Accountnamen und ob der jeweilige Kalender oder die jeweilige Liste angezeigt wird: um nur die ausgewählten Kalender und Listen anzuzeigen. Ist der Name eines Kalenders oder eines Accounts eine E-Mail-Adresse, gehört auch diese Adresse dazu",
      "Einstellungen der App (Termintitel anzeigen, Zeitformat, Erscheinungsbild auf dem iPhone), wann jede Einstellung geändert und wann sie an das andere Gerät gesendet wurde, sowie zu jedem übersprungenen Termin und jeder übersprungenen Aufgabe die Endzeit und ein Wert zur Kennzeichnung: um die Einstellungen in App und Widgets anzuwenden und auf beiden Geräten gleich zu halten",
      "Das im großen Widget gewählte Datum, wann der Kalender zuletzt gelesen wurde und ob der Zugriff erlaubt ist, sowie Vermerke zur Aktualisierung der Widgets (Zeitpunkt, ob sich danach Termine geändert haben, App-Version, Zeitzone, Datumsformat): um zu bestimmen, was die Widgets zeigen und wann sie aktualisiert werden. Inhalte von Terminen sind nicht enthalten"
     ]
@@ -295,8 +278,8 @@
    {
     "title": "Aufbewahrungsdauer",
     "paragraphs": [
-     "Der Entwickler speichert keine personenbezogenen Daten. Die auf dem Gerät gespeicherten Termine und Aufgaben werden bei jedem neuen Lesen des Kalenders durch die neu gelesenen ersetzt. Einstellungen bleiben, bis Sie sie wieder ändern. Der Wert, der einen übersprungenen Termin oder eine übersprungene Aufgabe kennzeichnet, bleibt auch nach der Endzeit, bis Sie das nächste Mal einen Termin oder eine Aufgabe überspringen oder ein Überspringen zurücknehmen. Das im großen Widget gewählte Datum und die Vermerke zur Aktualisierung der Widgets werden durch den nächsten Eintrag ersetzt. Namen von Kalendern und Listen sowie Accountnamen können auch dann bleiben, wenn Sie den Kalender oder Account löschen.",
-     "Diese Daten liegen im Schlüsselbund des Geräts und können deshalb auf dem Gerät bleiben, auch wenn Sie die App löschen. Wie Sie sie löschen, steht in Abschnitt 6."
+     "An personenbezogenen Daten bewahrt der Entwickler nur die E-Mails auf, die Nutzerinnen und Nutzer ihm schicken. Jede E-Mail wird unverzüglich gelöscht, sobald die Anfrage abgeschlossen ist. Die auf dem Gerät gespeicherten Termine und Aufgaben werden bei jedem neuen Lesen des Kalenders durch die neu gelesenen ersetzt. Einstellungen bleiben, bis Sie sie wieder ändern. Der Wert, der einen übersprungenen Termin oder eine übersprungene Aufgabe kennzeichnet, bleibt auch nach der Endzeit, bis Sie das nächste Mal einen Termin oder eine Aufgabe überspringen oder ein Überspringen zurücknehmen. Das im großen Widget gewählte Datum und die Vermerke zur Aktualisierung der Widgets werden durch den nächsten Eintrag ersetzt. Namen von Kalendern und Listen sowie Accountnamen können auch dann bleiben, wenn Sie den Kalender oder Account löschen.",
+     "Diese Daten liegen im Schlüsselbund des Geräts und können deshalb auf dem Gerät bleiben, auch wenn Sie die App löschen. Wie Sie die gespeicherten Termine und Aufgaben löschen und was danach bleibt, steht in Abschnitt 6."
     ],
     "bullets": []
    },
@@ -311,14 +294,15 @@
     "title": "Auftragsverarbeitung",
     "paragraphs": [
      "Die Verarbeitung personenbezogener Daten wird nicht an Dritte ausgelagert. Die App ist eine kostenpflichtige App, die Sie einmal kaufen; In-App-Käufe, Abos und Werbung gibt es nicht. Die Zahlung wickelt Apple im App Store ab, für Zahlungsdaten gilt die Datenschutzerklärung von Apple. Der Entwickler erhält weder Angaben zum Zahlungsmittel noch zum Apple Account.",
-     "Tippen Sie auf „Beitreten“, „Route“, „Kalender“ oder eine Webadresse in einem Termin, öffnet sich die jeweilige App oder Website. Mit „Route“ werden der Ort des Termins oder dessen Kartenkoordinaten als Ziel an Apple Karten übergeben; Ihren Standort prüft die App nicht. Für Daten, die die geöffnete App oder Website verarbeitet, gilt die Datenschutzerklärung dieses Dienstes."
+     "Tippen Sie auf „Beitreten“, „Route“, „Kalender“ oder eine Webadresse in einem Termin, öffnet sich die jeweilige App oder Website. Mit „Route“ werden der Ort des Termins oder dessen Kartenkoordinaten als Ziel an Apple Karten übergeben; Ihren Standort prüft die App nicht. Für Daten, die die geöffnete App oder Website verarbeitet, gilt die Datenschutzerklärung dieses Dienstes.",
+     "Eine E-Mail, die Sie dem Entwickler schicken, gelangt über den Mail-Dienst, den Sie nutzen, in das Naver-Postfach des Entwicklers."
     ],
     "bullets": []
    },
    {
     "title": "Löschung der Daten",
     "paragraphs": [
-     "Der Entwickler speichert keine personenbezogenen Daten, also gibt es nichts zu vernichten. Die Termine und Aufgaben, die die App auf dem Gerät gespeichert hat, können Sie wie unten beschrieben selbst löschen; die Originale in Kalender und Erinnerungen bleiben unverändert. Tun Sie das, bevor Sie die App löschen."
+     "E-Mails, die Nutzerinnen und Nutzer schicken, werden unverzüglich aus dem Postfach gelöscht, sobald die Anfrage abgeschlossen ist. Die Termine und Aufgaben, die die App auf dem Gerät gespeichert hat, können Sie wie unten beschrieben selbst löschen; die Originale in Kalender und Erinnerungen bleiben unverändert. Tun Sie das, bevor Sie die App löschen."
     ],
     "bullets": [
      "Alle gespeicherten Termine und Aufgaben löschen und das Lesen beenden: in den Einstellungen dieses Geräts den Zugriff sowohl auf Kalender als auch auf Erinnerungen ausschalten und Okay Next einmal öffnen",
@@ -332,14 +316,14 @@
    {
     "title": "Rechte der Betroffenen und der gesetzlichen Vertretung",
     "paragraphs": [
-     "Da der Entwickler keine personenbezogenen Daten über Sie aufbewahrt, gibt es nichts, worauf Sie zugreifen oder was Sie berichtigen oder löschen lassen könnten. Den Zugriff auf Kalender und Erinnerungen können Sie jederzeit in den Einstellungen des Geräts ausschalten. Bei Fragen schreiben Sie an die unten genannte Adresse."
+     "Wenn Sie dem Entwickler eine E-Mail geschickt haben, können Sie unter der unten genannten Adresse Auskunft über die personenbezogenen Daten in dieser E-Mail sowie deren Berichtigung oder Löschung verlangen. Darüber hinaus bewahrt der Entwickler keine personenbezogenen Daten über Sie auf. Den Zugriff auf Kalender und Erinnerungen können Sie jederzeit in den Einstellungen des Geräts ausschalten. Bei Fragen schreiben Sie an dieselbe Adresse."
     ],
     "bullets": []
    },
    {
     "title": "Maßnahmen zur Sicherheit",
     "paragraphs": [
-     "Was die App speichert, liegt im Schlüsselbund des Geräts und wird von der App und den Widgets gelesen. Andere Apps können es nicht lesen. Es wird nicht über den iCloud-Schlüsselbund synchronisiert und nicht auf andere Geräte übertragen. Auch iOS und watchOS bewahren zwei Dinge auf dem Gerät auf: die für einen Tag vorbereiteten Ansichten der Widgets und der Komplikation und die zuletzt zwischen den beiden Geräten ausgetauschten Einstellungen. Diese Ansichten enthalten Titel und Uhrzeiten von Terminen und werden bei der Aktualisierung ersetzt. Der Entwickler betreibt keinen Server.",
+     "Was die App speichert, liegt im Schlüsselbund des Geräts und wird von der App und den Widgets gelesen. Andere Apps können es nicht lesen. Was im Schlüsselbund liegt, wird nicht über den iCloud-Schlüsselbund synchronisiert und lässt sich auf keinem anderen Gerät verwenden, auch wenn es in einem Backup des Geräts enthalten ist. Auch iOS und watchOS bewahren zwei Dinge auf dem Gerät auf: die für einen Tag vorbereiteten Ansichten der Widgets und der Komplikation und die zuletzt zwischen den beiden Geräten ausgetauschten Einstellungen. Diese Ansichten enthalten Titel und Uhrzeiten von Terminen und werden bei der Aktualisierung ersetzt. Die ausgetauschten Einstellungen enthalten Namen von Kalendern und Listen sowie Accountnamen und können in Backups des Geräts enthalten sein, die Sie eingeschaltet haben. Der Entwickler betreibt keinen Server.",
      "Zwischen iPhone und Apple Watch werden nur Einstellungen ausgetauscht. Das sind die Namen und Accountnamen von Kalendern und Erinnerungslisten, die Sie ein- oder ausgeschaltet haben, die Anzeige der Termintitel, das Zeitformat, die Werte, die übersprungene Termine und Aufgaben kennzeichnen, die Endzeiten dieser Termine und Aufgaben, der Zeitpunkt, zu dem jede Einstellung geändert wurde, und der Zeitpunkt des Sendens. Der Wert, der einen Termin oder eine Aufgabe kennzeichnet, besteht aus Titel und Uhrzeit in unkenntlicher Form (Hash). Termine und Aufgaben werden nicht gesendet; jedes Gerät liest die Kalender und Erinnerungen, die auf ihm liegen."
     ],
     "bullets": []
@@ -376,10 +360,9 @@
     "bullets": [
      "Schlichtungsausschuss für Datenschutzstreitigkeiten: 1833-6972 in Korea (www.kopico.go.kr)",
      "Meldestelle für Datenschutzverstöße: 118 in Korea (privacy.kisa.or.kr)",
-     "Oberste Staatsanwaltschaft: 1301 in Korea (www.spo.go.kr)",
      "Nationale Polizeibehörde: 182 in Korea (ecrm.police.go.kr)",
      "Europäische Union und EWR: die Datenschutzbehörde Ihres Landes (edpb.europa.eu)",
-     "Vereinigtes Königreich: Information Commissioner's Office (ico.org.uk)",
+     "Vereinigtes Königreich: Information Commission (ico.org.uk)",
      "Vereinigte Staaten: Federal Trade Commission (reportfraud.ftc.gov)",
      "Andere Länder: die Datenschutz- oder Verbraucherschutzbehörde in Ihrem Land"
     ]

@@ -4,7 +4,7 @@
  "summary": "See when your current event ends and how long you have until the next one, right on your Apple Watch and in your iPhone widgets.",
  "hero": {
   "hook": "See when your current event ends and how long you have until the next one, right on your Apple Watch and in your iPhone widgets.",
-  "shotAlt": "Okay Next icon"
+  "shotAlt": "Apple Watch face showing the time until the current event ends and the time until the next event"
  },
  "sections": [
   {
@@ -12,7 +12,7 @@
    "title": "See the time left on your watch face",
    "body": [
     "During an event, the complication shows the time left until it ends. Next to it are the name and start time of your next event and the time left until it starts. When nothing is in progress, the time until your next event appears in large numbers.",
-    "The complication only works on watch faces with a large center slot, like Modular."
+    "The complication only works on watch faces with a large rectangular slot, like Modular."
    ],
    "bullets": [
     "Time left until the current event ends",
@@ -20,38 +20,35 @@
     "Smart Stack support"
    ],
    "visual": {
-    "type": "kit",
-    "label": "What the complication shows. During an event, the time until it ends and your next event. Between events, the time until your next event. From 10 minutes before the start, highlighted in red",
-    "items": [
-     {
-      "name": "During an event",
-      "desc": "Time until it ends and your next event"
-     },
-     {
-      "name": "Between events",
-      "desc": "Time until your next event"
-     },
-     {
-      "name": "10 minutes before",
-      "desc": "Highlighted in red",
-      "on": true
-     }
-    ]
+    "type": "crop",
+    "shot": 2,
+    "focus": "20px",
+    "alt": "The complication on an Apple Watch face. It shows the name and start time of the next event and the time left until it starts, with the time and name of the event after that below.",
+    "caption": "Apple Watch screen",
+    "focusW": "304px"
    }
   },
   {
-   "layout": "card",
+   "layout": "feat",
    "title": "Events about to start are highlighted",
    "body": [
-    "From 10 minutes before your next event starts, the time left turns red. On watch faces that use a single color and on the iPhone Lock Screen, it appears in a color that fits that screen instead of red. The highlight is only on screen, and the app sends no notifications."
+    "From 10 minutes before your next event starts, the time left turns red. On watch faces that use a single color, on the iPhone Lock Screen and on a Home Screen set to Clear or Tinted, it appears in a color that fits that screen instead of red. The highlight is only on screen, and the app sends no notifications."
    ],
    "bullets": [
     "Red from 10 minutes before the start",
     "Support for single-color watch faces"
-   ]
+   ],
+   "visual": {
+    "type": "crop",
+    "shot": 3,
+    "focus": "20px",
+    "alt": "The complication when an event is about to start. The time left and the outline around the start time are red.",
+    "caption": "Apple Watch screen",
+    "focusW": "304px"
+   }
   },
   {
-   "layout": "card",
+   "layout": "feat",
    "title": "See a week of events on Apple Watch",
    "body": [
     "The Apple Watch app shows the event in progress, your next event and a week of events. Tap an event to see its location and notes. On the Always On display, you can hide event titles."
@@ -59,7 +56,15 @@
    "bullets": [
     "A week of events with locations and notes",
     "Option to hide event titles on the Always On display"
-   ]
+   ],
+   "visual": {
+    "type": "crop",
+    "shot": 4,
+    "focus": "20px",
+    "alt": "Apple Watch app screen. The time until the current event ends is in a circle at the top, with the name, start time and time left for the next event below. Along the bottom, a line marks today's events in order.",
+    "caption": "Apple Watch screen",
+    "focusW": "304px"
+   }
   },
   {
    "layout": "feat",
@@ -74,23 +79,12 @@
     "Choice of Light or Dark"
    ],
    "visual": {
-    "type": "kit",
-    "label": "iPhone widget types. Home Screen: small, medium, large. Lock Screen: rectangular, circular, one line above the clock. On iOS 27, a taller widget",
-    "items": [
-     {
-      "name": "Home Screen",
-      "desc": "Small, medium, large",
-      "on": true
-     },
-     {
-      "name": "Lock Screen",
-      "desc": "Rectangular, circular, one line above the clock"
-     },
-     {
-      "name": "iOS 27",
-      "desc": "A taller Home Screen widget"
-     }
-    ]
+    "type": "crop",
+    "shot": 5,
+    "focus": "-80px",
+    "alt": "The large widget on the iPhone Home Screen. It shows the time until the current event ends and the time until the next one, with today's events and the dates of the week below.",
+    "caption": "Home Screen widget",
+    "focusW": "410px"
    }
   },
   {
@@ -106,23 +100,12 @@
     "Apple Maps directions to your appointments"
    ],
    "visual": {
-    "type": "kit",
-    "label": "What you can do in the iPhone app. See free time, join video meetings, get directions in Apple Maps",
-    "items": [
-     {
-      "name": "Free time",
-      "desc": "Shown between events",
-      "on": true
-     },
-     {
-      "name": "Join",
-      "desc": "Opens the video meeting in the event"
-     },
-     {
-      "name": "Directions",
-      "desc": "Opens the event's location in Apple Maps"
-     }
-    ]
+    "type": "crop",
+    "shot": 6,
+    "focus": "-310px",
+    "alt": "iPhone app screen. It shows the time until the next event and the dates of the week, with today's events and the free time between them below.",
+    "caption": "App screen, zoomed in",
+    "focusW": "360px"
    }
   },
   {
@@ -162,14 +145,14 @@
   {
    "q": "Adding the complication and widgets",
    "a": [
-    "On your Apple Watch, touch and hold the watch face, tap Edit, then swipe to Complications. Tap the wide center slot and choose Okay Next.",
+    "On your Apple Watch, touch and hold the watch face, tap Edit, then swipe to Complications. Tap the large rectangular slot and choose Okay Next.",
     "On iPhone, touch and hold an empty spot on the Home Screen, or touch and hold the Lock Screen, to add a widget. The iPhone app's Settings list the steps under \"Add to your Home Screen\", \"Add to your Lock Screen\" and \"Add to your watch face\"."
    ]
   },
   {
    "q": "Watch faces that work with the complication",
    "a": [
-    "The complication only works on watch faces with a large center slot, like Modular. If you use another watch face, you can add the Okay Next widget to the Smart Stack to see the same information."
+    "The complication only works on watch faces with a large rectangular slot, like Modular and Modular Compact. If you use another watch face, you can add the Okay Next widget to the Smart Stack to see the same information."
    ]
   },
   {
@@ -189,14 +172,14 @@
   {
    "q": "Seeing Google Calendar events",
    "a": [
-    "Connect your Google account to the built-in Calendar app on iPhone, and your Google Calendar events show up too. Any event in the next 7 days that you can see in the Calendar app appears in Okay Next without extra setup."
+    "Connect your Google account to the built-in Calendar app on iPhone, and your Google Calendar events show up too. Events in the next 7 days that you can see in the Calendar app appear in Okay Next without extra setup, except for declined invitations and canceled events."
    ]
   },
   {
    "q": "Joining video meetings and getting directions",
    "a": [
     "If an event contains a meeting link, \"Join\" appears on the event's screen in the iPhone app. The link can be in the event's URL, location or notes. For reminders, only links in the notes are found. Supported services include Zoom, Google Meet, Microsoft Teams, Webex, FaceTime, Slack, Whereby, Jitsi Meet, GoTo Meeting and Whale ON.",
-    "If an event has a location, \"Directions\" appears, and tapping it opens Apple Maps. A button also appears on the app's first screen and in the medium and large widgets starting one hour before the event. The widgets show only one of the two buttons; if an event has both a meeting link and a location, it is \"Join\". The Apple Watch app does not have these two buttons."
+    "If an event has a location, \"Directions\" appears, and tapping it opens Apple Maps. A button also appears on the app's first screen and in the medium and large widgets starting one hour before the event. The widgets show only one of the two buttons for each event; if an event has both a meeting link and a location, it is \"Join\". The Apple Watch app does not have these two buttons."
    ]
   },
   {
@@ -208,7 +191,7 @@
   {
    "q": "When a changed event is slow to appear on the watch face",
    "a": [
-    "watchOS limits how often a complication can refresh. Okay Next reads your calendar again every 15 minutes during the day, every 30 minutes in the early morning and late evening, and every 60 minutes overnight. It can take longer depending on the system. Once the change shows in the Calendar app on your Apple Watch, opening Okay Next there updates it right away."
+    "watchOS limits how often a complication can refresh. Okay Next reads your calendar again every 15 minutes during the day, every 30 minutes in the early morning and late evening, and every 60 minutes overnight. It can take longer depending on system conditions. Once the change shows in the Calendar app on your Apple Watch, opening Okay Next there updates it right away."
    ]
   },
   {
@@ -272,22 +255,22 @@
    {
     "title": "Purposes of processing",
     "paragraphs": [
-     "The app has no sign-up or login, and the developer does not process personal information about its users. The app uses your calendars and reminders to show your events and the time left, and this happens on your device."
+     "The app has no sign-up or login, and the developer processes personal information only to read and answer the emails that users send. The app uses your calendars and reminders to show your events and the time left, and this happens on your device."
     ],
     "bullets": []
    },
    {
     "title": "Personal information processed",
     "paragraphs": [
-     "The developer collects no personal information. The app works with the data below, and the developer does not receive any of it.",
+     "The developer collects no personal information through the app. If you email the developer, the developer receives your name, your email address and what you write in the email. The app works with the data below, and the developer does not receive any of it.",
      "The app asks for full access to Calendars and access to Reminders separately. iOS and watchOS have no separate permission for only reading calendars, so the app asks for full access, but it only reads your calendars and reminders and does not change them. To keep the time left correct, the widgets, the complication and the app running in the background read your calendars and reminders even while the app is not open. If you turn off access to both Calendars and Reminders, they are no longer read. On Apple Watch, however, the complication may keep showing the events and reminders read last until you open the app again or it runs in the background.",
      "Where the law requires an age check, the iPhone app checks only your age range when you open it, using a feature provided by Apple, and the result is not stored or shared with anyone."
     ],
     "bullets": [
-     "Calendar events and reminders (title, start and end time, whether it is all-day, whether it is a reminder, whether it has a meeting link or a location, and identifiers for the event and its calendar): used to show your events and the time left in the app, widgets and complication. Only the ten days starting today are stored: events, and reminders with a set time. Those in calendars and lists turned off in the app's Settings are stored too, but not shown",
+     "Calendar events and reminders (title, start and end time, whether it is all-day, whether it is a reminder, whether it has a meeting link or a location, and identifiers for the event or reminder and its calendar or list): used to show your events and the time left in the app, widgets and complication. Only the ten days starting today are stored: events, and reminders with a set time. Those in calendars and lists turned off in the app's Settings are stored too, but not shown",
      "Locations, notes and web addresses of events and reminders, and map coordinates of event locations: used to check whether there is a meeting link or a location, to show them on the event's screen, and when you tap \"Join\" or \"Directions\". Their content is not stored",
      "Your response to invitations, whether an event is canceled, and whether a reminder is completed: used to leave out declined invitations, canceled events and completed reminders. Not stored",
-     "Identifiers and names of calendars and reminder lists, account names, and whether each one is shown: used to show only the calendars and lists you choose. If an account is named with an email address, that address is included",
+     "Identifiers and names of calendars and reminder lists, account names, and whether each one is shown: used to show only the calendars and lists you choose. If the name of a calendar or an account is an email address, that address is included",
      "App settings (whether event titles are shown, the time format, and the appearance on iPhone), when each setting was changed and when it was sent to the other device, and, for each skipped event or reminder, its end time and a value that identifies it: used to apply your settings in the app and widgets and to keep the settings of the two devices in step",
      "The date chosen in the large widget, when the calendar was last read and whether access is allowed, and a record of widget refreshes (time, whether events changed afterwards, app version, time zone and date format): used to decide what the widgets show and when to refresh them. Event content is not included"
     ]
@@ -295,8 +278,8 @@
    {
     "title": "Retention period",
     "paragraphs": [
-     "The developer holds no personal information. The events and reminders stored on your device are replaced with the newly read ones each time the calendar is read again. Settings stay until you change them. The value that identifies a skipped event or reminder stays even after its end time, until you next skip another one or undo a skip. The date chosen in the large widget and the record of widget refreshes are replaced by the next record. Names of calendars and lists and account names can remain even after you delete that calendar or account.",
-     "This data is stored in the device's keychain, so it can remain on the device even after you delete the app. Section 6 explains how to delete it."
+     "The only personal information the developer holds is the emails that users send. Each email is deleted without delay once the inquiry is closed. The events and reminders stored on your device are replaced with the newly read ones each time the calendar is read again. Settings stay until you change them. The value that identifies a skipped event or reminder stays even after its end time, until you next skip another one or undo a skip. The date chosen in the large widget and the record of widget refreshes are replaced by the next record. Names of calendars and lists and account names can remain even after you delete that calendar or account.",
+     "This data is stored in the device's keychain, so it can remain on the device even after you delete the app. Section 6 explains how to delete the stored events and reminders and what remains afterwards."
     ],
     "bullets": []
    },
@@ -311,14 +294,15 @@
     "title": "Outsourcing of processing",
     "paragraphs": [
      "No processing of personal information is outsourced. The app is a paid app that you buy once, with no in-app purchases, subscriptions or ads. Apple handles payment on the App Store, and payment information is subject to Apple's privacy policy. The developer receives no information about your payment method or Apple Account.",
-     "When you tap \"Join\", \"Directions\", \"Calendar\" or a web address in an event, the app or website for it opens. Tapping \"Directions\" passes the event's location or its map coordinates to Apple Maps as the destination, and the app does not check your location. Information handled by the app or website that opens is subject to that service's privacy policy."
+     "When you tap \"Join\", \"Directions\", \"Calendar\" or a web address in an event, the app or website for it opens. Tapping \"Directions\" passes the event's location or its map coordinates to Apple Maps as the destination, and the app does not check your location. Information handled by the app or website that opens is subject to that service's privacy policy.",
+     "An email you send reaches the developer's Naver mailbox through the mail service you use."
     ],
     "bullets": []
    },
    {
     "title": "Destruction of personal information",
     "paragraphs": [
-     "The developer holds no personal information, so there is nothing to destroy. You can delete the events and reminders the app stored on your device yourself as described below, and the originals in Calendar and Reminders stay as they are. Do this before you delete the app."
+     "Emails that users send are deleted from the mailbox without delay once the inquiry is closed. You can delete the events and reminders the app stored on your device yourself as described below, and the originals in Calendar and Reminders stay as they are. Do this before you delete the app."
     ],
     "bullets": [
      "To delete all stored events and reminders and stop further reading: turn off access to both Calendars and Reminders in the Settings of that device, then open Okay Next once",
@@ -332,14 +316,14 @@
    {
     "title": "Rights of users and legal representatives",
     "paragraphs": [
-     "Because the developer holds no personal information about you, there is nothing to access, correct or delete. You can turn off access to Calendars and Reminders at any time in your device's Settings. If you have questions, email us at the address below."
+     "If you have emailed the developer, you can ask to access, correct or delete the personal information in that email by writing to the address below. Apart from that, the developer holds no personal information about you. You can turn off access to Calendars and Reminders at any time in your device's Settings. If you have questions, email us at the same address."
     ],
     "bullets": []
    },
    {
     "title": "Security measures",
     "paragraphs": [
-     "What the app stores is in the device's keychain and is read by the app and its widgets. Other apps cannot read it. It is not synced through iCloud Keychain and does not move to other devices. iOS and watchOS also keep two things on the device: the widget and complication screens prepared for one day, and the settings last passed between the two devices. Those screens contain event titles and times and are replaced when they refresh. The developer runs no server.",
+     "What the app stores is in the device's keychain and is read by the app and its widgets. Other apps cannot read it. What is in the keychain is not synced through iCloud Keychain, and even if it is included in a device backup, it cannot be used on another device. iOS and watchOS also keep two things on the device: the widget and complication screens prepared for one day, and the settings last passed between the two devices. Those screens contain event titles and times and are replaced when they refresh. The settings passed between the two devices include the names of calendars and lists and account names, and they can be included in device backups you turn on. The developer runs no server.",
      "Only settings pass between iPhone and Apple Watch. They are the names and account names of calendars and reminder lists you have turned on or off, whether event titles are shown, the time format, the values that identify skipped events and reminders, the end times of those events and reminders, and when each setting was changed and sent. The value that identifies an event or reminder is its title and time turned into an unreadable form (a hash). Events and reminders are not sent; each device reads the calendars and reminders on that device."
     ],
     "bullets": []
@@ -376,10 +360,9 @@
     "bullets": [
      "Personal Information Dispute Mediation Committee: 1833-6972 in Korea (www.kopico.go.kr)",
      "Personal Information Infringement Report Center: 118 in Korea (privacy.kisa.or.kr)",
-     "Supreme Prosecutors' Office: 1301 in Korea (www.spo.go.kr)",
      "National Police Agency: 182 in Korea (ecrm.police.go.kr)",
      "European Union and EEA: the data protection authority of your country (edpb.europa.eu)",
-     "United Kingdom: Information Commissioner's Office (ico.org.uk)",
+     "United Kingdom: Information Commission (ico.org.uk)",
      "United States: Federal Trade Commission (reportfraud.ftc.gov)",
      "Other countries: the data protection or consumer protection authority where you live"
     ]

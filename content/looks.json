@@ -281,6 +281,53 @@
    ]
   }
  },
+ "okay-next": {
+  "mode": "line",
+  "ink": "dark",
+  "color": "#000000",
+  "alts": {
+   "ko": [
+    "다음 일정까지 남은 시간 확인",
+    "회의가 몇 분 뒤에 끝나는지 확인",
+    "홈 화면 및 잠금 화면 위젯 지원"
+   ],
+   "en": [
+    "Time left until your next event",
+    "See when your meeting ends",
+    "Home Screen and Lock Screen widgets"
+   ],
+   "ja": [
+    "次の予定までの 残り時間を確認",
+    "会議があと何分で 終わるかわかる",
+    "ホームとロック画面の ウィジェットに対応"
+   ],
+   "zh-hans": [
+    "离下个日程 还有多久",
+    "会议还有 几分钟结束",
+    "主屏幕和 锁定屏幕小组件"
+   ],
+   "zh-hant": [
+    "離下一個行程 還有多久",
+    "會議還有 幾分鐘結束",
+    "主畫面與 鎖定畫面小工具"
+   ],
+   "de": [
+    "Zeit bis zum nächsten Termin",
+    "So lange dauert das Meeting noch",
+    "Widgets für Home- und Sperrbildschirm"
+   ],
+   "es": [
+    "Tiempo restante hasta el próximo evento",
+    "Mira cuántos minutos quedan de reunión",
+    "Widgets para la pantalla de inicio y la de bloqueo"
+   ],
+   "pt-br": [
+    "Tempo restante até o próximo evento",
+    "Veja quanto falta para a reunião acabar",
+    "Widgets para a Tela de Início e a Bloqueada"
+   ]
+  }
+ },
  "onpace": {
   "mode": "line",
   "ink": "dark",
@@ -544,11 +591,5 @@
     "Escolha uma fita e cole na foto"
    ]
   }
- },
- "okay-next": {
-  "mode": "line",
-  "ink": "dark",
-  "color": "#FFFFFF",
-  "alts": {}
  }
 }
