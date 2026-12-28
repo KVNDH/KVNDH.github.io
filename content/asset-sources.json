@@ -376,73 +376,73 @@
   "store": "LifeTally-ipad-duo/docs/store"
  },
  "okay-next": {
-  "icon": "Phew Next/Phone/Assets.xcassets/AppIcon.appiconset/icon.png",
+  "icon": "Okay Next/Phone/Assets.xcassets/AppIcon.appiconset/icon.png",
   "shots": {
    "ko": [
-    "Phew Next/docs/store/shots-raw/ko/now.png",
-    "Phew Next/docs/store/shots-raw/ko/far.png",
-    "Phew Next/docs/store/shots-raw/ko/soon.png",
-    "Phew Next/docs/store/shots-raw/ko/week.png",
-    "Phew Next/docs/store/shots-raw/ko/home.png",
-    "Phew Next/docs/store/shots-raw/ko/app.png"
+    "Okay Next/docs/store/shots-raw/ko/now.png",
+    "Okay Next/docs/store/shots-raw/ko/far.png",
+    "Okay Next/docs/store/shots-raw/ko/soon.png",
+    "Okay Next/docs/store/shots-raw/ko/week.png",
+    "Okay Next/docs/store/shots-raw/ko/home.png",
+    "Okay Next/docs/store/shots-raw/ko/app.png"
    ],
    "en": [
-    "Phew Next/docs/store/shots-raw/en-US/now.png",
-    "Phew Next/docs/store/shots-raw/en-US/far.png",
-    "Phew Next/docs/store/shots-raw/en-US/soon.png",
-    "Phew Next/docs/store/shots-raw/en-US/week.png",
-    "Phew Next/docs/store/shots-raw/en-US/home.png",
-    "Phew Next/docs/store/shots-raw/en-US/app.png"
+    "Okay Next/docs/store/shots-raw/en-US/now.png",
+    "Okay Next/docs/store/shots-raw/en-US/far.png",
+    "Okay Next/docs/store/shots-raw/en-US/soon.png",
+    "Okay Next/docs/store/shots-raw/en-US/week.png",
+    "Okay Next/docs/store/shots-raw/en-US/home.png",
+    "Okay Next/docs/store/shots-raw/en-US/app.png"
    ],
    "ja": [
-    "Phew Next/docs/store/shots-raw/ja/now.png",
-    "Phew Next/docs/store/shots-raw/ja/far.png",
-    "Phew Next/docs/store/shots-raw/ja/soon.png",
-    "Phew Next/docs/store/shots-raw/ja/week.png",
-    "Phew Next/docs/store/shots-raw/ja/home.png",
-    "Phew Next/docs/store/shots-raw/ja/app.png"
+    "Okay Next/docs/store/shots-raw/ja/now.png",
+    "Okay Next/docs/store/shots-raw/ja/far.png",
+    "Okay Next/docs/store/shots-raw/ja/soon.png",
+    "Okay Next/docs/store/shots-raw/ja/week.png",
+    "Okay Next/docs/store/shots-raw/ja/home.png",
+    "Okay Next/docs/store/shots-raw/ja/app.png"
    ],
    "zh-hans": [
-    "Phew Next/docs/store/shots-raw/zh-Hans/now.png",
-    "Phew Next/docs/store/shots-raw/zh-Hans/far.png",
-    "Phew Next/docs/store/shots-raw/zh-Hans/soon.png",
-    "Phew Next/docs/store/shots-raw/zh-Hans/week.png",
-    "Phew Next/docs/store/shots-raw/zh-Hans/home.png",
-    "Phew Next/docs/store/shots-raw/zh-Hans/app.png"
+    "Okay Next/docs/store/shots-raw/zh-Hans/now.png",
+    "Okay Next/docs/store/shots-raw/zh-Hans/far.png",
+    "Okay Next/docs/store/shots-raw/zh-Hans/soon.png",
+    "Okay Next/docs/store/shots-raw/zh-Hans/week.png",
+    "Okay Next/docs/store/shots-raw/zh-Hans/home.png",
+    "Okay Next/docs/store/shots-raw/zh-Hans/app.png"
    ],
    "zh-hant": [
-    "Phew Next/docs/store/shots-raw/zh-Hant/now.png",
-    "Phew Next/docs/store/shots-raw/zh-Hant/far.png",
-    "Phew Next/docs/store/shots-raw/zh-Hant/soon.png",
-    "Phew Next/docs/store/shots-raw/zh-Hant/week.png",
-    "Phew Next/docs/store/shots-raw/zh-Hant/home.png",
-    "Phew Next/docs/store/shots-raw/zh-Hant/app.png"
+    "Okay Next/docs/store/shots-raw/zh-Hant/now.png",
+    "Okay Next/docs/store/shots-raw/zh-Hant/far.png",
+    "Okay Next/docs/store/shots-raw/zh-Hant/soon.png",
+    "Okay Next/docs/store/shots-raw/zh-Hant/week.png",
+    "Okay Next/docs/store/shots-raw/zh-Hant/home.png",
+    "Okay Next/docs/store/shots-raw/zh-Hant/app.png"
    ],
    "de": [
-    "Phew Next/docs/store/shots-raw/de-DE/now.png",
-    "Phew Next/docs/store/shots-raw/de-DE/far.png",
-    "Phew Next/docs/store/shots-raw/de-DE/soon.png",
-    "Phew Next/docs/store/shots-raw/de-DE/week.png",
-    "Phew Next/docs/store/shots-raw/de-DE/home.png",
-    "Phew Next/docs/store/shots-raw/de-DE/app.png"
+    "Okay Next/docs/store/shots-raw/de-DE/now.png",
+    "Okay Next/docs/store/shots-raw/de-DE/far.png",
+    "Okay Next/docs/store/shots-raw/de-DE/soon.png",
+    "Okay Next/docs/store/shots-raw/de-DE/week.png",
+    "Okay Next/docs/store/shots-raw/de-DE/home.png",
+    "Okay Next/docs/store/shots-raw/de-DE/app.png"
    ],
    "es": [
-    "Phew Next/docs/store/shots-raw/es-ES/now.png",
-    "Phew Next/docs/store/shots-raw/es-ES/far.png",
-    "Phew Next/docs/store/shots-raw/es-ES/soon.png",
-    "Phew Next/docs/store/shots-raw/es-ES/week.png",
-    "Phew Next/docs/store/shots-raw/es-ES/home.png",
-    "Phew Next/docs/store/shots-raw/es-ES/app.png"
+    "Okay Next/docs/store/shots-raw/es-ES/now.png",
+    "Okay Next/docs/store/shots-raw/es-ES/far.png",
+    "Okay Next/docs/store/shots-raw/es-ES/soon.png",
+    "Okay Next/docs/store/shots-raw/es-ES/week.png",
+    "Okay Next/docs/store/shots-raw/es-ES/home.png",
+    "Okay Next/docs/store/shots-raw/es-ES/app.png"
    ],
    "pt-br": [
-    "Phew Next/docs/store/shots-raw/pt-BR/now.png",
-    "Phew Next/docs/store/shots-raw/pt-BR/far.png",
-    "Phew Next/docs/store/shots-raw/pt-BR/soon.png",
-    "Phew Next/docs/store/shots-raw/pt-BR/week.png",
-    "Phew Next/docs/store/shots-raw/pt-BR/home.png",
-    "Phew Next/docs/store/shots-raw/pt-BR/app.png"
+    "Okay Next/docs/store/shots-raw/pt-BR/now.png",
+    "Okay Next/docs/store/shots-raw/pt-BR/far.png",
+    "Okay Next/docs/store/shots-raw/pt-BR/soon.png",
+    "Okay Next/docs/store/shots-raw/pt-BR/week.png",
+    "Okay Next/docs/store/shots-raw/pt-BR/home.png",
+    "Okay Next/docs/store/shots-raw/pt-BR/app.png"
    ]
   },
-  "store": "Phew Next/docs/store"
+  "store": "Okay Next/docs/store"
  }
 }

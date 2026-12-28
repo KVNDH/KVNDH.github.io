@@ -53,11 +53,11 @@
   "27"
  ],
  "numbersNote": "소개의 숫자: 시작 10분 전, 앞으로 7일, iOS 27, ja '1週間'과 '1行'과 '1色'의 1",
- "shots": "여덟 언어 모두 자기 언어의 그림. 원본은 Phew Next/docs/store/shots-raw/<로케일>/ (asset-sources.json 의 차례: 01 now, 02 far, 03 soon, 04 week, 05 home, 06 app). 1절 컴플리케이션 far, 2절 강조 soon, 3절 Apple Watch 앱 week, 4절 iPhone 위젯 home, 5절 iPhone 앱 app, 6절은 표. 2, 3절은 그림을 넣으려고 card 에서 feat 으로 바꿈. 맨 위에는 스토어 합성본 첫 세 장(다음 일정까지, 회의 중, 잠금 화면)이 걸리고 now 는 합성본이 없을 때 쓰는 그림. 절마다 그림을 하나만 넣을 수 있어 잠금 화면 원본(lock)은 넣지 않고 맨 위 셋째 장으로 보임. 앱 화면이 바뀌면 import_assets.py okay-next 와 --looks okay-next 를 다시 돌리고 alt 를 그림과 다시 맞춘다",
+ "shots": "여덟 언어 모두 자기 언어의 그림. 원본은 Okay Next/docs/store/shots-raw/<로케일>/ (asset-sources.json 의 차례: 01 now, 02 far, 03 soon, 04 week, 05 home, 06 app). 1절 컴플리케이션 far, 2절 강조 soon, 3절 Apple Watch 앱 week, 4절 iPhone 위젯 home, 5절 iPhone 앱 app, 6절은 표. 2, 3절은 그림을 넣으려고 card 에서 feat 으로 바꿈. 맨 위에는 스토어 합성본 첫 세 장(다음 일정까지, 회의 중, 잠금 화면)이 걸리고 now 는 합성본이 없을 때 쓰는 그림. 절마다 그림을 하나만 넣을 수 있어 잠금 화면 원본(lock)은 넣지 않고 맨 위 셋째 장으로 보임. 앱 화면이 바뀌면 import_assets.py okay-next 와 --looks okay-next 를 다시 돌리고 alt 를 그림과 다시 맞춘다",
  "effectiveDate": "처리방침 시행일 2026-12-28. 게시하는 날이 바뀌면 여덟 언어 json 의 privacy.effectiveDate 를 함께 고친다",
  "versionNote": "1.0.0 출시 전. site.json unreleased",
  "sources": [
-  "Phew Next(폴더 이름만 옛 이름) 97ef91d docs/PRIVACY_FACTS_for_HQ.md, docs/store/site-1.0.0-facts.md, docs/store/metadata.json, Strings/Localizable.xcstrings 와 위에 적은 코드. 판매할 빌드의 커밋은 5615676. 07fd974 에서 읽은 뒤 바뀐 것 가운데 이 페이지의 글에 걸리는 것은 백업 한 줄뿐"
+  "Okay Next 97ef91d docs/PRIVACY_FACTS_for_HQ.md, docs/store/site-1.0.0-facts.md, docs/store/metadata.json, Strings/Localizable.xcstrings 와 위에 적은 코드. 판매할 빌드의 커밋은 5615676. 07fd974 에서 읽은 뒤 바뀐 것 가운데 이 페이지의 글에 걸리는 것은 백업 한 줄뿐"
  ],
  "meetingNote": "Amazon Chime 은 앱이 주소를 알아보지만 2026-02-20 에 서비스가 끝나(aws.amazon.com/chime/trial) 지원 FAQ 의 이름 목록에서 뺌",
  "contactMail": "문의 메일: 지원 페이지가 메일로 문의를 받으므로 처리방침 1~3, 5~7절에 적음. 보낸 사람의 이름과 메일 주소, 적은 내용을 받고, 네이버 메일함으로 들어오며, 문의가 끝나면 지체 없이 삭제. 숫자로 된 기한은 적지 않음"
