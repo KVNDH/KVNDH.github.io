@@ -91,12 +91,12 @@
    "layout": "feat",
    "title": "直接看到日程之间的空闲时间",
    "body": [
-    "iPhone App 会显示每天的日程、日程之间的空闲时间和时间重叠的日程。在日程页面可以直接加入 Zoom、Google Meet、Microsoft Teams 等视频会议，也可以用 Apple 地图查看前往约定地点的路线。"
+    "iPhone App 会显示每天的日程、日程之间的空闲时间和时间重叠的日程。在日程页面可以打开 Zoom、Google Meet、Microsoft Teams 等视频会议的链接，也可以用 Apple 地图查看前往约定地点的路线。"
    ],
    "bullets": [
     "查看每天的日程和空闲时间",
     "标出时间重叠的日程",
-    "直接加入视频会议",
+    "打开视频会议链接",
     "用 Apple 地图查看前往约定地点的路线"
    ],
    "visual": {

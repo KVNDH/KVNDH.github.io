@@ -91,12 +91,12 @@
    "layout": "feat",
    "title": "Los huecos entre eventos se ven enseguida",
    "body": [
-    "La app del iPhone muestra los eventos de cada día, los huecos libres entre ellos y los eventos que se solapan. Desde la pantalla de un evento puedes entrar directamente en videollamadas de Zoom, Google Meet, Microsoft Teams y otras, o ver en Mapas de Apple cómo llegar a tu cita."
+    "La app del iPhone muestra los eventos de cada día, los huecos libres entre ellos y los eventos que se solapan. Desde la pantalla de un evento puedes abrir enlaces a videollamadas de Zoom, Google Meet, Microsoft Teams y otras, o ver en Mapas de Apple cómo llegar a tu cita."
    ],
    "bullets": [
     "Eventos y huecos libres de cada día",
     "Indicación de eventos solapados",
-    "Acceso directo a videollamadas",
+    "Apertura de enlaces a videollamadas",
     "Indicaciones en Mapas de Apple para llegar a tus citas"
    ],
    "visual": {

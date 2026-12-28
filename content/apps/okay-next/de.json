@@ -91,12 +91,12 @@
    "layout": "feat",
    "title": "Freie Zeit zwischen Terminen sofort sehen",
    "body": [
-    "Die iPhone-App zeigt die Termine jedes Tages, die freie Zeit dazwischen und Termine, die sich überschneiden. Aus der Ansicht eines Termins treten Sie Videomeetings mit Zoom, Google Meet, Microsoft Teams und anderen direkt bei oder lassen sich in Apple Karten die Route zum Treffpunkt zeigen."
+    "Die iPhone-App zeigt die Termine jedes Tages, die freie Zeit dazwischen und Termine, die sich überschneiden. Aus der Ansicht eines Termins öffnen Sie Links zu Videomeetings mit Zoom, Google Meet, Microsoft Teams und anderen oder lassen sich in Apple Karten die Route zum Treffpunkt zeigen."
    ],
    "bullets": [
     "Termine und freie Zeiten für jeden Tag",
     "Anzeige von Überschneidungen",
-    "Direkter Beitritt zu Videomeetings",
+    "Öffnen von Links zu Videomeetings",
     "Route zum Treffpunkt in Apple Karten"
    ],
    "visual": {

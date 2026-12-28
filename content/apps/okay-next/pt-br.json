@@ -91,12 +91,12 @@
    "layout": "feat",
    "title": "Veja na hora o tempo livre entre os eventos",
    "body": [
-    "O app do iPhone mostra os eventos de cada dia, o tempo livre entre eles e os eventos com conflito de horário. Na tela de um evento, você entra direto em reuniões do Zoom, Google Meet, Microsoft Teams e outros ou vê no Mapas da Apple o trajeto até o local do compromisso."
+    "O app do iPhone mostra os eventos de cada dia, o tempo livre entre eles e os eventos com conflito de horário. Na tela de um evento, você abre links de reuniões do Zoom, Google Meet, Microsoft Teams e outros ou vê no Mapas da Apple o trajeto até o local do compromisso."
    ],
    "bullets": [
     "Eventos e horários livres de cada dia",
     "Indicação de conflitos de horário",
-    "Entrada direta em reuniões por vídeo",
+    "Abertura de links de reuniões por vídeo",
     "Trajeto no Mapas da Apple até o local do compromisso"
    ],
    "visual": {

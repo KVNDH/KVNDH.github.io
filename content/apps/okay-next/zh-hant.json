@@ -91,12 +91,12 @@
    "layout": "feat",
    "title": "行程之間的空檔直接看得到",
    "body": [
-    "iPhone App 會顯示每天的行程、行程之間的空檔和時間重疊的行程。在行程頁面可以直接加入 Zoom、Google Meet、Microsoft Teams 等視訊會議，也可以用 Apple 地圖查看前往約定地點的路線。"
+    "iPhone App 會顯示每天的行程、行程之間的空檔和時間重疊的行程。在行程頁面可以打開 Zoom、Google Meet、Microsoft Teams 等視訊會議的連結，也可以用 Apple 地圖查看前往約定地點的路線。"
    ],
    "bullets": [
     "查看每天的行程與空檔",
     "標示時間重疊的行程",
-    "直接加入視訊會議",
+    "打開視訊會議連結",
     "用 Apple 地圖查看前往約定地點的路線"
    ],
    "visual": {

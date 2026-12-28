@@ -91,12 +91,12 @@
    "layout": "feat",
    "title": "See the free time between events",
    "body": [
-    "The iPhone app shows each day's events and the free time between them, and marks any events that overlap. From an event's screen, you can join a video meeting on Zoom, Google Meet, Microsoft Teams and more, or get Apple Maps directions to your appointment."
+    "The iPhone app shows each day's events and the free time between them, and marks any events that overlap. From an event's screen, you can open video meeting links for Zoom, Google Meet, Microsoft Teams and more, or get Apple Maps directions to your appointment."
    ],
    "bullets": [
     "Events and free time for each day",
     "Overlapping events marked",
-    "Direct access to video meetings",
+    "One-tap links to video meetings",
     "Apple Maps directions to your appointments"
    ],
    "visual": {
