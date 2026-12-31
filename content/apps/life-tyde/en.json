@@ -130,7 +130,7 @@
   {
    "q": "The On this day widget",
    "a": [
-    "On the Home Screen, the On this day widget comes in small, medium, and large. The large size shows one entry big with its note and lists up to 4 more below it. Tap an entry in the widget to open the app at that entry on the timeline, briefly highlighted.",
+    "On the Home Screen, the On this day widget comes in small, medium, and large. The medium size shows one entry with its date, tags, and how many years ago it was, plus its note and up to 2 more entries when there is room. With Show age / year count turned on in Settings and a birthday or base year set, it also shows the age or year count at the time. The large size shows one entry big with its note and lists up to 4 more below it. Tap an entry in the widget to open the app at that entry on the timeline, briefly highlighted.",
     "On the Lock Screen, you can add a rectangular widget that shows the title with the year or how many years ago it was, or a one-line widget. Lock Screen widgets don't hide entry titles, so the titles show even while the device is locked."
    ]
   },

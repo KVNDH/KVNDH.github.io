@@ -130,7 +130,7 @@
   {
    "q": "El widget En este día",
    "a": [
-    "En la pantalla de inicio, el widget En este día está disponible en tamaño pequeño, mediano y grande. El tamaño grande destaca una entrada con su nota y, debajo, muestra hasta 4 más. Toca una entrada del widget para abrir la app en esa entrada de la línea de tiempo, que se resalta un momento.",
+    "En la pantalla de inicio, el widget En este día está disponible en tamaño pequeño, mediano y grande. El tamaño mediano muestra una entrada con la fecha, las etiquetas y cuántos años han pasado y, si hay espacio, también su nota y hasta 2 entradas más. Si en Ajustes activas Mostrar edad / años transcurridos y pones una fecha de nacimiento o un año base, también aparece la edad de entonces o los años transcurridos hasta esa fecha. El tamaño grande destaca una entrada con su nota y, debajo, muestra hasta 4 más. Toca una entrada del widget para abrir la app en esa entrada de la línea de tiempo, que se resalta un momento.",
     "En la pantalla de bloqueo puedes poner un widget rectangular que muestra el título con el año o cuántos años han pasado, o un widget de una línea. Los widgets de la pantalla de bloqueo no ocultan los títulos, así que se ven aunque el dispositivo esté bloqueado."
    ]
   },

@@ -130,7 +130,7 @@
   {
    "q": "O widget Neste dia",
    "a": [
-    "Na Tela de Início, o widget Neste dia vem nos tamanhos pequeno, médio e grande. O grande mostra um registro em destaque com a nota e, abaixo, até outros 4. Toque num registro do widget para abrir o app nesse registro da linha do tempo, que fica destacado por um instante.",
+    "Na Tela de Início, o widget Neste dia vem nos tamanhos pequeno, médio e grande. O médio mostra um registro com a data, as tags e há quantos anos foi e, se houver espaço, também a nota e até outros 2 registros. Com Mostrar idade / anos decorridos ligado em Ajustes e uma data de nascimento ou um ano-base definido, aparece também a idade na época ou os anos decorridos até então. O grande mostra um registro em destaque com a nota e, abaixo, até outros 4. Toque num registro do widget para abrir o app nesse registro da linha do tempo, que fica destacado por um instante.",
     "Na Tela Bloqueada, você pode colocar um widget retangular que mostra o título com o ano ou há quantos anos foi, ou um widget de uma linha. Os widgets da Tela Bloqueada não escondem os títulos, então eles aparecem mesmo com o aparelho bloqueado."
    ]
   },

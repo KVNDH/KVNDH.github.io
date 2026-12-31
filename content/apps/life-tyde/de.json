@@ -130,7 +130,7 @@
   {
    "q": "Das Widget An diesem Tag",
    "a": [
-    "Auf dem Home-Bildschirm gibt es das Widget An diesem Tag in den Größen klein, mittel und groß. Die große Variante zeigt einen Eintrag groß mit Notiz und darunter bis zu 4 weitere. Ein Tipp auf einen Eintrag im Widget öffnet die App und springt in der Timeline zu diesem Eintrag, der kurz hervorgehoben wird.",
+    "Auf dem Home-Bildschirm gibt es das Widget An diesem Tag in den Größen klein, mittel und groß. Die mittlere Variante zeigt einen Eintrag mit Datum, Tags und der Angabe, wie viele Jahre es her ist, und bei genügend Platz auch die Notiz und bis zu 2 weitere Einträge. Ist in den Einstellungen Alter / Jahre anzeigen eingeschaltet und ein Geburtstag oder Basisjahr festgelegt, steht auch das damalige Alter oder die Zahl der Jahre bis dahin dabei. Die große Variante zeigt einen Eintrag groß mit Notiz und darunter bis zu 4 weitere. Ein Tipp auf einen Eintrag im Widget öffnet die App und springt in der Timeline zu diesem Eintrag, der kurz hervorgehoben wird.",
     "Auf dem Sperrbildschirm können Sie ein rechteckiges Widget mit Titel und Jahr oder der Angabe, wie viele Jahre es her ist, oder ein einzeiliges Widget platzieren. Widgets auf dem Sperrbildschirm verbergen die Titel der Einträge nicht, daher sind sie auch bei gesperrtem Gerät zu sehen."
    ]
   },
