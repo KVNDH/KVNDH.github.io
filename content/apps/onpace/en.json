@@ -30,13 +30,13 @@
    "layout": "feat",
    "title": "Routes from the map, or from one trip",
    "body": [
-    "Choose a departure and a destination and Apple Maps finds a walking or driving route, with checkpoints filled in along longer stretches. For a route no map can find, like a company shuttle, take it once and build the route from the trip. The places you stopped and where you got on and off become checkpoint candidates. A checkpoint you don't name yourself is named after a nearby station or street. Legs you ride by bus or subway are set apart."
+    "Choose a departure and a destination and Apple Maps finds a walking or driving route, with checkpoints filled in along longer stretches. For a route no map can find, like a company shuttle, take it once and build the route from the trip. The places you stopped and where you got on and off become checkpoint candidates. A checkpoint you don't name yourself is named after a nearby transit stop or street. Legs you ride by bus, tram, subway or train are set apart."
    ],
    "bullets": [
     "Walking and driving routes",
     "A route built from a trip you take",
     "A window of its own at each checkpoint",
-    "Bus and subway legs"
+    "Bus, tram, subway and train legs"
    ],
    "visual": {
     "type": "crop",
@@ -50,7 +50,7 @@
    "layout": "card",
    "title": "Without taking out your phone",
    "body": [
-    "When it is time to leave, the departure reminder you turned on for the route goes off, and tapping it starts that route. During a trip the Lock Screen card and the Dynamic Island show the gap and the next checkpoint. The Apple Watch Smart Stack and CarPlay show it too, on a small card. Fall behind and a sound plays at each minute late, up to five, with one note for each minute, so you can tell how late you are by ear. Running early stays silent. When you open the app, or start from Control Center or Siri without naming a route, OnPace picks the route for the time of day, and the trip stops on its own two minutes after you arrive."
+    "When it is time to leave, the departure reminder you turned on for the route goes off, and tapping it starts that route. During a trip the Lock Screen card and the Dynamic Island show the gap and the next checkpoint. The Apple Watch Smart Stack and CarPlay show it too, on a small card. Fall behind and a sound plays at each minute late, up to five, with one note for each minute, so you can tell how late you are by ear. Running early stays silent. When you open the app, or start from Control Center or Siri without naming a route, OnPace picks the route for the time of day, and the trip stops automatically two minutes after you arrive."
    ],
    "bullets": [
     "A departure reminder for each route",
@@ -118,7 +118,7 @@
   {
    "q": "The Lock Screen card doesn't appear",
    "a": [
-    "Turn on Settings > OnPace > Live Activities. Without the card, the late sound still plays."
+    "Turn on Settings > Apps > OnPace > Live Activities. Without the card, the late sound still plays."
    ]
   },
   {
@@ -130,7 +130,7 @@
   {
    "q": "Turning on a departure reminder",
    "a": [
-    "On the Route screen, under Schedule, set Departure reminder to At departure, 5 min before, 10 min before or 15 min before. OnPace asks for notification permission the first time you turn one on. Notifications are used only for departure reminders. Tap the reminder to start that route. With Pro you can choose Days for a route, and the reminder goes off only on those days. If notifications are off, turn them on in Settings > OnPace > Notifications."
+    "On the Route screen, under Schedule, set Departure reminder to At departure, 5 min before, 10 min before or 15 min before. OnPace asks for notification permission the first time you turn one on. Notifications are used only for departure reminders. Tap the reminder to start that route. With Pro you can choose Days for a route, and the reminder goes off only on those days. If notifications are off, turn them on in Settings > Apps > OnPace > Notifications."
    ]
   },
   {
@@ -140,9 +140,9 @@
    ]
   },
   {
-   "q": "Bus and subway legs",
+   "q": "Bus, tram, subway and train legs",
    "a": [
-    "When you edit a checkpoint, or in Edit on map, choose Bus or Subway under To the next checkpoint. On those legs the gap you boarded with carries until you get off, even when the signal drops underground. Live bus and subway data is not used."
+    "When you edit a checkpoint, or in Edit on map, choose Bus, Tram, Subway or Train under To the next checkpoint. On those legs the gap you boarded with carries until you get off, even in places where the signal drops, such as the subway. Live public transit data is not used."
    ]
   },
   {
@@ -180,7 +180,7 @@
  ],
  "privacy": {
   "title": "OnPace Privacy Policy",
-  "effectiveDate": "2026-12-28",
+  "effectiveDate": "2027-01-01",
   "summary": "OnPace collects no personal information. There is no account and no sign-in. Your routes and trips are kept on your device, and Apple handles place search, directions, looking up nearby places to name checkpoints and the Pro purchase.",
   "intro": [
    "kvndh (\"the developer\") handles the personal information of people who use the OnPace app (\"the app\") under Korea's Personal Information Protection Act, as set out below."
@@ -200,7 +200,7 @@
     ],
     "bullets": [
      "Routes (name, the name, place and time of each checkpoint, windows, route shape, departure reminder and days): used to work out how far ahead or behind you are and to set departure reminders",
-     "Trip history (the planned and actual time at each checkpoint): used to make the Tune from trips suggestions",
+     "Trip history (the start and end times, the route name, each checkpoint's name and location, the planned and actual time at each checkpoint, the mode of travel to the next checkpoint, the route's mode of travel and length, and the share of the trip that was off the route): used to make the Tune from trips suggestions",
      "The track of your last trip (locations), the times you switched between walking and riding, and the marks you left during the trip (time and name): used to draw the way you went when you build a route from a trip or tune from this trip, and to mark where you got on and off in a route built from a trip",
      "Diagnostic log (locations and times, and the activity type such as walking or riding, with its confidence): used to look back at how the app behaved. It rolls over to a new log at 20 MB, keeping only the previous log, and the release version has no way to export it",
      "Settings, whether Pro was bought, and when you last picked a route yourself: used to lay out the app, decide which features open and pick the route for the time of day",
@@ -294,6 +294,7 @@
     "title": "Changes to this policy",
     "paragraphs": [
      "If this policy changes, this page will show what changed and the new effective date.",
+     "2027-01-01: For version 1.0.10, the trip history in section 2 now includes the mode of travel to the next checkpoint, the route's mode of travel and length, and the share of the trip that was off the route. It also lists items the app was already recording: the start and end times, the route name, and the checkpoint names and locations. This data is kept only on your device, and the developer does not receive it. The previous effective date was 2026-12-28.",
      "2026-12-28: Added how the developer handles the emails that users send. The developer had been receiving these emails, but they were missing from this policy. In Remedies, Korea's Supreme Prosecutors' Office, which no longer exists, was removed, and the UK authority now appears under its current name. The data the app uses has not changed. The previous effective date was 2026-12-20.",
      "2026-12-20: For review requests and Rate OnPace in version 1.0.9, the review request record was added to Personal information processed and Retention period, and the App Store review page was added to Security measures. What the developer collects or provides to third parties has not changed. The previous effective date was 2026-11-16.",
      "2026-11-16: Version 1.0.5 explains the motion permission in more detail, so the sentence on motion data in Security measures now says it is used during a trip to tell walking from riding and to mark where you got on and off in a route built from that trip. Personal information processed now lists the times you switched between walking and riding, which the record of your last trip already kept. No new personal information is processed. The previous effective date was 2026-10-15. The marks you leave during a trip and the fact that the diagnostic log keeps only the previous log were also added.",

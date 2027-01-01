@@ -30,13 +30,13 @@
    "layout": "feat",
    "title": "Rutas desde el mapa o desde un trayecto",
    "body": [
-    "Elige una salida y un destino, y Mapas de Apple encuentra una ruta a pie o en coche, con puntos de control repartidos por los tramos largos. Una ruta que ningún mapa conoce, como el autobús de la empresa, se crea haciéndola una vez. Los sitios donde te paraste y donde subiste o bajaste quedan como candidatos a punto de control. Los puntos de control a los que no pones nombre llevan el de una estación o calle cercana. Los tramos en autobús o metro se marcan aparte."
+    "Elige una salida y un destino, y Mapas de Apple encuentra una ruta a pie o en coche, con puntos de control repartidos por los tramos largos. Una ruta que ningún mapa conoce, como el autobús de la empresa, se crea haciéndola una vez. Los sitios donde te paraste y donde subiste o bajaste quedan como candidatos a punto de control. Los puntos de control a los que no pones nombre llevan el de una parada o calle cercana. Los tramos en autobús, tranvía, metro o tren se marcan aparte."
    ],
    "bullets": [
     "Rutas a pie y en coche",
     "Ruta a partir de un trayecto real",
     "Margen propio en cada punto de control",
-    "Tramos en autobús y metro"
+    "Tramos en autobús, tranvía, metro y tren"
    ],
    "visual": {
     "type": "crop",
@@ -50,11 +50,11 @@
    "layout": "card",
    "title": "Sin sacar el iPhone",
    "body": [
-    "Cuando llega la hora de salir, suena el recordatorio de salida que activaste para la ruta, y al tocarlo empieza esa ruta. Durante el trayecto, la tarjeta de la pantalla bloqueada y la Dynamic Island muestran la diferencia y el siguiente punto de control. La pila inteligente del Apple Watch y CarPlay también lo muestran en una tarjeta pequeña. Si te retrasas, suena un sonido en cada minuto de retraso, hasta cinco, con tantas notas como minutos, así que sabes cuánto vas tarde solo con oírlo. Si vas adelantado, no suena nada. Al abrir la app o empezar desde el Centro de control o con Siri sin indicar una ruta, OnPace elige la ruta según la hora del día; el trayecto se detiene solo dos minutos después de llegar."
+    "Cuando llega la hora de salir, suena el aviso de salida que activaste para la ruta, y al tocarlo empieza esa ruta. Durante el trayecto, la tarjeta de la pantalla de bloqueo y la Dynamic Island muestran la diferencia y el siguiente punto de control. El grupo inteligente del Apple Watch y CarPlay también lo muestran en una tarjeta pequeña. Si te retrasas, suena un sonido en cada minuto de retraso, hasta cinco, con tantas notas como minutos, así que sabes cuánto vas tarde solo con oírlo. Si vas adelantado, no suena nada. Al abrir la app o empezar desde el Centro de control o con Siri sin indicar una ruta, OnPace elige la ruta según la hora del día; el trayecto se detiene automáticamente dos minutos después de llegar."
    ],
    "bullets": [
-    "Recordatorio de salida para cada ruta",
-    "Tarjeta en la pantalla bloqueada y Dynamic Island",
+    "Aviso de salida para cada ruta",
+    "Tarjeta en la pantalla de bloqueo y Dynamic Island",
     "Un sonido por cada minuto de retraso",
     "Inicio desde el Centro de control y Siri"
    ]
@@ -99,26 +99,26 @@
   "items": [
    "Rutas sin límite de cantidad (para empezar son dos)",
    "«Ajustar con trayectos»: aplica las sugerencias a las horas de los puntos de control",
-   "Días para cada ruta: los recordatorios de salida y la elección automática los siguen"
+   "Días para cada ruta: los avisos de salida y la elección automática los siguen"
   ]
  },
  "faq": [
   {
    "q": "La flecha de ubicación sigue tras un trayecto",
    "a": [
-    "OnPace usa la ubicación junto con la tarjeta de la pantalla bloqueada mientras dura un trayecto, y deja de usarla al tocar «Detener» o dos minutos después de llegar. Si la app se cierra a la fuerza o se reinstala a mitad de trayecto, iOS puede dejar el indicador. Al reiniciar el iPhone desaparece."
+    "OnPace usa la ubicación junto con la tarjeta de la pantalla de bloqueo mientras dura un trayecto, y deja de usarla al tocar «Detener» o dos minutos después de llegar. Si la app se cierra a la fuerza o se reinstala a mitad de trayecto, iOS puede dejar el indicador. Al reiniciar el iPhone desaparece."
    ]
   },
   {
    "q": "Qué permiso de ubicación elegir",
    "a": [
-    "Basta con «Al usar la app». «Siempre» no hace falta. Durante el trayecto la tarjeta de la pantalla bloqueada sigue visible, así que la ubicación llega aunque apagues la pantalla o uses otra app. Si no permitiste la ubicación, en los ajustes de OnPace, en «Permisos», toca «Abrir Ajustes» para cambiarlo."
+    "Basta con «Cuando se use la app». «Siempre» no hace falta. Durante el trayecto la tarjeta de la pantalla de bloqueo sigue visible, así que la ubicación llega aunque apagues la pantalla o uses otra app. Si no permitiste la ubicación, en los ajustes de OnPace, en «Permisos», toca «Abrir Ajustes» para cambiarlo."
    ]
   },
   {
-   "q": "La tarjeta de la pantalla bloqueada no aparece",
+   "q": "La tarjeta de la pantalla de bloqueo no aparece",
    "a": [
-    "Activa Ajustes > OnPace > Actividades en directo. Aunque no aparezca la tarjeta, el sonido de retraso sigue sonando."
+    "Activa Ajustes > Apps > OnPace > Actividades en directo. Aunque no aparezca la tarjeta, el sonido de retraso sigue sonando."
    ]
   },
   {
@@ -128,9 +128,9 @@
    ]
   },
   {
-   "q": "Activar un recordatorio de salida",
+   "q": "Activar un aviso de salida",
    "a": [
-    "En la pantalla «Ruta», dentro de «Horario», pon «Aviso de salida» en «A la hora de salida», «5 min antes», «10 min antes» o «15 min antes». La primera vez que lo activas, OnPace pide permiso para las notificaciones. Las notificaciones solo se usan para los recordatorios de salida. Al tocar el recordatorio empieza esa ruta. Con Pro puedes elegir «Días» para una ruta, y el recordatorio suena solo esos días. Si las notificaciones están desactivadas, actívalas en Ajustes > OnPace > Notificaciones."
+    "En la pantalla «Ruta», dentro de «Horario», pon «Aviso de salida» en «A la hora de salida», «5 min antes», «10 min antes» o «15 min antes». La primera vez que lo activas, OnPace pide permiso para las notificaciones. Las notificaciones solo se usan para los avisos de salida. Al tocar el aviso empieza esa ruta. Con Pro puedes elegir «Días» para una ruta, y el aviso suena solo esos días. Si las notificaciones están desactivadas, actívalas en Ajustes > Apps > OnPace > Notificaciones."
    ]
   },
   {
@@ -140,9 +140,9 @@
    ]
   },
   {
-   "q": "Tramos en autobús o metro",
+   "q": "Tramos en autobús, tranvía, metro y tren",
    "a": [
-    "Al editar un punto de control o en «Editar en el mapa», elige «Autobús» o «Metro» en «Hasta el siguiente punto de control». En esos tramos, la diferencia con la que subiste se mantiene hasta que bajas, aunque se pierda la señal bajo tierra. No se usan datos de autobús ni de metro en tiempo real."
+    "Al editar un punto de control o en «Editar en el mapa», elige «Autobús», «Tranvía», «Metro» o «Tren» en «Hasta el siguiente punto de control». En esos tramos, la diferencia con la que subiste se mantiene hasta que bajas, aunque se pierda la señal, como pasa en el metro. No se usan datos de transporte público en tiempo real."
    ]
   },
   {
@@ -180,7 +180,7 @@
  ],
  "privacy": {
   "title": "Política de privacidad de OnPace",
-  "effectiveDate": "2026-12-28",
+  "effectiveDate": "2027-01-01",
   "summary": "OnPace no recoge información personal. No hay cuenta ni inicio de sesión. Tus rutas y trayectos se guardan en tu dispositivo, y la búsqueda de lugares, las indicaciones, la búsqueda de lugares cercanos para nombrar los puntos de control y la compra de Pro las gestiona Apple.",
   "intro": [
    "kvndh (en adelante, el desarrollador) trata la información personal de quienes usan la app OnPace (en adelante, la app) conforme a la Ley de Protección de Información Personal de Corea, según se expone a continuación."
@@ -200,7 +200,7 @@
     ],
     "bullets": [
      "Rutas (nombre; nombre, lugar y hora de cada punto de control; márgenes; forma de la ruta; aviso de salida y días): para calcular el adelanto o el retraso y programar los avisos de salida",
-     "Historial de trayectos (la hora prevista y la real en cada punto de control): para las sugerencias de «Ajustar con trayectos»",
+     "Historial de trayectos (la hora de inicio y de fin; el nombre de la ruta; en cada punto de control, el nombre, la ubicación, la hora prevista y la real, y el modo de transporte hasta el siguiente; el modo de transporte y la longitud de la ruta; la proporción del trayecto fuera de la ruta): para las sugerencias de «Ajustar con trayectos»",
      "El recorrido de tu último trayecto (ubicaciones), los momentos en que cambiaste entre caminar e ir en un vehículo y las marcas que dejaste durante el trayecto (hora y nombre): para dibujar por dónde fuiste al crear una ruta a partir de un trayecto o al ajustar con este trayecto, y para marcar dónde subiste y bajaste en una ruta creada a partir de un trayecto",
      "Registro de diagnóstico (ubicaciones y horas, y el tipo de actividad, como caminar o ir en un vehículo, con su grado de certeza): para revisar cómo se comportó la app. Al llegar a 20 MB empieza un registro nuevo (solo se conserva el anterior), y la versión publicada no puede exportarlo",
      "Ajustes, si se compró Pro y cuándo elegiste tú una ruta por última vez: para organizar la app, decidir qué funciones se abren y elegir la ruta según la hora del día",
@@ -294,6 +294,7 @@
     "title": "Cambios en esta política",
     "paragraphs": [
      "Si esta política cambia, en esta página aparecerá qué ha cambiado y la nueva fecha de entrada en vigor.",
+     "2027-01-01: con la versión 1.0.10, se añadieron al historial de trayectos del apartado 2 el modo de transporte hasta el siguiente punto de control, el modo de transporte y la longitud de la ruta, y la proporción del trayecto fuera de la ruta. También figuran ahora datos que la app ya registraba: la hora de inicio y de fin, el nombre de la ruta, y el nombre y la ubicación de los puntos de control. Estos datos se guardan solo en tu dispositivo, y el desarrollador no los recibe. La fecha de entrada en vigor anterior era el 2026-12-28.",
      "2026-12-28: se añadió cómo trata el desarrollador los correos que le envían quienes usan la app. Ya recibía esos correos, pero faltaban en esta política. En «Vías de reclamación» se quitó la Fiscalía Suprema de Corea, que ya no existe, y la autoridad del Reino Unido figura ahora con su nombre actual. Los datos que usa la app no han cambiado. La fecha de entrada en vigor anterior era el 2026-12-20.",
      "2026-12-20: por las solicitudes de reseña y «Valorar OnPace» de la versión 1.0.9, se añadió el registro de solicitudes de reseña a «Información que se trata» y «Plazo de conservación», y la página de reseñas del App Store a «Medidas de seguridad». Lo que el desarrollador recoge o facilita a terceros no ha cambiado. La fecha de entrada en vigor anterior era el 2026-11-16.",
      "2026-11-16: la versión 1.0.5 explica con más detalle el permiso de movimiento, y la frase sobre los datos de movimiento en «Medidas de seguridad» ahora dice que sirven, durante un trayecto, para distinguir si caminas o vas en un vehículo y marcar dónde subiste y bajaste en una ruta creada a partir de ese trayecto. En «Información que se trata» figuran ahora los momentos en que cambiaste entre caminar e ir en un vehículo, que el registro de tu último trayecto ya guardaba. No se trata información personal nueva. La fecha de entrada en vigor anterior era el 2026-10-15. También se añadieron las marcas que dejas durante un trayecto y que del registro de diagnóstico solo se conserva el anterior.",
