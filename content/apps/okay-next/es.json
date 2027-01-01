@@ -32,7 +32,7 @@
    "layout": "feat",
    "title": "Los eventos a punto de empezar se resaltan",
    "body": [
-    "Desde 10 minutos antes de que empiece el próximo evento, el tiempo restante se pone en rojo. En las esferas que usan un solo color, en la pantalla de bloqueo del iPhone y en una pantalla de inicio con la opción «Traslúcido» o «Tintado», aparece en un color acorde con esa pantalla en lugar de rojo. Solo se resalta en la pantalla: la app no envía notificaciones."
+    "Desde 10 minutos antes de que empiece el próximo evento, el tiempo restante se pone en rojo. En las esferas que usan un solo color, en la pantalla de bloqueo del iPhone y en una pantalla de inicio con la opción «Traslúcido» o «Tintado», aparece en un color acorde con esa pantalla en lugar de rojo."
    ],
    "bullets": [
     "En rojo desde 10 minutos antes del inicio",
@@ -51,11 +51,11 @@
    "layout": "feat",
    "title": "Una semana de eventos en el Apple Watch",
    "body": [
-    "La app del Apple Watch muestra el evento en curso, el próximo y los eventos de una semana. Toca un evento para ver el lugar y las notas. Con la pantalla siempre activa puedes ocultar los títulos de los eventos."
+    "La app del Apple Watch muestra el evento en curso, el próximo y los eventos de una semana. Toca un evento para ver el lugar y las notas."
    ],
    "bullets": [
-    "Una semana de eventos con lugares y notas",
-    "Opción de ocultar los títulos con la pantalla siempre activa"
+    "El evento en curso y el próximo",
+    "Una semana de eventos con lugares y notas"
    ],
    "visual": {
     "type": "crop",
@@ -91,13 +91,14 @@
    "layout": "feat",
    "title": "Los huecos entre eventos se ven enseguida",
    "body": [
-    "La app del iPhone muestra los eventos de cada día, los huecos libres entre ellos y los eventos que se solapan. Desde la pantalla de un evento puedes abrir enlaces a videollamadas de Zoom, Google Meet, Microsoft Teams y otras, o ver en Mapas de Apple cómo llegar a tu cita."
+    "La app del iPhone muestra los eventos de cada día, los huecos libres entre ellos y los eventos que se solapan. También puedes añadir eventos nuevos en la propia app. Desde la pantalla de un evento puedes abrir enlaces a videollamadas de Zoom, Google Meet, Microsoft Teams y otras, o ver cómo llegar a tu cita en Mapas de Apple, NAVER Map, KakaoMap o Google Maps."
    ],
    "bullets": [
     "Eventos y huecos libres de cada día",
+    "Creación de eventos nuevos",
     "Indicación de eventos solapados",
     "Apertura de enlaces a videollamadas",
-    "Indicaciones en Mapas de Apple para llegar a tus citas"
+    "Indicaciones para llegar a tus citas en la app de mapas que elijas"
    ],
    "visual": {
     "type": "crop",
@@ -113,7 +114,7 @@
    "title": "El calendario y los recordatorios se cargan solos",
    "body": [
     "Los eventos se cargan solos desde la app Calendario del iPhone, y las tareas con hora, desde la app Recordatorios. Si tienes tu cuenta de Google en la app Calendario, también verás los eventos de Google Calendar.",
-    "Los calendarios y los recordatorios solo se leen, no se modifican. En los ajustes de la app eliges qué calendarios y listas de recordatorios quieres ver, y la elección se aplica en el iPhone y en el Apple Watch."
+    "Tu calendario solo cambia cuando tú añades o editas un evento en el iPhone, y los recordatorios solo se leen. En los ajustes de la app eliges qué calendarios y listas de recordatorios quieres ver, y la elección se aplica en el iPhone y en el Apple Watch."
    ],
    "bullets": [
     "Selección de los calendarios y las listas de recordatorios que quieres ver",
@@ -141,6 +142,18 @@
    }
   }
  ],
+ "pro": {
+  "kick": "Okay Next Pro",
+  "title": "Edita eventos en el iPhone\ny recibe avisos antes de que empiecen",
+  "items": [
+   "Edición de eventos en el iPhone",
+   "Cambio de hora para adelantar o retrasar un evento",
+   "Opción de ocultar los títulos con la pantalla siempre activa",
+   "Avisos de Contrarreloj con el tiempo que falta para que empiece un evento",
+   "Un evento importante fijado en la pantalla principal y en los widgets",
+   "Prueba de 30 días; después, hay que comprar para seguir usando estas funciones"
+  ]
+ },
  "faq": [
   {
    "q": "Añadir la complicación y los widgets",
@@ -159,14 +172,14 @@
    "q": "Si aparece «Sin acceso al calendario»",
    "a": [
     "Hay que permitir el acceso total a los calendarios por separado en el iPhone y en el Apple Watch. En un dispositivo en el que nunca hayas abierto Okay Next, abre primero la app, toca «Continuar» y permite el acceso. Si rechazaste o desactivaste el acceso, permite el acceso total en Ajustes > Apps > Okay Next en el iPhone, y en Ajustes > Privacidad y seguridad > Calendarios en el Apple Watch.",
-    "iOS y watchOS no tienen un permiso aparte para solo leer los calendarios, por eso la app pide el acceso total. Okay Next solo lee tus eventos y no los modifica."
+    "iOS y watchOS no tienen un permiso aparte para solo leer los calendarios, por eso la app pide el acceso total. Okay Next solo modifica tu calendario cuando tú añades o editas un evento en el iPhone."
    ]
   },
   {
    "q": "Si no aparecen las tareas",
    "a": [
     "Solo aparecen las tareas de Recordatorios que tienen una hora. Las que solo tienen fecha, las completadas y las que son para dentro de más de 7 días no aparecen. Cuando pasa la hora fijada, la tarea deja de aparecer en la complicación y los widgets, aunque no esté completada. Si una tarea se repite, la siguiente no aparece hasta que completes la actual.",
-    "Si tampoco aparecen las tareas con hora, revisa el acceso a Recordatorios. Es distinto del acceso a los calendarios y hay que permitirlo por separado en el iPhone y en el Apple Watch. Puedes permitirlo en Ajustes > Apps > Okay Next en el iPhone, y en Ajustes > Privacidad y seguridad > Recordatorios en el Apple Watch. Si el acceso a los calendarios está desactivado, las tareas tampoco aparecen. Comprueba también que la lista esté activada en «Recordatorios», en los ajustes de la app."
+    "Si tampoco aparecen las tareas con hora, revisa el acceso a Recordatorios. Es distinto del acceso a los calendarios y hay que permitirlo por separado en el iPhone y en el Apple Watch. Puedes permitirlo en Ajustes > Apps > Okay Next en el iPhone, y en Ajustes > Privacidad y seguridad > Recordatorios en el Apple Watch. Si el acceso a los calendarios está desactivado, las tareas tampoco aparecen. Comprueba también que la lista esté activada en «Calendarios y recordatorios», en los ajustes de la app."
    ]
   },
   {
@@ -179,7 +192,7 @@
    "q": "Entrar en videollamadas y cómo llegar",
    "a": [
     "Si un evento tiene un enlace de reunión, en la pantalla del evento de la app del iPhone aparece «Unirse». El enlace puede estar en la URL, en el lugar o en las notas del evento. En las tareas solo se buscan los enlaces de reunión escritos en las notas. Entre los servicios compatibles están Zoom, Google Meet, Microsoft Teams, Webex, FaceTime, Slack, Whereby, Jitsi Meet, GoTo Meeting y Whale ON.",
-    "Si un evento tiene un lugar, aparece «Cómo llegar», y al tocarlo se abre Mapas de Apple. Desde una hora antes del inicio, también aparece un botón en la primera pantalla de la app y en los widgets mediano y grande. En los widgets solo aparece uno de los dos botones por evento; si el evento tiene enlace de reunión y lugar, es «Unirse». La app del Apple Watch no tiene estos dos botones."
+    "Si un evento tiene un lugar, aparece «Cómo llegar», y al tocarlo se abre la app de mapas. Si tienes instalado Google Maps, NAVER Map o KakaoMap, puedes elegir qué app usar en «App de rutas», en los ajustes de la app del iPhone. Aunque elijas NAVER Map o KakaoMap, los lugares fuera de Corea pueden abrirse en Mapas de Apple. Desde una hora antes del inicio, también aparece un botón en la primera pantalla de la app y en los widgets mediano y grande. En los widgets solo aparece uno de los dos botones por evento; si el evento tiene enlace de reunión y lugar, es «Unirse». La app del Apple Watch no tiene estos dos botones."
    ]
   },
   {
@@ -203,19 +216,34 @@
   {
    "q": "Si los eventos de todo el día no aparecen en la complicación",
    "a": [
-    "Los eventos de todo el día y los de más de 24 horas no muestran el tiempo restante. Puedes verlos en las listas de eventos de la app y del widget grande del iPhone. La complicación solo muestra los eventos en curso y los que empiezan en los próximos 7 días."
+    "Los eventos de todo el día y los de más de 24 horas no muestran el tiempo restante. Puedes verlos en las listas de eventos de la app y del widget grande del iPhone. La complicación muestra los eventos en curso y los que empiezan en los próximos 7 días. Si fijas un evento con Okay Next Pro, también puede mostrar un evento de todo el día o uno para el que falten más de 7 días."
    ]
   },
   {
-   "q": "Notificaciones y creación de eventos",
+   "q": "Añadir y editar eventos",
    "a": [
-    "Okay Next es una app para ver tus eventos. No crea ni modifica eventos ni tareas, y no envía notificaciones. Para modificar un evento, toca «Calendario» en la pantalla del evento de la app del iPhone y se abrirá la app Calendario mostrando ese día. Las tareas no tienen este botón: modifícalas en la app Recordatorios."
+    "Toca el botón + en la primera pantalla de la app del iPhone para añadir un evento. Puedes añadir eventos siempre, sin comprar nada.",
+    "Para editar un evento, toca «Editar» en la pantalla del evento. Si solo quieres adelantarlo o retrasarlo, toca «Cambiar hora», junto a la fecha. Las dos funciones forman parte de Okay Next Pro. Los cambios también aparecen en la app Calendario y, si el evento tiene invitados, es posible que reciban un aviso del cambio.",
+    "En los eventos que no se pueden modificar, como los festivos y los de calendarios suscritos, aparece «Calendario» en lugar de «Editar», y al tocarlo se abre la app Calendario en ese día. Las tareas se modifican en la app Recordatorios. En la app del Apple Watch no se pueden añadir ni editar eventos."
    ]
   },
   {
-   "q": "Ocultar los títulos de los eventos con la pantalla siempre activa",
+   "q": "Avisos de Contrarreloj",
    "a": [
-    "En los ajustes de la app, desactiva «Mostrar títulos de eventos» en «Pantalla siempre activa» y, cuando la pantalla se atenúe, los eventos aparecerán como «Evento» y las tareas como «Recordatorio». Se aplica en el iPhone y en el Apple Watch."
+    "Contrarreloj es una función de Okay Next Pro que te avisa, con sonido y vibración, de cuánto falta para que empiece el evento que elijas. Para activarla, toca «Contrarreloj» en la pantalla del evento. Se desactiva sola cuando empieza el evento. Para terminar antes, toca «Detener».",
+    "Los avisos son más frecuentes a medida que se acerca la hora. En el iPhone puedes hacer que avise cada minuto en la última hora o desactivar «Decir el tiempo restante». La app pide permiso para enviar notificaciones la primera vez que activas Contrarreloj. Si no lo permites, solo avisa mientras la app está abierta. Okay Next solo envía notificaciones de los eventos con Contrarreloj activado."
+   ]
+  },
+  {
+   "q": "Fijar un evento",
+   "a": [
+    "Toca «Fijar» en la pantalla de un evento y, hasta que empiece, la primera pantalla de la app, los widgets y la complicación mostrarán el tiempo que falta para ese evento, en el iPhone y en el Apple Watch. En las listas de eventos siguen apareciendo los demás. Deja de estar fijado cuando empieza. Para quitarlo antes, toca «No fijar». Para buscar un evento para el que falten más de 7 días, toca la fecha en la parte superior de la primera pantalla de la app del iPhone y se abrirá el calendario. Fijar eventos es una función de Okay Next Pro."
+   ]
+  },
+  {
+   "q": "Ocultar los títulos de los eventos al atenuarse la pantalla",
+   "a": [
+    "En los ajustes de la app, activa «Ocultar títulos de eventos al atenuarse la pantalla» y, cuando se atenúe la pantalla siempre activa, en lugar del título de los eventos aparecerán palabras como «Evento» o «Siguiente», y en lugar del de las tareas, «Recordatorio». Los avisos de Contrarreloj tampoco mostrarán el título. Es una función de Okay Next Pro y se aplica en el iPhone y en el Apple Watch."
    ]
   },
   {
@@ -225,10 +253,17 @@
    ]
   },
   {
-   "q": "Comprar y volver a descargar",
+   "q": "Okay Next Pro y la prueba de 30 días",
    "a": [
-    "Se compra una vez y sirve para el iPhone y el Apple Watch, sin suscripción. Dentro de la app tampoco hay nada más que pagar.",
-    "Si cambias de dispositivo o vuelves a instalar la app, descárgala de nuevo del App Store con la cuenta de Apple con la que la compraste. No se vuelve a pagar."
+    "Okay Next Pro incluye editar eventos, cambiar su hora, ocultar los títulos al atenuarse la pantalla, Contrarreloj y fijar un evento. En la app del iPhone, ve a Ajustes > Okay Next Pro y toca «Empezar prueba de 30 días» para usarlo todo durante 30 días. Cuando termina la prueba, no se cobra nada automáticamente.",
+    "Cuando termina la prueba, estas funciones se bloquean y hay que comprarlas para seguir usándolas. El tiempo restante, todos los widgets y complicaciones, la lista de eventos y la creación de eventos siguen disponibles sin comprar nada. Si durante la prueba activaste la opción de ocultar los títulos, sigue activa hasta que la desactives. Contrarreloj y el evento fijado se mantienen hasta que empieza ese evento."
+   ]
+  },
+  {
+   "q": "Comprar Okay Next Pro y restaurar la compra",
+   "a": [
+    "Puedes comprarlo en la app del iPhone, en Ajustes > Okay Next Pro. Al comprarlo en el iPhone, las funciones Pro también están disponibles en el Apple Watch.",
+    "Si cambias de dispositivo o vuelves a instalar la app, ve a Ajustes > Okay Next Pro en la app del iPhone y toca «Restaurar compras». Con la cuenta de Apple con la que lo compraste, no se vuelve a pagar."
    ]
   },
   {
@@ -240,14 +275,14 @@
   {
    "q": "Borrar los eventos guardados por la app",
    "a": [
-    "Los últimos eventos y tareas que leyó la app pueden quedarse en el dispositivo aunque borres la app. Antes de borrarla, desactiva el acceso tanto a los calendarios como a los recordatorios y abre Okay Next una vez: así se borran los eventos y las tareas que guardó la app. Los originales de Calendario y Recordatorios se quedan como están. Hazlo por separado en el iPhone y en el Apple Watch. Los detalles están en el apartado 6 de la política de privacidad."
+    "Los últimos eventos y tareas que leyó la app pueden quedarse en el dispositivo aunque borres la app. Antes de borrarla, desactiva el acceso tanto a los calendarios como a los recordatorios y abre Okay Next una vez: así se borran los eventos y las tareas que guardó la app. Aun así, pueden quedar el título y la hora del último evento que fijaste o en el que activaste Contrarreloj. Los originales de Calendario y Recordatorios se quedan como están. Hazlo por separado en el iPhone y en el Apple Watch. Los detalles están en el apartado 6 de la política de privacidad."
    ]
   }
  ],
  "privacy": {
   "title": "Política de privacidad de Okay Next",
-  "effectiveDate": "2026-12-28",
-  "summary": "Okay Next no recoge información personal. No hay cuenta ni inicio de sesión, y los calendarios y los recordatorios solo se leen, no se modifican. Apple gestiona el pago de la app.",
+  "effectiveDate": "2027-01-01",
+  "summary": "Okay Next no recoge información personal y no tiene cuenta ni inicio de sesión. Tu calendario solo cambia cuando tú añades o editas un evento, y los recordatorios solo se leen. Apple gestiona los pagos.",
   "intro": [
    "kvndh (en adelante, el desarrollador) trata la información personal de quienes usan la app Okay Next (en adelante, la app) conforme a la Ley de Protección de Información Personal de Corea, según se expone a continuación."
   ],
@@ -255,7 +290,7 @@
    {
     "title": "Finalidad del tratamiento",
     "paragraphs": [
-     "La app no tiene registro ni inicio de sesión, y el desarrollador solo trata información personal para leer y responder los correos que le envían quienes usan la app. La app usa tus calendarios y recordatorios para mostrar los eventos y el tiempo restante, y eso ocurre en tu dispositivo."
+     "La app no tiene registro ni inicio de sesión, y el desarrollador solo trata información personal para leer y responder los correos que le envían quienes usan la app. La app usa tus calendarios y recordatorios para mostrar los eventos y el tiempo restante, guardar los eventos que añades o editas y enviar los avisos de Contrarreloj, y eso ocurre en tu dispositivo."
     ],
     "bullets": []
    },
@@ -263,22 +298,25 @@
     "title": "Información que se trata",
     "paragraphs": [
      "El desarrollador no recoge información personal a través de la app. Si le escribes un correo, recibe tu nombre, tu dirección de correo y lo que cuentes en él. Necesita esta información para responderte, así que la trata sin pedirte el consentimiento, conforme al artículo 15, apartado 1, número 4, de la Ley de Protección de Información Personal de Corea. La app trabaja con los datos que figuran abajo, y el desarrollador no recibe ninguno.",
-     "La app pide por separado el acceso total a los calendarios y el acceso a los recordatorios. iOS y watchOS no tienen un permiso aparte para solo leer los calendarios, por eso se pide el acceso total, pero la app solo lee los calendarios y los recordatorios y no los modifica. Para que el tiempo restante sea correcto, los widgets, la complicación y la app en segundo plano leen los calendarios y los recordatorios también cuando la app no está abierta. Si desactivas el acceso tanto a los calendarios como a los recordatorios, dejan de leerse. Sin embargo, en el Apple Watch la complicación puede seguir mostrando los últimos eventos y tareas leídos hasta que vuelvas a abrir la app o esta se ejecute en segundo plano.",
+     "La app pide por separado el acceso total a los calendarios y el acceso a los recordatorios. iOS y watchOS no tienen un permiso aparte para solo leer los calendarios, por eso se pide el acceso total. Los recordatorios solo se leen. Un calendario solo cambia cuando añades, editas o borras un evento o cambias su hora en la app del iPhone; después, iOS traslada el cambio a la cuenta de ese calendario, como iCloud o Google. La app del Apple Watch no modifica los calendarios. Para que el tiempo restante sea correcto, los widgets, la complicación y la app en segundo plano leen los calendarios y los recordatorios también cuando la app no está abierta. Si desactivas el acceso tanto a los calendarios como a los recordatorios, dejan de leerse. Sin embargo, en el Apple Watch la complicación puede seguir mostrando los últimos eventos y tareas leídos hasta que vuelvas a abrir la app o esta se ejecute en segundo plano.",
+     "Solo se envían notificaciones del evento en el que hayas activado Contrarreloj y solo hasta que empieza. La app pide permiso para enviar notificaciones la primera vez que activas Contrarreloj. Las notificaciones se programan en el dispositivo y no pasan por ningún servidor del desarrollador. Muestran el tiempo restante, el título del evento y su hora de inicio; si activas «Ocultar títulos de eventos al atenuarse la pantalla», el título no aparece. Si «Decir el tiempo restante» está activado, la app crea en el iPhone archivos de sonido que dicen cuánto falta. Estos archivos no contienen nada de tus eventos, y no se usa el micrófono.",
      "Cuando la ley exige comprobar la edad, la app del iPhone comprueba, al abrirse, solo el rango de edad, con una función que ofrece Apple, y el resultado no se guarda ni se facilita a nadie."
     ],
     "bullets": [
-     "Eventos del calendario y tareas de Recordatorios (título, hora de inicio y de fin, si es de todo el día, si es una tarea, si tiene enlace de reunión y lugar, e identificadores del evento o la tarea y de su calendario o lista): se usan para mostrar los eventos y el tiempo restante en la app, los widgets y la complicación. Solo se guardan los eventos de los próximos diez días, contando hoy, y las tareas de esos días que tienen hora. Los de calendarios y listas desactivados en los ajustes de la app también se guardan, pero no se muestran",
+     "Eventos del calendario y tareas de Recordatorios (título, hora de inicio y de fin, si es de todo el día, si es una tarea, si tiene enlace de reunión y lugar, e identificadores del evento o la tarea y de su calendario o lista): se usan para mostrar los eventos y el tiempo restante en la app, los widgets y la complicación. Se guardan los eventos de los próximos diez días, contando hoy, y las tareas de esos días que tienen hora. El evento que fijes o en el que actives Contrarreloj se guarda aunque sea para más adelante. Cuando miras fechas posteriores en el calendario de la app, también se leen los eventos de ese periodo, pero no se guardan. Los de calendarios y listas desactivados en los ajustes de la app también se guardan, pero no se muestran",
      "Lugar, notas y direcciones web de los eventos y las tareas, y coordenadas del lugar de los eventos: se usan para comprobar si hay enlace de reunión y lugar, para mostrarlos en la pantalla del evento y al tocar «Unirse» o «Cómo llegar». Su contenido no se guarda",
      "Tu respuesta a las invitaciones, si un evento está cancelado y si una tarea está completada: se usan para excluir las invitaciones rechazadas, los eventos cancelados y las tareas completadas. No se guardan",
      "Identificadores y nombres de los calendarios y las listas de recordatorios, nombres de las cuentas y si cada calendario o lista se muestra: se usan para mostrar solo los calendarios y las listas que eliges. Si el nombre de un calendario o de una cuenta es una dirección de correo, también se incluye esa dirección",
-     "Ajustes de la app (si se muestran los títulos de los eventos, el formato de hora y el aspecto en el iPhone), cuándo se cambió cada ajuste y cuándo se envió al otro dispositivo y, de cada evento o tarea que hayas omitido, un valor que permite distinguirlo y la hora de fin: se usan para aplicar tus ajustes en la app y los widgets y mantener los mismos ajustes en los dos dispositivos",
+     "Ajustes de la app (si se ocultan los títulos de los eventos, el formato de hora, la forma de avisar de Contrarreloj y la voz, y el aspecto y la app de rutas en el iPhone), cuándo se cambió cada ajuste y cuándo se envió al otro dispositivo, si quedan ajustes por enviar y, de cada evento o tarea que hayas omitido, un valor que permite distinguirlo y la hora de fin: se usan para aplicar tus ajustes en la app y los widgets y mantener los mismos ajustes en los dos dispositivos",
+     "Del evento fijado y del evento con Contrarreloj activado: un valor que permite distinguirlo, sus horas, los datos indicados en el primer punto, como el título, y los identificadores de eventos parecidos: se usan para mostrar y avisar del tiempo que falta para ese evento y para encontrarlo si cambia de hora en el calendario",
+     "Cuándo termina la prueba y si se ha comprado Okay Next Pro: se usan para comprobar si las funciones Pro están disponibles",
      "La fecha elegida en el widget grande, cuándo se leyó el calendario por última vez y si el acceso está permitido, y el registro de actualización de los widgets (hora, si después cambiaron los eventos, versión de la app, zona horaria y formato de fecha): se usan para decidir qué muestran los widgets y cuándo se actualizan. No incluyen el contenido de los eventos"
     ]
    },
    {
     "title": "Plazo de conservación",
     "paragraphs": [
-     "La única información personal que guarda el desarrollador son los correos que le envían quienes usan la app. Cada correo se borra sin demora una vez resuelta la consulta. Los eventos y las tareas guardados en el dispositivo se sustituyen por los nuevos cada vez que se vuelve a leer el calendario. Los ajustes se mantienen hasta que los cambies. El valor que distingue un evento o una tarea que has omitido se conserva incluso después de su hora de fin, hasta la próxima vez que omitas otro evento u otra tarea o deshagas una omisión. La fecha elegida en el widget grande y el registro de actualización de los widgets se sustituyen por el siguiente registro. Los nombres de los calendarios y las listas y los nombres de las cuentas pueden quedarse aunque borres ese calendario o esa cuenta.",
+     "La única información personal que guarda el desarrollador son los correos que le envían quienes usan la app. Cada correo se borra sin demora una vez resuelta la consulta. Los eventos y las tareas guardados en el dispositivo se sustituyen por los nuevos cada vez que se vuelve a leer el calendario. Los ajustes se mantienen hasta que los cambies. El valor que distingue un evento o una tarea que has omitido se conserva incluso después de su hora de fin, hasta la próxima vez que omitas otro evento u otra tarea o deshagas una omisión. Los datos del evento fijado y del evento con Contrarreloj activado pueden quedarse después de que empiece, hasta que fijes otro evento o actives Contrarreloj en otro. Cuándo termina la prueba y si se ha comprado Pro también se conserva después de la prueba. La fecha elegida en el widget grande y el registro de actualización de los widgets se sustituyen por el siguiente registro. Los nombres de los calendarios y las listas y los nombres de las cuentas pueden quedarse aunque borres ese calendario o esa cuenta.",
      "Estos datos se guardan en el llavero del dispositivo, así que pueden quedarse en él aunque borres la app. En el apartado 6 se explica cómo borrar los eventos y las tareas guardados y qué queda después."
     ],
     "bullets": []
@@ -293,8 +331,8 @@
    {
     "title": "Encargo del tratamiento",
     "paragraphs": [
-     "No se encarga a terceros ningún tratamiento de información personal. La app es de pago y se compra una sola vez, sin compras dentro de la app, suscripciones ni anuncios. El pago lo gestiona Apple en el App Store y los datos de pago se rigen por la política de privacidad de Apple. El desarrollador no recibe datos del medio de pago ni de la cuenta de Apple.",
-     "Cuando tocas «Unirse», «Cómo llegar», «Calendario» o una dirección web de un evento, se abre la app o el sitio web correspondiente. Al tocar «Cómo llegar», el lugar del evento o sus coordenadas se pasan a Mapas de Apple como destino, y la app no comprueba tu ubicación. La información que trate la app o el sitio web que se abre se rige por la política de privacidad de ese servicio.",
+     "No se encarga a terceros ningún tratamiento de información personal. La app se descarga gratis y, dentro de ella, puedes empezar una prueba de 30 días o comprar Okay Next Pro. Cuando termina la prueba, no se cobra nada automáticamente. Apple gestiona la prueba, la compra y su restauración en el App Store, y los datos de pago se rigen por la política de privacidad de Apple. El desarrollador no recibe datos del medio de pago ni de la cuenta de Apple. La app no tiene anuncios.",
+     "Cuando tocas «Unirse», «Cómo llegar», «Calendario» o una dirección web de un evento, se abre la app o el sitio web correspondiente. Al tocar «Cómo llegar», el lugar del evento o sus coordenadas se pasan, como destino o término de búsqueda, a la app de mapas elegida en los ajustes de la app (Mapas de Apple, Google Maps, NAVER Map o KakaoMap). Al principio está elegida Mapas de Apple. Si la app elegida se ha eliminado, o si has elegido NAVER Map o KakaoMap y el lugar está fuera de Corea, pueden pasarse a Mapas de Apple. La app comprueba cuáles de estas apps de mapas están instaladas, pero no guarda el resultado. La app no comprueba tu ubicación. La información que trate la app o el sitio web que se abre se rige por la política de privacidad de ese servicio.",
      "Un correo que envíes al desarrollador llega a su buzón de Naver a través del servicio de correo que uses."
     ],
     "bullets": []
@@ -305,12 +343,12 @@
      "Los correos que envían quienes usan la app se borran del buzón sin demora una vez resuelta la consulta. Los eventos y las tareas que la app guardó en el dispositivo puedes borrarlos tú como se indica abajo, y los originales de Calendario y Recordatorios se quedan como están. Hazlo antes de borrar la app."
     ],
     "bullets": [
-     "Borrar todos los eventos y tareas guardados y detener la lectura: en los ajustes de ese dispositivo, desactiva el acceso tanto a los calendarios como a los recordatorios y abre Okay Next una vez",
-     "Si desactivas solo el acceso a los calendarios y abres la app: se borran todos los eventos y tareas guardados. Los recordatorios se siguen leyendo, pero no se guardan",
+     "Borrar los eventos y las tareas guardados y detener la lectura: en los ajustes de ese dispositivo, desactiva el acceso tanto a los calendarios como a los recordatorios y abre Okay Next una vez",
+     "Si desactivas solo el acceso a los calendarios y abres la app: se borran los eventos y las tareas guardados. Los recordatorios se siguen leyendo, pero no se guardan",
      "Si desactivas solo el acceso a los recordatorios y abres la app: se borran solo las tareas guardadas",
      "Dónde se desactiva el acceso: en el iPhone, Ajustes > Apps > Okay Next; en el Apple Watch, Calendarios y Recordatorios en Ajustes > Privacidad y seguridad",
      "Hay que hacerlo por separado en el iPhone y en el Apple Watch",
-     "Lo que queda después: los ajustes de la app y cuándo se cambió cada uno, los últimos ajustes intercambiados entre los dos dispositivos, los identificadores y nombres de los calendarios y las listas, los nombres de las cuentas, los valores que distinguen los eventos y las tareas que has omitido, sus horas de fin, la fecha elegida en el widget grande, cuándo se leyó el calendario por última vez y si el acceso está permitido, y el registro de actualización de los widgets. La app no tiene una función para borrar estos datos"
+     "Lo que queda después: los ajustes de la app y cuándo se cambió cada uno, los últimos ajustes intercambiados entre los dos dispositivos, los identificadores y nombres de los calendarios y las listas, los nombres de las cuentas, los valores que distinguen los eventos y las tareas que has omitido, sus horas de fin, el título, las horas y otros datos del último evento que fijaste o en el que activaste Contrarreloj, cuándo termina la prueba y si se ha comprado Pro, la fecha elegida en el widget grande, cuándo se leyó el calendario por última vez y si el acceso está permitido, y el registro de actualización de los widgets. La app no tiene una función para borrar estos datos"
     ]
    },
    {
@@ -323,8 +361,8 @@
    {
     "title": "Medidas de seguridad",
     "paragraphs": [
-     "Lo que guarda la app está en el llavero del dispositivo y lo leen la app y los widgets. Las demás apps no pueden leerlo. Lo que está en el llavero no se sincroniza con el llavero de iCloud y, aunque se incluya en una copia de seguridad del dispositivo, no se puede usar en otro dispositivo. iOS y watchOS también guardan dos cosas en el dispositivo: las pantallas de los widgets y la complicación preparadas para un día, y los últimos ajustes intercambiados entre los dos dispositivos. Esas pantallas contienen títulos y horas de los eventos y se sustituyen al actualizarse. Los ajustes intercambiados incluyen los nombres de los calendarios y las listas y los nombres de las cuentas, y pueden formar parte de las copias de seguridad del dispositivo que tengas activadas. El desarrollador no tiene servidor.",
-     "Entre el iPhone y el Apple Watch solo pasan ajustes. Son los nombres de los calendarios y las listas de recordatorios que has activado o desactivado, los nombres de sus cuentas, si se muestran los títulos de los eventos, el formato de hora, los valores que distinguen los eventos y las tareas que has omitido, sus horas de fin, cuándo se cambió cada ajuste y cuándo se envió. El valor que distingue un evento o una tarea es su título y su hora convertidos en una forma ilegible (un hash). Los eventos y las tareas no se envían: cada dispositivo lee los calendarios y los recordatorios que hay en él.",
+     "Salvo los archivos de sonido que dicen el tiempo restante, todo lo que guarda la app está en el llavero del dispositivo y lo leen la app y los widgets. Las demás apps no pueden leerlo. Lo que está en el llavero no se sincroniza con el llavero de iCloud y, aunque se incluya en una copia de seguridad del dispositivo, no se puede usar en otro dispositivo. iOS y watchOS también guardan lo siguiente en el dispositivo: las pantallas de los widgets y la complicación preparadas para un día, y los últimos ajustes intercambiados entre los dos dispositivos. Esas pantallas contienen títulos y horas de los eventos y se sustituyen al actualizarse. Los ajustes intercambiados incluyen los nombres de los calendarios y las listas y los nombres de las cuentas, y pueden formar parte de las copias de seguridad del dispositivo que tengas activadas. El sistema también guarda las notificaciones programadas de Contrarreloj, con el título y la hora de inicio del evento, hasta que empieza o desactivas Contrarreloj. El desarrollador no tiene servidor.",
+     "Entre el iPhone y el Apple Watch solo pasan ajustes. Son los nombres de los calendarios y las listas de recordatorios que has activado o desactivado, los nombres de sus cuentas, si se ocultan los títulos de los eventos, el formato de hora, los valores que distinguen los eventos y las tareas que has omitido, sus horas de fin, los valores que distinguen el evento fijado y el evento con Contrarreloj activado, sus horas, la forma de avisar de Contrarreloj, cuándo termina la prueba, si se ha comprado Pro, cuándo se cambió cada ajuste y cuándo se envió. El valor que distingue un evento o una tarea es su título y su hora convertidos en una forma ilegible (un hash). Los eventos y las tareas no se envían: cada dispositivo lee los calendarios y los recordatorios que hay en él. Sin embargo, iOS puede mostrar en el Apple Watch las notificaciones de Contrarreloj programadas en el iPhone, que contienen el título y la hora de inicio del evento.",
      "Los correos que envías al desarrollador se guardan en su buzón de Naver, que solo se puede abrir iniciando sesión."
     ],
     "bullets": []
@@ -371,7 +409,8 @@
    {
     "title": "Cambios en esta política",
     "paragraphs": [
-     "Si esta política cambia, en esta página aparecerá qué ha cambiado y la nueva fecha de entrada en vigor."
+     "Si esta política cambia, en esta página aparecerá qué ha cambiado y la nueva fecha de entrada en vigor.",
+     "2027-01-01: se añadió información sobre crear y editar eventos, los avisos de Contrarreloj, fijar un evento, la elección de la app de rutas, la prueba de 30 días y la compra de Okay Next Pro, y se actualizaron en consecuencia los apartados sobre la información que se trata, el plazo de conservación, el encargo del tratamiento, la destrucción de la información y las medidas de seguridad. Lo que el desarrollador recoge o facilita a terceros no ha cambiado. La fecha de entrada en vigor anterior era el 2026-12-28."
     ],
     "bullets": []
    }

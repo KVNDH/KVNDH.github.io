@@ -32,7 +32,7 @@
    "layout": "feat",
    "title": "Termine, die gleich beginnen, sind hervorgehoben",
    "body": [
-    "Ab 10 Minuten vor Beginn des nächsten Termins wird die verbleibende Zeit rot. Auf Zifferblättern mit nur einer Farbe, auf dem Sperrbildschirm des iPhone und auf einem Home-Bildschirm mit der Einstellung „Transparent“ oder „Eingefärbt“ erscheint sie statt in Rot in einer Farbe, die zur jeweiligen Anzeige passt. Hervorgehoben wird nur auf dem Bildschirm, Mitteilungen sendet die App nicht."
+    "Ab 10 Minuten vor Beginn des nächsten Termins wird die verbleibende Zeit rot. Auf Zifferblättern mit nur einer Farbe, auf dem Sperrbildschirm des iPhone und auf einem Home-Bildschirm mit der Einstellung „Transparent“ oder „Eingefärbt“ erscheint sie statt in Rot in einer Farbe, die zur jeweiligen Anzeige passt."
    ],
    "bullets": [
     "Rot ab 10 Minuten vor Beginn",
@@ -51,11 +51,11 @@
    "layout": "feat",
    "title": "Eine Woche Termine auf der Apple Watch",
    "body": [
-    "Die Apple Watch-App zeigt den laufenden Termin, den nächsten Termin und die Termine einer Woche. Tippen Sie auf einen Termin, sehen Sie Ort und Notizen. Bei „Immer eingeschaltet“ lassen sich die Termintitel ausblenden."
+    "Die Apple Watch-App zeigt den laufenden Termin, den nächsten Termin und die Termine einer Woche. Tippen Sie auf einen Termin, sehen Sie Ort und Notizen."
    ],
    "bullets": [
-    "Wochenübersicht mit Orten und Notizen",
-    "Ausblendbare Termintitel bei „Immer eingeschaltet“"
+    "Laufender Termin und nächster Termin",
+    "Wochenübersicht mit Orten und Notizen"
    ],
    "visual": {
     "type": "crop",
@@ -91,13 +91,14 @@
    "layout": "feat",
    "title": "Freie Zeit zwischen Terminen sofort sehen",
    "body": [
-    "Die iPhone-App zeigt die Termine jedes Tages, die freie Zeit dazwischen und Termine, die sich überschneiden. Aus der Ansicht eines Termins öffnen Sie Links zu Videomeetings mit Zoom, Google Meet, Microsoft Teams und anderen oder lassen sich in Apple Karten die Route zum Treffpunkt zeigen."
+    "Die iPhone-App zeigt die Termine jedes Tages, die freie Zeit dazwischen und Termine, die sich überschneiden. Neue Termine fügen Sie direkt in der App hinzu. Aus der Ansicht eines Termins öffnen Sie Links zu Videomeetings mit Zoom, Google Meet, Microsoft Teams und anderen oder lassen sich die Route zum Treffpunkt in Apple Karten, NAVER Map, KakaoMap oder Google Maps zeigen."
    ],
    "bullets": [
     "Termine und freie Zeiten für jeden Tag",
+    "Hinzufügen neuer Termine",
     "Anzeige von Überschneidungen",
     "Öffnen von Links zu Videomeetings",
-    "Route zum Treffpunkt in Apple Karten"
+    "Route zum Treffpunkt in der Karten-App Ihrer Wahl"
    ],
    "visual": {
     "type": "crop",
@@ -113,7 +114,7 @@
    "title": "Kalender und Erinnerungen werden automatisch geladen",
    "body": [
     "Ihre Termine kommen automatisch aus der Kalender-App von Apple, Aufgaben mit Uhrzeit aus der App „Erinnerungen“. Ist in der Kalender-App auch Ihr Google Kalender eingerichtet, erscheinen dessen Termine ebenfalls.",
-    "Kalender und Erinnerungen werden nur gelesen, nicht geändert. Welche Kalender und Erinnerungslisten erscheinen, wählen Sie in den Einstellungen der App, und die Auswahl gilt für iPhone und Apple Watch."
+    "Ihr Kalender ändert sich nur, wenn Sie selbst auf dem iPhone Termine hinzufügen oder bearbeiten; Erinnerungen werden nur gelesen. Welche Kalender und Erinnerungslisten erscheinen, wählen Sie in den Einstellungen der App, und die Auswahl gilt für iPhone und Apple Watch."
    ],
    "bullets": [
     "Auswahl der angezeigten Kalender und Erinnerungslisten",
@@ -141,6 +142,18 @@
    }
   }
  ],
+ "pro": {
+  "kick": "Okay Next Pro",
+  "title": "Termine auf dem iPhone bearbeiten\nund vor dem Beginn Hinweise erhalten",
+  "items": [
+   "Bearbeiten von Terminen auf dem iPhone",
+   "Vorziehen oder Verschieben von Terminen",
+   "Ausblendbare Termintitel bei „Immer eingeschaltet“",
+   "„Gegen die Uhr“ mit Hinweisen, wie viel Zeit bis zum Terminbeginn bleibt",
+   "Anheften eines wichtigen Termins auf der Startseite der App und in Widgets",
+   "30 Tage testen, danach ist für die weitere Nutzung ein Kauf nötig"
+  ]
+ },
  "faq": [
   {
    "q": "Komplikation und Widgets hinzufügen",
@@ -159,14 +172,14 @@
    "q": "Wenn „Kein Kalenderzugriff“ erscheint",
    "a": [
     "Den vollen Zugriff auf Kalender müssen Sie auf iPhone und Apple Watch jeweils einzeln erlauben. Auf einem Gerät, auf dem Sie Okay Next noch nie geöffnet haben, öffnen Sie zuerst die App, tippen Sie auf „Weiter“ und erlauben Sie dann den Zugriff. Haben Sie den Zugriff abgelehnt oder ausgeschaltet, erlauben Sie den vollen Zugriff auf dem iPhone unter Einstellungen > Apps > Okay Next und auf der Apple Watch unter Einstellungen > Datenschutz & Sicherheit > Kalender.",
-    "iOS und watchOS haben keine eigene Berechtigung, mit der sich Kalender nur lesen lassen, deshalb fragt die App nach vollem Zugriff. Okay Next liest Ihre Termine nur und ändert sie nicht."
+    "iOS und watchOS haben keine eigene Berechtigung, mit der sich Kalender nur lesen lassen, deshalb fragt die App nach vollem Zugriff. Okay Next ändert Ihren Kalender nur, wenn Sie selbst auf dem iPhone Termine hinzufügen oder bearbeiten."
    ]
   },
   {
    "q": "Wenn Aufgaben nicht erscheinen",
    "a": [
     "Es erscheinen nur Aufgaben, für die in „Erinnerungen“ eine Uhrzeit festgelegt ist. Aufgaben, die nur ein Datum haben, erledigte Aufgaben und Aufgaben, die mehr als 7 Tage entfernt sind, erscheinen nicht. Ist die festgelegte Uhrzeit vorbei, erscheint eine Aufgabe nicht mehr in der Komplikation und den Widgets, auch wenn sie nicht erledigt ist. Bei wiederkehrenden Aufgaben erscheint die nächste erst, wenn Sie die aktuelle erledigt haben.",
-    "Erscheinen auch Aufgaben mit Uhrzeit nicht, prüfen Sie den Zugriff auf „Erinnerungen“. Er ist vom Kalender getrennt und muss auf iPhone und Apple Watch jeweils einzeln erlaubt werden. Auf dem iPhone geht das unter Einstellungen > Apps > Okay Next, auf der Apple Watch unter Einstellungen > Datenschutz & Sicherheit > Erinnerungen. Ist der Zugriff auf Kalender ausgeschaltet, erscheinen auch keine Aufgaben. Prüfen Sie auch, ob die Liste in den Einstellungen der App unter „Erinnerungen“ eingeschaltet ist."
+    "Erscheinen auch Aufgaben mit Uhrzeit nicht, prüfen Sie den Zugriff auf „Erinnerungen“. Er ist vom Kalender getrennt und muss auf iPhone und Apple Watch jeweils einzeln erlaubt werden. Auf dem iPhone geht das unter Einstellungen > Apps > Okay Next, auf der Apple Watch unter Einstellungen > Datenschutz & Sicherheit > Erinnerungen. Ist der Zugriff auf Kalender ausgeschaltet, erscheinen auch keine Aufgaben. Prüfen Sie auch, ob die Liste in den Einstellungen der App unter „Kalender und Erinnerungen“ eingeschaltet ist."
    ]
   },
   {
@@ -179,7 +192,7 @@
    "q": "Videomeetings beitreten und Route anzeigen",
    "a": [
     "Enthält ein Termin einen Meeting-Link, erscheint in der iPhone-App in der Ansicht des Termins die Taste „Beitreten“. Der Link kann in der URL, im Ort oder in den Notizen des Termins stehen. Bei Aufgaben werden nur Meeting-Links in den Notizen gefunden. Unterstützt werden unter anderem Zoom, Google Meet, Microsoft Teams, Webex, FaceTime, Slack, Whereby, Jitsi Meet, GoTo Meeting und Whale ON.",
-    "Hat ein Termin einen Ort, erscheint „Route“, und ein Tippen darauf öffnet Apple Karten. Ab einer Stunde vor Beginn erscheint eine Taste auch in der ersten Ansicht der App und im mittleren und großen Widget. Die Widgets zeigen für jeden Termin nur eine der beiden Tasten; hat ein Termin sowohl einen Meeting-Link als auch einen Ort, ist es „Beitreten“. In der Apple Watch-App gibt es diese beiden Tasten nicht."
+    "Hat ein Termin einen Ort, erscheint „Route“, und ein Tippen darauf öffnet Ihre Karten-App. Ist Google Maps, NAVER Map oder KakaoMap installiert, wählen Sie in den Einstellungen der iPhone-App unter „Routen-App“, welche App verwendet wird. Auch wenn Sie NAVER Map oder KakaoMap gewählt haben, können sich Orte außerhalb Koreas in Apple Karten öffnen. Ab einer Stunde vor Beginn erscheint eine Taste auch in der ersten Ansicht der App und im mittleren und großen Widget. Die Widgets zeigen für jeden Termin nur eine der beiden Tasten; hat ein Termin sowohl einen Meeting-Link als auch einen Ort, ist es „Beitreten“. In der Apple Watch-App gibt es diese beiden Tasten nicht."
    ]
   },
   {
@@ -203,19 +216,34 @@
   {
    "q": "Wenn ganztägige Termine nicht auf der Komplikation erscheinen",
    "a": [
-    "Für ganztägige Termine und Termine von mehr als 24 Stunden wird keine verbleibende Zeit angezeigt. Sie finden sie in den Terminlisten der App und des großen iPhone-Widgets. Die Komplikation zeigt nur laufende Termine und Termine, die innerhalb von 7 Tagen beginnen."
+    "Für ganztägige Termine und Termine von mehr als 24 Stunden wird keine verbleibende Zeit angezeigt. Sie finden sie in den Terminlisten der App und des großen iPhone-Widgets. Die Komplikation zeigt laufende Termine und Termine, die innerhalb von 7 Tagen beginnen. Heften Sie mit Okay Next Pro einen Termin an, kann sie auch einen ganztägigen oder mehr als 7 Tage entfernten Termin zeigen."
    ]
   },
   {
-   "q": "Mitteilungen und Hinzufügen von Terminen",
+   "q": "Termine hinzufügen und bearbeiten",
    "a": [
-    "Okay Next ist eine App zum Ansehen Ihrer Termine. Sie erstellt und ändert keine Termine oder Aufgaben und sendet keine Mitteilungen. Um einen Termin zu ändern, tippen Sie in der iPhone-App in der Ansicht des Termins auf „Kalender“. Dann öffnet sich die Kalender-App von Apple und zeigt diesen Tag. Bei Aufgaben gibt es diese Taste nicht; ändern Sie sie in der App „Erinnerungen“."
+    "Tippen Sie in der ersten Ansicht der iPhone-App auf die Taste +, um einen neuen Termin hinzuzufügen. Das geht dauerhaft auch ohne Kauf.",
+    "Um einen Termin zu bearbeiten, tippen Sie in der Ansicht des Termins auf „Bearbeiten“. Soll nur die Uhrzeit früher oder später liegen, tippen Sie neben dem Datum auf „Verschieben“. Beide Funktionen gehören zu Okay Next Pro. Ihre Änderungen erscheinen auch in der Kalender-App von Apple, und bei Terminen mit eingeladenen Personen werden diese möglicherweise über die Änderung benachrichtigt.",
+    "Bei Terminen, die sich nicht ändern lassen, etwa Feiertagen und Terminen aus abonnierten Kalendern, erscheint statt „Bearbeiten“ die Taste „Kalender“. Sie öffnet die Kalender-App von Apple an diesem Tag. Aufgaben ändern Sie in der App „Erinnerungen“. In der Apple Watch-App lassen sich Termine weder hinzufügen noch bearbeiten."
    ]
   },
   {
-   "q": "Termintitel bei „Immer eingeschaltet“ ausblenden",
+   "q": "Hinweise mit „Gegen die Uhr“",
    "a": [
-    "Schalten Sie in den Einstellungen der App unter „Immer eingeschaltet“ die Option „Termintitel anzeigen“ aus, erscheinen Termine bei abgedunkeltem Bildschirm als „Termin“ und Aufgaben als „Erinnerung“. Das gilt für iPhone und Apple Watch."
+    "„Gegen die Uhr“ ist eine Funktion von Okay Next Pro und meldet mit Ton und Vibration, wie viel Zeit bis zum Beginn des gewählten Termins bleibt. Zum Einschalten tippen Sie in der Ansicht des Termins auf „Gegen die Uhr“. Beginnt der Termin, schaltet sich die Funktion von selbst aus. Um sie vorher zu beenden, tippen Sie auf „Stopp“.",
+    "Je näher der Beginn rückt, desto häufiger kommen die Hinweise. Auf dem iPhone können Sie sich in der letzten Stunde jede Minute erinnern lassen oder „Restzeit ansagen“ ausschalten. Die App fragt nach der Erlaubnis für Mitteilungen, wenn Sie „Gegen die Uhr“ zum ersten Mal einschalten. Ohne diese Erlaubnis kommen Hinweise nur, solange die App geöffnet ist. Okay Next sendet Mitteilungen nur für Termine, bei denen „Gegen die Uhr“ eingeschaltet ist."
+   ]
+  },
+  {
+   "q": "Einen Termin anheften",
+   "a": [
+    "Tippen Sie in der Ansicht eines Termins auf „Anheften“, zeigen die erste Ansicht der App, die Widgets und die Komplikation auf iPhone und Apple Watch bis zum Beginn dieses Termins die Zeit bis dahin. In den Terminlisten erscheinen andere Termine weiterhin. Beginnt der Termin, wird er von selbst losgelöst. Um ihn vorher zu lösen, tippen Sie auf „Loslösen“. Termine, die mehr als 7 Tage entfernt sind, finden Sie im Kalender, der sich öffnet, wenn Sie in der ersten Ansicht der iPhone-App oben auf das Datum tippen. Das Anheften ist eine Funktion von Okay Next Pro."
+   ]
+  },
+  {
+   "q": "Termintitel ausblenden, wenn das Display abdunkelt",
+   "a": [
+    "Schalten Sie in den Einstellungen der App „Termintitel ausblenden, wenn das Display abdunkelt“ ein, erscheinen bei abgedunkeltem Display mit „Immer eingeschaltet“ statt der Termintitel Wörter wie „Termin“ oder „Als Nächstes“ und statt der Aufgabentitel „Erinnerung“. Auch die Hinweise von „Gegen die Uhr“ enthalten dann keinen Titel. Diese Funktion von Okay Next Pro gilt für iPhone und Apple Watch."
    ]
   },
   {
@@ -225,10 +253,17 @@
    ]
   },
   {
-   "q": "Kaufen und erneut laden",
+   "q": "Okay Next Pro und die 30-tägige Testphase",
    "a": [
-    "Einmal kaufen und auf iPhone und Apple Watch nutzen, ganz ohne Abo. Auch in der App gibt es nichts, wofür Sie zusätzlich bezahlen.",
-    "Wenn Sie das Gerät wechseln oder die App neu installieren, laden Sie sie mit dem Apple Account, mit dem Sie sie gekauft haben, erneut aus dem App Store. Sie bezahlen nicht noch einmal."
+    "Okay Next Pro umfasst das Bearbeiten und Verschieben von Terminen, das Ausblenden der Termintitel bei abgedunkeltem Display, „Gegen die Uhr“ und das Anheften eines Termins. Tippen Sie in der iPhone-App unter Einstellungen > Okay Next Pro auf „30 Tage testen“, können Sie alle diese Funktionen 30 Tage lang nutzen. Nach dem Ende der Testphase wird nichts automatisch abgebucht.",
+    "Nach der Testphase werden diese Funktionen gesperrt, und für die weitere Nutzung ist ein Kauf nötig. Die verbleibende Zeit, alle Widgets und Komplikationen, die Terminliste und das Hinzufügen von Terminen funktionieren weiterhin ohne Kauf. Haben Sie in der Testphase das Ausblenden der Titel eingeschaltet, bleibt es aktiv, bis Sie es ausschalten. „Gegen die Uhr“ und ein angehefteter Termin bleiben aktiv, bis der jeweilige Termin beginnt."
+   ]
+  },
+  {
+   "q": "Okay Next Pro kaufen und wiederherstellen",
+   "a": [
+    "Sie kaufen es in der iPhone-App unter Einstellungen > Okay Next Pro. Nach dem Kauf auf dem iPhone stehen die Pro-Funktionen auch auf der Apple Watch bereit.",
+    "Wenn Sie das Gerät wechseln oder die App neu installieren, tippen Sie in der iPhone-App unter Einstellungen > Okay Next Pro auf „Käufe wiederherstellen“. Mit dem Apple Account, mit dem Sie gekauft haben, bezahlen Sie nicht noch einmal."
    ]
   },
   {
@@ -240,14 +275,14 @@
   {
    "q": "Von der App gespeicherte Termine löschen",
    "a": [
-    "Die zuletzt gelesenen Termine und Aufgaben können auf dem Gerät bleiben, auch wenn Sie die App löschen. Schalten Sie vor dem Löschen der App den Zugriff sowohl auf Kalender als auch auf Erinnerungen aus und öffnen Sie Okay Next einmal, dann werden die von der App gespeicherten Termine und Aufgaben gelöscht. Die Originale in Kalender und Erinnerungen bleiben unverändert. Machen Sie das auf iPhone und Apple Watch jeweils einzeln. Einzelheiten stehen in Abschnitt 6 der Datenschutzerklärung."
+    "Die zuletzt gelesenen Termine und Aufgaben können auf dem Gerät bleiben, auch wenn Sie die App löschen. Schalten Sie vor dem Löschen der App den Zugriff sowohl auf Kalender als auch auf Erinnerungen aus und öffnen Sie Okay Next einmal, dann werden die von der App gespeicherten Termine und Aufgaben gelöscht. Titel und Uhrzeit des Termins, den Sie zuletzt angeheftet oder für den Sie zuletzt „Gegen die Uhr“ eingeschaltet haben, können jedoch gespeichert bleiben. Die Originale in Kalender und Erinnerungen bleiben unverändert. Machen Sie das auf iPhone und Apple Watch jeweils einzeln. Einzelheiten stehen in Abschnitt 6 der Datenschutzerklärung."
    ]
   }
  ],
  "privacy": {
   "title": "Datenschutzerklärung für Okay Next",
-  "effectiveDate": "2026-12-28",
-  "summary": "Okay Next erhebt keine personenbezogenen Daten. Es gibt kein Konto und keine Anmeldung, und Kalender und Erinnerungen werden nur gelesen, nicht geändert. Den Kauf der App wickelt Apple ab.",
+  "effectiveDate": "2027-01-01",
+  "summary": "Okay Next erhebt keine personenbezogenen Daten, und es gibt weder Konto noch Anmeldung. Ihr Kalender ändert sich nur, wenn Sie selbst Termine hinzufügen oder bearbeiten, und Erinnerungen werden nur gelesen. Zahlungen wickelt Apple ab.",
   "intro": [
    "kvndh (im Folgenden der Entwickler) behandelt die personenbezogenen Daten der Nutzerinnen und Nutzer der App Okay Next (im Folgenden die App) nach dem Datenschutzgesetz der Republik Korea, wie im Folgenden dargelegt."
   ],
@@ -255,7 +290,7 @@
    {
     "title": "Zweck der Verarbeitung",
     "paragraphs": [
-     "Die App hat weder Registrierung noch Anmeldung, und der Entwickler verarbeitet personenbezogene Daten nur, um die E-Mails zu lesen und zu beantworten, die Nutzerinnen und Nutzer ihm schicken. Die App nutzt Ihre Kalender und Erinnerungen, um Termine und verbleibende Zeit anzuzeigen; das geschieht auf Ihrem Gerät."
+     "Die App hat weder Registrierung noch Anmeldung, und der Entwickler verarbeitet personenbezogene Daten nur, um die E-Mails zu lesen und zu beantworten, die Nutzerinnen und Nutzer ihm schicken. Die App nutzt Ihre Kalender und Erinnerungen, um Termine und verbleibende Zeit anzuzeigen, Termine zu speichern, die Sie hinzufügen oder bearbeiten, und Hinweise von „Gegen die Uhr“ zu senden; das geschieht auf Ihrem Gerät."
     ],
     "bullets": []
    },
@@ -263,22 +298,25 @@
     "title": "Verarbeitete Daten",
     "paragraphs": [
      "Über die App erhebt der Entwickler keine personenbezogenen Daten. Wenn Sie dem Entwickler eine E-Mail schreiben, erhält er Ihren Namen, Ihre E-Mail-Adresse und das, was Sie in der E-Mail schreiben. Diese Daten sind nötig, um Ihnen zu antworten; er verarbeitet sie deshalb nach Artikel 15 Absatz 1 Nummer 4 des Datenschutzgesetzes der Republik Korea ohne Einwilligung. Die App arbeitet mit den unten genannten Daten, und der Entwickler erhält nichts davon.",
-     "Den vollen Zugriff auf Kalender und den Zugriff auf Erinnerungen fragt die App getrennt ab. iOS und watchOS haben keine eigene Berechtigung, mit der sich Kalender nur lesen lassen, deshalb fragt die App nach vollem Zugriff; sie liest Kalender und Erinnerungen aber nur und ändert sie nicht. Damit die verbleibende Zeit stimmt, lesen die Widgets, die Komplikation und die im Hintergrund laufende App Kalender und Erinnerungen auch dann, wenn die App nicht geöffnet ist. Schalten Sie den Zugriff sowohl auf Kalender als auch auf Erinnerungen aus, wird beides nicht mehr gelesen. Auf der Apple Watch kann die Komplikation jedoch die zuletzt gelesenen Termine und Aufgaben zeigen, bis Sie die App wieder öffnen oder die App im Hintergrund ausgeführt wird.",
+     "Den vollen Zugriff auf Kalender und den Zugriff auf Erinnerungen fragt die App getrennt ab. iOS und watchOS haben keine eigene Berechtigung, mit der sich Kalender nur lesen lassen, deshalb fragt die App nach vollem Zugriff. Erinnerungen werden nur gelesen. Ein Kalender ändert sich nur, wenn Sie in der iPhone-App einen Termin hinzufügen, bearbeiten, löschen oder zeitlich verschieben; iOS überträgt die Änderung dann in den Account, zu dem der Kalender gehört, etwa iCloud oder Google. Die Apple Watch-App ändert keine Kalender. Damit die verbleibende Zeit stimmt, lesen die Widgets, die Komplikation und die im Hintergrund laufende App Kalender und Erinnerungen auch dann, wenn die App nicht geöffnet ist. Schalten Sie den Zugriff sowohl auf Kalender als auch auf Erinnerungen aus, wird beides nicht mehr gelesen. Auf der Apple Watch kann die Komplikation jedoch die zuletzt gelesenen Termine und Aufgaben zeigen, bis Sie die App wieder öffnen oder die App im Hintergrund ausgeführt wird.",
+     "Mitteilungen werden nur für einen Termin gesendet, für den Sie „Gegen die Uhr“ eingeschaltet haben, und nur bis zu dessen Beginn. Die App fragt nach der Erlaubnis für Mitteilungen, wenn Sie „Gegen die Uhr“ zum ersten Mal einschalten. Mitteilungen werden auf dem Gerät geplant und laufen nicht über einen Server des Entwicklers. Sie enthalten die verbleibende Zeit, den Titel und die Startzeit des Termins; ist „Termintitel ausblenden, wenn das Display abdunkelt“ eingeschaltet, fehlt der Titel. Ist „Restzeit ansagen“ eingeschaltet, erstellt die App auf dem iPhone Tondateien, die die verbleibende Zeit ansagen. Diese Dateien enthalten keine Inhalte von Terminen, und das Mikrofon wird nicht verwendet.",
      "Ist gesetzlich eine Altersprüfung vorgeschrieben, prüft die iPhone-App beim Öffnen mit einer von Apple bereitgestellten Funktion nur die Altersgruppe. Das Ergebnis wird weder gespeichert noch an andere weitergegeben."
     ],
     "bullets": [
-     "Termine aus dem Kalender und Aufgaben aus „Erinnerungen“ (Titel, Beginn und Ende, ob ganztägig, ob es eine Aufgabe ist, ob es einen Meeting-Link und einen Ort gibt, Kennungen für den Termin oder die Aufgabe sowie für den Kalender oder die Liste): um Termine und verbleibende Zeit in App, Widgets und Komplikation anzuzeigen. Gespeichert werden nur die Termine der zehn Tage ab heute und die Aufgaben aus diesem Zeitraum, für die eine Uhrzeit festgelegt ist. Auch Termine und Aufgaben aus Kalendern und Listen, die in den Einstellungen der App ausgeschaltet sind, werden gespeichert, aber nicht angezeigt",
+     "Termine aus dem Kalender und Aufgaben aus „Erinnerungen“ (Titel, Beginn und Ende, ob ganztägig, ob es eine Aufgabe ist, ob es einen Meeting-Link und einen Ort gibt, Kennungen für den Termin oder die Aufgabe sowie für den Kalender oder die Liste): um Termine und verbleibende Zeit in App, Widgets und Komplikation anzuzeigen. Gespeichert werden die Termine der zehn Tage ab heute und die Aufgaben aus diesem Zeitraum, für die eine Uhrzeit festgelegt ist. Ein Termin, den Sie angeheftet oder für den Sie „Gegen die Uhr“ eingeschaltet haben, wird auch gespeichert, wenn er weiter entfernt ist. Sehen Sie sich im Kalender der App spätere Tage an, werden auch die Termine dieses Zeitraums gelesen, aber nicht gespeichert. Auch Termine und Aufgaben aus Kalendern und Listen, die in den Einstellungen der App ausgeschaltet sind, werden gespeichert, aber nicht angezeigt",
      "Ort, Notizen und Webadressen von Terminen und Aufgaben sowie Kartenkoordinaten der Orte von Terminen: um festzustellen, ob es einen Meeting-Link und einen Ort gibt, zur Anzeige in der Ansicht des Termins und beim Tippen auf „Beitreten“ oder „Route“. Der Inhalt wird nicht gespeichert",
      "Ihre Antwort auf Einladungen, ob ein Termin abgesagt und ob eine Aufgabe erledigt ist: um abgelehnte Einladungen, abgesagte Termine und erledigte Aufgaben auszulassen. Wird nicht gespeichert",
      "Kennungen und Namen von Kalendern und Erinnerungslisten, Accountnamen und ob der jeweilige Kalender oder die jeweilige Liste angezeigt wird: um nur die ausgewählten Kalender und Listen anzuzeigen. Ist der Name eines Kalenders oder eines Accounts eine E-Mail-Adresse, gehört auch diese Adresse dazu",
-     "Einstellungen der App (Termintitel anzeigen, Zeitformat, Erscheinungsbild auf dem iPhone), wann jede Einstellung geändert und wann sie an das andere Gerät gesendet wurde, sowie zu jedem übersprungenen Termin und jeder übersprungenen Aufgabe die Endzeit und ein Wert zur Kennzeichnung: um die Einstellungen in App und Widgets anzuwenden und auf beiden Geräten gleich zu halten",
+     "Einstellungen der App (Termintitel ausblenden, Zeitformat, Art der Hinweise und Ansage bei „Gegen die Uhr“, Erscheinungsbild und Routen-App auf dem iPhone), wann jede Einstellung geändert und wann sie an das andere Gerät gesendet wurde, ob noch nicht gesendete Einstellungen vorliegen, sowie zu jedem übersprungenen Termin und jeder übersprungenen Aufgabe die Endzeit und ein Wert zur Kennzeichnung: um die Einstellungen in App und Widgets anzuwenden und auf beiden Geräten gleich zu halten",
+     "Zum angehefteten Termin und zum Termin mit „Gegen die Uhr“: ein Wert zur Kennzeichnung, die Uhrzeiten, die im ersten Punkt genannten Angaben wie der Titel sowie Kennungen ähnlicher Termine: um die Zeit bis zu diesem Termin anzuzeigen und zu melden und ihn wiederzufinden, wenn sich seine Uhrzeit im Kalender ändert",
+     "Wann die Testphase endet und ob Okay Next Pro gekauft wurde: um zu prüfen, ob die Pro-Funktionen verfügbar sind",
      "Das im großen Widget gewählte Datum, wann der Kalender zuletzt gelesen wurde und ob der Zugriff erlaubt ist, sowie Vermerke zur Aktualisierung der Widgets (Zeitpunkt, ob sich danach Termine geändert haben, App-Version, Zeitzone, Datumsformat): um zu bestimmen, was die Widgets zeigen und wann sie aktualisiert werden. Inhalte von Terminen sind nicht enthalten"
     ]
    },
    {
     "title": "Aufbewahrungsdauer",
     "paragraphs": [
-     "An personenbezogenen Daten bewahrt der Entwickler nur die E-Mails auf, die Nutzerinnen und Nutzer ihm schicken. Jede E-Mail wird unverzüglich gelöscht, sobald die Anfrage abgeschlossen ist. Die auf dem Gerät gespeicherten Termine und Aufgaben werden bei jedem neuen Lesen des Kalenders durch die neu gelesenen ersetzt. Einstellungen bleiben erhalten, bis Sie sie wieder ändern. Der Wert, der einen übersprungenen Termin oder eine übersprungene Aufgabe kennzeichnet, bleibt auch nach der Endzeit gespeichert, bis Sie das nächste Mal einen Termin oder eine Aufgabe überspringen oder ein Überspringen zurücknehmen. Das im großen Widget gewählte Datum und die Vermerke zur Aktualisierung der Widgets werden durch den nächsten Eintrag ersetzt. Namen von Kalendern und Listen sowie Accountnamen können auch dann gespeichert bleiben, wenn Sie den Kalender oder Account löschen.",
+     "An personenbezogenen Daten bewahrt der Entwickler nur die E-Mails auf, die Nutzerinnen und Nutzer ihm schicken. Jede E-Mail wird unverzüglich gelöscht, sobald die Anfrage abgeschlossen ist. Die auf dem Gerät gespeicherten Termine und Aufgaben werden bei jedem neuen Lesen des Kalenders durch die neu gelesenen ersetzt. Einstellungen bleiben erhalten, bis Sie sie wieder ändern. Der Wert, der einen übersprungenen Termin oder eine übersprungene Aufgabe kennzeichnet, bleibt auch nach der Endzeit gespeichert, bis Sie das nächste Mal einen Termin oder eine Aufgabe überspringen oder ein Überspringen zurücknehmen. Angaben zum angehefteten Termin und zum Termin mit „Gegen die Uhr“ können auch nach dessen Beginn gespeichert bleiben, bis Sie einen anderen Termin anheften oder „Gegen die Uhr“ für einen anderen Termin einschalten. Wann die Testphase endet und ob Pro gekauft wurde, bleibt auch nach der Testphase gespeichert. Das im großen Widget gewählte Datum und die Vermerke zur Aktualisierung der Widgets werden durch den nächsten Eintrag ersetzt. Namen von Kalendern und Listen sowie Accountnamen können auch dann gespeichert bleiben, wenn Sie den Kalender oder Account löschen.",
      "Diese Daten liegen im Schlüsselbund des Geräts und können deshalb auf dem Gerät bleiben, auch wenn Sie die App löschen. Wie Sie die gespeicherten Termine und Aufgaben löschen und was danach bleibt, steht in Abschnitt 6."
     ],
     "bullets": []
@@ -293,8 +331,8 @@
    {
     "title": "Auftragsverarbeitung",
     "paragraphs": [
-     "Die Verarbeitung personenbezogener Daten wird nicht an Dritte ausgelagert. Die App ist eine kostenpflichtige App, die Sie einmal kaufen; In-App-Käufe, Abos und Werbung gibt es nicht. Die Zahlung wickelt Apple im App Store ab, für Zahlungsdaten gilt die Datenschutzerklärung von Apple. Der Entwickler erhält weder Angaben zum Zahlungsmittel noch zum Apple Account.",
-     "Tippen Sie auf „Beitreten“, „Route“, „Kalender“ oder eine Webadresse in einem Termin, öffnet sich die jeweilige App oder Website. Mit „Route“ werden der Ort des Termins oder dessen Kartenkoordinaten als Ziel an Apple Karten übergeben; Ihren Standort prüft die App nicht. Für Daten, die die geöffnete App oder Website verarbeitet, gilt die Datenschutzerklärung dieses Dienstes.",
+     "Die Verarbeitung personenbezogener Daten wird nicht an Dritte ausgelagert. Die App lässt sich kostenlos laden; in der App können Sie eine 30-tägige Testphase starten oder Okay Next Pro kaufen. Nach dem Ende der Testphase wird nichts automatisch abgebucht. Testphase, Kauf und Wiederherstellung wickelt Apple im App Store ab, für Zahlungsdaten gilt die Datenschutzerklärung von Apple. Der Entwickler erhält weder Angaben zum Zahlungsmittel noch zum Apple Account. Werbung gibt es in der App nicht.",
+     "Tippen Sie auf „Beitreten“, „Route“, „Kalender“ oder eine Webadresse in einem Termin, öffnet sich die jeweilige App oder Website. Mit „Route“ werden der Ort des Termins oder dessen Kartenkoordinaten als Ziel oder Suchbegriff an die Karten-App übergeben, die in den Einstellungen der App gewählt ist (Apple Karten, Google Maps, NAVER Map oder KakaoMap). Anfangs ist Apple Karten gewählt. Wurde die gewählte App gelöscht oder liegt der Ort bei Auswahl von NAVER Map oder KakaoMap außerhalb Koreas, können die Angaben stattdessen an Apple Karten übergeben werden. Die App prüft, welche dieser Karten-Apps installiert sind, speichert das Ergebnis aber nicht. Ihren Standort prüft die App nicht. Für Daten, die die geöffnete App oder Website verarbeitet, gilt die Datenschutzerklärung dieses Dienstes.",
      "Eine E-Mail, die Sie dem Entwickler schicken, gelangt über den Mail-Dienst, den Sie nutzen, in das Naver-Postfach des Entwicklers."
     ],
     "bullets": []
@@ -305,12 +343,12 @@
      "E-Mails, die Nutzerinnen und Nutzer schicken, werden unverzüglich aus dem Postfach gelöscht, sobald die Anfrage abgeschlossen ist. Die Termine und Aufgaben, die die App auf dem Gerät gespeichert hat, können Sie wie unten beschrieben selbst löschen; die Originale in Kalender und Erinnerungen bleiben unverändert. Tun Sie das, bevor Sie die App löschen."
     ],
     "bullets": [
-     "Alle gespeicherten Termine und Aufgaben löschen und das Lesen beenden: in den Einstellungen dieses Geräts den Zugriff sowohl auf Kalender als auch auf Erinnerungen ausschalten und Okay Next einmal öffnen",
-     "Wenn Sie nur den Zugriff auf Kalender ausschalten und die App öffnen: alle gespeicherten Termine und Aufgaben werden gelöscht. Erinnerungen werden weiter gelesen, aber nicht gespeichert",
+     "Die gespeicherten Termine und Aufgaben löschen und das Lesen beenden: in den Einstellungen dieses Geräts den Zugriff sowohl auf Kalender als auch auf Erinnerungen ausschalten und Okay Next einmal öffnen",
+     "Wenn Sie nur den Zugriff auf Kalender ausschalten und die App öffnen: die gespeicherten Termine und Aufgaben werden gelöscht. Erinnerungen werden weiter gelesen, aber nicht gespeichert",
      "Wenn Sie nur den Zugriff auf Erinnerungen ausschalten und die App öffnen: nur die gespeicherten Aufgaben werden gelöscht",
      "Wo der Zugriff ausgeschaltet wird: auf dem iPhone unter Einstellungen > Apps > Okay Next, auf der Apple Watch bei Kalender und Erinnerungen unter Einstellungen > Datenschutz & Sicherheit",
      "Auf iPhone und Apple Watch jeweils einzeln löschen",
-     "Was danach bleibt: Einstellungen der App und der Zeitpunkt ihrer Änderung, die zuletzt zwischen den beiden Geräten ausgetauschten Einstellungen, Kennungen und Namen von Kalendern und Listen, Accountnamen, Werte, die übersprungene Termine und Aufgaben kennzeichnen, und deren Endzeiten, das im großen Widget gewählte Datum, wann der Kalender zuletzt gelesen wurde und ob der Zugriff erlaubt ist, Vermerke zur Aktualisierung der Widgets. Die App hat keine Funktion, um diese Daten zu löschen"
+     "Was danach bleibt: Einstellungen der App und der Zeitpunkt ihrer Änderung, die zuletzt zwischen den beiden Geräten ausgetauschten Einstellungen, Kennungen und Namen von Kalendern und Listen, Accountnamen, Werte, die übersprungene Termine und Aufgaben kennzeichnen, und deren Endzeiten, Titel, Uhrzeiten und weitere Angaben des Termins, den Sie zuletzt angeheftet oder für den Sie zuletzt „Gegen die Uhr“ eingeschaltet haben, wann die Testphase endet und ob Pro gekauft wurde, das im großen Widget gewählte Datum, wann der Kalender zuletzt gelesen wurde und ob der Zugriff erlaubt ist, Vermerke zur Aktualisierung der Widgets. Die App hat keine Funktion, um diese Daten zu löschen"
     ]
    },
    {
@@ -323,8 +361,8 @@
    {
     "title": "Maßnahmen zur Sicherheit",
     "paragraphs": [
-     "Was die App speichert, liegt im Schlüsselbund des Geräts und wird von der App und den Widgets gelesen. Andere Apps können es nicht lesen. Was im Schlüsselbund liegt, wird nicht über den iCloud-Schlüsselbund synchronisiert und lässt sich auf keinem anderen Gerät verwenden, auch wenn es in einem Backup des Geräts enthalten ist. Auch iOS und watchOS bewahren zwei Dinge auf dem Gerät auf: die für einen Tag vorbereiteten Ansichten der Widgets und der Komplikation und die zuletzt zwischen den beiden Geräten ausgetauschten Einstellungen. Diese Ansichten enthalten Titel und Uhrzeiten von Terminen und werden bei der Aktualisierung ersetzt. Die ausgetauschten Einstellungen enthalten Namen von Kalendern und Listen sowie Accountnamen und können in Backups des Geräts enthalten sein, die Sie eingeschaltet haben. Der Entwickler betreibt keinen Server.",
-     "Zwischen iPhone und Apple Watch werden nur Einstellungen ausgetauscht. Das sind die Namen und Accountnamen von Kalendern und Erinnerungslisten, die Sie ein- oder ausgeschaltet haben, die Anzeige der Termintitel, das Zeitformat, die Werte, die übersprungene Termine und Aufgaben kennzeichnen, die Endzeiten dieser Termine und Aufgaben, der Zeitpunkt, zu dem jede Einstellung geändert wurde, und der Zeitpunkt des Sendens. Der Wert, der einen Termin oder eine Aufgabe kennzeichnet, besteht aus Titel und Uhrzeit in unkenntlicher Form (Hash). Termine und Aufgaben werden nicht gesendet; jedes Gerät liest die Kalender und Erinnerungen, die auf ihm liegen.",
+     "Abgesehen von den Tondateien für die Ansage liegt alles, was die App speichert, im Schlüsselbund des Geräts und wird von der App und den Widgets gelesen. Andere Apps können es nicht lesen. Was im Schlüsselbund liegt, wird nicht über den iCloud-Schlüsselbund synchronisiert und lässt sich auf keinem anderen Gerät verwenden, auch wenn es in einem Backup des Geräts enthalten ist. Auch iOS und watchOS bewahren Folgendes auf dem Gerät auf: die für einen Tag vorbereiteten Ansichten der Widgets und der Komplikation und die zuletzt zwischen den beiden Geräten ausgetauschten Einstellungen. Diese Ansichten enthalten Titel und Uhrzeiten von Terminen und werden bei der Aktualisierung ersetzt. Die ausgetauschten Einstellungen enthalten Namen von Kalendern und Listen sowie Accountnamen und können in Backups des Geräts enthalten sein, die Sie eingeschaltet haben. Auch geplante Mitteilungen von „Gegen die Uhr“ bewahrt das System mit Titel und Startzeit des Termins auf, bis der Termin beginnt oder Sie „Gegen die Uhr“ ausschalten. Der Entwickler betreibt keinen Server.",
+     "Zwischen iPhone und Apple Watch werden nur Einstellungen ausgetauscht. Das sind die Namen und Accountnamen von Kalendern und Erinnerungslisten, die Sie ein- oder ausgeschaltet haben, das Ausblenden der Termintitel, das Zeitformat, die Werte, die übersprungene Termine und Aufgaben kennzeichnen, die Endzeiten dieser Termine und Aufgaben, die Werte, die den angehefteten Termin und den Termin mit „Gegen die Uhr“ kennzeichnen, und deren Uhrzeiten, die Art der Hinweise bei „Gegen die Uhr“, wann die Testphase endet und ob Pro gekauft wurde, der Zeitpunkt, zu dem jede Einstellung geändert wurde, und der Zeitpunkt des Sendens. Der Wert, der einen Termin oder eine Aufgabe kennzeichnet, besteht aus Titel und Uhrzeit in unkenntlicher Form (Hash). Termine und Aufgaben werden nicht gesendet; jedes Gerät liest die Kalender und Erinnerungen, die auf ihm liegen. iOS kann jedoch auf dem iPhone geplante Mitteilungen von „Gegen die Uhr“ auf der Apple Watch anzeigen; sie enthalten Titel und Startzeit des Termins.",
      "E-Mails, die Sie dem Entwickler schicken, liegen im Naver-Postfach des Entwicklers, das sich nur nach einer Anmeldung öffnen lässt."
     ],
     "bullets": []
@@ -371,7 +409,8 @@
    {
     "title": "Änderungen dieser Erklärung",
     "paragraphs": [
-     "Ändert sich diese Erklärung, zeigt diese Seite, was sich geändert hat, und das neue Datum des Inkrafttretens."
+     "Ändert sich diese Erklärung, zeigt diese Seite, was sich geändert hat, und das neue Datum des Inkrafttretens.",
+     "2027-01-01: Ergänzt wurden Angaben zum Hinzufügen und Bearbeiten von Terminen, zu den Hinweisen von „Gegen die Uhr“, zum Anheften eines Termins, zur Wahl der Routen-App, zur 30-tägigen Testphase und zum Kauf von Okay Next Pro. Die Abschnitte zu verarbeiteten Daten, Aufbewahrungsdauer, Auftragsverarbeitung, Löschung und Sicherheit wurden entsprechend angepasst. Was der Entwickler erhebt oder an Dritte weitergibt, hat sich nicht geändert. Das vorherige Datum des Inkrafttretens war der 2026-12-28."
     ],
     "bullets": []
    }

@@ -32,7 +32,7 @@
    "layout": "feat",
    "title": "Events about to start are highlighted",
    "body": [
-    "From 10 minutes before your next event starts, the time left turns red. On watch faces that use a single color, on the iPhone Lock Screen and on a Home Screen set to Clear or Tinted, it appears in a color that fits that screen instead of red. The highlight is only on screen, and the app sends no notifications."
+    "From 10 minutes before your next event starts, the time left turns red. On watch faces that use a single color, on the iPhone Lock Screen and on a Home Screen set to Clear or Tinted, it appears in a color that fits that screen instead of red."
    ],
    "bullets": [
     "Red from 10 minutes before the start",
@@ -51,11 +51,11 @@
    "layout": "feat",
    "title": "See a week of events on Apple Watch",
    "body": [
-    "The Apple Watch app shows the event in progress, your next event and a week of events. Tap an event to see its location and notes. On the Always On display, you can hide event titles."
+    "The Apple Watch app shows the event in progress, your next event and a week of events. Tap an event to see its location and notes."
    ],
    "bullets": [
-    "A week of events with locations and notes",
-    "Option to hide event titles on the Always On display"
+    "The event in progress and your next event",
+    "A week of events with locations and notes"
    ],
    "visual": {
     "type": "crop",
@@ -91,13 +91,14 @@
    "layout": "feat",
    "title": "See the free time between events",
    "body": [
-    "The iPhone app shows each day's events and the free time between them, and marks any events that overlap. From an event's screen, you can open video meeting links for Zoom, Google Meet, Microsoft Teams and more, or get Apple Maps directions to your appointment."
+    "The iPhone app shows each day's events and the free time between them, and marks any events that overlap. You can also add new events right in the app. From an event's screen, you can open video meeting links for Zoom, Google Meet, Microsoft Teams and more, or get directions to your appointment in Apple Maps, NAVER Map, KakaoMap or Google Maps."
    ],
    "bullets": [
     "Events and free time for each day",
+    "Add new events",
     "Overlapping events marked",
     "One-tap links to video meetings",
-    "Apple Maps directions to your appointments"
+    "Directions in the maps app you choose"
    ],
    "visual": {
     "type": "crop",
@@ -113,7 +114,7 @@
    "title": "Calendars and reminders load automatically",
    "body": [
     "Events from the built-in Calendar app and reminders with a set time load automatically. Connect Google Calendar to the Calendar app and those events show up too.",
-    "Calendars and reminders are only read, not changed. In the app's Settings, you can choose which calendars and reminder lists to show, and the choice applies on both iPhone and Apple Watch."
+    "Your calendar changes only when you add or edit an event yourself on iPhone, and reminders are only read. In the app's Settings, you can choose which calendars and reminder lists to show, and the choice applies on both iPhone and Apple Watch."
    ],
    "bullets": [
     "Choice of calendars and reminder lists to show",
@@ -141,6 +142,18 @@
    }
   }
  ],
+ "pro": {
+  "kick": "Okay Next Pro",
+  "title": "Edit events on iPhone,\nand get alerts as an event gets closer",
+  "items": [
+   "Edit events on iPhone",
+   "Move an event earlier or later",
+   "Option to hide event titles on the Always On display",
+   "Time Attack alerts that tell you how long until an event starts",
+   "Pin one important event to the main screen and widgets",
+   "30-day trial, then a purchase is required to keep using these features"
+  ]
+ },
  "faq": [
   {
    "q": "Adding the complication and widgets",
@@ -159,14 +172,14 @@
    "q": "When it says \"Calendar access is off\"",
    "a": [
     "Full access to Calendars has to be allowed separately on iPhone and Apple Watch. On a device where you have never opened Okay Next, open the app first, tap \"Continue\" and then allow access. If you declined or turned off access, allow full access in Settings > Apps > Okay Next on iPhone, and in Settings > Privacy & Security > Calendars on Apple Watch.",
-    "iOS and watchOS have no separate permission for only reading calendars, so the app asks for full access. Okay Next only reads your events and does not change them."
+    "iOS and watchOS have no separate permission for only reading calendars, so the app asks for full access. Okay Next changes your calendar only when you add or edit an event yourself on iPhone."
    ]
   },
   {
    "q": "When reminders don't appear",
    "a": [
     "Only reminders with a set time appear. Reminders with just a date, completed reminders and reminders more than 7 days away do not. Once its set time has passed, a reminder no longer appears in the complication or widgets, even if it isn't completed. For a repeating reminder, the next one appears only after you complete the current one.",
-    "If reminders with a set time don't appear either, check access to Reminders. It is separate from Calendars and has to be allowed on both iPhone and Apple Watch. You can allow it in Settings > Apps > Okay Next on iPhone, and in Settings > Privacy & Security > Reminders on Apple Watch. Reminders also don't appear if access to Calendars is off. Also check that the list is turned on under \"Reminders\" in the app's Settings."
+    "If reminders with a set time don't appear either, check access to Reminders. It is separate from Calendars and has to be allowed on both iPhone and Apple Watch. You can allow it in Settings > Apps > Okay Next on iPhone, and in Settings > Privacy & Security > Reminders on Apple Watch. Reminders also don't appear if access to Calendars is off. Also check that the list is turned on under \"Calendars and Reminders\" in the app's Settings."
    ]
   },
   {
@@ -179,7 +192,7 @@
    "q": "Joining video meetings and getting directions",
    "a": [
     "If an event contains a meeting link, \"Join\" appears on the event's screen in the iPhone app. The link can be in the event's URL, location or notes. For reminders, only links in the notes are found. Supported services include Zoom, Google Meet, Microsoft Teams, Webex, FaceTime, Slack, Whereby, Jitsi Meet, GoTo Meeting and Whale ON.",
-    "If an event has a location, \"Directions\" appears, and tapping it opens Apple Maps. A button also appears on the app's first screen and in the medium and large widgets starting one hour before the event. The widgets show only one of the two buttons for each event; if an event has both a meeting link and a location, it is \"Join\". The Apple Watch app does not have these two buttons."
+    "If an event has a location, \"Directions\" appears, and tapping it opens your maps app. If Google Maps, NAVER Map or KakaoMap is installed, you can choose which app to use under \"Directions app\" in the iPhone app's Settings. Even if you choose NAVER Map or KakaoMap, places outside Korea may open in Apple Maps. A button also appears on the app's first screen and in the medium and large widgets starting one hour before the event. The widgets show only one of the two buttons for each event; if an event has both a meeting link and a location, it is \"Join\". The Apple Watch app does not have these two buttons."
    ]
   },
   {
@@ -203,19 +216,34 @@
   {
    "q": "When all-day events don't appear on the complication",
    "a": [
-    "All-day events and events longer than 24 hours do not show the time left. You can find them in the event lists in the app and in the large iPhone widget. The complication only shows events in progress and events that start within 7 days."
+    "All-day events and events longer than 24 hours do not show the time left. You can find them in the event lists in the app and in the large iPhone widget. The complication shows events in progress and events that start within 7 days. If you pin an event with Okay Next Pro, it can also show an all-day event or one more than 7 days away."
    ]
   },
   {
-   "q": "Notifications and adding events",
+   "q": "Adding and editing events",
    "a": [
-    "Okay Next is an app for viewing your schedule. It does not create or edit events or reminders, and it sends no notifications. To edit an event, tap \"Calendar\" on the event's screen in the iPhone app. The built-in Calendar app opens to that day. Reminders don't have this button, so edit them in the Reminders app."
+    "Tap the + button on the iPhone app's first screen to add a new event. Adding events always works without a purchase.",
+    "To edit an event, tap \"Edit\" on the event's screen. To move only its time earlier or later, tap \"Shift time\" next to the date. Both features are part of Okay Next Pro. Your changes also appear in the built-in Calendar app, and if the event has invited people, they may be notified of the change.",
+    "Events that can't be changed, such as holidays and events in subscribed calendars, show \"Calendar\" instead of \"Edit\". Tapping it opens the built-in Calendar app to that day. Edit reminders in the Reminders app. You can't add or edit events in the Apple Watch app."
    ]
   },
   {
-   "q": "Hiding event titles on the Always On display",
+   "q": "Time Attack alerts",
    "a": [
-    "Turn off \"Show event titles\" under \"Always On\" in the app's Settings, and when the screen dims, event titles appear as \"Event\" and reminder titles as \"Reminder\". This applies on both iPhone and Apple Watch."
+    "Time Attack is an Okay Next Pro feature that tells you, with sound and vibration, how much time is left until the event you choose starts. Tap \"Time Attack\" on the event's screen to turn it on. It turns off by itself when the event starts. To end it sooner, tap \"Stop\".",
+    "Alerts come more often as the start gets closer. On iPhone, you can have it alert you every minute in the last hour, or turn off \"Speak time left\". The app asks for permission to send notifications the first time you turn on Time Attack. If you don't allow it, alerts come only while the app is open. Okay Next sends notifications only for events with Time Attack turned on."
+   ]
+  },
+  {
+   "q": "Pinning an event",
+   "a": [
+    "Tap \"Pin\" on an event's screen, and until that event starts, the first screen of the app, the widgets and the complication on both iPhone and Apple Watch show the time until that event. Other events still appear in the event lists. It is unpinned by itself when the event starts. To unpin it sooner, tap \"Unpin\". To find an event more than 7 days away, tap the date at the top of the iPhone app's first screen to open the calendar. Pinning is an Okay Next Pro feature."
+   ]
+  },
+  {
+   "q": "Hiding event titles when the screen dims",
+   "a": [
+    "Turn on \"Hide event titles when the screen dims\" in the app's Settings, and when the Always On display dims, words such as \"Event\" or \"Up next\" appear instead of event titles, and \"Reminder\" instead of reminder titles. Titles are left out of Time Attack alerts too. This is an Okay Next Pro feature and applies on both iPhone and Apple Watch."
    ]
   },
   {
@@ -225,10 +253,17 @@
    ]
   },
   {
-   "q": "Buying the app and downloading it again",
+   "q": "Okay Next Pro and the 30-day trial",
    "a": [
-    "Buy it once and use it on both iPhone and Apple Watch, with no subscription. There is nothing more to buy inside the app.",
-    "When you change devices or reinstall the app, download it again from the App Store with the Apple Account you bought it with. You don't pay again."
+    "Okay Next Pro includes editing events, shifting their time, hiding event titles when the screen dims, Time Attack and pinning an event. In the iPhone app, go to Settings > Okay Next Pro and tap \"Start 30-day trial\" to use all of them for 30 days. You are not charged automatically when the trial ends.",
+    "When the trial ends, these features lock, and a purchase is required to keep using them. The time left, every widget and complication, the event list and adding events keep working without a purchase. If you turned on hiding titles during the trial, it stays on until you turn it off. Time Attack and a pinned event stay on until that event starts."
+   ]
+  },
+  {
+   "q": "Buying Okay Next Pro and restoring your purchase",
+   "a": [
+    "You can buy it in the iPhone app under Settings > Okay Next Pro. Once you buy it on iPhone, the Pro features work on Apple Watch too.",
+    "If you change devices or reinstall the app, go to Settings > Okay Next Pro in the iPhone app and tap \"Restore Purchases\". With the Apple Account you bought it with, you don't pay again."
    ]
   },
   {
@@ -240,14 +275,14 @@
   {
    "q": "Deleting events stored by the app",
    "a": [
-    "The events and reminders the app last read can remain on your device even after you delete the app. To delete them, turn off access to both Calendars and Reminders and open Okay Next once before you delete the app. The originals in Calendar and Reminders stay as they are. Do this on iPhone and Apple Watch separately. Section 6 of the privacy policy has the details."
+    "The events and reminders the app last read can remain on your device even after you delete the app. To delete them, turn off access to both Calendars and Reminders and open Okay Next once before you delete the app. The title and time of the event you last pinned or used Time Attack for can still remain. The originals in Calendar and Reminders stay as they are. Do this on iPhone and Apple Watch separately. Section 6 of the privacy policy has the details."
    ]
   }
  ],
  "privacy": {
   "title": "Okay Next Privacy Policy",
-  "effectiveDate": "2026-12-28",
-  "summary": "Okay Next collects no personal information. There is no account and no sign-in, and calendars and reminders are only read, not changed. Apple handles payment for the app.",
+  "effectiveDate": "2027-01-01",
+  "summary": "Okay Next collects no personal information, and there is no account and no sign-in. Your calendar changes only when you add or edit an event yourself, and reminders are only read. Apple handles payment.",
   "intro": [
    "kvndh (\"the developer\") handles the personal information of people who use the Okay Next app (\"the app\") under Korea's Personal Information Protection Act, as set out below."
   ],
@@ -255,7 +290,7 @@
    {
     "title": "Purposes of processing",
     "paragraphs": [
-     "The app has no sign-up or login, and the developer processes personal information only to read and answer the emails that users send. The app uses your calendars and reminders to show your events and the time left, and this happens on your device."
+     "The app has no sign-up or login, and the developer processes personal information only to read and answer the emails that users send. The app uses your calendars and reminders to show your events and the time left, to save events you add or edit, and to send Time Attack alerts, and this happens on your device."
     ],
     "bullets": []
    },
@@ -263,22 +298,25 @@
     "title": "Personal information processed",
     "paragraphs": [
      "The developer collects no personal information through the app. If you email the developer, the developer receives your name, your email address and what you write in the email. The developer needs this information to answer you, so the developer processes it without asking for your consent, as Article 15(1)4 of Korea's Personal Information Protection Act allows. The app works with the data below, and the developer does not receive any of it.",
-     "The app asks for full access to Calendars and access to Reminders separately. iOS and watchOS have no separate permission for only reading calendars, so the app asks for full access, but it only reads your calendars and reminders and does not change them. To keep the time left correct, the widgets, the complication and the app running in the background read your calendars and reminders even while the app is not open. If you turn off access to both Calendars and Reminders, they are no longer read. On Apple Watch, however, the complication may keep showing the events and reminders read last until you open the app again or it runs in the background.",
+     "The app asks for full access to Calendars and access to Reminders separately. iOS and watchOS have no separate permission for only reading calendars, so the app asks for full access. Reminders are only read. A calendar changes only when you add, edit or delete an event or shift its time in the iPhone app, and iOS then updates the account that calendar belongs to, such as iCloud or Google. The Apple Watch app does not change your calendars. To keep the time left correct, the widgets, the complication and the app running in the background read your calendars and reminders even while the app is not open. If you turn off access to both Calendars and Reminders, they are no longer read. On Apple Watch, however, the complication may keep showing the events and reminders read last until you open the app again or it runs in the background.",
+     "Notifications are sent only for an event you turned on Time Attack for, and only until that event starts. The app asks for permission to send notifications the first time you turn on Time Attack. Notifications are scheduled on the device and do not go through a server of the developer. They show the time left, the event's title and its start time; if you turn on \"Hide event titles when the screen dims\", the title is left out. While \"Speak time left\" is on, the app creates sound files on iPhone that say how much time is left. These files contain nothing from your events, and the microphone is not used.",
      "Where the law requires an age check, the iPhone app checks only your age range when you open it, using a feature provided by Apple, and the result is not stored or shared with anyone."
     ],
     "bullets": [
-     "Calendar events and reminders (title, start and end time, whether it is all-day, whether it is a reminder, whether it has a meeting link or a location, and identifiers for the event or reminder and its calendar or list): used to show your events and the time left in the app, widgets and complication. Only the ten days starting today are stored: events, and reminders with a set time. Those in calendars and lists turned off in the app's Settings are stored too, but not shown",
+     "Calendar events and reminders (title, start and end time, whether it is all-day, whether it is a reminder, whether it has a meeting link or a location, and identifiers for the event or reminder and its calendar or list): used to show your events and the time left in the app, widgets and complication. Events, and reminders with a set time, are stored for the ten days starting today. An event you pinned or turned on Time Attack for is stored even if it is further away. When you look at later dates in the app's calendar, events in that period are read too but not stored. Those in calendars and lists turned off in the app's Settings are stored too, but not shown",
      "Locations, notes and web addresses of events and reminders, and map coordinates of event locations: used to check whether there is a meeting link or a location, to show them on the event's screen, and when you tap \"Join\" or \"Directions\". Their content is not stored",
      "Your response to invitations, whether an event is canceled, and whether a reminder is completed: used to leave out declined invitations, canceled events and completed reminders. Not stored",
      "Identifiers and names of calendars and reminder lists, account names, and whether each one is shown: used to show only the calendars and lists you choose. If the name of a calendar or an account is an email address, that address is included",
-     "App settings (whether event titles are shown, the time format, and the appearance on iPhone), when each setting was changed and when it was sent to the other device, and, for each skipped event or reminder, its end time and a value that identifies it: used to apply your settings in the app and widgets and to keep the settings of the two devices in step",
+     "App settings (whether event titles are hidden, the time format, how Time Attack alerts you and whether it speaks, and the appearance and directions app on iPhone), when each setting was changed and when it was sent to the other device, whether there are settings still to be sent, and, for each skipped event or reminder, its end time and a value that identifies it: used to apply your settings in the app and widgets and to keep the settings of the two devices in step",
+     "For the pinned event and the event with Time Attack turned on: a value that identifies it, its times, the information about it listed in the first item (such as its title), and identifiers of similar events: used to show and announce the time until that event and to find it if its time changes in the calendar",
+     "When the trial ends and whether Okay Next Pro has been purchased: used to check whether the Pro features are available",
      "The date chosen in the large widget, when the calendar was last read and whether access is allowed, and a record of widget refreshes (time, whether events changed afterwards, app version, time zone and date format): used to decide what the widgets show and when to refresh them. Event content is not included"
     ]
    },
    {
     "title": "Retention period",
     "paragraphs": [
-     "The only personal information the developer holds is the emails that users send. Each email is deleted without delay once the inquiry is closed. The events and reminders stored on your device are replaced with the newly read ones each time the calendar is read again. Settings stay until you change them. The value that identifies a skipped event or reminder stays even after its end time, until you next skip another one or undo a skip. The date chosen in the large widget and the record of widget refreshes are replaced by the next record. Names of calendars and lists and account names can remain even after you delete that calendar or account.",
+     "The only personal information the developer holds is the emails that users send. Each email is deleted without delay once the inquiry is closed. The events and reminders stored on your device are replaced with the newly read ones each time the calendar is read again. Settings stay until you change them. The value that identifies a skipped event or reminder stays even after its end time, until you next skip another one or undo a skip. Information about the pinned event and the event with Time Attack turned on can remain after the event starts, until you pin another event or turn on Time Attack for another one. When the trial ends and whether you purchased Pro also remain after the trial is over. The date chosen in the large widget and the record of widget refreshes are replaced by the next record. Names of calendars and lists and account names can remain even after you delete that calendar or account.",
      "This data is stored in the device's keychain, so it can remain on the device even after you delete the app. Section 6 explains how to delete the stored events and reminders and what remains afterwards."
     ],
     "bullets": []
@@ -293,8 +331,8 @@
    {
     "title": "Outsourcing of processing",
     "paragraphs": [
-     "No processing of personal information is outsourced. The app is a paid app that you buy once, with no in-app purchases, subscriptions or ads. Apple handles payment on the App Store, and payment information is subject to Apple's privacy policy. The developer receives no information about your payment method or Apple Account.",
-     "When you tap \"Join\", \"Directions\", \"Calendar\" or a web address in an event, the app or website for it opens. Tapping \"Directions\" passes the event's location or its map coordinates to Apple Maps as the destination, and the app does not check your location. Information handled by the app or website that opens is subject to that service's privacy policy.",
+     "No processing of personal information is outsourced. The app is free to download, and in the app you can start a 30-day trial or buy Okay Next Pro. You are not charged automatically when the trial ends. Apple handles the trial, purchases and restoring purchases on the App Store, and payment information is subject to Apple's privacy policy. The app has no ads. The developer receives no information about your payment method or Apple Account.",
+     "When you tap \"Join\", \"Directions\", \"Calendar\" or a web address in an event, the app or website for it opens. Tapping \"Directions\" passes the event's location or its map coordinates, as a destination or search term, to the maps app chosen in the app's Settings (Apple Maps, Google Maps, NAVER Map or KakaoMap). Apple Maps is chosen at first. If the chosen app has been removed, or if NAVER Map or KakaoMap is chosen and the place is outside Korea, it may be passed to Apple Maps instead. The app checks which of these maps apps are installed but does not store the result. The app does not check your location. Information handled by the app or website that opens is subject to that service's privacy policy.",
      "An email you send to the developer reaches the developer's Naver mailbox through the mail service you use."
     ],
     "bullets": []
@@ -305,12 +343,12 @@
      "Emails that users send are deleted from the mailbox without delay once the inquiry is closed. You can delete the events and reminders the app stored on your device yourself as described below, and the originals in Calendar and Reminders stay as they are. Do this before you delete the app."
     ],
     "bullets": [
-     "To delete all stored events and reminders and stop further reading: turn off access to both Calendars and Reminders in the Settings of that device, then open Okay Next once",
-     "If you turn off only Calendars access and open the app: all stored events and reminders are deleted. Reminders are still read but not stored",
+     "To delete the stored events and reminders and stop further reading: turn off access to both Calendars and Reminders in the Settings of that device, then open Okay Next once",
+     "If you turn off only Calendars access and open the app: the stored events and reminders are deleted. Reminders are still read but not stored",
      "If you turn off only Reminders access and open the app: only stored reminders are deleted",
      "Where to turn off access: Settings > Apps > Okay Next on iPhone; Calendars and Reminders in Settings > Privacy & Security on Apple Watch",
      "This has to be done separately on iPhone and Apple Watch",
-     "What remains afterwards: app settings and when each was changed, the settings last passed between the two devices, identifiers and names of calendars and lists, account names, values that identify skipped events and reminders, the end times of those events and reminders, the date chosen in the large widget, when the calendar was last read and whether access is allowed, and the record of widget refreshes. The app has no feature for deleting this data"
+     "What remains afterwards: app settings and when each was changed, the settings last passed between the two devices, identifiers and names of calendars and lists, account names, values that identify skipped events and reminders, the end times of those events and reminders, the title, times and other information of the event you last pinned or used Time Attack for, when the trial ends and whether Pro was purchased, the date chosen in the large widget, when the calendar was last read and whether access is allowed, and the record of widget refreshes. The app has no feature for deleting this data"
     ]
    },
    {
@@ -323,8 +361,8 @@
    {
     "title": "Security measures",
     "paragraphs": [
-     "What the app stores is in the device's keychain and is read by the app and its widgets. Other apps cannot read it. What is in the keychain is not synced through iCloud Keychain, and even if it is included in a device backup, it cannot be used on another device. iOS and watchOS also keep two things on the device: the widget and complication screens prepared for one day, and the settings last passed between the two devices. Those screens contain event titles and times and are replaced when they refresh. The settings passed between the two devices include the names of calendars and lists and account names, and they can be included in device backups you turn on. The developer runs no server.",
-     "Only settings pass between iPhone and Apple Watch. They are the names and account names of calendars and reminder lists you have turned on or off, whether event titles are shown, the time format, the values that identify skipped events and reminders, the end times of those events and reminders, and when each setting was changed and sent. The value that identifies an event or reminder is its title and time turned into an unreadable form (a hash). Events and reminders are not sent; each device reads the calendars and reminders on that device.",
+     "Apart from the sound files that speak the time left, everything the app stores is in the device's keychain and is read by the app and its widgets. Other apps cannot read it. What is in the keychain is not synced through iCloud Keychain, and even if it is included in a device backup, it cannot be used on another device. iOS and watchOS also keep the following on the device: the widget and complication screens prepared for one day, and the settings last passed between the two devices. Those screens contain event titles and times and are replaced when they refresh. The settings passed between the two devices include the names of calendars and lists and account names, and they can be included in device backups you turn on. The system also keeps scheduled Time Attack notifications, with the event's title and start time, until the event starts or you turn Time Attack off. The developer runs no server.",
+     "Only settings pass between iPhone and Apple Watch. They are the names and account names of calendars and reminder lists you have turned on or off, whether event titles are hidden, the time format, the values that identify skipped events and reminders, the end times of those events and reminders, the values that identify the pinned event and the event with Time Attack turned on and their times, how Time Attack alerts you, when the trial ends and whether Pro was purchased, and when each setting was changed and sent. The value that identifies an event or reminder is its title and time turned into an unreadable form (a hash). Events and reminders are not sent; each device reads the calendars and reminders on that device. However, iOS may show Time Attack notifications scheduled on iPhone on your Apple Watch, and these contain the event's title and start time.",
      "Emails you send to the developer are kept in the developer's Naver mailbox, which can only be opened by signing in."
     ],
     "bullets": []
@@ -371,7 +409,8 @@
    {
     "title": "Changes to this policy",
     "paragraphs": [
-     "If this policy changes, this page will show what changed and the new effective date."
+     "If this policy changes, this page will show what changed and the new effective date.",
+     "2027-01-01: Added adding and editing events, Time Attack alerts, pinning an event, choosing a directions app, the 30-day trial and the Okay Next Pro purchase, and updated the personal information processed, the retention period, outsourcing, destruction and security measures to match. What the developer collects or provides to third parties has not changed. The previous effective date was 2026-12-28."
     ],
     "bullets": []
    }
